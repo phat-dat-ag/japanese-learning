@@ -17,6 +17,20 @@ Generate a nonempty JSON array for `POST /api/vocabularies/import` (multipart pa
 3. Use the exact stored codes for the confirmed target, including case. Verify them against a current master-data export for that target or an authorized read-only lookup such as `SELECT code, name_en, name_vi FROM parts_of_speech ORDER BY code`. A confirmed disposable fixture with known applied seeds also establishes its own data. For a newly introduced code, check that the target has the row before use. Pending migration files alone do not establish availability.
 4. Classify each word by its intended Japanese sense and usage in the lesson. Include multiple distinct codes only when the taught senses warrant them and the target supports them. If the category is ambiguous, the code is missing, or deployment is unverified, ask before finalizing JSON. Include the word, intended sense or example, proposed category and code if known, and what needs confirmation. Keep this in the bundled clarification message.
 
+### Fixed conversational expressions
+
+Use `EXPRESSION` when teaching a greeting, routine reply, or other fixed conversational phrase as a complete utterance. `V13__add_expression_part_of_speech.sql` seeds the code. Emit `"partsOfSpeech": ["EXPRESSION"]` only after confirming that the target database has the row.
+
+| Source romaji | Japanese | Usage classified as `EXPRESSION` |
+| --- | --- | --- |
+| `tadaima` | `ただいま` | Said when returning home |
+| `itadakimasu` | `いただきます` | Said before eating |
+| `okaerinasai` | `おかえりなさい` | Said to welcome someone home |
+| `gochisousama deshita` | `ごちそうさまでした` | Said after a meal |
+| `ittekimasu` | `いってきます` | Said when leaving and expecting to return |
+
+For `ただいま` meaning “right now,” use the verified adverb code `ADVERB`. For `いただく` taught as a standalone verb, use the verified verb code `VERB`. Keep `これ`, `それ`, and `どちら` under `PRONOUN` when taught as pronouns. For fixed utterances, write short examples that make the setting clear and show when someone would actually say the phrase. A natural exchange such as `ただいま。おかえりなさい。` can show both speakers' roles.
+
 ## File checks
 
 | Field | Generation and validation |
