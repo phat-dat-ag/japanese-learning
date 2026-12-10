@@ -1,0 +1,17 @@
+{
+  "phase": "P08",
+  "runId": "p08_local_fe74569f9745f132",
+  "createdUtc": "2026-12-04T15:02:17.008Z",
+  "scope": "Actual encrypted local development backup; independent disposable runtime on same host, not off-host",
+  "checks": {},
+  "resources": [],
+  "status": "FAIL",
+  "error": "Docker operation failed: ps -aq --filter label=com.docker.compose.project=jp_learning_dev (private diagnostics; no credential output)",
+  "finishedUtc": "2026-12-04T15:02:17.842Z",
+  "stagingCleanup": {
+    "directory": "drill-p08_local_fe74569f9745f132",
+    "temporaryFilesRemoved": 0,
+    "evidence": "observability\\roadmap\\p08-validation\\evidence\\p08_local_fe74569f9745f132.json",
+    "liveOrBackupFilesDeleted": 0
+  }
+}
