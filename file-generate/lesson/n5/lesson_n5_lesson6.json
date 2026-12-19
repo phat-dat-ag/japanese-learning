@@ -1,0 +1,1536 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 6,
+    "title": "Rủ bạn đi ăn và gọi món",
+    "description": "Từ lời mời ăn trưa đến lúc gọi món, mỗi lượt nói đều có một mục đích riêng. Bạn dùng ませんか để thăm dò ý bạn cùng lớp rồi dùng ましょう khi cả hai đã nhất trí. Với thực đơn trước mặt, bạn tập nói mình ăn gì, ăn ở đâu và muốn thay đổi món nào. Các ví dụ đối chiếu を với で, は và も giúp bạn hiểu vì sao cùng một món ăn lại đi với những trợ từ khác nhau.",
+    "displayOrder": 6,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l6_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bữa trưa đầu tiên cùng lớp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn đã đến trường đúng giờ ở bài 5. Bây giờ hãy rủ một bạn đi ăn, chọn món theo thực đơn và báo cho nhân viên nếu có món mình không ăn. Sau bài, bạn có thể nói rõ ăn gì, ở đâu, với ai và lúc nào.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn nhanh. Đọc 12:15 và 680円. Đáp án là じゅうにじじゅうごふん và ろっぴゃくはちじゅうえん. Khi rủ bạn, hãy nêu một thời điểm đủ cụ thể để người ấy dễ nhận lời hoặc đề nghị giờ khác.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Từ danh từ đến câu có hành động",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tiếng Việt thường nói “Tôi ăn cơm”. Trong tiếng Nhật, đồ ăn đi trước động từ. Ghép ご飯 (cơm) với を rồi đặt 食べます (ăn) ở cuối. を là một trợ từ, viết bằng hiragana を và đọc o. Không viết お thay cho を trong câu này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_6",
+          "type": "example",
+          "japanese": "私はご飯を食べます。",
+          "reading": "わたしはごはんをたべます。",
+          "translations": {
+            "vi": "Tôi ăn cơm.",
+            "en": "I eat rice."
+          }
+        },
+        {
+          "id": "l6_7",
+          "type": "example",
+          "japanese": "朝、何を飲みますか。",
+          "reading": "あさ、なにをのみますか。",
+          "translations": {
+            "vi": "Buổi sáng bạn uống gì?",
+            "en": "What do you drink in the morning?"
+          }
+        },
+        {
+          "id": "l6_8",
+          "type": "example",
+          "japanese": "コーヒーを飲みます。砂糖は入れません。",
+          "reading": "コーヒーをのみます。さとうはいれません。",
+          "translations": {
+            "vi": "Tôi uống cà phê. Tôi không cho đường.",
+            "en": "I drink coffee. I don’t add sugar."
+          }
+        },
+        {
+          "id": "l6_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何 đứng trước を trong câu hỏi trên đọc なに. Trong 何ですか ở bài 2, 何 lại đọc なん. Giữ nguyên vị trí của món ăn trong câu và thay món bằng 何 để tạo câu hỏi. Không đưa 何 lên đầu câu theo một quy tắc cố định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_10",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Dạng từ điển",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Khẳng định",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Phủ định",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Quá khứ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Quá khứ phủ định",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "食べる • ăn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "飲む • uống",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "作る • làm, nấu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "作ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "作りません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "作りました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "作りませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "買う • mua",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買いません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買いました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買いませんでした",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đừng đoán rằng cứ bỏ る là thêm được ます. 食べる cho 食べます, còn 作る cho 作ります. Khi đổi sang phủ định hay quá khứ từ dạng ます, chỉ thay phần đuôi đã luyện ở bài 4.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_12",
+          "type": "example",
+          "japanese": "昨日の夜は何を作りましたか。",
+          "reading": "きのうのよるはなにをつくりましたか。",
+          "translations": {
+            "vi": "Tối qua bạn nấu gì?",
+            "en": "What did you make last night?"
+          }
+        },
+        {
+          "id": "l6_13",
+          "type": "example",
+          "japanese": "何も作りませんでした。外で食べました。",
+          "reading": "なにもつくりませんでした。そとでたべました。",
+          "translations": {
+            "vi": "Tôi không nấu gì cả. Tôi ăn ở ngoài.",
+            "en": "I didn’t make anything. I ate out."
+          }
+        },
+        {
+          "id": "l6_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何も đi với phủ định để nói “không gì cả”. Trong mẫu này, も thay vị trí của を. Nếu chưa chọn món nhưng muốn ăn gì đó, dùng 何か食べます. So sánh ba cụm 何を, 何か và 何も trước khi dịch.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_15",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nơi làm việc gì đó • で",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_16",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong 食堂で食べます, で đánh dấu nơi diễn ra hành động. Trong 食堂に行きます, に chỉ đích đến. Nếu nói “đến nhà ăn rồi ăn”, bạn cần hai động từ. Giai đoạn này có thể dùng hai câu ngắn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_17",
+          "type": "example",
+          "japanese": "十二時に食堂に行きます。そこで昼ご飯を食べます。",
+          "reading": "じゅうにじにしょくどうにいきます。そこでひるごはんをたべます。",
+          "translations": {
+            "vi": "Mười hai giờ tôi đến nhà ăn. Tôi ăn trưa ở đó.",
+            "en": "I go to the cafeteria at noon. I eat lunch there."
+          }
+        },
+        {
+          "id": "l6_18",
+          "type": "example",
+          "japanese": "駅で友達とパンを買いました。",
+          "reading": "えきでともだちとパンをかいました。",
+          "translations": {
+            "vi": "Tôi đã mua bánh mì cùng bạn ở ga.",
+            "en": "I bought bread with a friend at the station."
+          }
+        },
+        {
+          "id": "l6_19",
+          "type": "example",
+          "japanese": "学校の近くで何を食べましたか。",
+          "reading": "がっこうのちかくでなにをたべましたか。",
+          "translations": {
+            "vi": "Bạn đã ăn gì gần trường?",
+            "en": "What did you eat near school?"
+          }
+        },
+        {
+          "id": "l6_20",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong câu 駅で友達とパンを買いました, tách thành 駅で (ở ga), 友達と (cùng bạn), パンを (bánh mì) và 買いました (đã mua). Có thể đổi thứ tự các cụm đầu, nhưng cần giữ trợ từ đi cùng đúng danh từ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_21",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Với バスで行きます, で chỉ phương tiện vì xe buýt giúp ta di chuyển. Với バスで本を読みます, で có thể chỉ nơi đọc sách. Nói バスの中で本を読みます nếu cần làm rõ là đọc trong xe.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_22",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đổi trọng tâm • を, は và も",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_23",
+          "type": "example",
+          "japanese": "魚を食べます。",
+          "reading": "さかなをたべます。",
+          "translations": {
+            "vi": "Tôi ăn cá.",
+            "en": "I eat fish."
+          }
+        },
+        {
+          "id": "l6_24",
+          "type": "example",
+          "japanese": "魚は食べますが、肉は食べません。",
+          "reading": "さかなはたべますが、にくはたべません。",
+          "translations": {
+            "vi": "Cá thì tôi ăn, nhưng thịt thì không.",
+            "en": "I eat fish, but I don’t eat meat."
+          }
+        },
+        {
+          "id": "l6_25",
+          "type": "example",
+          "japanese": "野菜も食べます。",
+          "reading": "やさいもたべます。",
+          "translations": {
+            "vi": "Tôi cũng ăn rau.",
+            "en": "I eat vegetables too."
+          }
+        },
+        {
+          "id": "l6_26",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "を chỉ đối tượng bình thường. Khi đối chiếu cá với thịt, は thay を để nêu từng món làm chủ đề. も thay を khi thêm một món cùng nhóm. が sau 食べます trong câu thứ hai nối hai vế trái ý, tương đương “nhưng”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_27",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Rủ bạn và thống nhất kế hoạch",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_28",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đổi đuôi ます thành ませんか để mời người nghe cùng làm một việc. Hình thức giống câu hỏi phủ định nhưng hoàn cảnh cho biết đây là lời mời. Thêm 一緒に để làm rõ ý cùng tham gia.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_29",
+          "type": "example",
+          "japanese": "一緒に昼ご飯を食べませんか。",
+          "reading": "いっしょにひるごはんをたべませんか。",
+          "translations": {
+            "vi": "Bạn đi ăn trưa cùng mình nhé?",
+            "en": "Would you like to have lunch together?"
+          }
+        },
+        {
+          "id": "l6_30",
+          "type": "example",
+          "japanese": "いいですね。どこで食べましょうか。",
+          "reading": "いいですね。どこでたべましょうか。",
+          "translations": {
+            "vi": "Hay đấy. Mình ăn ở đâu nhỉ?",
+            "en": "Sounds good. Where shall we eat?"
+          }
+        },
+        {
+          "id": "l6_31",
+          "type": "example",
+          "japanese": "今日は食堂で食べましょう。",
+          "reading": "きょうはしょくどうでたべましょう。",
+          "translations": {
+            "vi": "Hôm nay mình ăn ở nhà ăn nhé.",
+            "en": "Let’s eat at the cafeteria today."
+          }
+        },
+        {
+          "id": "l6_32",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Mục đích",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "食べる",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "飲む",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "行く",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Mời, để bạn lựa chọn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べませんか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みませんか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きませんか",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đề nghị cùng làm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べましょう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みましょう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きましょう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Hỏi ý để thống nhất",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べましょうか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲みましょうか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きましょうか",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_33",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ませんか thường mở lời khi chưa biết bạn có rảnh không. ましょう phù hợp khi cả hai đã có ý muốn cùng làm. ましょうか với từ hỏi như どこ hoặc 何 mời người kia cùng chọn. Ở bài 14, bạn sẽ gặp ましょうか trong lời đề nghị giúp đỡ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_34",
+          "type": "example",
+          "japanese": "すみません。今日はちょっと。また明日、お願いします。",
+          "reading": "すみません。きょうはちょっと。またあした、おねがいします。",
+          "translations": {
+            "vi": "Xin lỗi, hôm nay mình không tiện. Hẹn mai nhé.",
+            "en": "Sorry, today’s a little difficult. Let’s try tomorrow."
+          }
+        },
+        {
+          "id": "l6_35",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong lời từ chối, ちょっと rồi ngừng nhẹ có thể ngụ ý không tiện. Khi có thể, đề nghị một thời điểm thay thế. Nếu nghe 今日はちょっと, đừng mặc nhiên hiểu người kia muốn ăn một lượng nhỏ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_36",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Gọi món và xin thay đổi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "N をください là yêu cầu lấy một món. N をお願いします cũng dùng để gọi món một cách lịch sự. Khi chọn từ nhiều món, N にします cho người nghe biết quyết định của bạn. Khi cần bỏ một thành phần, dùng N 抜きでお願いします.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_38",
+          "type": "example",
+          "japanese": "この定食をお願いします。",
+          "reading": "このていしょくをおねがいします。",
+          "translations": {
+            "vi": "Cho tôi phần ăn theo suất này.",
+            "en": "I’ll have this set meal, please."
+          }
+        },
+        {
+          "id": "l6_39",
+          "type": "example",
+          "japanese": "玉ねぎ抜きでお願いします。",
+          "reading": "たまねぎぬきでおねがいします。",
+          "translations": {
+            "vi": "Xin đừng cho hành tây.",
+            "en": "No onions, please."
+          }
+        },
+        {
+          "id": "l6_40",
+          "type": "example",
+          "japanese": "卵は入っていますか。",
+          "reading": "たまごははいっていますか。",
+          "translations": {
+            "vi": "Món này có trứng không ạ?",
+            "en": "Does this contain egg?"
+          }
+        },
+        {
+          "id": "l6_41",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "抜き là lời nhờ bỏ nguyên liệu. Nếu cần thông báo dị ứng, nói rõ 卵アレルギーがあります (たまごアレルギーがあります, tôi bị dị ứng trứng) và hỏi nhân viên về thành phần. Chỉ nói 卵は食べません không nêu được lý do.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_42",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi bắt đầu ăn có thể nói いただきます. Ăn xong nói ごちそうさまでした để cảm ơn người chuẩn bị hoặc đãi bữa. Không cần dịch từng chữ. Hai câu này do người ăn nói ở hai thời điểm khác nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_43",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Một lời mời chưa đúng lúc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_44",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Yui có tiết học sớm. Minh muốn ăn trưa cùng bạn nên đổi thời gian. Hãy tìm xem ai đề nghị phương án thứ hai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_45",
+          "type": "example",
+          "japanese": "ユイさん、十二時に一緒にご飯を食べませんか。",
+          "reading": "ユイさん、じゅうにじにいっしょにごはんをたべませんか。",
+          "translations": {
+            "vi": "Yui ơi, mười hai giờ cùng đi ăn nhé?",
+            "en": "Yui, would you like to eat together at noon?"
+          }
+        },
+        {
+          "id": "l6_46",
+          "type": "example",
+          "japanese": "ごめんなさい。十二時はまだ授業です。",
+          "reading": "ごめんなさい。じゅうにじはまだじゅぎょうです。",
+          "translations": {
+            "vi": "Xin lỗi nhé. Mười hai giờ mình vẫn đang học.",
+            "en": "Sorry. I’m still in class at noon."
+          }
+        },
+        {
+          "id": "l6_47",
+          "type": "example",
+          "japanese": "じゃあ、十二時半はどうですか。",
+          "reading": "じゃあ、じゅうにじはんはどうですか。",
+          "translations": {
+            "vi": "Vậy mười hai giờ rưỡi thì sao?",
+            "en": "How about twelve thirty, then?"
+          }
+        },
+        {
+          "id": "l6_48",
+          "type": "example",
+          "japanese": "はい、大丈夫です。今日はどこに行きましょうか。",
+          "reading": "はい、だいじょうぶです。きょうはどこにいきましょうか。",
+          "translations": {
+            "vi": "Ừ, giờ đó được. Hôm nay mình đi đâu nhỉ?",
+            "en": "Yes, that works. Where shall we go today?"
+          }
+        },
+        {
+          "id": "l6_49",
+          "type": "example",
+          "japanese": "駅の前のそば屋はどうですか。",
+          "reading": "えきのまえのそばやはどうですか。",
+          "translations": {
+            "vi": "Quán mì soba trước ga được không?",
+            "en": "How about the soba shop in front of the station?"
+          }
+        },
+        {
+          "id": "l6_50",
+          "type": "example",
+          "japanese": "いいですね。駅の入口で会いましょう。",
+          "reading": "いいですね。えきのいりぐちであいましょう。",
+          "translations": {
+            "vi": "Hay đó. Mình gặp ở cửa ga nhé.",
+            "en": "Sounds good. Let’s meet at the station entrance."
+          }
+        },
+        {
+          "id": "l6_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "まだ授業です nghĩa là giờ học vẫn chưa kết thúc. Mẫu N はどうですか cho phép đề xuất cả thời gian lẫn địa điểm. そば屋 là quán bán mì soba. Không nhầm với そば trong 駅のそば, nghĩa là gần ga.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_52",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Chọn món ở nhà ăn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_53",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh muốn ăn cá, nhưng món đó đã hết. 売り切れ nghĩa là hết hàng. 大盛り là phần nhiều hơn bình thường, còn 普通 là cỡ thường.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_54",
+          "type": "example",
+          "japanese": "すみません。魚の定食をください。",
+          "reading": "すみません。さかなのていしょくをください。",
+          "translations": {
+            "vi": "Cho em một suất cá ạ.",
+            "en": "Excuse me, I’d like the fish set meal."
+          }
+        },
+        {
+          "id": "l6_55",
+          "type": "example",
+          "japanese": "すみません。魚はもう売り切れです。",
+          "reading": "すみません。さかなはもううりきれです。",
+          "translations": {
+            "vi": "Xin lỗi, món cá đã hết rồi.",
+            "en": "Sorry, we’re sold out of fish."
+          }
+        },
+        {
+          "id": "l6_56",
+          "type": "example",
+          "japanese": "そうですか。じゃあ、カレーにします。",
+          "reading": "そうですか。じゃあ、カレーにします。",
+          "translations": {
+            "vi": "Vậy ạ. Thế cho em cà ri.",
+            "en": "I see. I’ll have the curry, then."
+          }
+        },
+        {
+          "id": "l6_57",
+          "type": "example",
+          "japanese": "ご飯は大盛りにしますか。",
+          "reading": "ごはんはおおもりにしますか。",
+          "translations": {
+            "vi": "Bạn lấy phần cơm lớn không?",
+            "en": "Would you like extra rice?"
+          }
+        },
+        {
+          "id": "l6_58",
+          "type": "example",
+          "japanese": "いいえ、普通でお願いします。あと、お茶もください。",
+          "reading": "いいえ、ふつうでおねがいします。あと、おちゃもください。",
+          "translations": {
+            "vi": "Không ạ, phần thường thôi. Cho em thêm trà nữa.",
+            "en": "No, regular rice, please. And some tea, too."
+          }
+        },
+        {
+          "id": "l6_59",
+          "type": "example",
+          "japanese": "はい。カレーとお茶で五百五十円です。",
+          "reading": "はい。カレーとおちゃでごひゃくごじゅうえんです。",
+          "translations": {
+            "vi": "Vâng. Cà ri với trà là 550 yên.",
+            "en": "Okay. That’s 550 yen for the curry and tea."
+          }
+        },
+        {
+          "id": "l6_60",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ở đây ご飯 chỉ cơm trắng. Trong lời mời 一緒にご飯を食べませんか, từ ấy chỉ cả bữa ăn. あと ở đầu lời bổ sung có thể hiểu là “thêm nữa”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_61",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc thực đơn và tin nhắn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_62",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "学生食堂 • Nhà ăn",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Món",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Giá gồm thuế",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "魚定食",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "さかなていしょく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Suất cá • Fish set meal",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "620円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "カレー",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "カレー",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Cơm cà ri • Curry rice",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "450円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "うどん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うどん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mì udon • Udon noodles",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "380円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "サラダ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "サラダ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Rau trộn • Salad",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "120円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "お茶",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おちゃ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trà • Tea",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "100円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "水",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みず",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nước • Water",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "無料 • Miễn phí",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l6_63",
+          "type": "example",
+          "japanese": "リンさんへ。今日は一時まで図書館で勉強します。先に食べてください。",
+          "reading": "リンさんへ。きょうはいちじまでとしょかんでべんきょうします。さきにたべてください。",
+          "translations": {
+            "vi": "Gửi Linh. Hôm nay mình học ở thư viện đến một giờ. Bạn cứ ăn trước nhé.",
+            "en": "Linh, I’m studying at the library until one today. Please go ahead and eat."
+          }
+        },
+        {
+          "id": "l6_64",
+          "type": "example",
+          "japanese": "私は一時十五分に食堂に行きます。今日は五百円しかありません。",
+          "reading": "わたしはいちじじゅうごふんにしょくどうにいきます。きょうはごひゃくえんしかありません。",
+          "translations": {
+            "vi": "Mình sẽ đến nhà ăn lúc một giờ mười lăm. Hôm nay mình chỉ có 500 yên thôi.",
+            "en": "I’ll get to the cafeteria at 1:15. I only have 500 yen today."
+          }
+        },
+        {
+          "id": "l6_65",
+          "type": "example",
+          "japanese": "うどんとサラダにします。飲み物は水でいいです。ミンより。",
+          "reading": "うどんとサラダにします。のみものはみずでいいです。ミンより。",
+          "translations": {
+            "vi": "Mình chọn udon và rau trộn. Uống nước là được rồi. Minh.",
+            "en": "I’ll have udon and a salad. Water is fine for me. Minh."
+          }
+        },
+        {
+          "id": "l6_66",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mở rộng. Trong tin nhắn, へ sau tên chỉ người nhận và より sau tên cho biết người gửi. 先に là trước. 五百円しかありません nhấn mạnh chỉ có vỏn vẹn 500 yên. Khác だけ, しか trong cách nói này đi với phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_67",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự luyện • Từ lời mời đến thanh toán",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. Sắp xếp を／朝ご飯／食べます thành câu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 朝ご飯を食べます。Đặt món trước を và động từ cuối câu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Viết câu hỏi “Bạn uống gì?” và đọc 何.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 何を飲みますか。Đọc なにをのみますか, không dùng なん trước を trong mẫu này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Sửa パンお食べます。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • パンを食べます。Âm o của trợ từ được viết bằng を.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Nói “Sáng nay tôi đã không ăn gì”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 今朝は何も食べませんでした。今朝 đọc けさ. 何も cần đi cùng phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Bạn chưa biết ăn gì nhưng muốn ăn một món nào đó. Chọn 何か hay 何も.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 何か食べたいです。何か chỉ một thứ chưa xác định. たい là muốn, học kỹ ở bài 13.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Điền 食堂＿行きます。食堂＿食べます。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 食堂に行きます。食堂で食べます。Câu đầu nêu đích, câu sau nêu nơi ăn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. Trong はしで食べます, で chỉ nơi chốn không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Không. はし ở đây là đũa, tức công cụ. Cả cụm nghĩa là ăn bằng đũa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Dịch “Tôi mua trà cùng Yui ở ga”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 駅でユイさんとお茶を買います。Tách đúng nơi, người cùng đi và đối tượng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_76",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Đổi 飲みます sang quá khứ phủ định.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 飲みませんでした。Giữ phần 飲み rồi thay đuôi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_77",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Chuyển “ăn cá” thành “cá thì ăn nhưng thịt thì không”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 魚は食べますが、肉は食べません。Hai は đối chiếu hai món, が nối hai vế.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Sau khi gọi cơm cà ri, hãy gọi thêm trà.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • お茶もください。も thay を vì đây là món thêm vào.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Mời một bạn chưa rõ có rảnh không đi ăn trưa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 一緒に昼ご飯を食べませんか。ませんか để bạn có thể nhận hoặc từ chối.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Bạn đã nhận lời. Hỏi nên ăn ở đâu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • どこで食べましょうか。で chỉ nơi ăn và ましょうか xin ý kiến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Đề nghị cùng đi nhà ăn khi bạn đã đồng ý ăn chung.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 食堂に行きましょう。Dùng ましょう để chốt đề nghị.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_82",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Bạn không tiện hôm nay nhưng muốn hẹn ngày mai.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • すみません。今日はちょっと。明日はどうですか。Đề nghị giờ khác để giữ lời mời còn mở.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_83",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Trong hội thoại 1, vì sao cuộc hẹn dời nửa tiếng?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Yui vẫn còn học lúc 12 giờ. Minh đề nghị 12 giờ 30 và Yui nhận lời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_84",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Hai người sẽ ăn trước cửa ga hay chỉ gặp ở đó?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Họ gặp ở lối vào ga. Quán ăn là quán soba trước ga. Phân biệt 入口で会います với そば屋で食べます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_85",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Trong hội thoại 2, Linh có gọi phần cơm lớn không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Không. 普通でお願いします xác nhận phần thường. Cô chọn cà ri vì suất cá đã hết.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_86",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Linh đưa 1.000 yên thì được trả lại bao nhiêu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 1.000 − 450 − 100 = 450 yên, よんひゃくごじゅうえん.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_87",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Trong tin nhắn, ai được đề nghị ăn trước? Vì sao?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Linh, người nhận ghi trước へ. Minh còn học đến một giờ nên nhắn 先に食べてください.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_88",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Minh đủ tiền mua đúng các món đã chọn không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Có. 380 + 120 + 0 = 500 yên. 無料 đọc むりょう, nghĩa là miễn phí.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_89",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. Nếu muốn thêm trà mà vẫn giữ udon, Minh phải làm gì?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Bỏ rau trộn thì 380 + 100 = 480 yên, còn 20 yên. Có thể nói うどんとお茶をください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_90",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. Bạn không muốn hành tây. Hãy nhờ nhân viên bỏ ra.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 玉ねぎ抜きでお願いします。Đặt tên nguyên liệu trước 抜き.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_91",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. Nói gì sau bữa ăn để cảm ơn chủ nhà?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ごちそうさまでした。いただきます dùng trước khi ăn, không dùng thay lời cảm ơn cuối bữa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_92",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l6_93",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hãy chọn hai món có tổng giá dưới 600 yên. Tự đóng vai người mời, người từ chối giờ đầu tiên và nhân viên báo hết một món. Đổi món mà vẫn giữ ngân sách. Kiểm tra xem bạn đã dùng に cho đích, で cho nơi ăn, と cho người đi cùng và を cho món được gọi chưa.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,5402 @@
+[
+  {
+    "word": "思う",
+    "normalizedWord": "思う",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 1
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おもう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nghĩ, cho rằng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "think",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この案についてどう思いますか。",
+        "japaneseReading": "このあんについてどうおもいますか。",
+        "meaningVi": "Bạn nghĩ sao về đề xuất này?",
+        "meaningEn": "What do you think of this proposal?",
+        "targetText": "思います",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "私もそう思います。みんなの意見も聞きましょう。",
+        "japaneseReading": "わたしもそうおもいます。みんなのいけんもききましょう。",
+        "meaningVi": "Tôi cũng nghĩ vậy. Cùng nghe ý kiến mọi người nhé.",
+        "meaningEn": "I think so too. Let’s hear everyone else’s views.",
+        "targetText": "思います",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "明日はきっと晴れると思うよ。",
+        "japaneseReading": "あしたはきっとはれるとおもうよ。",
+        "meaningVi": "Mình nghĩ ngày mai chắc sẽ nắng.",
+        "meaningEn": "I think it’ll definitely clear up tomorrow.",
+        "targetText": "思う",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "課長はもう席に戻ったと思います。",
+        "japaneseReading": "かちょうはもうせきにもどったとおもいます。",
+        "meaningVi": "Tôi nghĩ trưởng bộ phận đã về bàn rồi.",
+        "meaningEn": "I think the section manager is back at her desk.",
+        "targetText": "思います",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "その話は本当だと思いますか。",
+        "japaneseReading": "そのはなしはほんとうだとおもいますか。",
+        "meaningVi": "Bạn có nghĩ chuyện ấy là thật không?",
+        "meaningEn": "Do you think that story is true?",
+        "targetText": "思います",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "打ち合わせは中止だと思っていました。",
+        "japaneseReading": "うちあわせはちゅうしだとおもっていました。",
+        "meaningVi": "Tôi cứ tưởng buổi trao đổi bị hủy.",
+        "meaningEn": "I was under the impression the meeting was canceled.",
+        "targetText": "思って",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "厳しい先生だと思ったけど、話すと優しかった。",
+        "japaneseReading": "きびしいせんせいだとおもったけど、はなすとやさしかった。",
+        "meaningVi": "Mình tưởng thầy nghiêm, nhưng nói chuyện mới thấy thầy hiền.",
+        "meaningEn": "I thought the teacher was strict, but he was kind when we talked.",
+        "targetText": "思った",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "こんなに早く返事が来るとは思いませんでした。",
+        "japaneseReading": "こんなにはやくへんじがくるとはおもいませんでした。",
+        "meaningVi": "Tôi không ngờ lại nhận được trả lời nhanh thế này.",
+        "meaningEn": "I didn’t expect a reply so soon.",
+        "targetText": "思いませんでした",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "自分の気持ちを言うのは恥ずかしいと思うことがあります。",
+        "japaneseReading": "じぶんのきもちをいうのははずかしいとおもうことがあります。",
+        "meaningVi": "Đôi khi tôi thấy ngượng khi nói ra cảm xúc của mình.",
+        "meaningEn": "Sometimes I feel embarrassed about saying how I feel.",
+        "targetText": "思う",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "お客さんはきっと喜ぶと思います。",
+        "japaneseReading": "おきゃくさんはきっとよろこぶとおもいます。",
+        "meaningVi": "Tôi nghĩ khách chắc sẽ vui.",
+        "meaningEn": "I think our customers will be delighted.",
+        "targetText": "思います",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "そんなに喜ぶとは思わなかった。",
+        "japaneseReading": "そんなによろこぶとはおもわなかった。",
+        "meaningVi": "Mình không ngờ cậu lại mừng đến vậy.",
+        "meaningEn": "I didn’t think you’d be that pleased.",
+        "targetText": "思わなかった",
+        "displayOrder": 11
+      },
+      {
+        "japaneseText": "今の予定では少し厳しいと思います。",
+        "japaneseReading": "いまのよていではすこしきびしいとおもいます。",
+        "meaningVi": "Tôi nghĩ với lịch hiện tại thì hơi khó.",
+        "meaningEn": "I think it’ll be tough with the current schedule.",
+        "targetText": "思います",
+        "displayOrder": 12
+      },
+      {
+        "japaneseText": "どうしてそう思うんですか。",
+        "japaneseReading": "どうしてそうおもうんですか。",
+        "meaningVi": "Vì sao anh lại nghĩ thế?",
+        "meaningEn": "Why do you think so?",
+        "targetText": "思う",
+        "displayOrder": 13
+      }
+    ]
+  },
+  {
+    "word": "言う",
+    "normalizedWord": "言う",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 2
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nói, gọi là",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "say, call",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "自分の気持ちを言うのは恥ずかしいと思うことがあります。",
+        "japaneseReading": "じぶんのきもちをいうのははずかしいとおもうことがあります。",
+        "meaningVi": "Đôi khi tôi thấy ngượng khi nói ra cảm xúc của mình.",
+        "meaningEn": "Sometimes I feel embarrassed about saying how I feel.",
+        "targetText": "言う",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "社長は何と言いましたか。",
+        "japaneseReading": "しゃちょうはなんといいましたか。",
+        "meaningVi": "Giám đốc đã nói gì?",
+        "meaningEn": "What did the company president say?",
+        "targetText": "言いました",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "課長は午後の打ち合わせに遅れると言っていました。",
+        "japaneseReading": "かちょうはごごのうちあわせにおくれるといっていました。",
+        "meaningVi": "Trưởng bộ phận có nói sẽ tới buổi trao đổi chiều muộn một chút.",
+        "meaningEn": "The section manager said she’d be late for the afternoon meeting.",
+        "targetText": "言って",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "うそを言わないで。本当のことを教えて。",
+        "japaneseReading": "うそをいわないで。ほんとうのことをおしえて。",
+        "meaningVi": "Đừng nói dối. Hãy nói mình biết sự thật.",
+        "meaningEn": "Don’t lie. Tell me the truth.",
+        "targetText": "言わないで",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "そう言ってくれて嬉しいです。",
+        "japaneseReading": "そういってくれてうれしいです。",
+        "meaningVi": "Tôi vui khi bạn nói vậy.",
+        "meaningEn": "I’m glad you said that.",
+        "targetText": "言って",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "あのう、もう一度言ってもらえますか。",
+        "japaneseReading": "あのう、もういちどいってもらえますか。",
+        "meaningVi": "Xin lỗi, anh nói lại một lần được không ạ?",
+        "meaningEn": "Excuse me, could you say that again?",
+        "targetText": "言って",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "その気持ち、日本語で何と言いますか。",
+        "japaneseReading": "そのきもち、にほんごでなんといいますか。",
+        "meaningVi": "Cảm giác đó diễn đạt bằng tiếng Nhật thế nào?",
+        "meaningEn": "How do you express that feeling in Japanese?",
+        "targetText": "言います",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "みんなの前で意見を言うのはまだ不安です。",
+        "japaneseReading": "みんなのまえでいけんをいうのはまだふあんです。",
+        "meaningVi": "Tôi vẫn lo khi phát biểu trước mọi người.",
+        "meaningEn": "I still feel nervous about giving my opinion in front of everyone.",
+        "targetText": "言う",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "母は「無理しないで」と優しい声で言いました。",
+        "japaneseReading": "ははは「むりしないで」とやさしいこえでいいました。",
+        "meaningVi": "Mẹ dịu giọng nói “Đừng cố quá nhé”.",
+        "meaningEn": "“Don’t push yourself,” Mom said gently.",
+        "targetText": "言いました",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "言いたいことがあったら、遠慮しないで。",
+        "japaneseReading": "いいたいことがあったら、えんりょしないで。",
+        "meaningVi": "Có gì muốn nói thì cứ nói, đừng ngại.",
+        "meaningEn": "If there’s something you want to say, don’t hold back.",
+        "targetText": "言いたい",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "そんなことを言うと、友達が悲しみますよ。",
+        "japaneseReading": "そんなことをいうと、ともだちがかなしみますよ。",
+        "meaningVi": "Nói thế bạn cậu sẽ buồn đấy.",
+        "meaningEn": "You’ll upset your friend if you say that.",
+        "targetText": "言う",
+        "displayOrder": 11
+      },
+      {
+        "japaneseText": "夕方には晴れるとニュースで言っていました。",
+        "japaneseReading": "ゆうがたにははれるとニュースでいっていました。",
+        "meaningVi": "Bản tin nói chiều muộn trời sẽ quang.",
+        "meaningEn": "The news said it would clear up by late afternoon.",
+        "targetText": "言って",
+        "displayOrder": 12
+      },
+      {
+        "japaneseText": "あのう、私も意見を言っていいですか。",
+        "japaneseReading": "あのう、わたしもいけんをいっていいですか。",
+        "meaningVi": "Xin phép, tôi cũng có thể phát biểu được không ạ?",
+        "meaningEn": "Um, may I share my opinion too?",
+        "targetText": "言って",
+        "displayOrder": 13
+      }
+    ]
+  },
+  {
+    "word": "信じる",
+    "normalizedWord": "信じる",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 3
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しんじる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tin",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "believe",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "そのニュースをすぐには信じられませんでした。",
+        "japaneseReading": "そのニュースをすぐにはしんじられませんでした。",
+        "meaningVi": "Tôi không thể tin ngay tin đó.",
+        "meaningEn": "I couldn’t believe the news at first.",
+        "targetText": "信じられませんでした",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "本当です。私を信じてください。",
+        "japaneseReading": "ほんとうです。わたしをしんじてください。",
+        "meaningVi": "Thật đấy. Xin hãy tin tôi.",
+        "meaningEn": "It’s true. Please believe me.",
+        "targetText": "信じて",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "友達の話を信じて、駅で待ちました。",
+        "japaneseReading": "ともだちのはなしをしんじて、えきでまちました。",
+        "meaningVi": "Tôi tin lời bạn nên đã chờ ở ga.",
+        "meaningEn": "I took my friend at his word and waited at the station.",
+        "targetText": "信じて",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "あの人はうそをつかないから、信じます。",
+        "japaneseReading": "あのひとはうそをつかないから、しんじます。",
+        "meaningVi": "Người đó không nói dối nên tôi tin.",
+        "meaningEn": "I trust her because she doesn’t lie.",
+        "targetText": "信じます",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "自分の力を信じて、もう一度やってみよう。",
+        "japaneseReading": "じぶんのちからをしんじて、もういちどやってみよう。",
+        "meaningVi": "Hãy tin vào sức mình và thử lại lần nữa.",
+        "meaningEn": "Let’s believe in ourselves and try again.",
+        "targetText": "信じて",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "そんなうそを信じたの？",
+        "japaneseReading": "そんなうそをしんじたの？",
+        "meaningVi": "Cậu tin lời nói dối như thế à?",
+        "meaningEn": "You believed a lie like that?",
+        "targetText": "信じた",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "みんなが来てくれると信じています。",
+        "japaneseReading": "みんながきてくれるとしんじています。",
+        "meaningVi": "Tôi tin mọi người sẽ đến với mình.",
+        "meaningEn": "I trust that everyone will come.",
+        "targetText": "信じて",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "もし信じられないなら、自分で見てください。",
+        "japaneseReading": "もししんじられないなら、じぶんでみてください。",
+        "meaningVi": "Nếu không tin được thì hãy tự xem nhé.",
+        "meaningEn": "If you can’t believe it, see for yourself.",
+        "targetText": "信じられない",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "父は天気予報をあまり信じません。",
+        "japaneseReading": "ちちはてんきよほうをあまりしんじません。",
+        "meaningVi": "Bố tôi không tin dự báo thời tiết lắm.",
+        "meaningEn": "Dad doesn’t put much faith in the weather forecast.",
+        "targetText": "信じません",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "誰の話を信じればいいですか。",
+        "japaneseReading": "だれのはなしをしんじればいいですか。",
+        "meaningVi": "Tôi nên tin lời ai đây?",
+        "meaningEn": "Whose account should I believe?",
+        "targetText": "信じれば",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "考える",
+    "normalizedWord": "考える",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 4
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かんがえる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "suy nghĩ, cân nhắc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "think over",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "新しい案をみんなで考えましょう。",
+        "japaneseReading": "あたらしいあんをみんなでかんがえましょう。",
+        "meaningVi": "Mọi người cùng nghĩ ra phương án mới nhé.",
+        "meaningEn": "Let’s come up with a new plan together.",
+        "targetText": "考えましょう",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "相手の気持ちも考えてください。",
+        "japaneseReading": "あいてのきもちもかんがえてください。",
+        "meaningVi": "Hãy nghĩ đến cảm xúc người khác nữa.",
+        "meaningEn": "Please consider how the other person feels too.",
+        "targetText": "考えて",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "もう少し考えてから返事をしてもいいですか。",
+        "japaneseReading": "もうすこしかんがえてからへんじをしてもいいですか。",
+        "meaningVi": "Tôi suy nghĩ thêm một chút rồi trả lời được không?",
+        "meaningEn": "May I think it over a little longer before replying?",
+        "targetText": "考えて",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "将来のことを考えると、少し不安になります。",
+        "japaneseReading": "しょうらいのことをかんがえると、すこしふあんになります。",
+        "meaningVi": "Nghĩ đến tương lai tôi hơi lo.",
+        "meaningEn": "I get a little anxious when I think about the future.",
+        "targetText": "考える",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "一晩考えました。しかし、いい答えが出ませんでした。",
+        "japaneseReading": "ひとばんかんがえました。しかし、いいこたえがでませんでした。",
+        "meaningVi": "Tôi suy nghĩ cả đêm. Tuy nhiên vẫn không tìm ra câu trả lời hay.",
+        "meaningEn": "I thought about it all night. Still, I couldn’t find a good answer.",
+        "targetText": "考えました",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "もし雨が降ったらどうするか、今から考えておきます。",
+        "japaneseReading": "もしあめがふったらどうするか、いまからかんがえておきます。",
+        "meaningVi": "Tôi sẽ tính trước từ bây giờ xem nếu mưa thì làm gì.",
+        "meaningEn": "I’ll think ahead about what to do if it rains.",
+        "targetText": "考えて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "課長はこの問題をどう考えていますか。",
+        "japaneseReading": "かちょうはこのもんだいをどうかんがえていますか。",
+        "meaningVi": "Trưởng bộ phận nhìn nhận vấn đề này thế nào?",
+        "meaningEn": "How does the section manager view this issue?",
+        "targetText": "考えて",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "何を考えて笑っているの？",
+        "japaneseReading": "なにをかんがえてわらっているの？",
+        "meaningVi": "Cậu đang nghĩ gì mà cười thế?",
+        "meaningEn": "What are you thinking about that’s making you smile?",
+        "targetText": "考えて",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "考えすぎて、昨日は眠れませんでした。",
+        "japaneseReading": "かんがえすぎて、きのうはねむれませんでした。",
+        "meaningVi": "Tối qua tôi nghĩ nhiều quá nên không ngủ được.",
+        "meaningEn": "I was thinking so much I couldn’t sleep last night.",
+        "targetText": "考えすぎて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "お客さんの意見を聞いてから、もう一度考えます。",
+        "japaneseReading": "おきゃくさんのいけんをきいてから、もういちどかんがえます。",
+        "meaningVi": "Tôi sẽ cân nhắc lại sau khi nghe ý kiến khách hàng.",
+        "meaningEn": "I’ll reconsider after listening to our customers.",
+        "targetText": "考えます",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "そうですね。少し考えましょう。",
+        "japaneseReading": "そうですね。すこしかんがえましょう。",
+        "meaningVi": "Ừ nhỉ. Mình suy nghĩ một chút nhé.",
+        "meaningEn": "Right. Let’s think about it for a moment.",
+        "targetText": "考えましょう",
+        "displayOrder": 11
+      },
+      {
+        "japaneseText": "いつからそう考えていたの？",
+        "japaneseReading": "いつからそうかんがえていたの？",
+        "meaningVi": "Cậu nghĩ vậy từ khi nào?",
+        "meaningEn": "How long have you felt that way?",
+        "targetText": "考えて",
+        "displayOrder": 12
+      }
+    ]
+  },
+  {
+    "word": "聞こえる",
+    "normalizedWord": "聞こえる",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 5
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きこえる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nghe thấy",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "be audible",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あのう、後ろの席まで聞こえますか。",
+        "japaneseReading": "あのう、うしろのせきまできこえますか。",
+        "meaningVi": "Xin hỏi, các bạn ngồi cuối nghe rõ không ạ?",
+        "meaningEn": "Um, can you hear me at the back?",
+        "targetText": "聞こえます",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "すみません、電話の声がよく聞こえません。",
+        "japaneseReading": "すみません、でんわのこえがよくきこえません。",
+        "meaningVi": "Xin lỗi, tôi nghe không rõ giọng anh qua điện thoại.",
+        "meaningEn": "Sorry, I can’t hear you clearly on the phone.",
+        "targetText": "聞こえません",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "隣の部屋から子どもが泣く声が聞こえます。",
+        "japaneseReading": "となりのへやからこどもがなくこえがきこえます。",
+        "meaningVi": "Từ phòng bên tôi nghe thấy tiếng trẻ khóc.",
+        "meaningEn": "I can hear a child crying next door.",
+        "targetText": "聞こえます",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "窓を開けると、鳥の声が聞こえました。",
+        "japaneseReading": "まどをあけると、とりのこえがきこえました。",
+        "meaningVi": "Mở cửa sổ ra tôi nghe thấy tiếng chim.",
+        "meaningEn": "When I opened the window I could hear birds.",
+        "targetText": "聞こえました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "みんなが笑っていて、最後の言葉が聞こえなかった。",
+        "japaneseReading": "みんながわらっていて、さいごのことばがきこえなかった。",
+        "meaningVi": "Mọi người cười nên mình không nghe được câu cuối.",
+        "meaningEn": "Everyone was laughing, so I missed the last words.",
+        "targetText": "聞こえなかった",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "今、何か聞こえた？",
+        "japaneseReading": "いま、なにかきこえた？",
+        "meaningVi": "Vừa rồi cậu có nghe thấy gì không?",
+        "meaningEn": "Did you hear something just now?",
+        "targetText": "聞こえた",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この席なら音楽もよく聞こえるでしょう。",
+        "japaneseReading": "このせきならおんがくもよくきこえるでしょう。",
+        "meaningVi": "Ở chỗ này chắc sẽ nghe rõ cả nhạc nữa.",
+        "meaningEn": "You’ll probably hear the music clearly from this seat too.",
+        "targetText": "聞こえる",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "遠くで電車の音が聞こえています。",
+        "japaneseReading": "とおくででんしゃのおとがきこえています。",
+        "meaningVi": "Tôi nghe thấy tiếng tàu từ xa.",
+        "meaningEn": "I can hear a train in the distance.",
+        "targetText": "聞こえて",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "雨の音しか聞こえませんでした。",
+        "japaneseReading": "あめのおとしかきこえませんでした。",
+        "meaningVi": "Tôi chỉ nghe thấy tiếng mưa.",
+        "meaningEn": "All I could hear was the rain.",
+        "targetText": "聞こえませんでした",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "名前が聞こえたら手を上げてください。",
+        "japaneseReading": "なまえがきこえたらてをうえげてください。",
+        "meaningVi": "Khi nghe thấy tên mình hãy giơ tay.",
+        "meaningEn": "Please raise your hand when you hear your name.",
+        "targetText": "聞こえた",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "何かおかしい音が聞こえませんか。",
+        "japaneseReading": "なにかおかしいおとがきこえませんか。",
+        "meaningVi": "Anh có nghe tiếng gì lạ không?",
+        "meaningEn": "Do you hear a strange noise?",
+        "targetText": "聞こえません",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "見える",
+    "normalizedWord": "見える",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 6
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みえる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nhìn thấy",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "be visible",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この席から黒板が見えますか。",
+        "japaneseReading": "このせきからこくばんがみえますか。",
+        "meaningVi": "Ngồi đây nhìn thấy bảng không?",
+        "meaningEn": "Can you see the board from this seat?",
+        "targetText": "見えます",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "晴れると、ここから富士山が見えます。",
+        "japaneseReading": "はれると、ここからふじさんがみえます。",
+        "meaningVi": "Khi trời quang có thể thấy núi Phú Sĩ từ đây.",
+        "meaningEn": "You can see Mount Fuji from here when it’s clear.",
+        "targetText": "見えます",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "眼鏡がないと、字がよく見えません。",
+        "japaneseReading": "めがねがないと、じがよくみえません。",
+        "meaningVi": "Không có kính tôi không thấy rõ chữ.",
+        "meaningEn": "I can’t see the writing clearly without my glasses.",
+        "targetText": "見えません",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "お客さんの顔が見えて、安心しました。",
+        "japaneseReading": "おきゃくさんのかおがみえて、あんしんしました。",
+        "meaningVi": "Thấy mặt khách tôi mới yên tâm.",
+        "meaningEn": "I felt relieved when I could see the customer’s face.",
+        "targetText": "見えて",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "駅が見えたら、右に曲がってください。",
+        "japaneseReading": "えきがみえたら、みぎにまがってください。",
+        "meaningVi": "Khi nhìn thấy ga hãy rẽ phải.",
+        "meaningEn": "Turn right when you see the station.",
+        "targetText": "見えた",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この写真では兄が父に見えます。",
+        "japaneseReading": "このしゃしんではあにがちちにみえます。",
+        "meaningVi": "Trong ảnh này anh tôi trông giống bố tôi.",
+        "meaningEn": "My brother looks like my dad in this photo.",
+        "targetText": "見えます",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "私の画面、見えてる？",
+        "japaneseReading": "わたしのがめん、みえてる？",
+        "meaningVi": "Cậu thấy màn hình của mình không?",
+        "meaningEn": "Can you see my screen?",
+        "targetText": "見えて",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "雲の間から月が見えました。",
+        "japaneseReading": "くものあいだからつきがみえました。",
+        "meaningVi": "Mặt trăng hiện ra giữa những đám mây.",
+        "meaningEn": "I caught sight of the moon between the clouds.",
+        "targetText": "見えました",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "後ろの人が見えないので、座ってください。",
+        "japaneseReading": "うしろのひとがみえないので、すわってください。",
+        "meaningVi": "Người phía sau không thấy được nên xin hãy ngồi xuống.",
+        "meaningEn": "Please sit down so the people behind you can see.",
+        "targetText": "見えない",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "あそこに赤い屋根が見えるでしょう？",
+        "japaneseReading": "あそこにあかいやねがみえるでしょう？",
+        "meaningVi": "Bạn thấy mái nhà đỏ đằng kia chứ?",
+        "meaningEn": "You can see that red roof over there, right?",
+        "targetText": "見える",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "この席なら子どもの顔が見えて安心です。",
+        "japaneseReading": "このせきならこどものかおがみえてあんしんです。",
+        "meaningVi": "Ngồi đây nhìn thấy mặt con nên tôi yên tâm.",
+        "meaningEn": "I feel reassured here because I can see my child.",
+        "targetText": "見えて",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "笑う",
+    "normalizedWord": "笑う",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 7
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わらう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cười",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "laugh, smile",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "何を考えて笑っているの？",
+        "japaneseReading": "なにをかんがえてわらっているの？",
+        "meaningVi": "Cậu đang nghĩ gì mà cười thế?",
+        "meaningEn": "What are you thinking about that’s making you smile?",
+        "targetText": "笑って",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "みんなが笑っていて、最後の言葉が聞こえなかった。",
+        "japaneseReading": "みんながわらっていて、さいごのことばがきこえなかった。",
+        "meaningVi": "Mọi người cười nên mình không nghe được câu cuối.",
+        "meaningEn": "Everyone was laughing, so I missed the last words.",
+        "targetText": "笑って",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "父のおかしい話を聞いて、みんなで笑いました。",
+        "japaneseReading": "ちちのおかしいはなしをきいて、みんなでわらいました。",
+        "meaningVi": "Nghe chuyện buồn cười của bố, cả nhà cùng cười.",
+        "meaningEn": "We all laughed at Dad’s funny story.",
+        "targetText": "笑いました",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "失敗しても笑わないでね。恥ずかしいから。",
+        "japaneseReading": "しっぱいしてもわらわないでね。はずかしいから。",
+        "meaningVi": "Mình có làm hỏng thì đừng cười nhé. Ngượng lắm.",
+        "meaningEn": "Don’t laugh if I mess up. I’d be embarrassed.",
+        "targetText": "笑わないで",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "赤ちゃんが初めて笑った日を覚えています。",
+        "japaneseReading": "あかちゃんがはじめてわらったひをおぼえています。",
+        "meaningVi": "Tôi nhớ ngày em bé cười lần đầu.",
+        "meaningEn": "I remember the day the baby first smiled.",
+        "targetText": "笑った",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "お客さんが笑ってくれると嬉しいです。",
+        "japaneseReading": "おきゃくさんがわらってくれるとうれしいです。",
+        "meaningVi": "Tôi thấy vui khi khách mỉm cười với mình.",
+        "meaningEn": "I’m happy when customers smile at me.",
+        "targetText": "笑って",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "あの先生は厳しいですが、よく笑います。",
+        "japaneseReading": "あのせんせいはきびしいですが、よくわらいます。",
+        "meaningVi": "Thầy ấy nghiêm nhưng hay cười.",
+        "meaningEn": "That teacher is strict but laughs a lot.",
+        "targetText": "笑います",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "写真を撮るよ。もっと笑って。",
+        "japaneseReading": "しゃしんをとるよ。もっとわらって。",
+        "meaningVi": "Chụp ảnh đây. Cười tươi lên nào.",
+        "meaningEn": "I’m taking the picture now. Give me a bigger smile.",
+        "targetText": "笑って",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "笑いすぎておなかが痛い。",
+        "japaneseReading": "わらいすぎておなかがいたい。",
+        "meaningVi": "Cười nhiều quá đau cả bụng.",
+        "meaningEn": "My stomach hurts from laughing so much.",
+        "targetText": "笑いすぎて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "泣いたり笑ったりして、忙しい一日だったね。",
+        "japaneseReading": "ないたりわらったりして、いそがしいいちにちだったね。",
+        "meaningVi": "Hết khóc lại cười, một ngày thật nhiều chuyện nhỉ.",
+        "meaningEn": "What a day we’ve had, laughing and crying.",
+        "targetText": "笑った",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "彼の歩き方がおかしくて、笑ってしまった。",
+        "japaneseReading": "かれのあるきかたがおかしくて、わらってしまった。",
+        "meaningVi": "Dáng đi của anh ấy buồn cười khiến tôi bật cười.",
+        "meaningEn": "His funny walk made me laugh.",
+        "targetText": "笑って",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "泣く",
+    "normalizedWord": "泣く",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 8
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なく",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "khóc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cry",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "隣の部屋から子どもが泣く声が聞こえます。",
+        "japaneseReading": "となりのへやからこどもがなくこえがきこえます。",
+        "meaningVi": "Từ phòng bên tôi nghe thấy tiếng trẻ khóc.",
+        "meaningEn": "I can hear a child crying next door.",
+        "targetText": "泣く",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "泣いたり笑ったりして、忙しい一日だったね。",
+        "japaneseReading": "ないたりわらったりして、いそがしいいちにちだったね。",
+        "meaningVi": "Hết khóc lại cười, một ngày thật nhiều chuyện nhỉ.",
+        "meaningEn": "What a day we’ve had, laughing and crying.",
+        "targetText": "泣いた",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "悲しい映画を見て、少し泣きました。",
+        "japaneseReading": "かなしいえいがをみて、すこしなきました。",
+        "meaningVi": "Xem phim buồn tôi đã khóc một chút.",
+        "meaningEn": "I cried a little watching a sad movie.",
+        "targetText": "泣きました",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "嬉しくて泣いたことがありますか。",
+        "japaneseReading": "うれしくてないたことがありますか。",
+        "meaningVi": "Bạn từng khóc vì vui chưa?",
+        "meaningEn": "Have you ever cried with happiness?",
+        "targetText": "泣いた",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "夜、一人で寂しくて泣きました。",
+        "japaneseReading": "よる、ひとりでさびしくてなきました。",
+        "meaningVi": "Buổi tối ở một mình, tôi cô đơn đến phát khóc.",
+        "meaningEn": "I cried at night because I felt lonely on my own.",
+        "targetText": "泣きました",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "子どもが泣いているので、ちょっと待ってください。",
+        "japaneseReading": "こどもがないているので、ちょっとまってください。",
+        "meaningVi": "Con tôi đang khóc, xin đợi một lát.",
+        "meaningEn": "My child is crying. Please wait a moment.",
+        "targetText": "泣いて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "もう泣かないで。私がいるよ。",
+        "japaneseReading": "もうなかないで。わたしがいるよ。",
+        "meaningVi": "Đừng khóc nữa. Có mình đây.",
+        "meaningEn": "Don’t cry anymore. I’m here.",
+        "targetText": "泣かないで",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "妹は怒るとすぐ泣きます。",
+        "japaneseReading": "いもうとはおこるとすぐなきます。",
+        "meaningVi": "Em gái tôi hễ giận là khóc ngay.",
+        "meaningEn": "My sister cries as soon as she gets angry.",
+        "targetText": "泣きます",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "駅で別れるとき、母も泣いていました。",
+        "japaneseReading": "えきでべつれるとき、ははもないていました。",
+        "meaningVi": "Lúc chia tay ở ga mẹ tôi cũng khóc.",
+        "meaningEn": "Mom was crying too when we said goodbye at the station.",
+        "targetText": "泣いて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "泣くのは恥ずかしいことじゃないよ。",
+        "japaneseReading": "なくのははずかしいことじゃないよ。",
+        "meaningVi": "Khóc đâu có gì phải xấu hổ.",
+        "meaningEn": "There’s no shame in crying.",
+        "targetText": "泣く",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "怒る",
+    "normalizedWord": "怒る",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 9
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おこる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "giận, nổi nóng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "get angry",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "妹は怒るとすぐ泣きます。",
+        "japaneseReading": "いもうとはおこるとすぐなきます。",
+        "meaningVi": "Em gái tôi hễ giận là khóc ngay.",
+        "meaningEn": "My sister cries as soon as she gets angry.",
+        "targetText": "怒る",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どうしてそんなに怒っているの？",
+        "japaneseReading": "どうしてそんなにおこっているの？",
+        "meaningVi": "Sao cậu giận đến thế?",
+        "meaningEn": "Why are you so angry?",
+        "targetText": "怒って",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "怒ってないよ。ちょっと疲れただけ。",
+        "japaneseReading": "おこってないよ。ちょっとつかれただけ。",
+        "meaningVi": "Mình không giận. Chỉ hơi mệt thôi.",
+        "meaningEn": "I’m not angry. I’m just a bit tired.",
+        "targetText": "怒って",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "うそをついたので、父が怒りました。",
+        "japaneseReading": "うそをついたので、ちちがおこりました。",
+        "meaningVi": "Vì tôi nói dối nên bố nổi giận.",
+        "meaningEn": "Dad got angry because I lied.",
+        "targetText": "怒りました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "もし約束を忘れたら、きっと彼女は怒るよ。",
+        "japaneseReading": "もしやくそくをわすれたら、きっとかのじょはおこるよ。",
+        "meaningVi": "Nếu cậu quên hẹn, chắc cô ấy sẽ giận đấy.",
+        "meaningEn": "If you forget the date, she’s sure to be angry.",
+        "targetText": "怒る",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "いつも優しい課長が怒ったので、驚きました。",
+        "japaneseReading": "いつもやさしいかちょうがおこったので、おどろきました。",
+        "meaningVi": "Trưởng bộ phận thường rất hiền mà nổi nóng nên tôi ngạc nhiên.",
+        "meaningEn": "I was surprised when our usually kind manager lost his temper.",
+        "targetText": "怒った",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "そんな小さなことで怒らないでください。",
+        "japaneseReading": "そんなちいさなことでおこらないでください。",
+        "meaningVi": "Xin đừng giận vì chuyện nhỏ như vậy.",
+        "meaningEn": "Please don’t get angry over such a small thing.",
+        "targetText": "怒らないで",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "先生は怒る前に理由を聞いてくれました。",
+        "japaneseReading": "せんせいはおこるまえにりゆうをきいてくれました。",
+        "meaningVi": "Thầy chịu nghe lý do của tôi trước khi nổi nóng.",
+        "meaningEn": "The teacher heard me out before getting angry.",
+        "targetText": "怒る",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "怒った顔で写真を撮るのはやめよう。",
+        "japaneseReading": "おこったかおでしゃしんをとるのはやめよう。",
+        "meaningVi": "Đừng chụp ảnh với vẻ mặt giận dữ nữa nhé.",
+        "meaningEn": "Let’s stop making angry faces for photos.",
+        "targetText": "怒った",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "お客さんが怒って帰ってしまいました。",
+        "japaneseReading": "おきゃくさんがおこってかえってしまいました。",
+        "meaningVi": "Khách đã tức giận bỏ về mất rồi.",
+        "meaningEn": "The customer left in anger.",
+        "targetText": "怒って",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "喜ぶ",
+    "normalizedWord": "喜ぶ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 10
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よろこぶ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vui mừng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "be delighted",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "お客さんはきっと喜ぶと思います。",
+        "japaneseReading": "おきゃくさんはきっとよろこぶとおもいます。",
+        "meaningVi": "Tôi nghĩ khách chắc sẽ vui.",
+        "meaningEn": "I think our customers will be delighted.",
+        "targetText": "喜ぶ",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "このお土産、母がきっと喜ぶよ。",
+        "japaneseReading": "このおみやげ、ははがきっとよろこぶよ。",
+        "meaningVi": "Quà này chắc mẹ sẽ thích lắm.",
+        "meaningEn": "Mom will love this souvenir.",
+        "targetText": "喜ぶ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "合格のニュースに家族みんなが喜びました。",
+        "japaneseReading": "ごうかくのニュースにかぞくみんながよろこびました。",
+        "meaningVi": "Cả nhà mừng khi nghe tin tôi thi đỗ.",
+        "meaningEn": "My whole family was delighted to hear I’d passed.",
+        "targetText": "喜びました",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "手紙を読んで喜んでくれて、私も嬉しい。",
+        "japaneseReading": "てがみをよんでよろこんでくれて、わたしもうれしい。",
+        "meaningVi": "Cậu vui khi đọc thư khiến mình cũng vui.",
+        "meaningEn": "I’m glad the letter made you happy.",
+        "targetText": "喜んで",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "お客さんはどんなサービスを喜びますか。",
+        "japaneseReading": "おきゃくさんはどんなサービスをよろこびますか。",
+        "meaningVi": "Khách hàng thích dịch vụ như thế nào?",
+        "meaningEn": "What kind of service makes customers happy?",
+        "targetText": "喜びます",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "父は花より写真のほうを喜びます。",
+        "japaneseReading": "ちちははなよりしゃしんのほうをよろこびます。",
+        "meaningVi": "Bố tôi thích được tặng ảnh hơn hoa.",
+        "meaningEn": "Dad is happier to get photos than flowers.",
+        "targetText": "喜びます",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "そんなに喜ぶとは思わなかった。",
+        "japaneseReading": "そんなによろこぶとはおもわなかった。",
+        "meaningVi": "Mình không ngờ cậu lại mừng đến vậy.",
+        "meaningEn": "I didn’t think you’d be that pleased.",
+        "targetText": "喜ぶ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "子どもたちは雪を見て喜んでいます。",
+        "japaneseReading": "こどもたちはゆきをみてよろこんでいます。",
+        "meaningVi": "Bọn trẻ đang vui mừng khi thấy tuyết.",
+        "meaningEn": "The children are delighted to see snow.",
+        "targetText": "喜んで",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "一緒に喜んでくれる友達がいてよかった。",
+        "japaneseReading": "いっしょによろこんでくれるともだちがいてよかった。",
+        "meaningVi": "May mà mình có bạn cùng chia vui.",
+        "meaningEn": "I’m glad I have a friend to share my joy with.",
+        "targetText": "喜んで",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "もちろん、喜んで手伝いますよ。",
+        "japaneseReading": "もちろん、よろこんでてつだいますよ。",
+        "meaningVi": "Tất nhiên, tôi rất sẵn lòng giúp.",
+        "meaningEn": "Of course, I’d be happy to help.",
+        "targetText": "喜んで",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "驚く",
+    "normalizedWord": "驚く",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 11
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おどろく",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "ngạc nhiên",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "be surprised",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "いつも優しい課長が怒ったので、驚きました。",
+        "japaneseReading": "いつもやさしいかちょうがおこったので、おどろきました。",
+        "meaningVi": "Trưởng bộ phận thường rất hiền mà nổi nóng nên tôi ngạc nhiên.",
+        "meaningEn": "I was surprised when our usually kind manager lost his temper.",
+        "targetText": "驚きました",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "朝のニュースを見て、本当に驚きました。",
+        "japaneseReading": "あさのニュースをみて、ほんとうにおどろきました。",
+        "meaningVi": "Xem tin sáng tôi thật sự bất ngờ.",
+        "meaningEn": "I was really surprised by the morning news.",
+        "targetText": "驚きました",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "こんなに安いなんて驚いた。",
+        "japaneseReading": "こんなにやすいなんておどろいた。",
+        "meaningVi": "Rẻ thế này làm mình bất ngờ quá.",
+        "meaningEn": "I’m surprised it’s this cheap.",
+        "targetText": "驚いた",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "大きな音に驚いて、コップを落としました。",
+        "japaneseReading": "おおきなおとにおどろいて、コップをおとしました。",
+        "meaningVi": "Giật mình vì tiếng động lớn, tôi làm rơi cốc.",
+        "meaningEn": "A loud noise startled me and I dropped my glass.",
+        "targetText": "驚いて",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あの人は何を聞いても驚きません。",
+        "japaneseReading": "あのひとはなにをきいてもおどろきません。",
+        "meaningVi": "Người ấy nghe gì cũng không ngạc nhiên.",
+        "meaningEn": "Nothing that person hears surprises them.",
+        "targetText": "驚きません",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "急に名前を呼ばれて驚きました。",
+        "japaneseReading": "きゅうになまえをよばれておどろきました。",
+        "meaningVi": "Tôi giật mình khi bất ngờ được gọi tên.",
+        "meaningEn": "I was startled to hear my name called out of the blue.",
+        "targetText": "驚きました",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "社長が自分で来ると聞いて、みんな驚いた。",
+        "japaneseReading": "しゃちょうがじぶんでくるときいて、みんなおどろいた。",
+        "meaningVi": "Nghe giám đốc sẽ đích thân tới, ai cũng bất ngờ.",
+        "meaningEn": "Everyone was surprised to hear the president was coming in person.",
+        "targetText": "驚いた",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "写真を見たら、きっと驚くでしょう。",
+        "japaneseReading": "しゃしんをみたら、きっとおどろくでしょう。",
+        "meaningVi": "Xem ảnh rồi chắc bạn sẽ bất ngờ.",
+        "meaningEn": "You’ll surely be surprised when you see the photo.",
+        "targetText": "驚く",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "驚かないでね。実は来月結婚するんだ。",
+        "japaneseReading": "おどろかないでね。じつはらいげつけっこんするんだ。",
+        "meaningVi": "Đừng bất ngờ nhé. Thật ra tháng tới mình kết hôn.",
+        "meaningEn": "Don’t be too surprised. I’m actually getting married next month.",
+        "targetText": "驚かないで",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "外国で友達に会って驚いたことがあります。",
+        "japaneseReading": "そとくにでともだちにあっておどろいたことがあります。",
+        "meaningVi": "Có lần tôi bất ngờ gặp bạn ở nước ngoài.",
+        "meaningEn": "Once I was surprised to run into a friend abroad.",
+        "targetText": "驚いた",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "晴れる",
+    "normalizedWord": "晴れる",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 12
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はれる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "trời quang",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "clear up",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "明日はきっと晴れると思うよ。",
+        "japaneseReading": "あしたはきっとはれるとおもうよ。",
+        "meaningVi": "Mình nghĩ ngày mai chắc sẽ nắng.",
+        "meaningEn": "I think it’ll definitely clear up tomorrow.",
+        "targetText": "晴れる",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "晴れると、ここから富士山が見えます。",
+        "japaneseReading": "はれると、ここからふじさんがみえます。",
+        "meaningVi": "Khi trời quang có thể thấy núi Phú Sĩ từ đây.",
+        "meaningEn": "You can see Mount Fuji from here when it’s clear.",
+        "targetText": "晴れる",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "午後は晴れるでしょう。",
+        "japaneseReading": "ごごははれるでしょう。",
+        "meaningVi": "Chiều nay trời có lẽ sẽ quang.",
+        "meaningEn": "It’ll probably clear up this afternoon.",
+        "targetText": "晴れる",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "久しぶりに晴れて、嬉しいです。",
+        "japaneseReading": "ひさしぶりにはれて、うれしいです。",
+        "meaningVi": "Lâu rồi trời mới nắng, tôi mừng lắm.",
+        "meaningEn": "I’m glad the sun’s finally out after so long.",
+        "targetText": "晴れて",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "晴れた日は公園で昼ご飯を食べます。",
+        "japaneseReading": "はれたひはこうえんでひるごはんをたべます。",
+        "meaningVi": "Những ngày nắng tôi ăn trưa ở công viên.",
+        "meaningEn": "On sunny days I eat lunch in the park.",
+        "targetText": "晴れた",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "明日もし晴れたら、海に行きませんか。",
+        "japaneseReading": "あしたもしはれたら、うみにいきませんか。",
+        "meaningVi": "Nếu mai nắng mình đi biển nhé?",
+        "meaningEn": "If it’s sunny tomorrow, shall we go to the beach?",
+        "targetText": "晴れた",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "朝は晴れていました。しかし、昼から雨です。",
+        "japaneseReading": "あさははれていました。しかし、ひるからあめです。",
+        "meaningVi": "Sáng trời nắng. Tuy nhiên, từ trưa trời mưa.",
+        "meaningEn": "It was sunny this morning. But it’s been raining since noon.",
+        "targetText": "晴れて",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "せっかくの休みなのに晴れなくて残念です。",
+        "japaneseReading": "せっかくのやすみなのにはれなくてざんねんです。",
+        "meaningVi": "Khó lắm mới có ngày nghỉ mà trời không nắng, tiếc quá.",
+        "meaningEn": "It’s a shame the sun hasn’t come out on my day off.",
+        "targetText": "晴れなくて",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "空が晴れるまで、ここで待とう。",
+        "japaneseReading": "そらがはれるまで、ここでまとう。",
+        "meaningVi": "Chờ ở đây đến khi trời quang nhé.",
+        "meaningEn": "Let’s wait here until the sky clears.",
+        "targetText": "晴れる",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "夕方には晴れるとニュースで言っていました。",
+        "japaneseReading": "ゆうがたにははれるとニュースでいっていました。",
+        "meaningVi": "Bản tin nói chiều muộn trời sẽ quang.",
+        "meaningEn": "The news said it would clear up by late afternoon.",
+        "targetText": "晴れる",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "嬉しい",
+    "normalizedWord": "嬉しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 13
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うれしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vui mừng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "happy, glad",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "そう言ってくれて嬉しいです。",
+        "japaneseReading": "そういってくれてうれしいです。",
+        "meaningVi": "Tôi vui khi bạn nói vậy.",
+        "meaningEn": "I’m glad you said that.",
+        "targetText": "嬉しい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "お客さんが笑ってくれると嬉しいです。",
+        "japaneseReading": "おきゃくさんがわらってくれるとうれしいです。",
+        "meaningVi": "Tôi thấy vui khi khách mỉm cười với mình.",
+        "meaningEn": "I’m happy when customers smile at me.",
+        "targetText": "嬉しい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "嬉しくて泣いたことがありますか。",
+        "japaneseReading": "うれしくてないたことがありますか。",
+        "meaningVi": "Bạn từng khóc vì vui chưa?",
+        "meaningEn": "Have you ever cried with happiness?",
+        "targetText": "嬉しくて",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "手紙を読んで喜んでくれて、私も嬉しい。",
+        "japaneseReading": "てがみをよんでよろこんでくれて、わたしもうれしい。",
+        "meaningVi": "Cậu vui khi đọc thư khiến mình cũng vui.",
+        "meaningEn": "I’m glad the letter made you happy.",
+        "targetText": "嬉しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "久しぶりに晴れて、嬉しいです。",
+        "japaneseReading": "ひさしぶりにはれて、うれしいです。",
+        "meaningVi": "Lâu rồi trời mới nắng, tôi mừng lắm.",
+        "meaningEn": "I’m glad the sun’s finally out after so long.",
+        "targetText": "嬉しい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "みんなの優しい気持ちが本当に嬉しかったです。",
+        "japaneseReading": "みんなのやさしいきもちがほんとうにうれしかったです。",
+        "meaningVi": "Tôi rất vui trước tấm lòng nhân hậu của mọi người.",
+        "meaningEn": "Everyone’s kindness made me really happy.",
+        "targetText": "嬉しかった",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "お客さんに「また来ます」と言われて嬉しかった。",
+        "japaneseReading": "おきゃくさんに「またきます」といわれてうれしかった。",
+        "meaningVi": "Mình vui khi khách nói sẽ quay lại.",
+        "meaningEn": "I was happy when a customer said they’d come back.",
+        "targetText": "嬉しかった",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "自分の案が通って、どんな気持ち？嬉しい？",
+        "japaneseReading": "じぶんのあんがとおって、どんなきもち？うれしい？",
+        "meaningVi": "Đề xuất của cậu được chấp nhận, thấy thế nào? Vui không?",
+        "meaningEn": "How does it feel to have your proposal accepted? Are you happy?",
+        "targetText": "嬉しい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "久しぶりに会えて嬉しいです。しかし、もう帰る時間です。",
+        "japaneseReading": "ひさしぶりにあえてうれしいです。しかし、もうかえるじかんです。",
+        "meaningVi": "Tôi mừng được gặp lại sau bao lâu. Nhưng đến giờ về rồi.",
+        "meaningEn": "I’m glad to see you after so long. But it’s time to go already.",
+        "targetText": "嬉しい",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "嬉しいニュースと悲しいニュースが一つずつあります。",
+        "japaneseReading": "うれしいニュースとかなしいニュースがひとつずつあります。",
+        "meaningVi": "Tôi có một tin vui và một tin buồn.",
+        "meaningEn": "I have one piece of happy news and one piece of sad news.",
+        "targetText": "嬉しい",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "卒業は嬉しいけど、友達と別れるのは悲しいです。",
+        "japaneseReading": "そつぎょうはうれしいけど、ともだちとべつれるのはかなしいです。",
+        "meaningVi": "Tốt nghiệp thì vui nhưng chia tay bạn bè thì buồn.",
+        "meaningEn": "I’m happy to graduate but sad to part with friends.",
+        "targetText": "嬉しい",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "悲しい",
+    "normalizedWord": "悲しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 14
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かなしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "buồn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "sad",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "悲しい映画を見て、少し泣きました。",
+        "japaneseReading": "かなしいえいがをみて、すこしなきました。",
+        "meaningVi": "Xem phim buồn tôi đã khóc một chút.",
+        "meaningEn": "I cried a little watching a sad movie.",
+        "targetText": "悲しい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "嬉しいニュースと悲しいニュースが一つずつあります。",
+        "japaneseReading": "うれしいニュースとかなしいニュースがひとつずつあります。",
+        "meaningVi": "Tôi có một tin vui và một tin buồn.",
+        "meaningEn": "I have one piece of happy news and one piece of sad news.",
+        "targetText": "悲しい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "悲しいときは、無理に笑わなくてもいいよ。",
+        "japaneseReading": "かなしいときは、むりにわらわなくてもいいよ。",
+        "meaningVi": "Khi buồn cậu không cần cố cười.",
+        "meaningEn": "You don’t have to force a smile when you’re sad.",
+        "targetText": "悲しい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "その話を聞いて、悲しい気持ちになりました。",
+        "japaneseReading": "そのはなしをきいて、かなしいきもちになりました。",
+        "meaningVi": "Nghe chuyện ấy lòng tôi buồn hẳn.",
+        "meaningEn": "Hearing that story made me feel sad.",
+        "targetText": "悲しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "うそだと分かったときは悲しかったです。",
+        "japaneseReading": "うそだとわかったときはかなしかったです。",
+        "meaningVi": "Khi biết đó là lời nói dối, tôi đã buồn.",
+        "meaningEn": "It hurt when I learned it was a lie.",
+        "targetText": "悲しかった",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "悲しい顔をして、どうしたの？",
+        "japaneseReading": "かなしいかおをして、どうしたの？",
+        "meaningVi": "Sao mặt buồn thế, có chuyện gì vậy?",
+        "meaningEn": "You look sad. What happened?",
+        "targetText": "悲しい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "卒業は嬉しいけど、友達と別れるのは悲しいです。",
+        "japaneseReading": "そつぎょうはうれしいけど、ともだちとべつれるのはかなしいです。",
+        "meaningVi": "Tốt nghiệp thì vui nhưng chia tay bạn bè thì buồn.",
+        "meaningEn": "I’m happy to graduate but sad to part with friends.",
+        "targetText": "悲しい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "そんな悲しい歌は今は聞きたくない。",
+        "japaneseReading": "そんなかなしいうたはいまはききたくない。",
+        "meaningVi": "Giờ mình không muốn nghe bài hát buồn như thế.",
+        "meaningEn": "I don’t want to hear such a sad song right now.",
+        "targetText": "悲しい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "悲しくて、写真を見ることもできませんでした。",
+        "japaneseReading": "かなしくて、しゃしんをみることもできませんでした。",
+        "meaningVi": "Tôi buồn đến mức không xem nổi ảnh.",
+        "meaningEn": "I was too sad even to look at the photos.",
+        "targetText": "悲しくて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "本当のことを知らないほうが悲しいよ。",
+        "japaneseReading": "ほんとうのことをしらないほうがかなしいよ。",
+        "meaningVi": "Không biết sự thật còn buồn hơn đấy.",
+        "meaningEn": "It’s sadder not to know the truth.",
+        "targetText": "悲しい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "寂しい",
+    "normalizedWord": "寂しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 15
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さびしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cô đơn, vắng vẻ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "lonely",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夜、一人で寂しくて泣きました。",
+        "japaneseReading": "よる、ひとりでさびしくてなきました。",
+        "meaningVi": "Buổi tối ở một mình, tôi cô đơn đến phát khóc.",
+        "meaningEn": "I cried at night because I felt lonely on my own.",
+        "targetText": "寂しくて",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "家族が留守で、一人の夕食は寂しかった。",
+        "japaneseReading": "かぞくがるすで、ひとりのゆうしょくはさびしかった。",
+        "meaningVi": "Cả nhà đi vắng, ăn tối một mình thật cô đơn.",
+        "meaningEn": "My family was out, and dinner alone felt lonely.",
+        "targetText": "寂しかった",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "もし寂しいなら、いつでも電話して。",
+        "japaneseReading": "もしさびしいなら、いつでもでんわして。",
+        "meaningVi": "Nếu thấy cô đơn thì gọi mình lúc nào cũng được.",
+        "meaningEn": "If you’re lonely, call me anytime.",
+        "targetText": "寂しい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この道は夜になると人が少なくて寂しいです。",
+        "japaneseReading": "このみちはよるになるとひとがすこなくてさびしいです。",
+        "meaningVi": "Đêm xuống đường này ít người nên vắng vẻ.",
+        "meaningEn": "This road feels deserted at night because hardly anyone’s around.",
+        "targetText": "寂しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "隣の席が空いていると、ちょっと寂しい。",
+        "japaneseReading": "となりのせきがあいていると、ちょっとさびしい。",
+        "meaningVi": "Chỗ bên cạnh trống khiến mình hơi buồn.",
+        "meaningEn": "It feels a little lonely when the next seat is empty.",
+        "targetText": "寂しい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "寂しい気持ちを友達に話しました。",
+        "japaneseReading": "さびしいきもちをともだちにはなしました。",
+        "meaningVi": "Tôi tâm sự với bạn về cảm giác cô đơn.",
+        "meaningEn": "I told a friend how lonely I felt.",
+        "targetText": "寂しい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "初めての一人暮らしは不安で寂しかった。",
+        "japaneseReading": "はじめてのひとりぐらしはふあんでさびしかった。",
+        "meaningVi": "Lần đầu sống một mình tôi vừa lo vừa cô đơn.",
+        "meaningEn": "I felt anxious and lonely living alone for the first time.",
+        "targetText": "寂しかった",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "犬がいないと、家の中が寂しいですね。",
+        "japaneseReading": "いぬがいないと、いえのなかがさびしいですね。",
+        "meaningVi": "Không có chú chó thì nhà vắng hẳn nhỉ.",
+        "meaningEn": "The house feels empty without the dog, doesn’t it?",
+        "targetText": "寂しい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "寂しくて、夜中に母にメールを書きました。",
+        "japaneseReading": "さびしくて、よなかにははにメールをかきました。",
+        "meaningVi": "Tôi cô đơn nên nửa đêm viết email cho mẹ.",
+        "meaningEn": "I felt so lonely I wrote my mother an email in the middle of the night.",
+        "targetText": "寂しくて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "一人で過ごす誕生日は少し寂しいです。",
+        "japaneseReading": "ひとりですごすたんじょうびはすこしさびしいです。",
+        "meaningVi": "Sinh nhật một mình hơi cô đơn.",
+        "meaningEn": "Spending my birthday alone feels a little lonely.",
+        "targetText": "寂しい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "恥ずかしい",
+    "normalizedWord": "恥ずかしい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 16
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はずかしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "ngượng ngùng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "embarrassed",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "自分の気持ちを言うのは恥ずかしいと思うことがあります。",
+        "japaneseReading": "じぶんのきもちをいうのははずかしいとおもうことがあります。",
+        "meaningVi": "Đôi khi tôi thấy ngượng khi nói ra cảm xúc của mình.",
+        "meaningEn": "Sometimes I feel embarrassed about saying how I feel.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "失敗しても笑わないでね。恥ずかしいから。",
+        "japaneseReading": "しっぱいしてもわらわないでね。はずかしいから。",
+        "meaningVi": "Mình có làm hỏng thì đừng cười nhé. Ngượng lắm.",
+        "meaningEn": "Don’t laugh if I mess up. I’d be embarrassed.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "泣くのは恥ずかしいことじゃないよ。",
+        "japaneseReading": "なくのははずかしいことじゃないよ。",
+        "meaningVi": "Khóc đâu có gì phải xấu hổ.",
+        "meaningEn": "There’s no shame in crying.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "間違えるのは恥ずかしいことではありません。",
+        "japaneseReading": "まちがえるのははずかしいことではありません。",
+        "meaningVi": "Mắc lỗi không phải chuyện đáng xấu hổ.",
+        "meaningEn": "There’s no shame in making a mistake.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "社長の名前を間違えて、恥ずかしかったです。",
+        "japaneseReading": "しゃちょうのなまえをまちがえて、はずかしかったです。",
+        "meaningVi": "Tôi gọi nhầm tên giám đốc nên ngượng lắm.",
+        "meaningEn": "I was embarrassed that I got the president’s name wrong.",
+        "targetText": "恥ずかしかった",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "恥ずかしくて、自分の意見を言えませんでした。",
+        "japaneseReading": "はずかしくて、じぶんのいけんをいえませんでした。",
+        "meaningVi": "Tôi ngượng nên không nói được ý kiến của mình.",
+        "meaningEn": "I was too shy to give my opinion.",
+        "targetText": "恥ずかしくて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この写真、みんなに見せるのは恥ずかしいな。",
+        "japaneseReading": "このしゃしん、みんなにみせるのははずかしいな。",
+        "meaningVi": "Mình ngại cho mọi người xem tấm ảnh này quá.",
+        "meaningEn": "I’m embarrassed to show everyone this picture.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "歌うのが恥ずかしいなら、一緒に歌おう。",
+        "japaneseReading": "うたうのがはずかしいなら、いっしょにうたおう。",
+        "meaningVi": "Nếu ngại hát thì mình hát chung nhé.",
+        "meaningEn": "If you’re shy about singing, let’s sing together.",
+        "targetText": "恥ずかしい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "あのう、少し恥ずかしい話ですが、相談してもいいですか。",
+        "japaneseReading": "あのう、すこしはずかしいはなしですが、そうだんしてもいいですか。",
+        "meaningVi": "À, chuyện hơi khó nói, tôi xin ý kiến anh được không ạ?",
+        "meaningEn": "Um, it’s a little embarrassing, but may I ask your advice?",
+        "targetText": "恥ずかしい",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "本当は恥ずかしかったけど、勇気を出して聞いた。",
+        "japaneseReading": "ほんとうははずかしかったけど、ゆうきをだしてきいた。",
+        "meaningVi": "Thật ra mình ngượng nhưng đã lấy hết can đảm để hỏi.",
+        "meaningEn": "I was actually embarrassed, but I worked up the courage to ask.",
+        "targetText": "恥ずかしかった",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "優しい",
+    "normalizedWord": "優しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 17
+      }
+    ],
+    "readings": [
+      {
+        "reading": "やさしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "dịu dàng, tốt bụng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "kind, gentle",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "厳しい先生だと思ったけど、話すと優しかった。",
+        "japaneseReading": "きびしいせんせいだとおもったけど、はなすとやさしかった。",
+        "meaningVi": "Mình tưởng thầy nghiêm, nhưng nói chuyện mới thấy thầy hiền.",
+        "meaningEn": "I thought the teacher was strict, but he was kind when we talked.",
+        "targetText": "優しかった",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "母は「無理しないで」と優しい声で言いました。",
+        "japaneseReading": "ははは「むりしないで」とやさしいこえでいいました。",
+        "meaningVi": "Mẹ dịu giọng nói “Đừng cố quá nhé”.",
+        "meaningEn": "“Don’t push yourself,” Mom said gently.",
+        "targetText": "優しい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "いつも優しい課長が怒ったので、驚きました。",
+        "japaneseReading": "いつもやさしいかちょうがおこったので、おどろきました。",
+        "meaningVi": "Trưởng bộ phận thường rất hiền mà nổi nóng nên tôi ngạc nhiên.",
+        "meaningEn": "I was surprised when our usually kind manager lost his temper.",
+        "targetText": "優しい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "みんなの優しい気持ちが本当に嬉しかったです。",
+        "japaneseReading": "みんなのやさしいきもちがほんとうにうれしかったです。",
+        "meaningVi": "Tôi rất vui trước tấm lòng nhân hậu của mọi người.",
+        "meaningEn": "Everyone’s kindness made me really happy.",
+        "targetText": "優しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "課長は仕事には厳しいですが、人には優しいです。",
+        "japaneseReading": "かちょうはしごとにはきびしいですが、ひとにはやさしいです。",
+        "meaningVi": "Trưởng bộ phận nghiêm trong công việc nhưng đối xử tử tế với mọi người.",
+        "meaningEn": "Our manager has high standards at work but is kind to people.",
+        "targetText": "優しい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "優しい言葉を聞いて安心しました。",
+        "japaneseReading": "やさしいことばをきいてあんしんしました。",
+        "meaningVi": "Nghe những lời dịu dàng tôi thấy yên lòng.",
+        "meaningEn": "Those kind words put me at ease.",
+        "targetText": "優しい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この店には子どもに優しい店員さんがいます。",
+        "japaneseReading": "このみせにはこどもにやさしいてんいんさんがいます。",
+        "meaningVi": "Quán này có nhân viên rất tử tế với trẻ con.",
+        "meaningEn": "There’s a staff member here who’s kind to children.",
+        "targetText": "優しい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "兄は昔から動物に優しかったです。",
+        "japaneseReading": "あにはむかしからどうぶつにやさしかったです。",
+        "meaningVi": "Anh tôi từ nhỏ đã dịu dàng với động vật.",
+        "meaningEn": "My brother has always been gentle with animals.",
+        "targetText": "優しかった",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "どうしてそんなに優しいの？",
+        "japaneseReading": "どうしてそんなにやさしいの？",
+        "meaningVi": "Sao cậu tốt bụng thế?",
+        "meaningEn": "Why are you so kind?",
+        "targetText": "優しい",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "優しくて面白い先生が大好きです。",
+        "japaneseReading": "やさしくておもしろいせんせいがおおすきです。",
+        "meaningVi": "Tôi rất quý cô giáo vừa hiền vừa vui tính.",
+        "meaningEn": "I love my kind, funny teacher.",
+        "targetText": "優しくて",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "厳しい",
+    "normalizedWord": "厳しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 18
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きびしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nghiêm khắc, khắc nghiệt",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "strict, harsh",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "厳しい先生だと思ったけど、話すと優しかった。",
+        "japaneseReading": "きびしいせんせいだとおもったけど、はなすとやさしかった。",
+        "meaningVi": "Mình tưởng thầy nghiêm, nhưng nói chuyện mới thấy thầy hiền.",
+        "meaningEn": "I thought the teacher was strict, but he was kind when we talked.",
+        "targetText": "厳しい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの先生は厳しいですが、よく笑います。",
+        "japaneseReading": "あのせんせいはきびしいですが、よくわらいます。",
+        "meaningVi": "Thầy ấy nghiêm nhưng hay cười.",
+        "meaningEn": "That teacher is strict but laughs a lot.",
+        "targetText": "厳しい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "課長は仕事には厳しいですが、人には優しいです。",
+        "japaneseReading": "かちょうはしごとにはきびしいですが、ひとにはやさしいです。",
+        "meaningVi": "Trưởng bộ phận nghiêm trong công việc nhưng đối xử tử tế với mọi người.",
+        "meaningEn": "Our manager has high standards at work but is kind to people.",
+        "targetText": "厳しい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この冬は寒さが厳しいでしょう。",
+        "japaneseReading": "このふゆはさむさがきびしいでしょう。",
+        "meaningVi": "Mùa đông này có lẽ rét đậm.",
+        "meaningEn": "The cold will probably be severe this winter.",
+        "targetText": "厳しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "社長から厳しい意見が出ました。",
+        "japaneseReading": "しゃちょうからきびしいいけんがでました。",
+        "meaningVi": "Giám đốc đã đưa ra ý kiến phê bình nghiêm khắc.",
+        "meaningEn": "The president gave some tough feedback.",
+        "targetText": "厳しい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この学校は時間に厳しいです。",
+        "japaneseReading": "このがっこうはじかんにきびしいです。",
+        "meaningVi": "Trường này rất nghiêm về giờ giấc.",
+        "meaningEn": "This school is strict about punctuality.",
+        "targetText": "厳しい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "今の予定では少し厳しいと思います。",
+        "japaneseReading": "いまのよていではすこしきびしいとおもいます。",
+        "meaningVi": "Tôi nghĩ với lịch hiện tại thì hơi khó.",
+        "meaningEn": "I think it’ll be tough with the current schedule.",
+        "targetText": "厳しい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "練習は厳しかった。しかし、試合は楽しかった。",
+        "japaneseReading": "れんしゅうはきびしかった。しかし、しあいはたのしかった。",
+        "meaningVi": "Tập luyện rất khắc nghiệt. Nhưng trận đấu thật vui.",
+        "meaningEn": "Practice was tough. The match, though, was fun.",
+        "targetText": "厳しかった",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "父は私が小さいころ、もっと厳しかったです。",
+        "japaneseReading": "ちちはわたしがちいさいころ、もっときびしかったです。",
+        "meaningVi": "Khi tôi còn nhỏ bố nghiêm hơn bây giờ.",
+        "meaningEn": "Dad was stricter when I was little.",
+        "targetText": "厳しかった",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "先生の厳しい言葉が今も耳に残っています。",
+        "japaneseReading": "せんせいのきびしいことばがいまもみみにのこっています。",
+        "meaningVi": "Những lời nghiêm khắc của thầy đến giờ tôi vẫn còn nhớ rõ.",
+        "meaningEn": "My teacher’s stern words still ring in my ears.",
+        "targetText": "厳しい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "おかしい",
+    "normalizedWord": "おかしい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 19
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おかしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "kỳ lạ, buồn cười",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "strange, funny",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "父のおかしい話を聞いて、みんなで笑いました。",
+        "japaneseReading": "ちちのおかしいはなしをきいて、みんなでわらいました。",
+        "meaningVi": "Nghe chuyện buồn cười của bố, cả nhà cùng cười.",
+        "meaningEn": "We all laughed at Dad’s funny story.",
+        "targetText": "おかしい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この時計、ちょっとおかしいよ。五分も遅れてる。",
+        "japaneseReading": "このとけい、ちょっとおかしいよ。ごふんもおくれてる。",
+        "meaningVi": "Đồng hồ này có vấn đề rồi. Chậm tận năm phút.",
+        "meaningEn": "Something’s wrong with this clock. It’s five minutes slow.",
+        "targetText": "おかしい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "何かおかしい音が聞こえませんか。",
+        "japaneseReading": "なにかおかしいおとがきこえませんか。",
+        "meaningVi": "Anh có nghe tiếng gì lạ không?",
+        "meaningEn": "Do you hear a strange noise?",
+        "targetText": "おかしい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "その話、どこがおかしいの？",
+        "japaneseReading": "そのはなし、どこがおかしいの？",
+        "meaningVi": "Chuyện ấy buồn cười chỗ nào vậy?",
+        "meaningEn": "What’s funny about that story?",
+        "targetText": "おかしい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "彼の歩き方がおかしくて、笑ってしまった。",
+        "japaneseReading": "かれのあるきかたがおかしくて、わらってしまった。",
+        "meaningVi": "Dáng đi của anh ấy buồn cười khiến tôi bật cười.",
+        "meaningEn": "His funny walk made me laugh.",
+        "targetText": "おかしくて",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "朝からおなかの調子がおかしいです。",
+        "japaneseReading": "あさからおなかのちょうしがおかしいです。",
+        "meaningVi": "Từ sáng bụng tôi cứ khó chịu.",
+        "meaningEn": "My stomach hasn’t felt right since this morning.",
+        "targetText": "おかしい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この日本語、どこかおかしいですか。",
+        "japaneseReading": "このにほんご、どこかおかしいですか。",
+        "meaningVi": "Câu tiếng Nhật này có chỗ nào kỳ không?",
+        "meaningEn": "Does anything sound odd about this Japanese?",
+        "targetText": "おかしい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "さっきまで動いていたのに、おかしいですね。",
+        "japaneseReading": "さっきまでうごいていたのに、おかしいですね。",
+        "meaningVi": "Vừa nãy còn chạy mà, lạ nhỉ.",
+        "meaningEn": "That’s strange. It was working a moment ago.",
+        "targetText": "おかしい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "写真の中の犬の顔がおかしくて、何度も見た。",
+        "japaneseReading": "しゃしんのなかのいぬのかおがおかしくて、なんどもみた。",
+        "meaningVi": "Mặt chú chó trong ảnh buồn cười quá nên tôi xem đi xem lại.",
+        "meaningEn": "The dog’s face in the picture was so funny I kept looking at it.",
+        "targetText": "おかしくて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "もし味がおかしいと感じたら、店の人に伝えてください。",
+        "japaneseReading": "もしあじがおかしいとかんじたら、みせのひとにつたえてください。",
+        "meaningVi": "Nếu thấy vị lạ thì báo cho nhân viên quán nhé.",
+        "meaningEn": "If it tastes odd, please tell the staff.",
+        "targetText": "おかしい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "残念",
+    "normalizedWord": "残念",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 20
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ざんねん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đáng tiếc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "regrettable",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NA_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "せっかくの休みなのに晴れなくて残念です。",
+        "japaneseReading": "せっかくのやすみなのにはれなくてざんねんです。",
+        "meaningVi": "Khó lắm mới có ngày nghỉ mà trời không nắng, tiếc quá.",
+        "meaningEn": "It’s a shame the sun hasn’t come out on my day off.",
+        "targetText": "残念",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "試合が中止になって残念です。",
+        "japaneseReading": "しあいがちゅうしになってざんねんです。",
+        "meaningVi": "Tôi tiếc vì trận đấu bị hủy.",
+        "meaningEn": "I’m disappointed the game was canceled.",
+        "targetText": "残念",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "残念ですが、社長は今、留守です。",
+        "japaneseReading": "ざんねんですが、しゃちょうはいま、るすです。",
+        "meaningVi": "Rất tiếc, hiện giám đốc đi vắng.",
+        "meaningEn": "I’m sorry, but the president is out at the moment.",
+        "targetText": "残念",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "お会いできなくて残念でした。",
+        "japaneseReading": "おあいできなくてざんねんでした。",
+        "meaningVi": "Tiếc là tôi không gặp được anh.",
+        "meaningEn": "I was sorry I couldn’t meet you.",
+        "targetText": "残念",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "せっかくの案ですが、残念ながら今は使えません。",
+        "japaneseReading": "せっかくのあんですが、ざんねんながらいまはつかえません。",
+        "meaningVi": "Anh đã mất công đề xuất nhưng tiếc là giờ chưa áp dụng được.",
+        "meaningEn": "I appreciate the proposal, but unfortunately we can’t use it now.",
+        "targetText": "残念",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "旅行の中止を聞いたとき、きっと残念だったでしょう。",
+        "japaneseReading": "りょこうのちゅうしをきいたとき、きっとざんねんだったでしょう。",
+        "meaningVi": "Lúc nghe tin chuyến đi bị hủy, chắc bạn tiếc lắm.",
+        "meaningEn": "You must have been disappointed to hear the trip was canceled.",
+        "targetText": "残念",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "あと一分で間に合ったのに、残念だね。",
+        "japaneseReading": "あといっぷんでまにあったのに、ざんねんだね。",
+        "meaningVi": "Chỉ cần sớm một phút là kịp, tiếc nhỉ.",
+        "meaningEn": "What a shame. One minute earlier and we’d have made it.",
+        "targetText": "残念",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "残念なニュースがあります。店が来月閉まります。",
+        "japaneseReading": "ざんねんなニュースがあります。みせがらいげつしまります。",
+        "meaningVi": "Có tin đáng tiếc. Tháng sau cửa hàng sẽ đóng cửa.",
+        "meaningEn": "I have some sad news. The shop is closing next month.",
+        "targetText": "残念",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "いい席が取れなくて残念でした。",
+        "japaneseReading": "いいせきがとれなくてざんねんでした。",
+        "meaningVi": "Tiếc là chúng tôi không lấy được chỗ đẹp.",
+        "meaningEn": "It was a shame we couldn’t get good seats.",
+        "targetText": "残念",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "残念な気持ちはよく分かります。",
+        "japaneseReading": "ざんねんなきもちはよくわかります。",
+        "meaningVi": "Tôi hiểu cảm giác tiếc nuối ấy.",
+        "meaningEn": "I understand how disappointed you feel.",
+        "targetText": "残念",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "不安",
+    "normalizedWord": "不安",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 21
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふあん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bất an",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "uneasy",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NA_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "みんなの前で意見を言うのはまだ不安です。",
+        "japaneseReading": "みんなのまえでいけんをいうのはまだふあんです。",
+        "meaningVi": "Tôi vẫn lo khi phát biểu trước mọi người.",
+        "meaningEn": "I still feel nervous about giving my opinion in front of everyone.",
+        "targetText": "不安",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "将来のことを考えると、少し不安になります。",
+        "japaneseReading": "しょうらいのことをかんがえると、すこしふあんになります。",
+        "meaningVi": "Nghĩ đến tương lai tôi hơi lo.",
+        "meaningEn": "I get a little anxious when I think about the future.",
+        "targetText": "不安",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "初めての一人暮らしは不安で寂しかった。",
+        "japaneseReading": "はじめてのひとりぐらしはふあんでさびしかった。",
+        "meaningVi": "Lần đầu sống một mình tôi vừa lo vừa cô đơn.",
+        "meaningEn": "I felt anxious and lonely living alone for the first time.",
+        "targetText": "不安",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "初めての打ち合わせで、少し不安です。",
+        "japaneseReading": "はじめてのうちあわせで、すこしふあんです。",
+        "meaningVi": "Đây là buổi trao đổi đầu tiên nên tôi hơi lo.",
+        "meaningEn": "I’m a little nervous about my first planning meeting.",
+        "targetText": "不安",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "不安な気持ちを紙に書いてみました。",
+        "japaneseReading": "ふあんなきもちをかみにかいてみました。",
+        "meaningVi": "Tôi thử viết những lo lắng ra giấy.",
+        "meaningEn": "I tried putting my worries down on paper.",
+        "targetText": "不安",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "一人でお客さんの家に行くのは不安でした。",
+        "japaneseReading": "ひとりでおきゃくさんのいえにいくのはふあんでした。",
+        "meaningVi": "Tôi thấy lo khi một mình đến nhà khách.",
+        "meaningEn": "I was nervous about going to a customer’s home alone.",
+        "targetText": "不安",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ニュースを見て、家族のことが不安になりました。",
+        "japaneseReading": "ニュースをみて、かぞくのことがふあんになりました。",
+        "meaningVi": "Xem tin tức xong tôi đâm lo cho gia đình.",
+        "meaningEn": "The news made me anxious about my family.",
+        "targetText": "不安",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "もし不安なら、課長に相談しましょう。",
+        "japaneseReading": "もしふあんなら、かちょうにそうだんしましょう。",
+        "meaningVi": "Nếu thấy bất an thì cùng hỏi ý trưởng bộ phận nhé.",
+        "meaningEn": "If you’re worried, let’s talk to the section manager.",
+        "targetText": "不安",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "不安はあります。しかし、やってみたいです。",
+        "japaneseReading": "ふあんはあります。しかし、やってみたいです。",
+        "meaningVi": "Tôi có lo. Tuy vậy tôi vẫn muốn thử.",
+        "meaningEn": "I have some worries. Still, I want to try.",
+        "targetText": "不安",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "何が一番不安ですか。",
+        "japaneseReading": "なにがいちばんふあんですか。",
+        "meaningVi": "Điều gì khiến bạn lo nhất?",
+        "meaningEn": "What worries you most?",
+        "targetText": "不安",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "安心",
+    "normalizedWord": "安心",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 22
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あんしん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "sự yên tâm",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "relief",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "お客さんの顔が見えて、安心しました。",
+        "japaneseReading": "おきゃくさんのかおがみえて、あんしんしました。",
+        "meaningVi": "Thấy mặt khách tôi mới yên tâm.",
+        "meaningEn": "I felt relieved when I could see the customer’s face.",
+        "targetText": "安心",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "優しい言葉を聞いて安心しました。",
+        "japaneseReading": "やさしいことばをきいてあんしんしました。",
+        "meaningVi": "Nghe những lời dịu dàng tôi thấy yên lòng.",
+        "meaningEn": "Those kind words put me at ease.",
+        "targetText": "安心",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "無事に着いたと聞いて、安心しました。",
+        "japaneseReading": "ぶじについたときいて、あんしんしました。",
+        "meaningVi": "Nghe nói bạn đã đến nơi an toàn tôi yên tâm rồi.",
+        "meaningEn": "I was relieved to hear you arrived safely.",
+        "targetText": "安心",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "安心して。伝言はちゃんと伝えたよ。",
+        "japaneseReading": "あんしんして。でんごんはちゃんとつたえたよ。",
+        "meaningVi": "Yên tâm. Mình đã chuyển lời đầy đủ rồi.",
+        "meaningEn": "Don’t worry. I passed on the message.",
+        "targetText": "安心",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "母の声を聞くと安心します。",
+        "japaneseReading": "ははのこえをきくとあんしんします。",
+        "meaningVi": "Nghe giọng mẹ là tôi yên lòng.",
+        "meaningEn": "Hearing Mom’s voice puts me at ease.",
+        "targetText": "安心",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この席なら子どもの顔が見えて安心です。",
+        "japaneseReading": "このせきならこどものかおがみえてあんしんです。",
+        "meaningVi": "Ngồi đây nhìn thấy mặt con nên tôi yên tâm.",
+        "meaningEn": "I feel reassured here because I can see my child.",
+        "targetText": "安心",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "留守の間、友達が猫を見てくれるので安心です。",
+        "japaneseReading": "るすのあいだ、ともだちがねこをみてくれるのであんしんです。",
+        "meaningVi": "Bạn trông mèo giúp lúc tôi đi vắng nên tôi yên tâm.",
+        "meaningEn": "My friend will look after the cat while I’m away, so I can relax.",
+        "targetText": "安心",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "お客さんに安心して使ってほしいです。",
+        "japaneseReading": "おきゃくさんにあんしんしてつかってほしいです。",
+        "meaningVi": "Tôi muốn khách hàng yên tâm sử dụng.",
+        "meaningEn": "I want customers to feel confident using it.",
+        "targetText": "安心",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "これでやっと安心して眠れます。",
+        "japaneseReading": "これでやっとあんしんしてねむれます。",
+        "meaningVi": "Giờ cuối cùng tôi có thể yên tâm ngủ rồi.",
+        "meaningEn": "Now I can finally sleep without worrying.",
+        "targetText": "安心",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "まだ安心するのは早いですよ。",
+        "japaneseReading": "まだあんしんするのははやいですよ。",
+        "meaningVi": "Giờ yên tâm thì vẫn còn sớm đấy.",
+        "meaningEn": "It’s still too early to relax.",
+        "targetText": "安心",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "気持ち",
+    "normalizedWord": "気持ち",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 23
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きもち",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tình cảm, cảm giác",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "feeling",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "自分の気持ちを言うのは恥ずかしいと思うことがあります。",
+        "japaneseReading": "じぶんのきもちをいうのははずかしいとおもうことがあります。",
+        "meaningVi": "Đôi khi tôi thấy ngượng khi nói ra cảm xúc của mình.",
+        "meaningEn": "Sometimes I feel embarrassed about saying how I feel.",
+        "targetText": "気持ち",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "その気持ち、日本語で何と言いますか。",
+        "japaneseReading": "そのきもち、にほんごでなんといいますか。",
+        "meaningVi": "Cảm giác đó diễn đạt bằng tiếng Nhật thế nào?",
+        "meaningEn": "How do you express that feeling in Japanese?",
+        "targetText": "気持ち",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "相手の気持ちも考えてください。",
+        "japaneseReading": "あいてのきもちもかんがえてください。",
+        "meaningVi": "Hãy nghĩ đến cảm xúc người khác nữa.",
+        "meaningEn": "Please consider how the other person feels too.",
+        "targetText": "気持ち",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "みんなの優しい気持ちが本当に嬉しかったです。",
+        "japaneseReading": "みんなのやさしいきもちがほんとうにうれしかったです。",
+        "meaningVi": "Tôi rất vui trước tấm lòng nhân hậu của mọi người.",
+        "meaningEn": "Everyone’s kindness made me really happy.",
+        "targetText": "気持ち",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "自分の案が通って、どんな気持ち？嬉しい？",
+        "japaneseReading": "じぶんのあんがとおって、どんなきもち？うれしい？",
+        "meaningVi": "Đề xuất của cậu được chấp nhận, thấy thế nào? Vui không?",
+        "meaningEn": "How does it feel to have your proposal accepted? Are you happy?",
+        "targetText": "気持ち",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "その話を聞いて、悲しい気持ちになりました。",
+        "japaneseReading": "そのはなしをきいて、かなしいきもちになりました。",
+        "meaningVi": "Nghe chuyện ấy lòng tôi buồn hẳn.",
+        "meaningEn": "Hearing that story made me feel sad.",
+        "targetText": "気持ち",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "寂しい気持ちを友達に話しました。",
+        "japaneseReading": "さびしいきもちをともだちにはなしました。",
+        "meaningVi": "Tôi tâm sự với bạn về cảm giác cô đơn.",
+        "meaningEn": "I told a friend how lonely I felt.",
+        "targetText": "気持ち",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "残念な気持ちはよく分かります。",
+        "japaneseReading": "ざんねんなきもちはよくわかります。",
+        "meaningVi": "Tôi hiểu cảm giác tiếc nuối ấy.",
+        "meaningEn": "I understand how disappointed you feel.",
+        "targetText": "気持ち",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "不安な気持ちを紙に書いてみました。",
+        "japaneseReading": "ふあんなきもちをかみにかいてみました。",
+        "meaningVi": "Tôi thử viết những lo lắng ra giấy.",
+        "meaningEn": "I tried putting my worries down on paper.",
+        "targetText": "気持ち",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "朝の風は気持ちがいいですね。",
+        "japaneseReading": "あさのかぜはきもちがいいですね。",
+        "meaningVi": "Gió sớm thật dễ chịu nhỉ.",
+        "meaningEn": "The morning breeze feels good, doesn’t it?",
+        "targetText": "気持ち",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "意見",
+    "normalizedWord": "意見",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 24
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いけん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "ý kiến",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "opinion",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "私もそう思います。みんなの意見も聞きましょう。",
+        "japaneseReading": "わたしもそうおもいます。みんなのいけんもききましょう。",
+        "meaningVi": "Tôi cũng nghĩ vậy. Cùng nghe ý kiến mọi người nhé.",
+        "meaningEn": "I think so too. Let’s hear everyone else’s views.",
+        "targetText": "意見",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "みんなの前で意見を言うのはまだ不安です。",
+        "japaneseReading": "みんなのまえでいけんをいうのはまだふあんです。",
+        "meaningVi": "Tôi vẫn lo khi phát biểu trước mọi người.",
+        "meaningEn": "I still feel nervous about giving my opinion in front of everyone.",
+        "targetText": "意見",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "お客さんの意見を聞いてから、もう一度考えます。",
+        "japaneseReading": "おきゃくさんのいけんをきいてから、もういちどかんがえます。",
+        "meaningVi": "Tôi sẽ cân nhắc lại sau khi nghe ý kiến khách hàng.",
+        "meaningEn": "I’ll reconsider after listening to our customers.",
+        "targetText": "意見",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "恥ずかしくて、自分の意見を言えませんでした。",
+        "japaneseReading": "はずかしくて、じぶんのいけんをいえませんでした。",
+        "meaningVi": "Tôi ngượng nên không nói được ý kiến của mình.",
+        "meaningEn": "I was too shy to give my opinion.",
+        "targetText": "意見",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "社長から厳しい意見が出ました。",
+        "japaneseReading": "しゃちょうからきびしいいけんがでました。",
+        "meaningVi": "Giám đốc đã đưa ra ý kiến phê bình nghiêm khắc.",
+        "meaningEn": "The president gave some tough feedback.",
+        "targetText": "意見",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "打ち合わせで社長の意見を聞きました。",
+        "japaneseReading": "うちあわせでしゃちょうのいけんをききました。",
+        "meaningVi": "Trong buổi trao đổi tôi đã nghe ý kiến giám đốc.",
+        "meaningEn": "I heard the president’s opinion at the planning meeting.",
+        "targetText": "意見",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "意見が違っても、友達です。",
+        "japaneseReading": "いけんがちがっても、ともだちです。",
+        "meaningVi": "Dù khác ý kiến chúng tôi vẫn là bạn.",
+        "meaningEn": "We’re friends even when we disagree.",
+        "targetText": "意見",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "あのう、私も意見を言っていいですか。",
+        "japaneseReading": "あのう、わたしもいけんをいっていいですか。",
+        "meaningVi": "Xin phép, tôi cũng có thể phát biểu được không ạ?",
+        "meaningEn": "Um, may I share my opinion too?",
+        "targetText": "意見",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "お客さんの意見から生まれた案です。",
+        "japaneseReading": "おきゃくさんのいけんからうまれたあんです。",
+        "meaningVi": "Đây là đề xuất xuất phát từ ý kiến của khách hàng.",
+        "meaningEn": "This proposal grew out of customer feedback.",
+        "targetText": "意見",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この案に反対の意見はありますか。",
+        "japaneseReading": "このあんにはんたいのいけんはありますか。",
+        "meaningVi": "Có ý kiến nào phản đối đề xuất này không?",
+        "meaningEn": "Does anyone have an objection to this proposal?",
+        "targetText": "意見",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "案",
+    "normalizedWord": "案",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 25
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đề xuất",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "proposal",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この案についてどう思いますか。",
+        "japaneseReading": "このあんについてどうおもいますか。",
+        "meaningVi": "Bạn nghĩ sao về đề xuất này?",
+        "meaningEn": "What do you think of this proposal?",
+        "targetText": "案",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "新しい案をみんなで考えましょう。",
+        "japaneseReading": "あたらしいあんをみんなでかんがえましょう。",
+        "meaningVi": "Mọi người cùng nghĩ ra phương án mới nhé.",
+        "meaningEn": "Let’s come up with a new plan together.",
+        "targetText": "案",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "自分の案が通って、どんな気持ち？嬉しい？",
+        "japaneseReading": "じぶんのあんがとおって、どんなきもち？うれしい？",
+        "meaningVi": "Đề xuất của cậu được chấp nhận, thấy thế nào? Vui không?",
+        "meaningEn": "How does it feel to have your proposal accepted? Are you happy?",
+        "targetText": "案",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "せっかくの案ですが、残念ながら今は使えません。",
+        "japaneseReading": "せっかくのあんですが、ざんねんながらいまはつかえません。",
+        "meaningVi": "Anh đã mất công đề xuất nhưng tiếc là giờ chưa áp dụng được.",
+        "meaningEn": "I appreciate the proposal, but unfortunately we can’t use it now.",
+        "targetText": "案",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "お客さんの意見から生まれた案です。",
+        "japaneseReading": "おきゃくさんのいけんからうまれたあんです。",
+        "meaningVi": "Đây là đề xuất xuất phát từ ý kiến của khách hàng.",
+        "meaningEn": "This proposal grew out of customer feedback.",
+        "targetText": "案",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この案に反対の意見はありますか。",
+        "japaneseReading": "このあんにはんたいのいけんはありますか。",
+        "meaningVi": "Có ý kiến nào phản đối đề xuất này không?",
+        "meaningEn": "Does anyone have an objection to this proposal?",
+        "targetText": "案",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "課長の案と私の案を比べましょう。",
+        "japaneseReading": "かちょうのあんとわたしのあんをくらべましょう。",
+        "meaningVi": "Hãy so sánh đề xuất của trưởng bộ phận và của tôi.",
+        "meaningEn": "Let’s compare the section manager’s proposal with mine.",
+        "targetText": "案",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ほかにいい案はないでしょうか。",
+        "japaneseReading": "ほかにいいあんはないでしょうか。",
+        "meaningVi": "Liệu còn phương án nào hay khác không ạ?",
+        "meaningEn": "Might there be another good option?",
+        "targetText": "案",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "その案ならきっとうまくいきますよ。",
+        "japaneseReading": "そのあんならきっとうまくいきますよ。",
+        "meaningVi": "Nếu theo cách đó chắc sẽ ổn thôi.",
+        "meaningEn": "I’m sure that plan will work.",
+        "targetText": "案",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "打ち合わせの前に案を二つ用意しました。",
+        "japaneseReading": "うちあわせのまえにあんをふたつよういしました。",
+        "meaningVi": "Trước buổi trao đổi tôi chuẩn bị hai phương án.",
+        "meaningEn": "I prepared two proposals before the meeting.",
+        "targetText": "案",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "伝言",
+    "normalizedWord": "伝言",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 26
+      }
+    ],
+    "readings": [
+      {
+        "reading": "でんごん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "lời nhắn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "verbal message",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "安心して。伝言はちゃんと伝えたよ。",
+        "japaneseReading": "あんしんして。でんごんはちゃんとつたえたよ。",
+        "meaningVi": "Yên tâm. Mình đã chuyển lời đầy đủ rồi.",
+        "meaningEn": "Don’t worry. I passed on the message.",
+        "targetText": "伝言",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あのう、社長に伝言をお願いできますか。",
+        "japaneseReading": "あのう、しゃちょうにでんごんをおねがいできますか。",
+        "meaningVi": "Xin lỗi, tôi nhờ nhắn lại với giám đốc được không ạ?",
+        "meaningEn": "Excuse me, may I leave a message for the president?",
+        "targetText": "伝言",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "もし課長が留守なら、伝言を残してください。",
+        "japaneseReading": "もしかちょうがるすなら、でんごんをのこしてください。",
+        "meaningVi": "Nếu trưởng bộ phận đi vắng, xin để lại lời nhắn.",
+        "meaningEn": "If the manager is out, please leave a message.",
+        "targetText": "伝言",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "留守の間に伝言が二つありました。",
+        "japaneseReading": "るすのあいだにでんごんがふたつありました。",
+        "meaningVi": "Trong lúc anh đi vắng có hai lời nhắn.",
+        "meaningEn": "There were two messages while you were out.",
+        "targetText": "伝言",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "打ち合わせが中止だという伝言です。",
+        "japaneseReading": "うちあわせがちゅうしだというでんごんです。",
+        "meaningVi": "Lời nhắn là buổi trao đổi bị hủy.",
+        "meaningEn": "The message says the meeting is canceled.",
+        "targetText": "伝言",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "伝言の電話番号をもう一度読んでください。",
+        "japaneseReading": "でんごんのでんわばんごうをもういちどよんでください。",
+        "meaningVi": "Xin đọc lại số điện thoại trong lời nhắn.",
+        "meaningEn": "Please read out the phone number in the message again.",
+        "targetText": "伝言",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "伝言は席の上ではなく、机の上に置いてください。",
+        "japaneseReading": "でんごんはせきのうえではなく、つくえのうえにおいてください。",
+        "meaningVi": "Xin để lời nhắn trên bàn, đừng để trên ghế.",
+        "meaningEn": "Please leave the note on the desk, not on the seat.",
+        "targetText": "伝言",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "この伝言は誰からですか。",
+        "japaneseReading": "このでんごんはだれからですか。",
+        "meaningVi": "Lời nhắn này của ai vậy?",
+        "meaningEn": "Who left this message?",
+        "targetText": "伝言",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "大切な伝言を忘れないように、手帳に書きました。",
+        "japaneseReading": "たいせつなでんごんをわすれないように、てちょうにかきました。",
+        "meaningVi": "Tôi ghi lời nhắn quan trọng vào sổ để khỏi quên.",
+        "meaningEn": "I wrote the important message in my planner so I wouldn’t forget it.",
+        "targetText": "伝言",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "伝言を聞いてから、すぐに電話をかけました。",
+        "japaneseReading": "でんごんをきいてから、すぐにでんわをかけました。",
+        "meaningVi": "Nghe lời nhắn xong tôi gọi điện ngay.",
+        "meaningEn": "I called as soon as I heard the message.",
+        "targetText": "伝言",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "留守",
+    "normalizedWord": "留守",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 27
+      }
+    ],
+    "readings": [
+      {
+        "reading": "るす",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vắng nhà, đi vắng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "absence",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "家族が留守で、一人の夕食は寂しかった。",
+        "japaneseReading": "かぞくがるすで、ひとりのゆうしょくはさびしかった。",
+        "meaningVi": "Cả nhà đi vắng, ăn tối một mình thật cô đơn.",
+        "meaningEn": "My family was out, and dinner alone felt lonely.",
+        "targetText": "留守",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "残念ですが、社長は今、留守です。",
+        "japaneseReading": "ざんねんですが、しゃちょうはいま、るすです。",
+        "meaningVi": "Rất tiếc, hiện giám đốc đi vắng.",
+        "meaningEn": "I’m sorry, but the president is out at the moment.",
+        "targetText": "留守",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "留守の間、友達が猫を見てくれるので安心です。",
+        "japaneseReading": "るすのあいだ、ともだちがねこをみてくれるのであんしんです。",
+        "meaningVi": "Bạn trông mèo giúp lúc tôi đi vắng nên tôi yên tâm.",
+        "meaningEn": "My friend will look after the cat while I’m away, so I can relax.",
+        "targetText": "留守",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "もし課長が留守なら、伝言を残してください。",
+        "japaneseReading": "もしかちょうがるすなら、でんごんをのこしてください。",
+        "meaningVi": "Nếu trưởng bộ phận đi vắng, xin để lại lời nhắn.",
+        "meaningEn": "If the manager is out, please leave a message.",
+        "targetText": "留守",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "留守の間に伝言が二つありました。",
+        "japaneseReading": "るすのあいだにでんごんがふたつありました。",
+        "meaningVi": "Trong lúc anh đi vắng có hai lời nhắn.",
+        "meaningEn": "There were two messages while you were out.",
+        "targetText": "留守",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "週末は家を留守にします。",
+        "japaneseReading": "しゅうまつはいえをるすにします。",
+        "meaningVi": "Cuối tuần tôi đi vắng.",
+        "meaningEn": "I’ll be away from home this weekend.",
+        "targetText": "留守",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "何度電話しても留守でした。",
+        "japaneseReading": "なんどでんわしてもるすでした。",
+        "meaningVi": "Gọi bao lần vẫn không có ai ở nhà.",
+        "meaningEn": "No one was home no matter how often I called.",
+        "targetText": "留守",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "父は留守ですが、夕方には戻ります。",
+        "japaneseReading": "ちちはるすですが、ゆうがたにはもどります。",
+        "meaningVi": "Bố tôi đi vắng nhưng chiều muộn sẽ về.",
+        "meaningEn": "My father is out, but he’ll be back by early evening.",
+        "targetText": "留守",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "明日も留守ですか。",
+        "japaneseReading": "あしたもるすですか。",
+        "meaningVi": "Ngày mai anh cũng đi vắng à?",
+        "meaningEn": "Will you be out tomorrow too?",
+        "targetText": "留守",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "留守のときは荷物をここに置いてください。",
+        "japaneseReading": "るすのときはにもつをここにおいてください。",
+        "meaningVi": "Khi tôi vắng nhà xin để hàng ở đây.",
+        "meaningEn": "Please leave packages here when I’m out.",
+        "targetText": "留守",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "席",
+    "normalizedWord": "席",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 28
+      }
+    ],
+    "readings": [
+      {
+        "reading": "せき",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "chỗ ngồi, vị trí làm việc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "seat, desk",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "課長はもう席に戻ったと思います。",
+        "japaneseReading": "かちょうはもうせきにもどったとおもいます。",
+        "meaningVi": "Tôi nghĩ trưởng bộ phận đã về bàn rồi.",
+        "meaningEn": "I think the section manager is back at her desk.",
+        "targetText": "席",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あのう、後ろの席まで聞こえますか。",
+        "japaneseReading": "あのう、うしろのせきまできこえますか。",
+        "meaningVi": "Xin hỏi, các bạn ngồi cuối nghe rõ không ạ?",
+        "meaningEn": "Um, can you hear me at the back?",
+        "targetText": "席",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "この席なら音楽もよく聞こえるでしょう。",
+        "japaneseReading": "このせきならおんがくもよくきこえるでしょう。",
+        "meaningVi": "Ở chỗ này chắc sẽ nghe rõ cả nhạc nữa.",
+        "meaningEn": "You’ll probably hear the music clearly from this seat too.",
+        "targetText": "席",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この席から黒板が見えますか。",
+        "japaneseReading": "このせきからこくばんがみえますか。",
+        "meaningVi": "Ngồi đây nhìn thấy bảng không?",
+        "meaningEn": "Can you see the board from this seat?",
+        "targetText": "席",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "隣の席が空いていると、ちょっと寂しい。",
+        "japaneseReading": "となりのせきがあいていると、ちょっとさびしい。",
+        "meaningVi": "Chỗ bên cạnh trống khiến mình hơi buồn.",
+        "meaningEn": "It feels a little lonely when the next seat is empty.",
+        "targetText": "席",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "いい席が取れなくて残念でした。",
+        "japaneseReading": "いいせきがとれなくてざんねんでした。",
+        "meaningVi": "Tiếc là chúng tôi không lấy được chỗ đẹp.",
+        "meaningEn": "It was a shame we couldn’t get good seats.",
+        "targetText": "席",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この席なら子どもの顔が見えて安心です。",
+        "japaneseReading": "このせきならこどものかおがみえてあんしんです。",
+        "meaningVi": "Ngồi đây nhìn thấy mặt con nên tôi yên tâm.",
+        "meaningEn": "I feel reassured here because I can see my child.",
+        "targetText": "席",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "伝言は席の上ではなく、机の上に置いてください。",
+        "japaneseReading": "でんごんはせきのうえではなく、つくえのうえにおいてください。",
+        "meaningVi": "Xin để lời nhắn trên bàn, đừng để trên ghế.",
+        "meaningEn": "Please leave the note on the desk, not on the seat.",
+        "targetText": "席",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "あのう、この席は空いていますか。",
+        "japaneseReading": "あのう、このせきはあいていますか。",
+        "meaningVi": "Xin hỏi chỗ này còn trống không ạ?",
+        "meaningEn": "Excuse me, is this seat free?",
+        "targetText": "席",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "席を外している間に、課長から電話がありました。",
+        "japaneseReading": "せきをそとしているあいだに、かちょうからでんわがありました。",
+        "meaningVi": "Trong lúc tôi rời bàn, trưởng bộ phận gọi tới.",
+        "meaningEn": "The section manager called while I was away from my desk.",
+        "targetText": "席",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "窓の近くの席をお願いします。",
+        "japaneseReading": "まどのちかくのせきをおねがいします。",
+        "meaningVi": "Cho tôi xin chỗ cạnh cửa sổ.",
+        "meaningEn": "I’d like a seat by the window, please.",
+        "targetText": "席",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "打ち合わせ",
+    "normalizedWord": "打ち合わせ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 29
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うちあわせ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "buổi trao đổi để thống nhất",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "planning meeting",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "打ち合わせは中止だと思っていました。",
+        "japaneseReading": "うちあわせはちゅうしだとおもっていました。",
+        "meaningVi": "Tôi cứ tưởng buổi trao đổi bị hủy.",
+        "meaningEn": "I was under the impression the meeting was canceled.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "課長は午後の打ち合わせに遅れると言っていました。",
+        "japaneseReading": "かちょうはごごのうちあわせにおくれるといっていました。",
+        "meaningVi": "Trưởng bộ phận có nói sẽ tới buổi trao đổi chiều muộn một chút.",
+        "meaningEn": "The section manager said she’d be late for the afternoon meeting.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "初めての打ち合わせで、少し不安です。",
+        "japaneseReading": "はじめてのうちあわせで、すこしふあんです。",
+        "meaningVi": "Đây là buổi trao đổi đầu tiên nên tôi hơi lo.",
+        "meaningEn": "I’m a little nervous about my first planning meeting.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "打ち合わせで社長の意見を聞きました。",
+        "japaneseReading": "うちあわせでしゃちょうのいけんをききました。",
+        "meaningVi": "Trong buổi trao đổi tôi đã nghe ý kiến giám đốc.",
+        "meaningEn": "I heard the president’s opinion at the planning meeting.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "打ち合わせの前に案を二つ用意しました。",
+        "japaneseReading": "うちあわせのまえにあんをふたつよういしました。",
+        "meaningVi": "Trước buổi trao đổi tôi chuẩn bị hai phương án.",
+        "meaningEn": "I prepared two proposals before the meeting.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "打ち合わせが中止だという伝言です。",
+        "japaneseReading": "うちあわせがちゅうしだというでんごんです。",
+        "meaningVi": "Lời nhắn là buổi trao đổi bị hủy.",
+        "meaningEn": "The message says the meeting is canceled.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "社長との打ち合わせは何時からですか。",
+        "japaneseReading": "しゃちょうとのうちあわせはなんじからですか。",
+        "meaningVi": "Buổi trao đổi với giám đốc bắt đầu mấy giờ?",
+        "meaningEn": "When does the meeting with the president start?",
+        "targetText": "打ち合わせ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "打ち合わせが終わったら、駅に向かいます。",
+        "japaneseReading": "うちあわせがおわったら、えきにむかいます。",
+        "meaningVi": "Trao đổi xong tôi sẽ ra ga.",
+        "meaningEn": "I’ll head to the station after the meeting.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "今日の打ち合わせは電話でもいいですか。",
+        "japaneseReading": "きょうのうちあわせはでんわでもいいですか。",
+        "meaningVi": "Hôm nay mình trao đổi qua điện thoại được không?",
+        "meaningEn": "Could we have today’s meeting by phone?",
+        "targetText": "打ち合わせ",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "打ち合わせの場所が変わりました。",
+        "japaneseReading": "うちあわせのばしょがかわりました。",
+        "meaningVi": "Địa điểm buổi trao đổi đã thay đổi.",
+        "meaningEn": "The meeting venue has changed.",
+        "targetText": "打ち合わせ",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "中止",
+    "normalizedWord": "中止",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 30
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちゅうし",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "hủy, dừng lại",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cancellation",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "打ち合わせは中止だと思っていました。",
+        "japaneseReading": "うちあわせはちゅうしだとおもっていました。",
+        "meaningVi": "Tôi cứ tưởng buổi trao đổi bị hủy.",
+        "meaningEn": "I was under the impression the meeting was canceled.",
+        "targetText": "中止",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "試合が中止になって残念です。",
+        "japaneseReading": "しあいがちゅうしになってざんねんです。",
+        "meaningVi": "Tôi tiếc vì trận đấu bị hủy.",
+        "meaningEn": "I’m disappointed the game was canceled.",
+        "targetText": "中止",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "旅行の中止を聞いたとき、きっと残念だったでしょう。",
+        "japaneseReading": "りょこうのちゅうしをきいたとき、きっとざんねんだったでしょう。",
+        "meaningVi": "Lúc nghe tin chuyến đi bị hủy, chắc bạn tiếc lắm.",
+        "meaningEn": "You must have been disappointed to hear the trip was canceled.",
+        "targetText": "中止",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "打ち合わせが中止だという伝言です。",
+        "japaneseReading": "うちあわせがちゅうしだというでんごんです。",
+        "meaningVi": "Lời nhắn là buổi trao đổi bị hủy.",
+        "meaningEn": "The message says the meeting is canceled.",
+        "targetText": "中止",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "雨でお祭りは中止になりました。",
+        "japaneseReading": "あめでおまつりはちゅうしになりました。",
+        "meaningVi": "Lễ hội bị hủy vì mưa.",
+        "meaningEn": "The festival was canceled because of rain.",
+        "targetText": "中止",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "あのう、今日の試合は中止ですか。",
+        "japaneseReading": "あのう、きょうのしあいはちゅうしですか。",
+        "meaningVi": "Xin hỏi trận đấu hôm nay bị hủy ạ?",
+        "meaningEn": "Excuse me, is today’s game canceled?",
+        "targetText": "中止",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "中止のニュースは駅で聞きました。",
+        "japaneseReading": "ちゅうしのニュースはえきでききました。",
+        "meaningVi": "Tôi nghe tin hủy lúc ở ga.",
+        "meaningEn": "I heard the news of the cancellation at the station.",
+        "targetText": "中止",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "中止ではありません。時間が変わっただけです。",
+        "japaneseReading": "ちゅうしではありません。じかんがかわっただけです。",
+        "meaningVi": "Không hủy đâu. Chỉ đổi giờ thôi.",
+        "meaningEn": "It hasn’t been canceled. Only the time has changed.",
+        "targetText": "中止",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この雨なら、きっと中止でしょう。",
+        "japaneseReading": "このあめなら、きっとちゅうしでしょう。",
+        "meaningVi": "Mưa thế này chắc hủy thôi.",
+        "meaningEn": "With this rain it’ll probably be canceled.",
+        "targetText": "中止",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "中止が決まったらすぐに知らせます。",
+        "japaneseReading": "ちゅうしがきまったらすぐにしらせます。",
+        "meaningVi": "Khi có quyết định hủy tôi sẽ báo ngay.",
+        "meaningEn": "I’ll let you know as soon as cancellation is confirmed.",
+        "targetText": "中止",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "社長",
+    "normalizedWord": "社長",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 31
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しゃちょう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "giám đốc công ty",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "company president",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "社長は何と言いましたか。",
+        "japaneseReading": "しゃちょうはなんといいましたか。",
+        "meaningVi": "Giám đốc đã nói gì?",
+        "meaningEn": "What did the company president say?",
+        "targetText": "社長",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "社長が自分で来ると聞いて、みんな驚いた。",
+        "japaneseReading": "しゃちょうがじぶんでくるときいて、みんなおどろいた。",
+        "meaningVi": "Nghe giám đốc sẽ đích thân tới, ai cũng bất ngờ.",
+        "meaningEn": "Everyone was surprised to hear the president was coming in person.",
+        "targetText": "社長",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "社長の名前を間違えて、恥ずかしかったです。",
+        "japaneseReading": "しゃちょうのなまえをまちがえて、はずかしかったです。",
+        "meaningVi": "Tôi gọi nhầm tên giám đốc nên ngượng lắm.",
+        "meaningEn": "I was embarrassed that I got the president’s name wrong.",
+        "targetText": "社長",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "社長から厳しい意見が出ました。",
+        "japaneseReading": "しゃちょうからきびしいいけんがでました。",
+        "meaningVi": "Giám đốc đã đưa ra ý kiến phê bình nghiêm khắc.",
+        "meaningEn": "The president gave some tough feedback.",
+        "targetText": "社長",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "残念ですが、社長は今、留守です。",
+        "japaneseReading": "ざんねんですが、しゃちょうはいま、るすです。",
+        "meaningVi": "Rất tiếc, hiện giám đốc đi vắng.",
+        "meaningEn": "I’m sorry, but the president is out at the moment.",
+        "targetText": "社長",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "打ち合わせで社長の意見を聞きました。",
+        "japaneseReading": "うちあわせでしゃちょうのいけんをききました。",
+        "meaningVi": "Trong buổi trao đổi tôi đã nghe ý kiến giám đốc.",
+        "meaningEn": "I heard the president’s opinion at the planning meeting.",
+        "targetText": "社長",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "あのう、社長に伝言をお願いできますか。",
+        "japaneseReading": "あのう、しゃちょうにでんごんをおねがいできますか。",
+        "meaningVi": "Xin lỗi, tôi nhờ nhắn lại với giám đốc được không ạ?",
+        "meaningEn": "Excuse me, may I leave a message for the president?",
+        "targetText": "社長",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "社長との打ち合わせは何時からですか。",
+        "japaneseReading": "しゃちょうとのうちあわせはなんじからですか。",
+        "meaningVi": "Buổi trao đổi với giám đốc bắt đầu mấy giờ?",
+        "meaningEn": "When does the meeting with the president start?",
+        "targetText": "社長",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "社長は毎朝早く会社に来ます。",
+        "japaneseReading": "しゃちょうはまいあさはやくかいしゃにきます。",
+        "meaningVi": "Giám đốc đến công ty sớm mỗi sáng.",
+        "meaningEn": "The company president comes in early every morning.",
+        "targetText": "社長",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "社長の話は短くて分かりやすかったです。",
+        "japaneseReading": "しゃちょうのはなしはみじかくてわかりやすかったです。",
+        "meaningVi": "Bài nói của giám đốc ngắn và dễ hiểu.",
+        "meaningEn": "The president’s talk was short and clear.",
+        "targetText": "社長",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "課長",
+    "normalizedWord": "課長",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 32
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かちょう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "trưởng bộ phận",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "section manager",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "課長はもう席に戻ったと思います。",
+        "japaneseReading": "かちょうはもうせきにもどったとおもいます。",
+        "meaningVi": "Tôi nghĩ trưởng bộ phận đã về bàn rồi.",
+        "meaningEn": "I think the section manager is back at her desk.",
+        "targetText": "課長",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "課長は午後の打ち合わせに遅れると言っていました。",
+        "japaneseReading": "かちょうはごごのうちあわせにおくれるといっていました。",
+        "meaningVi": "Trưởng bộ phận có nói sẽ tới buổi trao đổi chiều muộn một chút.",
+        "meaningEn": "The section manager said she’d be late for the afternoon meeting.",
+        "targetText": "課長",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "課長はこの問題をどう考えていますか。",
+        "japaneseReading": "かちょうはこのもんだいをどうかんがえていますか。",
+        "meaningVi": "Trưởng bộ phận nhìn nhận vấn đề này thế nào?",
+        "meaningEn": "How does the section manager view this issue?",
+        "targetText": "課長",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "いつも優しい課長が怒ったので、驚きました。",
+        "japaneseReading": "いつもやさしいかちょうがおこったので、おどろきました。",
+        "meaningVi": "Trưởng bộ phận thường rất hiền mà nổi nóng nên tôi ngạc nhiên.",
+        "meaningEn": "I was surprised when our usually kind manager lost his temper.",
+        "targetText": "課長",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "課長は仕事には厳しいですが、人には優しいです。",
+        "japaneseReading": "かちょうはしごとにはきびしいですが、ひとにはやさしいです。",
+        "meaningVi": "Trưởng bộ phận nghiêm trong công việc nhưng đối xử tử tế với mọi người.",
+        "meaningEn": "Our manager has high standards at work but is kind to people.",
+        "targetText": "課長",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "もし不安なら、課長に相談しましょう。",
+        "japaneseReading": "もしふあんなら、かちょうにそうだんしましょう。",
+        "meaningVi": "Nếu thấy bất an thì cùng hỏi ý trưởng bộ phận nhé.",
+        "meaningEn": "If you’re worried, let’s talk to the section manager.",
+        "targetText": "課長",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "課長の案と私の案を比べましょう。",
+        "japaneseReading": "かちょうのあんとわたしのあんをくらべましょう。",
+        "meaningVi": "Hãy so sánh đề xuất của trưởng bộ phận và của tôi.",
+        "meaningEn": "Let’s compare the section manager’s proposal with mine.",
+        "targetText": "課長",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "もし課長が留守なら、伝言を残してください。",
+        "japaneseReading": "もしかちょうがるすなら、でんごんをのこしてください。",
+        "meaningVi": "Nếu trưởng bộ phận đi vắng, xin để lại lời nhắn.",
+        "meaningEn": "If the manager is out, please leave a message.",
+        "targetText": "課長",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "席を外している間に、課長から電話がありました。",
+        "japaneseReading": "せきをそとしているあいだに、かちょうからでんわがありました。",
+        "meaningVi": "Trong lúc tôi rời bàn, trưởng bộ phận gọi tới.",
+        "meaningEn": "The section manager called while I was away from my desk.",
+        "targetText": "課長",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "課長にこの資料を渡してください。",
+        "japaneseReading": "かちょうにこのしりょうをわたしてください。",
+        "meaningVi": "Xin đưa tài liệu này cho trưởng bộ phận.",
+        "meaningEn": "Please give these documents to the section manager.",
+        "targetText": "課長",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "お客さん",
+    "normalizedWord": "お客さん",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 33
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おきゃくさん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "khách",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "customer, guest",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "お客さんはきっと喜ぶと思います。",
+        "japaneseReading": "おきゃくさんはきっとよろこぶとおもいます。",
+        "meaningVi": "Tôi nghĩ khách chắc sẽ vui.",
+        "meaningEn": "I think our customers will be delighted.",
+        "targetText": "お客さん",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "お客さんの意見を聞いてから、もう一度考えます。",
+        "japaneseReading": "おきゃくさんのいけんをきいてから、もういちどかんがえます。",
+        "meaningVi": "Tôi sẽ cân nhắc lại sau khi nghe ý kiến khách hàng.",
+        "meaningEn": "I’ll reconsider after listening to our customers.",
+        "targetText": "お客さん",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "お客さんの顔が見えて、安心しました。",
+        "japaneseReading": "おきゃくさんのかおがみえて、あんしんしました。",
+        "meaningVi": "Thấy mặt khách tôi mới yên tâm.",
+        "meaningEn": "I felt relieved when I could see the customer’s face.",
+        "targetText": "お客さん",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "お客さんが笑ってくれると嬉しいです。",
+        "japaneseReading": "おきゃくさんがわらってくれるとうれしいです。",
+        "meaningVi": "Tôi thấy vui khi khách mỉm cười với mình.",
+        "meaningEn": "I’m happy when customers smile at me.",
+        "targetText": "お客さん",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "お客さんが怒って帰ってしまいました。",
+        "japaneseReading": "おきゃくさんがおこってかえってしまいました。",
+        "meaningVi": "Khách đã tức giận bỏ về mất rồi.",
+        "meaningEn": "The customer left in anger.",
+        "targetText": "お客さん",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "お客さんはどんなサービスを喜びますか。",
+        "japaneseReading": "おきゃくさんはどんなサービスをよろこびますか。",
+        "meaningVi": "Khách hàng thích dịch vụ như thế nào?",
+        "meaningEn": "What kind of service makes customers happy?",
+        "targetText": "お客さん",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "お客さんに「また来ます」と言われて嬉しかった。",
+        "japaneseReading": "おきゃくさんに「またきます」といわれてうれしかった。",
+        "meaningVi": "Mình vui khi khách nói sẽ quay lại.",
+        "meaningEn": "I was happy when a customer said they’d come back.",
+        "targetText": "お客さん",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "一人でお客さんの家に行くのは不安でした。",
+        "japaneseReading": "ひとりでおきゃくさんのいえにいくのはふあんでした。",
+        "meaningVi": "Tôi thấy lo khi một mình đến nhà khách.",
+        "meaningEn": "I was nervous about going to a customer’s home alone.",
+        "targetText": "お客さん",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "お客さんに安心して使ってほしいです。",
+        "japaneseReading": "おきゃくさんにあんしんしてつかってほしいです。",
+        "meaningVi": "Tôi muốn khách hàng yên tâm sử dụng.",
+        "meaningEn": "I want customers to feel confident using it.",
+        "targetText": "お客さん",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "お客さんの意見から生まれた案です。",
+        "japaneseReading": "おきゃくさんのいけんからうまれたあんです。",
+        "meaningVi": "Đây là đề xuất xuất phát từ ý kiến của khách hàng.",
+        "meaningEn": "This proposal grew out of customer feedback.",
+        "targetText": "お客さん",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "ニュース",
+    "normalizedWord": "ニュース",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 34
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ニュース",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tin tức",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "news",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "そのニュースをすぐには信じられませんでした。",
+        "japaneseReading": "そのニュースをすぐにはしんじられませんでした。",
+        "meaningVi": "Tôi không thể tin ngay tin đó.",
+        "meaningEn": "I couldn’t believe the news at first.",
+        "targetText": "ニュース",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "合格のニュースに家族みんなが喜びました。",
+        "japaneseReading": "ごうかくのニュースにかぞくみんながよろこびました。",
+        "meaningVi": "Cả nhà mừng khi nghe tin tôi thi đỗ.",
+        "meaningEn": "My whole family was delighted to hear I’d passed.",
+        "targetText": "ニュース",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "朝のニュースを見て、本当に驚きました。",
+        "japaneseReading": "あさのニュースをみて、ほんとうにおどろきました。",
+        "meaningVi": "Xem tin sáng tôi thật sự bất ngờ.",
+        "meaningEn": "I was really surprised by the morning news.",
+        "targetText": "ニュース",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "夕方には晴れるとニュースで言っていました。",
+        "japaneseReading": "ゆうがたにははれるとニュースでいっていました。",
+        "meaningVi": "Bản tin nói chiều muộn trời sẽ quang.",
+        "meaningEn": "The news said it would clear up by late afternoon.",
+        "targetText": "ニュース",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "嬉しいニュースと悲しいニュースが一つずつあります。",
+        "japaneseReading": "うれしいニュースとかなしいニュースがひとつずつあります。",
+        "meaningVi": "Tôi có một tin vui và một tin buồn.",
+        "meaningEn": "I have one piece of happy news and one piece of sad news.",
+        "targetText": "ニュース",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "残念なニュースがあります。店が来月閉まります。",
+        "japaneseReading": "ざんねんなニュースがあります。みせがらいげつしまります。",
+        "meaningVi": "Có tin đáng tiếc. Tháng sau cửa hàng sẽ đóng cửa.",
+        "meaningEn": "I have some sad news. The shop is closing next month.",
+        "targetText": "ニュース",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ニュースを見て、家族のことが不安になりました。",
+        "japaneseReading": "ニュースをみて、かぞくのことがふあんになりました。",
+        "meaningVi": "Xem tin tức xong tôi đâm lo cho gia đình.",
+        "meaningEn": "The news made me anxious about my family.",
+        "targetText": "ニュース",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "中止のニュースは駅で聞きました。",
+        "japaneseReading": "ちゅうしのニュースはえきでききました。",
+        "meaningVi": "Tôi nghe tin hủy lúc ở ga.",
+        "meaningEn": "I heard the news of the cancellation at the station.",
+        "targetText": "ニュース",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "今朝のニュース、本当なの？",
+        "japaneseReading": "けさのニュース、ほんとうなの？",
+        "meaningVi": "Tin sáng nay là thật à?",
+        "meaningEn": "Is this morning’s news true?",
+        "targetText": "ニュース",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "毎晩、テレビでニュースを見ています。",
+        "japaneseReading": "まいばん、テレビでニュースをみています。",
+        "meaningVi": "Tối nào tôi cũng xem tin tức trên tivi.",
+        "meaningEn": "I watch the news on TV every evening.",
+        "targetText": "ニュース",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "本当",
+    "normalizedWord": "本当",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 35
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ほんとう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "sự thật",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "truth",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その話は本当だと思いますか。",
+        "japaneseReading": "そのはなしはほんとうだとおもいますか。",
+        "meaningVi": "Bạn có nghĩ chuyện ấy là thật không?",
+        "meaningEn": "Do you think that story is true?",
+        "targetText": "本当",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "うそを言わないで。本当のことを教えて。",
+        "japaneseReading": "うそをいわないで。ほんとうのことをおしえて。",
+        "meaningVi": "Đừng nói dối. Hãy nói mình biết sự thật.",
+        "meaningEn": "Don’t lie. Tell me the truth.",
+        "targetText": "本当",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "本当です。私を信じてください。",
+        "japaneseReading": "ほんとうです。わたしをしんじてください。",
+        "meaningVi": "Thật đấy. Xin hãy tin tôi.",
+        "meaningEn": "It’s true. Please believe me.",
+        "targetText": "本当",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "本当のことを知らないほうが悲しいよ。",
+        "japaneseReading": "ほんとうのことをしらないほうがかなしいよ。",
+        "meaningVi": "Không biết sự thật còn buồn hơn đấy.",
+        "meaningEn": "It’s sadder not to know the truth.",
+        "targetText": "本当",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "本当は恥ずかしかったけど、勇気を出して聞いた。",
+        "japaneseReading": "ほんとうははずかしかったけど、ゆうきをだしてきいた。",
+        "meaningVi": "Thật ra mình ngượng nhưng đã lấy hết can đảm để hỏi.",
+        "meaningEn": "I was actually embarrassed, but I worked up the courage to ask.",
+        "targetText": "本当",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "今朝のニュース、本当なの？",
+        "japaneseReading": "けさのニュース、ほんとうなの？",
+        "meaningVi": "Tin sáng nay là thật à?",
+        "meaningEn": "Is this morning’s news true?",
+        "targetText": "本当",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "本当の話ですか。それともうそですか。",
+        "japaneseReading": "ほんとうのはなしですか。それともうそですか。",
+        "meaningVi": "Chuyện thật hay là nói dối vậy?",
+        "meaningEn": "Is it a true story or a lie?",
+        "targetText": "本当",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "うそみたいだけど、本当だよ。",
+        "japaneseReading": "うそみたいだけど、ほんとうだよ。",
+        "meaningVi": "Nghe khó tin nhưng thật đấy.",
+        "meaningEn": "It sounds made up, but it’s true.",
+        "targetText": "本当",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "本当の理由をまだ聞いていません。",
+        "japaneseReading": "ほんとうのりゆうをまだきいていません。",
+        "meaningVi": "Tôi vẫn chưa nghe lý do thật.",
+        "meaningEn": "I still haven’t heard the real reason.",
+        "targetText": "本当",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "本当は私も行きたかったです。",
+        "japaneseReading": "ほんとうはわたしもいきたかったです。",
+        "meaningVi": "Thật ra tôi cũng muốn đi.",
+        "meaningEn": "The truth is, I wanted to go too.",
+        "targetText": "本当",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "うそ",
+    "normalizedWord": "うそ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 36
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うそ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "lời nói dối",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "lie",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "うそを言わないで。本当のことを教えて。",
+        "japaneseReading": "うそをいわないで。ほんとうのことをおしえて。",
+        "meaningVi": "Đừng nói dối. Hãy nói mình biết sự thật.",
+        "meaningEn": "Don’t lie. Tell me the truth.",
+        "targetText": "うそ",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの人はうそをつかないから、信じます。",
+        "japaneseReading": "あのひとはうそをつかないから、しんじます。",
+        "meaningVi": "Người đó không nói dối nên tôi tin.",
+        "meaningEn": "I trust her because she doesn’t lie.",
+        "targetText": "うそ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "そんなうそを信じたの？",
+        "japaneseReading": "そんなうそをしんじたの？",
+        "meaningVi": "Cậu tin lời nói dối như thế à?",
+        "meaningEn": "You believed a lie like that?",
+        "targetText": "うそ",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "うそをついたので、父が怒りました。",
+        "japaneseReading": "うそをついたので、ちちがおこりました。",
+        "meaningVi": "Vì tôi nói dối nên bố nổi giận.",
+        "meaningEn": "Dad got angry because I lied.",
+        "targetText": "うそ",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "うそだと分かったときは悲しかったです。",
+        "japaneseReading": "うそだとわかったときはかなしかったです。",
+        "meaningVi": "Khi biết đó là lời nói dối, tôi đã buồn.",
+        "meaningEn": "It hurt when I learned it was a lie.",
+        "targetText": "うそ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "本当の話ですか。それともうそですか。",
+        "japaneseReading": "ほんとうのはなしですか。それともうそですか。",
+        "meaningVi": "Chuyện thật hay là nói dối vậy?",
+        "meaningEn": "Is it a true story or a lie?",
+        "targetText": "うそ",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "うそみたいだけど、本当だよ。",
+        "japaneseReading": "うそみたいだけど、ほんとうだよ。",
+        "meaningVi": "Nghe khó tin nhưng thật đấy.",
+        "meaningEn": "It sounds made up, but it’s true.",
+        "targetText": "うそ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "どうしてうそをついたの？",
+        "japaneseReading": "どうしてうそをついたの？",
+        "meaningVi": "Tại sao cậu nói dối?",
+        "meaningEn": "Why did you lie?",
+        "targetText": "うそ",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "小さなうそが大きな問題になりました。",
+        "japaneseReading": "ちいさなうそがおおきなもんだいになりました。",
+        "meaningVi": "Một lời nói dối nhỏ đã thành chuyện lớn.",
+        "meaningEn": "A little lie turned into a big problem.",
+        "targetText": "うそ",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "子どもにうそはつきたくありません。",
+        "japaneseReading": "こどもにうそはつきたくありません。",
+        "meaningVi": "Tôi không muốn nói dối trẻ con.",
+        "meaningEn": "I don’t want to lie to children.",
+        "targetText": "うそ",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "話",
+    "normalizedWord": "話",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 37
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はなし",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "câu chuyện, chuyện trò",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "story, talk",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その話は本当だと思いますか。",
+        "japaneseReading": "そのはなしはほんとうだとおもいますか。",
+        "meaningVi": "Bạn có nghĩ chuyện ấy là thật không?",
+        "meaningEn": "Do you think that story is true?",
+        "targetText": "話",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "友達の話を信じて、駅で待ちました。",
+        "japaneseReading": "ともだちのはなしをしんじて、えきでまちました。",
+        "meaningVi": "Tôi tin lời bạn nên đã chờ ở ga.",
+        "meaningEn": "I took my friend at his word and waited at the station.",
+        "targetText": "話",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "誰の話を信じればいいですか。",
+        "japaneseReading": "だれのはなしをしんじればいいですか。",
+        "meaningVi": "Tôi nên tin lời ai đây?",
+        "meaningEn": "Whose account should I believe?",
+        "targetText": "話",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "父のおかしい話を聞いて、みんなで笑いました。",
+        "japaneseReading": "ちちのおかしいはなしをきいて、みんなでわらいました。",
+        "meaningVi": "Nghe chuyện buồn cười của bố, cả nhà cùng cười.",
+        "meaningEn": "We all laughed at Dad’s funny story.",
+        "targetText": "話",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "その話を聞いて、悲しい気持ちになりました。",
+        "japaneseReading": "そのはなしをきいて、かなしいきもちになりました。",
+        "meaningVi": "Nghe chuyện ấy lòng tôi buồn hẳn.",
+        "meaningEn": "Hearing that story made me feel sad.",
+        "targetText": "話",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "あのう、少し恥ずかしい話ですが、相談してもいいですか。",
+        "japaneseReading": "あのう、すこしはずかしいはなしですが、そうだんしてもいいですか。",
+        "meaningVi": "À, chuyện hơi khó nói, tôi xin ý kiến anh được không ạ?",
+        "meaningEn": "Um, it’s a little embarrassing, but may I ask your advice?",
+        "targetText": "話",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "その話、どこがおかしいの？",
+        "japaneseReading": "そのはなし、どこがおかしいの？",
+        "meaningVi": "Chuyện ấy buồn cười chỗ nào vậy?",
+        "meaningEn": "What’s funny about that story?",
+        "targetText": "話",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "社長の話は短くて分かりやすかったです。",
+        "japaneseReading": "しゃちょうのはなしはみじかくてわかりやすかったです。",
+        "meaningVi": "Bài nói của giám đốc ngắn và dễ hiểu.",
+        "meaningEn": "The president’s talk was short and clear.",
+        "targetText": "話",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "本当の話ですか。それともうそですか。",
+        "japaneseReading": "ほんとうのはなしですか。それともうそですか。",
+        "meaningVi": "Chuyện thật hay là nói dối vậy?",
+        "meaningEn": "Is it a true story or a lie?",
+        "targetText": "話",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "話があるんだけど、今いい？",
+        "japaneseReading": "はなしがあるんだけど、いまいい？",
+        "meaningVi": "Mình có chuyện muốn nói, giờ được không?",
+        "meaningEn": "I need to talk to you. Is now a good time?",
+        "targetText": "話",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "あのう、話の途中ですみません。",
+        "japaneseReading": "あのう、はなしのとちゅうですみません。",
+        "meaningVi": "Xin lỗi vì ngắt lời ạ.",
+        "meaningEn": "Um, sorry to interrupt.",
+        "targetText": "話",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "みんな",
+    "normalizedWord": "みんな",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 38
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みんな",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mọi người",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "everyone",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "PRONOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "私もそう思います。みんなの意見も聞きましょう。",
+        "japaneseReading": "わたしもそうおもいます。みんなのいけんもききましょう。",
+        "meaningVi": "Tôi cũng nghĩ vậy. Cùng nghe ý kiến mọi người nhé.",
+        "meaningEn": "I think so too. Let’s hear everyone else’s views.",
+        "targetText": "みんな",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "みんなの前で意見を言うのはまだ不安です。",
+        "japaneseReading": "みんなのまえでいけんをいうのはまだふあんです。",
+        "meaningVi": "Tôi vẫn lo khi phát biểu trước mọi người.",
+        "meaningEn": "I still feel nervous about giving my opinion in front of everyone.",
+        "targetText": "みんな",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "みんなが来てくれると信じています。",
+        "japaneseReading": "みんながきてくれるとしんじています。",
+        "meaningVi": "Tôi tin mọi người sẽ đến với mình.",
+        "meaningEn": "I trust that everyone will come.",
+        "targetText": "みんな",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "新しい案をみんなで考えましょう。",
+        "japaneseReading": "あたらしいあんをみんなでかんがえましょう。",
+        "meaningVi": "Mọi người cùng nghĩ ra phương án mới nhé.",
+        "meaningEn": "Let’s come up with a new plan together.",
+        "targetText": "みんな",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "みんなが笑っていて、最後の言葉が聞こえなかった。",
+        "japaneseReading": "みんながわらっていて、さいごのことばがきこえなかった。",
+        "meaningVi": "Mọi người cười nên mình không nghe được câu cuối.",
+        "meaningEn": "Everyone was laughing, so I missed the last words.",
+        "targetText": "みんな",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "父のおかしい話を聞いて、みんなで笑いました。",
+        "japaneseReading": "ちちのおかしいはなしをきいて、みんなでわらいました。",
+        "meaningVi": "Nghe chuyện buồn cười của bố, cả nhà cùng cười.",
+        "meaningEn": "We all laughed at Dad’s funny story.",
+        "targetText": "みんな",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "合格のニュースに家族みんなが喜びました。",
+        "japaneseReading": "ごうかくのニュースにかぞくみんながよろこびました。",
+        "meaningVi": "Cả nhà mừng khi nghe tin tôi thi đỗ.",
+        "meaningEn": "My whole family was delighted to hear I’d passed.",
+        "targetText": "みんな",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "社長が自分で来ると聞いて、みんな驚いた。",
+        "japaneseReading": "しゃちょうがじぶんでくるときいて、みんなおどろいた。",
+        "meaningVi": "Nghe giám đốc sẽ đích thân tới, ai cũng bất ngờ.",
+        "meaningEn": "Everyone was surprised to hear the president was coming in person.",
+        "targetText": "みんな",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "みんなの優しい気持ちが本当に嬉しかったです。",
+        "japaneseReading": "みんなのやさしいきもちがほんとうにうれしかったです。",
+        "meaningVi": "Tôi rất vui trước tấm lòng nhân hậu của mọi người.",
+        "meaningEn": "Everyone’s kindness made me really happy.",
+        "targetText": "みんな",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この写真、みんなに見せるのは恥ずかしいな。",
+        "japaneseReading": "このしゃしん、みんなにみせるのははずかしいな。",
+        "meaningVi": "Mình ngại cho mọi người xem tấm ảnh này quá.",
+        "meaningEn": "I’m embarrassed to show everyone this picture.",
+        "targetText": "みんな",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "きっと",
+    "normalizedWord": "きっと",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 39
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きっと",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "chắc hẳn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "surely",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "ADVERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "明日はきっと晴れると思うよ。",
+        "japaneseReading": "あしたはきっとはれるとおもうよ。",
+        "meaningVi": "Mình nghĩ ngày mai chắc sẽ nắng.",
+        "meaningEn": "I think it’ll definitely clear up tomorrow.",
+        "targetText": "きっと",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "お客さんはきっと喜ぶと思います。",
+        "japaneseReading": "おきゃくさんはきっとよろこぶとおもいます。",
+        "meaningVi": "Tôi nghĩ khách chắc sẽ vui.",
+        "meaningEn": "I think our customers will be delighted.",
+        "targetText": "きっと",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "もし約束を忘れたら、きっと彼女は怒るよ。",
+        "japaneseReading": "もしやくそくをわすれたら、きっとかのじょはおこるよ。",
+        "meaningVi": "Nếu cậu quên hẹn, chắc cô ấy sẽ giận đấy.",
+        "meaningEn": "If you forget the date, she’s sure to be angry.",
+        "targetText": "きっと",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "このお土産、母がきっと喜ぶよ。",
+        "japaneseReading": "このおみやげ、ははがきっとよろこぶよ。",
+        "meaningVi": "Quà này chắc mẹ sẽ thích lắm.",
+        "meaningEn": "Mom will love this souvenir.",
+        "targetText": "きっと",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "写真を見たら、きっと驚くでしょう。",
+        "japaneseReading": "しゃしんをみたら、きっとおどろくでしょう。",
+        "meaningVi": "Xem ảnh rồi chắc bạn sẽ bất ngờ.",
+        "meaningEn": "You’ll surely be surprised when you see the photo.",
+        "targetText": "きっと",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "引っ越したら、きっと寂しくなるでしょう。",
+        "japaneseReading": "ひっこしたら、きっとさびしくなるでしょう。",
+        "meaningVi": "Chuyển đi rồi chắc hẳn sẽ thấy cô đơn.",
+        "meaningEn": "You’ll probably feel lonely after you move.",
+        "targetText": "きっと",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "旅行の中止を聞いたとき、きっと残念だったでしょう。",
+        "japaneseReading": "りょこうのちゅうしをきいたとき、きっとざんねんだったでしょう。",
+        "meaningVi": "Lúc nghe tin chuyến đi bị hủy, chắc bạn tiếc lắm.",
+        "meaningEn": "You must have been disappointed to hear the trip was canceled.",
+        "targetText": "きっと",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "その案ならきっとうまくいきますよ。",
+        "japaneseReading": "そのあんならきっとうまくいきますよ。",
+        "meaningVi": "Nếu theo cách đó chắc sẽ ổn thôi.",
+        "meaningEn": "I’m sure that plan will work.",
+        "targetText": "きっと",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この雨なら、きっと中止でしょう。",
+        "japaneseReading": "このあめなら、きっとちゅうしでしょう。",
+        "meaningVi": "Mưa thế này chắc hủy thôi.",
+        "meaningEn": "With this rain it’ll probably be canceled.",
+        "targetText": "きっと",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "きっとそうだよ。心配しないで。",
+        "japaneseReading": "きっとそうだよ。しんぱいしないで。",
+        "meaningVi": "Chắc hẳn là thế. Đừng lo.",
+        "meaningEn": "I’m sure that’s it. Don’t worry.",
+        "targetText": "きっと",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "そう",
+    "normalizedWord": "そう",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 40
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "như vậy",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "so, that way",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "ADVERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "私もそう思います。みんなの意見も聞きましょう。",
+        "japaneseReading": "わたしもそうおもいます。みんなのいけんもききましょう。",
+        "meaningVi": "Tôi cũng nghĩ vậy. Cùng nghe ý kiến mọi người nhé.",
+        "meaningEn": "I think so too. Let’s hear everyone else’s views.",
+        "targetText": "そう",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "そう言ってくれて嬉しいです。",
+        "japaneseReading": "そういってくれてうれしいです。",
+        "meaningVi": "Tôi vui khi bạn nói vậy.",
+        "meaningEn": "I’m glad you said that.",
+        "targetText": "そう",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "そうですか。知りませんでした。",
+        "japaneseReading": "そうですか。しりませんでした。",
+        "meaningVi": "Vậy ạ. Tôi không biết đấy.",
+        "meaningEn": "Oh, I see. I didn’t know.",
+        "targetText": "そう",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "そうですね。少し考えましょう。",
+        "japaneseReading": "そうですね。すこしかんがえましょう。",
+        "meaningVi": "Ừ nhỉ. Mình suy nghĩ một chút nhé.",
+        "meaningEn": "Right. Let’s think about it for a moment.",
+        "targetText": "そう",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "どうしてそう思うんですか。",
+        "japaneseReading": "どうしてそうおもうんですか。",
+        "meaningVi": "Vì sao anh lại nghĩ thế?",
+        "meaningEn": "Why do you think so?",
+        "targetText": "そう",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "私もそうしたいです。しかし、今は時間がありません。",
+        "japaneseReading": "わたしもそうしたいです。しかし、いまはじかんがありません。",
+        "meaningVi": "Tôi cũng muốn làm vậy. Tuy nhiên giờ không có thời gian.",
+        "meaningEn": "I’d like to do that too. However, I have no time right now.",
+        "targetText": "そう",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "そう、そこを押して。",
+        "japaneseReading": "そう、そこをおして。",
+        "meaningVi": "Đúng rồi, bấm chỗ đó.",
+        "meaningEn": "That’s right. Press there.",
+        "targetText": "そう",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "もしそうなら、明日もう一度来ます。",
+        "japaneseReading": "もしそうなら、あしたもういちどきます。",
+        "meaningVi": "Nếu vậy mai tôi sẽ đến lại.",
+        "meaningEn": "If that’s the case, I’ll come back tomorrow.",
+        "targetText": "そう",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "きっとそうだよ。心配しないで。",
+        "japaneseReading": "きっとそうだよ。しんぱいしないで。",
+        "meaningVi": "Chắc hẳn là thế. Đừng lo.",
+        "meaningEn": "I’m sure that’s it. Don’t worry.",
+        "targetText": "そう",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "そうではありません。もう一度説明します。",
+        "japaneseReading": "そうではありません。もういちどせつめいします。",
+        "meaningVi": "Không phải vậy. Tôi sẽ giải thích lại.",
+        "meaningEn": "That’s not it. I’ll explain again.",
+        "targetText": "そう",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "いつからそう考えていたの？",
+        "japaneseReading": "いつからそうかんがえていたの？",
+        "meaningVi": "Cậu nghĩ vậy từ khi nào?",
+        "meaningEn": "How long have you felt that way?",
+        "targetText": "そう",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "あのう",
+    "normalizedWord": "あのう",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 41
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あのう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "xin hỏi, ừm",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "excuse me, um",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "INTERJECTION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あのう、もう一度言ってもらえますか。",
+        "japaneseReading": "あのう、もういちどいってもらえますか。",
+        "meaningVi": "Xin lỗi, anh nói lại một lần được không ạ?",
+        "meaningEn": "Excuse me, could you say that again?",
+        "targetText": "あのう",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あのう、後ろの席まで聞こえますか。",
+        "japaneseReading": "あのう、うしろのせきまできこえますか。",
+        "meaningVi": "Xin hỏi, các bạn ngồi cuối nghe rõ không ạ?",
+        "meaningEn": "Um, can you hear me at the back?",
+        "targetText": "あのう",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "あのう、少し恥ずかしい話ですが、相談してもいいですか。",
+        "japaneseReading": "あのう、すこしはずかしいはなしですが、そうだんしてもいいですか。",
+        "meaningVi": "À, chuyện hơi khó nói, tôi xin ý kiến anh được không ạ?",
+        "meaningEn": "Um, it’s a little embarrassing, but may I ask your advice?",
+        "targetText": "あのう",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "あのう、私も意見を言っていいですか。",
+        "japaneseReading": "あのう、わたしもいけんをいっていいですか。",
+        "meaningVi": "Xin phép, tôi cũng có thể phát biểu được không ạ?",
+        "meaningEn": "Um, may I share my opinion too?",
+        "targetText": "あのう",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あのう、社長に伝言をお願いできますか。",
+        "japaneseReading": "あのう、しゃちょうにでんごんをおねがいできますか。",
+        "meaningVi": "Xin lỗi, tôi nhờ nhắn lại với giám đốc được không ạ?",
+        "meaningEn": "Excuse me, may I leave a message for the president?",
+        "targetText": "あのう",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "あのう、この席は空いていますか。",
+        "japaneseReading": "あのう、このせきはあいていますか。",
+        "meaningVi": "Xin hỏi chỗ này còn trống không ạ?",
+        "meaningEn": "Excuse me, is this seat free?",
+        "targetText": "あのう",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "あのう、今日の試合は中止ですか。",
+        "japaneseReading": "あのう、きょうのしあいはちゅうしですか。",
+        "meaningVi": "Xin hỏi trận đấu hôm nay bị hủy ạ?",
+        "meaningEn": "Excuse me, is today’s game canceled?",
+        "targetText": "あのう",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "あのう、話の途中ですみません。",
+        "japaneseReading": "あのう、はなしのとちゅうですみません。",
+        "meaningVi": "Xin lỗi vì ngắt lời ạ.",
+        "meaningEn": "Um, sorry to interrupt.",
+        "targetText": "あのう",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "あのう、ここで写真を撮ってもいいでしょうか。",
+        "japaneseReading": "あのう、ここでしゃしんをとってもいいでしょうか。",
+        "meaningVi": "Xin hỏi tôi có thể chụp ảnh ở đây không ạ?",
+        "meaningEn": "Excuse me, would it be okay to take photos here?",
+        "targetText": "あのう",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "あのう、もし時間があれば、一つ質問してもいいですか。",
+        "japaneseReading": "あのう、もしじかんがあれば、ひとつしつもんしてもいいですか。",
+        "meaningVi": "À, nếu anh có thời gian tôi hỏi một câu được không ạ?",
+        "meaningEn": "Um, if you have time, may I ask one question?",
+        "targetText": "あのう",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "もし",
+    "normalizedWord": "もし",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 42
+      }
+    ],
+    "readings": [
+      {
+        "reading": "もし",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nếu",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "if",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "ADVERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "もし信じられないなら、自分で見てください。",
+        "japaneseReading": "もししんじられないなら、じぶんでみてください。",
+        "meaningVi": "Nếu không tin được thì hãy tự xem nhé.",
+        "meaningEn": "If you can’t believe it, see for yourself.",
+        "targetText": "もし",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "もし雨が降ったらどうするか、今から考えておきます。",
+        "japaneseReading": "もしあめがふったらどうするか、いまからかんがえておきます。",
+        "meaningVi": "Tôi sẽ tính trước từ bây giờ xem nếu mưa thì làm gì.",
+        "meaningEn": "I’ll think ahead about what to do if it rains.",
+        "targetText": "もし",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "もし約束を忘れたら、きっと彼女は怒るよ。",
+        "japaneseReading": "もしやくそくをわすれたら、きっとかのじょはおこるよ。",
+        "meaningVi": "Nếu cậu quên hẹn, chắc cô ấy sẽ giận đấy.",
+        "meaningEn": "If you forget the date, she’s sure to be angry.",
+        "targetText": "もし",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "明日もし晴れたら、海に行きませんか。",
+        "japaneseReading": "あしたもしはれたら、うみにいきませんか。",
+        "meaningVi": "Nếu mai nắng mình đi biển nhé?",
+        "meaningEn": "If it’s sunny tomorrow, shall we go to the beach?",
+        "targetText": "もし",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "もし寂しいなら、いつでも電話して。",
+        "japaneseReading": "もしさびしいなら、いつでもでんわして。",
+        "meaningVi": "Nếu thấy cô đơn thì gọi mình lúc nào cũng được.",
+        "meaningEn": "If you’re lonely, call me anytime.",
+        "targetText": "もし",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "もし味がおかしいと感じたら、店の人に伝えてください。",
+        "japaneseReading": "もしあじがおかしいとかんじたら、みせのひとにつたえてください。",
+        "meaningVi": "Nếu thấy vị lạ thì báo cho nhân viên quán nhé.",
+        "meaningEn": "If it tastes odd, please tell the staff.",
+        "targetText": "もし",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "もし不安なら、課長に相談しましょう。",
+        "japaneseReading": "もしふあんなら、かちょうにそうだんしましょう。",
+        "meaningVi": "Nếu thấy bất an thì cùng hỏi ý trưởng bộ phận nhé.",
+        "meaningEn": "If you’re worried, let’s talk to the section manager.",
+        "targetText": "もし",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "もし課長が留守なら、伝言を残してください。",
+        "japaneseReading": "もしかちょうがるすなら、でんごんをのこしてください。",
+        "meaningVi": "Nếu trưởng bộ phận đi vắng, xin để lại lời nhắn.",
+        "meaningEn": "If the manager is out, please leave a message.",
+        "targetText": "もし",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "もしそうなら、明日もう一度来ます。",
+        "japaneseReading": "もしそうなら、あしたもういちどきます。",
+        "meaningVi": "Nếu vậy mai tôi sẽ đến lại.",
+        "meaningEn": "If that’s the case, I’ll come back tomorrow.",
+        "targetText": "もし",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "あのう、もし時間があれば、一つ質問してもいいですか。",
+        "japaneseReading": "あのう、もしじかんがあれば、ひとつしつもんしてもいいですか。",
+        "meaningVi": "À, nếu anh có thời gian tôi hỏi một câu được không ạ?",
+        "meaningEn": "Um, if you have time, may I ask one question?",
+        "targetText": "もし",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "でしょう",
+    "normalizedWord": "でしょう",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 43
+      }
+    ],
+    "readings": [
+      {
+        "reading": "でしょう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "có lẽ, phải không",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "probably, right",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "AUXILIARY_VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この席なら音楽もよく聞こえるでしょう。",
+        "japaneseReading": "このせきならおんがくもよくきこえるでしょう。",
+        "meaningVi": "Ở chỗ này chắc sẽ nghe rõ cả nhạc nữa.",
+        "meaningEn": "You’ll probably hear the music clearly from this seat too.",
+        "targetText": "でしょう",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あそこに赤い屋根が見えるでしょう？",
+        "japaneseReading": "あそこにあかいやねがみえるでしょう？",
+        "meaningVi": "Bạn thấy mái nhà đỏ đằng kia chứ?",
+        "meaningEn": "You can see that red roof over there, right?",
+        "targetText": "でしょう",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "写真を見たら、きっと驚くでしょう。",
+        "japaneseReading": "しゃしんをみたら、きっとおどろくでしょう。",
+        "meaningVi": "Xem ảnh rồi chắc bạn sẽ bất ngờ.",
+        "meaningEn": "You’ll surely be surprised when you see the photo.",
+        "targetText": "でしょう",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "午後は晴れるでしょう。",
+        "japaneseReading": "ごごははれるでしょう。",
+        "meaningVi": "Chiều nay trời có lẽ sẽ quang.",
+        "meaningEn": "It’ll probably clear up this afternoon.",
+        "targetText": "でしょう",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "引っ越したら、きっと寂しくなるでしょう。",
+        "japaneseReading": "ひっこしたら、きっとさびしくなるでしょう。",
+        "meaningVi": "Chuyển đi rồi chắc hẳn sẽ thấy cô đơn.",
+        "meaningEn": "You’ll probably feel lonely after you move.",
+        "targetText": "でしょう",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この冬は寒さが厳しいでしょう。",
+        "japaneseReading": "このふゆはさむさがきびしいでしょう。",
+        "meaningVi": "Mùa đông này có lẽ rét đậm.",
+        "meaningEn": "The cold will probably be severe this winter.",
+        "targetText": "でしょう",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "旅行の中止を聞いたとき、きっと残念だったでしょう。",
+        "japaneseReading": "りょこうのちゅうしをきいたとき、きっとざんねんだったでしょう。",
+        "meaningVi": "Lúc nghe tin chuyến đi bị hủy, chắc bạn tiếc lắm.",
+        "meaningEn": "You must have been disappointed to hear the trip was canceled.",
+        "targetText": "でしょう",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ほかにいい案はないでしょうか。",
+        "japaneseReading": "ほかにいいあんはないでしょうか。",
+        "meaningVi": "Liệu còn phương án nào hay khác không ạ?",
+        "meaningEn": "Might there be another good option?",
+        "targetText": "でしょう",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この雨なら、きっと中止でしょう。",
+        "japaneseReading": "このあめなら、きっとちゅうしでしょう。",
+        "meaningVi": "Mưa thế này chắc hủy thôi.",
+        "meaningEn": "With this rain it’ll probably be canceled.",
+        "targetText": "でしょう",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "あのう、ここで写真を撮ってもいいでしょうか。",
+        "japaneseReading": "あのう、ここでしゃしんをとってもいいでしょうか。",
+        "meaningVi": "Xin hỏi tôi có thể chụp ảnh ở đây không ạ?",
+        "meaningEn": "Excuse me, would it be okay to take photos here?",
+        "targetText": "でしょう",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "しかし",
+    "normalizedWord": "しかし",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 21,
+        "displayOrder": 44
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しかし",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tuy nhiên",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "however",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "CONJUNCTION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "一晩考えました。しかし、いい答えが出ませんでした。",
+        "japaneseReading": "ひとばんかんがえました。しかし、いいこたえがでませんでした。",
+        "meaningVi": "Tôi suy nghĩ cả đêm. Tuy nhiên vẫn không tìm ra câu trả lời hay.",
+        "meaningEn": "I thought about it all night. Still, I couldn’t find a good answer.",
+        "targetText": "しかし",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "朝は晴れていました。しかし、昼から雨です。",
+        "japaneseReading": "あさははれていました。しかし、ひるからあめです。",
+        "meaningVi": "Sáng trời nắng. Tuy nhiên, từ trưa trời mưa.",
+        "meaningEn": "It was sunny this morning. But it’s been raining since noon.",
+        "targetText": "しかし",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "久しぶりに会えて嬉しいです。しかし、もう帰る時間です。",
+        "japaneseReading": "ひさしぶりにあえてうれしいです。しかし、もうかえるじかんです。",
+        "meaningVi": "Tôi mừng được gặp lại sau bao lâu. Nhưng đến giờ về rồi.",
+        "meaningEn": "I’m glad to see you after so long. But it’s time to go already.",
+        "targetText": "しかし",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "練習は厳しかった。しかし、試合は楽しかった。",
+        "japaneseReading": "れんしゅうはきびしかった。しかし、しあいはたのしかった。",
+        "meaningVi": "Tập luyện rất khắc nghiệt. Nhưng trận đấu thật vui.",
+        "meaningEn": "Practice was tough. The match, though, was fun.",
+        "targetText": "しかし",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "不安はあります。しかし、やってみたいです。",
+        "japaneseReading": "ふあんはあります。しかし、やってみたいです。",
+        "meaningVi": "Tôi có lo. Tuy vậy tôi vẫn muốn thử.",
+        "meaningEn": "I have some worries. Still, I want to try.",
+        "targetText": "しかし",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "私もそうしたいです。しかし、今は時間がありません。",
+        "japaneseReading": "わたしもそうしたいです。しかし、いまはじかんがありません。",
+        "meaningVi": "Tôi cũng muốn làm vậy. Tuy nhiên giờ không có thời gian.",
+        "meaningEn": "I’d like to do that too. However, I have no time right now.",
+        "targetText": "しかし",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "近いです。しかし、歩くと三十分かかります。",
+        "japaneseReading": "ちかいです。しかし、あるくとさんじゅっぷんかかります。",
+        "meaningVi": "Gần đấy. Tuy nhiên đi bộ mất ba mươi phút.",
+        "meaningEn": "It’s close. However, it takes thirty minutes on foot.",
+        "targetText": "しかし",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "予約しました。しかし、店は閉まっていました。",
+        "japaneseReading": "よやくしました。しかし、みせはしまっていました。",
+        "meaningVi": "Tôi đã đặt chỗ. Vậy mà quán lại đóng cửa.",
+        "meaningEn": "I made a reservation. However, the restaurant was closed.",
+        "targetText": "しかし",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "日本語は難しいです。しかし、勉強は楽しいです。",
+        "japaneseReading": "にほんごはむずかしいです。しかし、べんきょうはたのしいです。",
+        "meaningVi": "Tiếng Nhật khó. Tuy nhiên học rất vui.",
+        "meaningEn": "Japanese is difficult. Still, studying it is enjoyable.",
+        "targetText": "しかし",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "雨が降りました。しかし、試合は続きました。",
+        "japaneseReading": "あめがふりました。しかし、しあいはつづきました。",
+        "meaningVi": "Trời đổ mưa. Tuy vậy trận đấu vẫn tiếp tục.",
+        "meaningEn": "It rained. The game went on, however.",
+        "targetText": "しかし",
+        "displayOrder": 10
+      }
+    ]
+  }
+]

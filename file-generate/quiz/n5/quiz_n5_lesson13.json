@@ -1,0 +1,994 @@
+[
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あたらしいじてんしゃがほしいです。",
+      "targetStart": 11,
+      "targetLength": 3,
+      "targetReading": "ほしい",
+      "explanationVi": "欲しい nói muốn có một vật, ở đây là xe đạp.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "忙しい",
+        "correct": false
+      },
+      {
+        "text": "楽しい",
+        "correct": false
+      },
+      {
+        "text": "欲しい",
+        "correct": true
+      },
+      {
+        "text": "新しい",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "こんどのれんきゅうはどこへいきますか。",
+      "targetStart": 4,
+      "targetLength": 5,
+      "targetReading": "れんきゅう",
+      "explanationVi": "Những ngày nghỉ nối tiếp nhau gọi là 連休. 休日 là ngày nghỉ.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "連休",
+        "correct": true
+      },
+      {
+        "text": "休日",
+        "correct": false
+      },
+      {
+        "text": "練習",
+        "correct": false
+      },
+      {
+        "text": "旅行",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あしたのよていはもうきめましたか。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "よてい",
+      "explanationVi": "予定 là lịch dự kiến. 予約 là việc đặt chỗ trước.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "予約",
+        "correct": false
+      },
+      {
+        "text": "用事",
+        "correct": false
+      },
+      {
+        "text": "準備",
+        "correct": false
+      },
+      {
+        "text": "予定",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "きょうはようじがあって、いけません。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "ようじ",
+      "explanationVi": "用事がある diễn tả có việc bận, dùng để nêu lý do từ chối.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "食事",
+        "correct": false
+      },
+      {
+        "text": "用事",
+        "correct": true
+      },
+      {
+        "text": "予定",
+        "correct": false
+      },
+      {
+        "text": "時間",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "やまのおんせんにはいりたいです。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "おんせん",
+      "explanationVi": "温泉に入る là tắm suối nước nóng. 温度 chỉ nhiệt độ.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "温泉",
+        "correct": true
+      },
+      {
+        "text": "温度",
+        "correct": false
+      },
+      {
+        "text": "電車",
+        "correct": false
+      },
+      {
+        "text": "旅館",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "こんやはこのりょかんにとまります。",
+      "targetStart": 6,
+      "targetLength": 4,
+      "targetReading": "りょかん",
+      "explanationVi": "旅館 là nhà trọ kiểu Nhật. 旅行 là chuyến đi.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "旅行",
+        "correct": false
+      },
+      {
+        "text": "図書館",
+        "correct": false
+      },
+      {
+        "text": "旅館",
+        "correct": true
+      },
+      {
+        "text": "病院",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "びじゅつかんでゆうめいなえをみました。",
+      "targetStart": 0,
+      "targetLength": 6,
+      "targetReading": "びじゅつかん",
+      "explanationVi": "Nơi trưng bày mỹ thuật là 美術館, chú ý âm じゅつ.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "博物館",
+        "correct": false
+      },
+      {
+        "text": "美術館",
+        "correct": true
+      },
+      {
+        "text": "図書館",
+        "correct": false
+      },
+      {
+        "text": "映画館",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "はくぶつかんにふるいくるまがあります。",
+      "targetStart": 0,
+      "targetLength": 6,
+      "targetReading": "はくぶつかん",
+      "explanationVi": "博物館 là bảo tàng có thể trưng bày hiện vật như xe cổ.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "美術館",
+        "correct": false
+      },
+      {
+        "text": "図書館",
+        "correct": false
+      },
+      {
+        "text": "動物園",
+        "correct": false
+      },
+      {
+        "text": "博物館",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "どうぶつえんでパンダをみたいです。",
+      "targetStart": 0,
+      "targetLength": 6,
+      "targetReading": "どうぶつえん",
+      "explanationVi": "動物園 là vườn thú. 動物 chỉ động vật nói chung.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "公園",
+        "correct": false
+      },
+      {
+        "text": "動物",
+        "correct": false
+      },
+      {
+        "text": "動物園",
+        "correct": true
+      },
+      {
+        "text": "博物館",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "えきのまえにえいがかんができました。",
+      "targetStart": 6,
+      "targetLength": 5,
+      "targetReading": "えいがかん",
+      "explanationVi": "Rạp phim là 映画館, thêm 館 chỉ tòa nhà vào 映画.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "映画",
+        "correct": false
+      },
+      {
+        "text": "映画館",
+        "correct": true
+      },
+      {
+        "text": "美術館",
+        "correct": false
+      },
+      {
+        "text": "旅館",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "きっさてんでコーヒーをのみましょう。",
+      "targetStart": 0,
+      "targetLength": 5,
+      "targetReading": "きっさてん",
+      "explanationVi": "喫茶店 là quán cà phê. Chú ý nhịp ngắt trong きっさ.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "食堂",
+        "correct": false
+      },
+      {
+        "text": "本屋",
+        "correct": false
+      },
+      {
+        "text": "売店",
+        "correct": false
+      },
+      {
+        "text": "喫茶店",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "デパートへかいものにいきます。",
+      "targetStart": 5,
+      "targetLength": 4,
+      "targetReading": "かいもの",
+      "explanationVi": "買い物に行く là đi mua sắm. 荷物 là hành lý.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "買い物",
+        "correct": true
+      },
+      {
+        "text": "食べ物",
+        "correct": false
+      },
+      {
+        "text": "飲み物",
+        "correct": false
+      },
+      {
+        "text": "荷物",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "きょうとのえはがきをおくりました。",
+      "targetStart": 5,
+      "targetLength": 4,
+      "targetReading": "えはがき",
+      "explanationVi": "Bưu thiếp in hình là 絵はがき. 切手 là tem thư.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "絵本",
+        "correct": false
+      },
+      {
+        "text": "手紙",
+        "correct": false
+      },
+      {
+        "text": "絵はがき",
+        "correct": true
+      },
+      {
+        "text": "切手",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このバスはこどもはむりょうです。",
+      "targetStart": 9,
+      "targetLength": 4,
+      "targetReading": "むりょう",
+      "explanationVi": "無料 nghĩa là không mất phí, trái với 有料.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "無料",
+        "correct": true
+      },
+      {
+        "text": "有料",
+        "correct": false
+      },
+      {
+        "text": "料理",
+        "correct": false
+      },
+      {
+        "text": "料金",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ここのにゅうじょうりょうはひとりごひゃくえんです。",
+      "targetStart": 3,
+      "targetLength": 9,
+      "targetReading": "にゅうじょうりょう",
+      "explanationVi": "入場料 là khoản tiền để vào cửa, tính theo người trong câu này.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "料理",
+        "correct": false
+      },
+      {
+        "text": "家賃",
+        "correct": false
+      },
+      {
+        "text": "電気代",
+        "correct": false
+      },
+      {
+        "text": "入場料",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ホテルのよやくをおねがいします。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "よやく",
+      "explanationVi": "予約 dùng khi đặt phòng. 約束 là lời hứa hoặc cuộc hẹn.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "予定",
+        "correct": false
+      },
+      {
+        "text": "予約",
+        "correct": true
+      },
+      {
+        "text": "用事",
+        "correct": false
+      },
+      {
+        "text": "約束",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ともだちとならへかんこうにいきます。",
+      "targetStart": 8,
+      "targetLength": 4,
+      "targetReading": "かんこう",
+      "explanationVi": "観光 là hoạt động tham quan. Nối với に để nói mục đích đến Nara.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "観光",
+        "correct": true
+      },
+      {
+        "text": "旅行",
+        "correct": false
+      },
+      {
+        "text": "練習",
+        "correct": false
+      },
+      {
+        "text": "散歩",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "がいこくでにほんごをおしえたいです。",
+      "targetStart": 0,
+      "targetLength": 4,
+      "targetReading": "がいこく",
+      "explanationVi": "外国で nghĩa là ở nước ngoài. 外出 là việc ra ngoài.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "外側",
+        "correct": false
+      },
+      {
+        "text": "国語",
+        "correct": false
+      },
+      {
+        "text": "外国",
+        "correct": true
+      },
+      {
+        "text": "外出",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あつまるばしょをおしえてください。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "ばしょ",
+      "explanationVi": "Hỏi nơi tập trung dùng 場所. 住所 chỉ địa chỉ cụ thể.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "台所",
+        "correct": false
+      },
+      {
+        "text": "場所",
+        "correct": true
+      },
+      {
+        "text": "時間",
+        "correct": false
+      },
+      {
+        "text": "住所",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "きょうとまるホテルはどこですか。",
+      "targetStart": 3,
+      "targetLength": 3,
+      "targetReading": "とまる",
+      "explanationVi": "Nghỉ đêm tại khách sạn dùng 泊まる. 止まる cùng âm chỉ dừng lại.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "止まる",
+        "correct": false
+      },
+      {
+        "text": "集まる",
+        "correct": false
+      },
+      {
+        "text": "帰る",
+        "correct": false
+      },
+      {
+        "text": "泊まる",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "しゃしんをとるときにつかうカメラです。",
+      "targetStart": 10,
+      "targetLength": 3,
+      "targetReading": "つかう",
+      "explanationVi": "使う là dùng máy ảnh. 買う là mua.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "買う",
+        "correct": false
+      },
+      {
+        "text": "習う",
+        "correct": false
+      },
+      {
+        "text": "使う",
+        "correct": true
+      },
+      {
+        "text": "違う",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "かぎをさがすのをてつだってください。",
+      "targetStart": 3,
+      "targetLength": 3,
+      "targetReading": "さがす",
+      "explanationVi": "Đang nhờ tìm chìa khóa nên dùng 探す. 貸す là cho mượn.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "出す",
+        "correct": false
+      },
+      {
+        "text": "探す",
+        "correct": true
+      },
+      {
+        "text": "話す",
+        "correct": false
+      },
+      {
+        "text": "貸す",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ひをきめるまえに、みんなにききます。",
+      "targetStart": 2,
+      "targetLength": 3,
+      "targetReading": "きめる",
+      "explanationVi": "日を決める là chốt ngày. Chủ thể chủ động quyết định.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "始める",
+        "correct": false
+      },
+      {
+        "text": "閉める",
+        "correct": false
+      },
+      {
+        "text": "集める",
+        "correct": false
+      },
+      {
+        "text": "決める",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "だれをえいがにさそうつもりですか。",
+      "targetStart": 7,
+      "targetLength": 3,
+      "targetReading": "さそう",
+      "explanationVi": "Rủ ai đi xem phim dùng người を và 映画に誘う.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "誘う",
+        "correct": true
+      },
+      {
+        "text": "習う",
+        "correct": false
+      },
+      {
+        "text": "使う",
+        "correct": false
+      },
+      {
+        "text": "会う",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "でかけるまえにドアのかぎをかけます。",
+      "targetStart": 0,
+      "targetLength": 4,
+      "targetReading": "でかける",
+      "explanationVi": "出かける là ra ngoài để làm việc hay đi chơi. 出る đọc でる.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "出す",
+        "correct": false
+      },
+      {
+        "text": "帰る",
+        "correct": false
+      },
+      {
+        "text": "出かける",
+        "correct": true
+      },
+      {
+        "text": "出る",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "おんがくをたのしむじかんがほしいです。",
+      "targetStart": 5,
+      "targetLength": 4,
+      "targetReading": "たのしむ",
+      "explanationVi": "楽しむ là tận hưởng. Khác với tính từ 楽しい diễn tả cảm giác vui.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "楽しむ",
+        "correct": true
+      },
+      {
+        "text": "休む",
+        "correct": false
+      },
+      {
+        "text": "読む",
+        "correct": false
+      },
+      {
+        "text": "飲む",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このほんはとてもおもしろいです。",
+      "targetStart": 8,
+      "targetLength": 5,
+      "targetReading": "おもしろい",
+      "explanationVi": "面白い miêu tả cuốn sách thú vị, đọc おもしろい.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "楽しい",
+        "correct": false
+      },
+      {
+        "text": "忙しい",
+        "correct": false
+      },
+      {
+        "text": "明るい",
+        "correct": false
+      },
+      {
+        "text": "面白い",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ここはさくらでゆうめいです。",
+      "targetStart": 7,
+      "targetLength": 4,
+      "targetReading": "ゆうめい",
+      "explanationVi": "桜で有名 nghĩa là nổi tiếng nhờ hoa anh đào.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "便利",
+        "correct": false
+      },
+      {
+        "text": "有名",
+        "correct": true
+      },
+      {
+        "text": "無料",
+        "correct": false
+      },
+      {
+        "text": "立派",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "もういちどゆっくりいってください。",
+      "targetStart": 2,
+      "targetLength": 3,
+      "targetReading": "いちど",
+      "explanationVi": "もう一度 là thêm một lần nữa. 一番 thường chỉ vị trí đầu hoặc mức cao nhất.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "一度",
+        "correct": true
+      },
+      {
+        "text": "一年",
+        "correct": false
+      },
+      {
+        "text": "一人",
+        "correct": false
+      },
+      {
+        "text": "一番",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ともだちのいえにとまるよていです。",
+      "targetStart": 8,
+      "targetLength": 3,
+      "targetReading": "とまる",
+      "explanationVi": "Ở lại qua đêm tại nhà bạn dùng 泊まる. 住む là sống lâu dài ở đó.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "止まる",
+        "correct": false
+      },
+      {
+        "text": "住む",
+        "correct": false
+      },
+      {
+        "text": "泊まる",
+        "correct": true
+      },
+      {
+        "text": "休む",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このみせはよやくがひつようですか。",
+      "targetStart": 5,
+      "targetLength": 3,
+      "targetReading": "よやく",
+      "explanationVi": "予約が必要 hỏi có cần đặt chỗ trước không. 注文 nghĩa là gọi món.",
+      "levelIds": [],
+      "lessonIds": [
+        13
+      ]
+    },
+    "options": [
+      {
+        "text": "約束",
+        "correct": false
+      },
+      {
+        "text": "予約",
+        "correct": true
+      },
+      {
+        "text": "予定",
+        "correct": false
+      },
+      {
+        "text": "注文",
+        "correct": false
+      }
+    ]
+  }
+]

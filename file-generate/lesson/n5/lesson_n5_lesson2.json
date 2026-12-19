@@ -1,0 +1,1831 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 2,
+    "title": "Tìm chủ nhân chiếc ô để quên",
+    "description": "Sau giờ học còn một chiếc ô trong lớp. Muốn tìm người để quên ô, bạn cần chỉ đúng món đồ và hỏi xem nó thuộc về ai. Bài học giới thiệu katakana qua tên người và đồ dùng quen thuộc, đồng thời hướng dẫn đọc chữ có dấu đục và bán đục. Qua từng lượt hỏi đáp, bạn phân biệt これ với この, chọn từ chỉ vật theo khoảng cách và dùng の để nói về chủ sở hữu.",
+    "displayOrder": 2,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l2_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Một chiếc ô còn lại sau giờ học",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Sau giờ học, trên bàn còn một chiếc ô và hai chiếc túi. Bạn cần hỏi chiếc nào là của bạn mình, đọc tên trên nhãn và trả đúng đồ cho chủ. Sau bài này, bạn sẽ tự làm được cả ba việc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn nhanh bài 1. Hãy đọc わたし, ともだち, せんせい rồi thử nói “Đó là của bạn tôi”. Nếu bạn đã nghĩ đến 友達のです, hãy giữ lại phần đuôi này. Hôm nay ta thêm từ chỉ đồ vật vào đầu câu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Katakana • Cùng âm, cách viết khác",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Katakana ghi cùng hệ âm với hiragana. Bạn thường gặp katakana trong tên người nước ngoài, từ mượn, tiếng động và chữ cần nhấn mạnh. Trong mỗi ô, chữ góc cạnh đứng trước, hiragana tương ứng đứng sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_6",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Hàng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "a",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "i",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "u",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "e",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "o",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Nguyên âm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ア あ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "イ い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ウ う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "エ え",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "オ お",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "K",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "カ か",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "キ き",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ク く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ケ け",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "コ こ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "S",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "サ さ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "シ し",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ス す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "セ せ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ソ そ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "T",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "タ た",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "チ ち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ツ つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "テ て",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ト と",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "N",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ナ な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ニ に",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヌ ぬ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ネ ね",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ノ の",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "H",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ハ は",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヒ ひ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "フ ふ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヘ へ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ホ ほ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "M",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "マ ま",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ミ み",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ム む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "メ め",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "モ も",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Y",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヤ や",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ユ ゆ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヨ よ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "R",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ラ ら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "リ り",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ル る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "レ れ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ロ ろ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "W",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ワ わ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ヲ を",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Âm mũi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ン ん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc nhãn カメラ (máy ảnh), テスト (bài kiểm tra) và ペン (bút). Tên リン trong bài trước dùng リ và ン. ヲ có mặt trong bảng nhưng ít gặp trong từ mượn. Trợ từ chỉ đối tượng thường viết bằng hiragana を.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_8",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Phân biệt シ và ツ bằng hướng nét dài. Ở シ, nét dài đi từ dưới bên trái lên. Ở ツ, nét dài đi từ trên bên phải xuống. So sánh thêm ン trong ペン với ソ trong ソファ. Hãy viết thật chậm thay vì chỉ nhìn hình in.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_9",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hai nét nhỏ và một vòng tròn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dấu dakuten ゛ làm thay đổi âm của cả hàng. Handakuten ゜ chỉ dùng với hàng H trong bảng cơ bản. Đọc thành cặp か・が, は・ば・ぱ rồi thử với カ・ガ, ハ・バ・パ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_11",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Âm",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hiragana",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Katakana",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đọc gần đúng",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "G",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "が ぎ ぐ げ ご",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ガ ギ グ ゲ ゴ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ga gi gu ge go",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Z",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ざ じ ず ぜ ぞ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ザ ジ ズ ゼ ゾ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "za ji zu ze zo",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "D",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "だ ぢ づ で ど",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ダ ヂ ヅ デ ド",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "da ji zu de do",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ば び ぶ べ ぼ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "バ ビ ブ ベ ボ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ba bi bu be bo",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "P",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぱ ぴ ぷ ぺ ぽ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "パ ピ プ ペ ポ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "pa pi pu pe po",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong tiếng Nhật chuẩn hiện đại, じ và ぢ thường đồng âm, ず và づ cũng vậy. Cách viết vẫn phụ thuộc từ. Ghi nhớ ちず (bản đồ) và つづき (phần tiếp theo). Không đổi tùy ý theo tai nghe.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Âm cuối trong nhiều từ mượn đi kèm một nguyên âm. Ví dụ, カード đọc thành カ・ー・ド. Dấu ー kéo dài nguyên âm ngay trước nó thêm một nhịp. ノート có ba nhịp, không đọc thành hai nhịp ノ・ト.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_14",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Trong ファイル (bìa hồ sơ), ァ nhỏ đi với フ để tạo một nhịp fa. Trong ティッシュ (khăn giấy), ティ đọc ti, ッ giữ một nhịp trước âm tiếp theo, シュ đọc shu. Bài 3 sẽ luyện riêng âm ghép và âm ngắt.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_15",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Chỉ đồ vật • Tưởng tượng ba vùng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_16",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nếu bạn cầm chiếc ô, hãy dùng これ. Khi người nghe cầm nó, bạn dùng それ. Khi cả hai đứng trong lớp và nhìn chiếc ô ngoài hành lang, dùng あれ. Đây là vị trí nhìn từ phía người đang nói.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_17",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Góc nhìn",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đứng thay đồ vật",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đứng trước danh từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Gần người nói",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "これ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "この",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "この傘 • chiếc ô này",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Gần người nghe",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "それ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "その",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "その本 • cuốn sách đó",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Xa cả hai",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あれ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あの",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あの時計 • chiếc đồng hồ kia",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chưa biết chọn cái nào",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どれ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どの",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どの鍵 • chìa khóa nào",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_18",
+          "type": "example",
+          "japanese": "これは何ですか。",
+          "reading": "これはなんですか。",
+          "translations": {
+            "vi": "Đây là cái gì vậy?",
+            "en": "What’s this?"
+          }
+        },
+        {
+          "id": "l2_19",
+          "type": "example",
+          "japanese": "それは学生証です。",
+          "reading": "それはがくせいしょうです。",
+          "translations": {
+            "vi": "Đó là thẻ sinh viên.",
+            "en": "That’s a student ID."
+          }
+        },
+        {
+          "id": "l2_20",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tại sao câu hỏi dùng これ mà câu trả lời dùng それ? Chiếc thẻ vẫn ở trong tay người hỏi. Khi đổi người nói, vùng gần và vùng xa cũng đổi. Tránh dịch máy móc cùng một chữ “đây” cho cả hai lượt.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_21",
+          "type": "example",
+          "japanese": "あれは学校の時計です。",
+          "reading": "あれはがっこうのとけいです。",
+          "translations": {
+            "vi": "Kia là đồng hồ của trường.",
+            "en": "That’s the school clock over there."
+          }
+        },
+        {
+          "id": "l2_22",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Khi đã biết đó là vật gì",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_23",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "これ đứng độc lập ở vị trí danh từ. この cần có danh từ theo sau. So sánh これは傘です và この傘は私のです. Câu đầu nhận diện vật, câu sau xác nhận chủ nhân của một chiếc ô cụ thể.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_24",
+          "type": "example",
+          "japanese": "この本は誰のですか。",
+          "reading": "このほんはだれのですか。",
+          "translations": {
+            "vi": "Cuốn sách này của ai?",
+            "en": "Whose book is this?"
+          }
+        },
+        {
+          "id": "l2_25",
+          "type": "example",
+          "japanese": "その本は日本語の先生のです。",
+          "reading": "そのほんはにほんごのせんせいのです。",
+          "translations": {
+            "vi": "Cuốn đó là của thầy dạy tiếng Nhật.",
+            "en": "That book belongs to our Japanese teacher."
+          }
+        },
+        {
+          "id": "l2_26",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong 日本語の先生のです, の đầu nối môn học với người dạy. の cuối cho phép bỏ 本 vì cả hai đều biết đang nói về sách. Nói đầy đủ là 日本語の先生の本です.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_27",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Không nói これ本 hay このは本です. Hãy thử che chữ 本. Nếu bỏ danh từ ngay sau この, bạn cần đổi この thành これ. Với người, chọn この人 hoặc cách lịch sự こちら đã gặp ở bài 1.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_28",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hỏi loại vật, chủ nhân hay lựa chọn?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_29",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Điều chưa biết",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hỏi",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hướng trả lời",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Loại vật",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "何ですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "なんですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nêu tên vật",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chủ nhân",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "誰のですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "だれのですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tên người ＋ のです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Một vật trong nhóm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どれですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どれですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "これ・それ・あれ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Một vật đã biết loại",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どの傘ですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どのかさですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "この傘・その傘・あの傘",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l2_30",
+          "type": "example",
+          "japanese": "リンさんのかばんはどれですか。",
+          "reading": "リンさんのかばんはどれですか。",
+          "translations": {
+            "vi": "Túi của Linh là cái nào?",
+            "en": "Which bag is Linh’s?"
+          }
+        },
+        {
+          "id": "l2_31",
+          "type": "example",
+          "japanese": "このかばんです。",
+          "reading": "このかばんです。",
+          "translations": {
+            "vi": "Là chiếc túi này.",
+            "en": "It’s this bag."
+          }
+        },
+        {
+          "id": "l2_32",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi đã có vài chiếc túi trước mặt và muốn tìm đúng chủ thể, dùng どれが hoặc どの＋danh từ＋が. は nêu chiếc túi của Linh làm chủ đề trong câu trên. が đánh dấu thành phần cần nhận diện trong câu dưới.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_33",
+          "type": "example",
+          "japanese": "どのかばんがリンさんのですか。",
+          "reading": "どのかばんがリンさんのですか。",
+          "translations": {
+            "vi": "Chiếc túi nào là của Linh?",
+            "en": "Which of these bags belongs to Linh?"
+          }
+        },
+        {
+          "id": "l2_34",
+          "type": "example",
+          "japanese": "それです。",
+          "reading": "それです。",
+          "translations": {
+            "vi": "Chiếc đó đấy.",
+            "en": "It’s that one."
+          }
+        },
+        {
+          "id": "l2_35",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何 đọc là なん trong 何ですか. Với câu hỏi về việc mua gì, bạn sẽ gặp なに trong 何を買いますか. Bây giờ hãy học cả cụm なんですか thay vì chọn một cách đọc cố định cho mọi câu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_36",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Đừng cầm nhầm ô",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh đang cầm một chiếc ô. Minh đứng bên kệ. Đọc từng lượt, chỉ tay vào đồ vật phù hợp rồi đổi vai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_38",
+          "type": "example",
+          "japanese": "ミンさん、この傘はミンさんのですか。",
+          "reading": "ミンさん、このかさはミンさんのですか。",
+          "translations": {
+            "vi": "Minh ơi, chiếc ô này của bạn à?",
+            "en": "Minh, is this umbrella yours?"
+          }
+        },
+        {
+          "id": "l2_39",
+          "type": "example",
+          "japanese": "いいえ、それは私のじゃありません。",
+          "reading": "いいえ、それはわたしのじゃありません。",
+          "translations": {
+            "vi": "Không, chiếc đó không phải của mình.",
+            "en": "No, that one isn’t mine."
+          }
+        },
+        {
+          "id": "l2_40",
+          "type": "example",
+          "japanese": "じゃあ、どれがミンさんのですか。",
+          "reading": "じゃあ、どれがミンさんのですか。",
+          "translations": {
+            "vi": "Vậy chiếc nào là của bạn?",
+            "en": "Which one is yours, then?"
+          }
+        },
+        {
+          "id": "l2_41",
+          "type": "example",
+          "japanese": "あの青い傘です。あ、でも、名前が違います。",
+          "reading": "あのあおいかさです。あ、でも、なまえがちがいます。",
+          "translations": {
+            "vi": "Chiếc ô xanh kia. Ơ, nhưng tên lại khác.",
+            "en": "That blue one over there. Oh, but the name is different."
+          }
+        },
+        {
+          "id": "l2_42",
+          "type": "example",
+          "japanese": "本当だ。これはユイさんのですね。",
+          "reading": "ほんとうだ。これはユイさんのですね。",
+          "translations": {
+            "vi": "Đúng rồi. Chiếc này là của Yui nhỉ.",
+            "en": "You’re right. This one is Yui’s."
+          }
+        },
+        {
+          "id": "l2_43",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh đã đến gần chiếc ô để đọc tên nên chuyển sang これ. 青い nghĩa là xanh lam. じゃあ mở một bước tiếp theo trong hội thoại, còn じゃありません là một cụm phủ định. 本当だ là lời tự nhủ thân mật “đúng rồi”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_44",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Tại quầy đồ thất lạc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_45",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một nhân viên đang giúp Yui tìm đồ. 届け物 là đồ được mang đến gửi. Trong đoạn này, 落とし物 chỉ đồ đánh rơi. 確認 là kiểm tra và 中 là bên trong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_46",
+          "type": "example",
+          "japanese": "すみません。落とし物のかばんはありますか。",
+          "reading": "すみません。おとしもののかばんはありますか。",
+          "translations": {
+            "vi": "Xin lỗi, có chiếc túi nào bị đánh rơi được gửi lại đây không ạ?",
+            "en": "Excuse me, has anyone handed in a lost bag?"
+          }
+        },
+        {
+          "id": "l2_47",
+          "type": "example",
+          "japanese": "はい。このかばんですか。",
+          "reading": "はい。このかばんですか。",
+          "translations": {
+            "vi": "Có ạ. Là chiếc này phải không?",
+            "en": "Yes. Is it this one?"
+          }
+        },
+        {
+          "id": "l2_48",
+          "type": "example",
+          "japanese": "はい、それです。",
+          "reading": "はい、それです。",
+          "translations": {
+            "vi": "Vâng, đúng chiếc đó.",
+            "en": "Yes, that’s it."
+          }
+        },
+        {
+          "id": "l2_49",
+          "type": "example",
+          "japanese": "確認です。中には何がありますか。",
+          "reading": "かくにんです。なかにはなにがありますか。",
+          "translations": {
+            "vi": "Xin phép kiểm tra một chút. Bên trong có gì ạ?",
+            "en": "Just to check, what’s inside?"
+          }
+        },
+        {
+          "id": "l2_50",
+          "type": "example",
+          "japanese": "日本語の辞書と赤いノートです。",
+          "reading": "にほんごのじしょとあかいノートです。",
+          "translations": {
+            "vi": "Có từ điển tiếng Nhật và một quyển vở đỏ.",
+            "en": "A Japanese dictionary and a red notebook."
+          }
+        },
+        {
+          "id": "l2_51",
+          "type": "example",
+          "japanese": "はい、どうぞ。",
+          "reading": "はい、どうぞ。",
+          "translations": {
+            "vi": "Đúng rồi, mời bạn nhận lại.",
+            "en": "Here you are."
+          }
+        },
+        {
+          "id": "l2_52",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "と nối đủ các vật trong danh sách vừa nêu. 赤い nghĩa là đỏ. Học cả cụm 何がありますか để hỏi bên trong có gì. Bài 10 sẽ giải thích cách dùng あります. Khi nhặt được ví, hãy giao cho nhân viên thay vì công khai thông tin trên thẻ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_53",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc tin nhắn • Chiếc ô thứ hai",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_54",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hãy tìm ba thông tin trước khi xem nghĩa. Ai gửi tin, đồ vật đang ở đâu và căn cứ nào giúp tìm chủ nhân?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_55",
+          "type": "example",
+          "japanese": "皆さん、リンです。教室に青い傘が二本あります。",
+          "reading": "みなさん、リンです。きょうしつにあおいかさがにほんあります。",
+          "translations": {
+            "vi": "Chào mọi người, Linh đây. Trong lớp có hai chiếc ô xanh.",
+            "en": "Hi everyone, it’s Linh. There are two blue umbrellas in the classroom."
+          }
+        },
+        {
+          "id": "l2_56",
+          "type": "example",
+          "japanese": "一本はユイさんのです。もう一本には名前がありません。",
+          "reading": "いっぽんはユイさんのです。もういっぽんにはなまえがありません。",
+          "translations": {
+            "vi": "Một chiếc là của Yui. Chiếc còn lại không ghi tên.",
+            "en": "One belongs to Yui. There’s no name on the other one."
+          }
+        },
+        {
+          "id": "l2_57",
+          "type": "example",
+          "japanese": "でも、猫のシールがあります。誰の傘ですか。",
+          "reading": "でも、ねこのシールがあります。だれのかさですか。",
+          "translations": {
+            "vi": "Nhưng trên đó có hình dán con mèo. Ô của ai vậy?",
+            "en": "But it has a cat sticker. Whose umbrella is it?"
+          }
+        },
+        {
+          "id": "l2_58",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "本 trong 一本 và 二本 là loại từ đếm vật dài. いっぽん là một chiếc, にほん là hai chiếc. Phân biệt với 日本 cũng đọc にほん nhờ ngữ cảnh. もう一本 chỉ chiếc còn lại. Bài 11 sẽ luyện các biến âm khi đếm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_59",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự luyện • Làm trước khi đọc lời giải",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_60",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. Đổi かめら sang katakana.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • カメラ. Ba âm tương ứng lần lượt với カ, メ, ラ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Chữ cuối của リン là ソ hay ン? Vì sao?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ン. Tên kết thúc bằng âm mũi một nhịp. ソ đọc so.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Ghép パ với hàng âm gốc. Dấu nào làm thay đổi âm?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ハ cộng dấu tròn handakuten thành パ. Hai nét nhỏ sẽ cho バ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Viết âm ji thông dụng bằng katakana và hiragana.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ジ và じ. Dạng ヂ và ぢ chỉ dùng trong một số từ nhất định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_64",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Đếm nhịp trong カード và ファイル.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • カ・ー・ド và ファ・イ・ル đều có ba nhịp. ァ nhỏ ghép với フ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Đổi ノート sang cách ghi có vạch chia nhịp rồi nêu nghĩa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ノ・ー・ト là quyển vở. Giữ âm o thêm một nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_66",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. Bạn đang cầm thẻ. Chọn これ hay それ để hỏi đây là gì.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • これは何ですか。Thẻ ở sát người nói.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_67",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Thẻ vẫn nằm trong tay bạn. Người đối diện trả lời thế nào nếu đó là thẻ sinh viên?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • それは学生証です。Thẻ ở gần người nghe của lượt trả lời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Cả hai đứng xa chiếc đồng hồ. Điền ＿は時計です。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • あれ. Sau chỗ trống là trợ từ nên cần từ đứng độc lập.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Sửa これ傘は私のです。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • この傘は私のです。Trước 傘 cần この.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Chuyển このかばんは誰のですか thành câu không nhắc lại loại vật.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • これは誰のですか。Thay cả このかばん bằng これ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Dịch “Đó là sách tiếng Nhật” khi quyển sách ở gần bạn nghe.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • それは日本語の本です。の nối ngôn ngữ với danh từ chính 本.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Hỏi chiếc chìa khóa gần bạn nghe thuộc về ai.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • その鍵は誰のですか。Dùng その trước 鍵 và 誰の hỏi chủ nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Trả lời “Của thầy Tanaka” mà không nhắc lại 鍵.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 田中先生のです。の cho phép lược danh từ đã rõ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Chọn どれ hay どの trong リンさんの本は＿ですか。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • どれ, vì không có danh từ theo sau từ nghi vấn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Hỏi trong ba quyển vở, quyển nào là của Minh.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • どのノートがミンさんのですか。Cụm nghi vấn là chủ thể cần xác định nên đi với が.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_76",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Vì sao Minh đổi ý về chiếc ô xanh?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Tên trên ô khác tên Minh. Cụm 名前が違います cho thấy màu giống nhau chưa đủ để nhận đồ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_77",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Nhân viên dùng cách nào để kiểm tra túi của Yui?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Hỏi bên trong có gì. Yui nêu từ điển tiếng Nhật và vở đỏ, hai vật được nối bằng と.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Ai nhắn cho nhóm và đã thấy bao nhiêu ô ở đâu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Linh thấy hai chiếc ô trong lớp. 教室に chỉ vị trí, 二本 cho biết có hai chiếc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Vì sao không thể kết luận chiếc ô thứ hai là của Minh?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Ô không ghi tên. Hình dán con mèo chỉ là dấu hiệu nhận biết, chưa xác nhận chủ nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Viết một câu hỏi về chiếc ô có hình dán con mèo.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 猫のシールの傘は誰のですか。Hai chữ の đầu lần lượt nối mèo với hình dán và hình dán với ô.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_81",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l2_82",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đặt một vật gần mình, một vật cạnh bạn và một vật xa cả hai. Hỏi tên vật, hỏi chủ nhân rồi đổi chỗ. Nếu bạn đổi đúng これ và それ khi đổi vai và dùng được この trước danh từ, hãy thử đọc năm nhãn đồ dùng bằng katakana mà không nhìn bảng.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

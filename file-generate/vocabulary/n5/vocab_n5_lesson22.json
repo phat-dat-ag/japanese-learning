@@ -1,0 +1,5218 @@
+[
+  {
+    "word": "この",
+    "normalizedWord": "この",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 1
+      }
+    ],
+    "readings": [
+      {
+        "reading": "この",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "này (trước danh từ)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "this",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "EXPRESSION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この青い上着、私に似合う？",
+        "japaneseReading": "このあおいうわぎ、わたしににあう？",
+        "meaningVi": "Áo khoác xanh này hợp với mình không?",
+        "meaningEn": "Does this blue jacket suit me?",
+        "targetText": "この",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この腕時計は父が若いころに買った物です。",
+        "japaneseReading": "このうでどけいはちちがわかいころにかったものです。",
+        "meaningVi": "Chiếc đồng hồ đeo tay này là đồ bố tôi mua thời trẻ.",
+        "meaningEn": "My father bought this watch when he was young.",
+        "targetText": "この",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "この丸いボタンを押してください。",
+        "japaneseReading": "このまるいボタンをおしてください。",
+        "meaningVi": "Xin bấm nút tròn này.",
+        "meaningEn": "Please press this round button.",
+        "targetText": "この",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この写真の男の子は誰ですか。",
+        "japaneseReading": "このしゃしんのおとこのこはだれですか。",
+        "meaningVi": "Bé trai trong bức ảnh này là ai?",
+        "meaningEn": "Who’s the boy in this picture?",
+        "targetText": "この",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "このポケットに鍵を入れると便利です。",
+        "japaneseReading": "このポケットにかぎをいれるとべんりです。",
+        "meaningVi": "Để chìa khóa vào túi áo này rất tiện.",
+        "meaningEn": "This pocket is handy for keeping keys.",
+        "targetText": "この",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この荷物を夕方まで預けたいです。",
+        "japaneseReading": "このにもつをゆうがたまであずけたいです。",
+        "meaningVi": "Tôi muốn gửi hành lý này đến chiều muộn.",
+        "meaningEn": "I’d like to leave this luggage here until early evening.",
+        "targetText": "この",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "このワンピースは肩が少しきついです。",
+        "japaneseReading": "このワンピースはかたがすこしきついです。",
+        "meaningVi": "Váy liền này hơi chật ở vai.",
+        "meaningEn": "This dress is a little tight across the shoulders.",
+        "targetText": "この",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "この辺で指に合うサイズを探しています。",
+        "japaneseReading": "このへんでゆびにあうサイズをさがしています。",
+        "meaningVi": "Tôi đang tìm quanh đây một cỡ vừa ngón tay mình.",
+        "meaningEn": "I’m looking around here for a size that fits my finger.",
+        "targetText": "この",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この階にはお手洗いがありません。",
+        "japaneseReading": "このかいにはおてあらいがありません。",
+        "meaningVi": "Tầng này không có nhà vệ sinh.",
+        "meaningEn": "There are no restrooms on this floor.",
+        "targetText": "この",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この模様をどこかで見たことがあります。",
+        "japaneseReading": "このもようをどこかでみたことがあります。",
+        "meaningVi": "Tôi đã từng thấy họa tiết này ở đâu đó.",
+        "meaningEn": "I’ve seen this pattern somewhere before.",
+        "targetText": "この",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "このクラスは男の人より女の人のほうが多いです。",
+        "japaneseReading": "このクラスはおとこのひとよりおんなのひとのほうがおおいです。",
+        "meaningVi": "Lớp này có nhiều nữ hơn nam.",
+        "meaningEn": "There are more women than men in this class.",
+        "targetText": "この",
+        "displayOrder": 11
+      },
+      {
+        "japaneseText": "この丸いふたを外してから、水を入れます。",
+        "japaneseReading": "このまるいふたをはずしてから、みずをいれます。",
+        "meaningVi": "Tháo nắp tròn này ra rồi cho nước vào.",
+        "meaningEn": "Remove this round lid before adding water.",
+        "targetText": "この",
+        "displayOrder": 12
+      },
+      {
+        "japaneseText": "この茶色は少し赤に近いですね。",
+        "japaneseReading": "このちゃいろはすこしあかにちかいですね。",
+        "meaningVi": "Màu nâu này hơi ngả đỏ nhỉ.",
+        "meaningEn": "This shade of brown is a little reddish.",
+        "targetText": "この",
+        "displayOrder": 13
+      },
+      {
+        "japaneseText": "この写真は白と黒だけです。",
+        "japaneseReading": "このしゃしんはしろとくろだけです。",
+        "meaningVi": "Ảnh này chỉ có hai màu đen trắng.",
+        "meaningEn": "This photo is in black and white.",
+        "targetText": "この",
+        "displayOrder": 14
+      },
+      {
+        "japaneseText": "この模様は青と赤の二色です。",
+        "japaneseReading": "このもようはあおとあかのにしょくです。",
+        "meaningVi": "Họa tiết này có hai màu xanh lam và đỏ.",
+        "meaningEn": "This pattern has two colors, blue and red.",
+        "targetText": "この",
+        "displayOrder": 15
+      },
+      {
+        "japaneseText": "この皿の模様は祖母の着物に似ています。",
+        "japaneseReading": "このさらのもようはそぼのきものににています。",
+        "meaningVi": "Họa tiết trên đĩa này giống hoa văn áo kimono của bà.",
+        "meaningEn": "The pattern on this plate resembles the one on Grandma’s kimono.",
+        "targetText": "この",
+        "displayOrder": 16
+      },
+      {
+        "japaneseText": "このスーツは家で洗えますか。",
+        "japaneseReading": "このスーツはいえであらえますか。",
+        "meaningVi": "Bộ com lê này giặt tại nhà được không?",
+        "meaningEn": "Can I wash this suit at home?",
+        "targetText": "この",
+        "displayOrder": 17
+      },
+      {
+        "japaneseText": "このシャツは首のところがきついです。",
+        "japaneseReading": "このシャツはくびのところがきついです。",
+        "meaningVi": "Áo sơ mi này chật ở cổ.",
+        "meaningEn": "This shirt is tight around the neck.",
+        "targetText": "この",
+        "displayOrder": 18
+      },
+      {
+        "japaneseText": "肩のリボンを外すと、このワンピースは大人っぽく見えます。",
+        "japaneseReading": "かたのリボンをはずすと、このワンピースはおとなっぽくみえます。",
+        "meaningVi": "Tháo nơ vai ra thì chiếc váy trông chững chạc hơn.",
+        "meaningEn": "This dress looks more grown-up without the bow on the shoulder.",
+        "targetText": "この",
+        "displayOrder": 19
+      },
+      {
+        "japaneseText": "三階までこの箱を持って行きましょうか。",
+        "japaneseReading": "さんがいまでこのはこをもっていきましょうか。",
+        "meaningVi": "Tôi mang hộp này lên tầng ba giúp nhé?",
+        "meaningEn": "Shall I carry this box up to the third floor?",
+        "targetText": "この",
+        "displayOrder": 20
+      },
+      {
+        "japaneseText": "このホテルは何階までありますか。",
+        "japaneseReading": "このホテルはなんがいまでありますか。",
+        "meaningVi": "Khách sạn này có mấy tầng ạ?",
+        "meaningEn": "How many floors does this hotel have?",
+        "targetText": "この",
+        "displayOrder": 21
+      },
+      {
+        "japaneseText": "この花を母の家に届けてほしいです。",
+        "japaneseReading": "このはなをははのいえにとどけてほしいです。",
+        "meaningVi": "Tôi muốn nhờ giao hoa này tới nhà mẹ.",
+        "meaningEn": "I’d like these flowers delivered to my mother’s house.",
+        "targetText": "この",
+        "displayOrder": 22
+      }
+    ]
+  },
+  {
+    "word": "その",
+    "normalizedWord": "その",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 2
+      }
+    ],
+    "readings": [
+      {
+        "reading": "その",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đó (trước danh từ)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "that",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "EXPRESSION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その茶色のかばんを持ってもらえますか。",
+        "japaneseReading": "そのちゃいろのかばんをもってもらえますか。",
+        "meaningVi": "Bạn cầm giúp tôi chiếc túi nâu đó được không?",
+        "meaningEn": "Could you hold that brown bag for me?",
+        "targetText": "その",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "そのスーツ、よく似合ってるよ。",
+        "japaneseReading": "そのスーツ、よくにあってるよ。",
+        "meaningVi": "Bộ com lê đó hợp với cậu lắm.",
+        "meaningEn": "That suit looks great on you.",
+        "targetText": "その",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "その女の子はお母さんに似ていますね。",
+        "japaneseReading": "そのおんなのこはおかあさんににていますね。",
+        "meaningVi": "Bé gái ấy giống mẹ nhỉ.",
+        "meaningEn": "That girl looks like her mother, doesn’t she?",
+        "targetText": "その",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "その四角い箱の中には何が入っていますか。",
+        "japaneseReading": "そのしかくいはこのなかにはなにがはいっていますか。",
+        "meaningVi": "Trong hộp vuông đó có gì?",
+        "meaningEn": "What’s in that square box?",
+        "targetText": "その",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "その時計をどこで見つけたんですか。",
+        "japaneseReading": "そのとけいをどこでみつけたんですか。",
+        "meaningVi": "Bạn tìm thấy chiếc đồng hồ ấy ở đâu vậy?",
+        "meaningEn": "Where did you find that watch?",
+        "targetText": "その",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "その柱の横で待っていてください。",
+        "japaneseReading": "そのはしらのよこでまっていてください。",
+        "meaningVi": "Xin chờ cạnh cây cột đó.",
+        "meaningEn": "Please wait beside that pillar.",
+        "targetText": "その",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "その指、どうしたの？痛い？",
+        "japaneseReading": "そのゆび、どうしたの？いたい？",
+        "meaningVi": "Ngón tay ấy bị sao thế? Đau không?",
+        "meaningEn": "What happened to that finger? Does it hurt?",
+        "targetText": "その",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "その紙を受付に届けてください。",
+        "japaneseReading": "そのかみをうけつけにとどけてください。",
+        "meaningVi": "Xin mang tờ giấy đó tới quầy tiếp tân.",
+        "meaningEn": "Please take that paper to reception.",
+        "targetText": "その",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "その店には男の人の服もありますか。",
+        "japaneseReading": "そのみせにはおとこのひとのふくもありますか。",
+        "meaningVi": "Cửa hàng đó có cả đồ nam không?",
+        "meaningEn": "Does that store sell men’s clothes too?",
+        "targetText": "その",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "その上着を外で着ると寒いよ。",
+        "japaneseReading": "そのうわぎをそとできるとさむいよ。",
+        "meaningVi": "Mặc áo khoác đó ra ngoài sẽ lạnh đấy.",
+        "meaningEn": "You’ll be cold outside in that jacket.",
+        "targetText": "その",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "その指に何をつけているの？",
+        "japaneseReading": "そのゆびになにをつけているの？",
+        "meaningVi": "Cậu đeo gì ở ngón tay ấy thế?",
+        "meaningEn": "What are you wearing on that finger?",
+        "targetText": "その",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "あの",
+    "normalizedWord": "あの",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 3
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あの",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "kia (trước danh từ)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "that over there",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "EXPRESSION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの柱のそばにいるのが兄です。",
+        "japaneseReading": "あのはしらのそばにいるのがあにです。",
+        "meaningVi": "Người đứng gần cây cột kia là anh tôi.",
+        "meaningEn": "The person near that pillar is my brother.",
+        "targetText": "あの",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの赤い車の向こうに駅があります。",
+        "japaneseReading": "あのあかいくるまのむこうにえきがあります。",
+        "meaningVi": "Ga ở phía bên kia chiếc xe đỏ kia.",
+        "meaningEn": "The station is beyond that red car.",
+        "targetText": "あの",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "あの若い女の人は新しい先生です。",
+        "japaneseReading": "あのわかいおんなのひとはあたらしいせんせいです。",
+        "meaningVi": "Người phụ nữ trẻ kia là cô giáo mới.",
+        "meaningEn": "That young woman is our new teacher.",
+        "targetText": "あの",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "あの男の人、こっちに手を振ってるよ。",
+        "japaneseReading": "あのおとこのひと、こっちにてをふってるよ。",
+        "meaningVi": "Người đàn ông kia đang vẫy tay về phía mình kìa.",
+        "meaningEn": "That man over there is waving at us.",
+        "targetText": "あの",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あの丸い窓がある建物は何ですか。",
+        "japaneseReading": "あのまるいまどがあるたてものはなんですか。",
+        "meaningVi": "Tòa nhà có cửa sổ tròn kia là gì vậy?",
+        "meaningEn": "What’s that building with the round windows?",
+        "targetText": "あの",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "あの青と白の旗が目印です。",
+        "japaneseReading": "あのあおとしろのはたがめじるしです。",
+        "meaningVi": "Lá cờ xanh trắng kia là dấu hiệu để nhận ra.",
+        "meaningEn": "Look for that blue and white flag.",
+        "targetText": "あの",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "あの黒のスーツを試してもいいですか。",
+        "japaneseReading": "あのくろのスーツをためしてもいいですか。",
+        "meaningVi": "Tôi thử bộ com lê màu đen kia được không?",
+        "meaningEn": "May I try on that black suit?",
+        "targetText": "あの",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "あの店で買ったワンピースをなくしました。",
+        "japaneseReading": "あのみせでかったワンピースをなくしました。",
+        "meaningVi": "Tôi làm mất chiếc váy liền mua ở cửa hàng kia.",
+        "meaningEn": "I lost the dress I bought at that store.",
+        "targetText": "あの",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "あの男の子はいつも赤い帽子をかぶっています。",
+        "japaneseReading": "あのおとこのこはいつもあかいぼうしをかぶっています。",
+        "meaningVi": "Cậu bé kia luôn đội mũ đỏ.",
+        "meaningEn": "That boy always wears a red hat.",
+        "targetText": "あの",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "あの橋を渡るとすぐ郵便局です。",
+        "japaneseReading": "あのはしをわたるとすぐゆうびんきょくです。",
+        "meaningVi": "Qua cây cầu kia là tới bưu điện ngay.",
+        "meaningEn": "The post office is just across that bridge.",
+        "targetText": "あの",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "あの若い先生には黒のスーツが似合います。",
+        "japaneseReading": "あのわかいせんせいにはくろのスーツがにあいます。",
+        "meaningVi": "Bộ com lê đen hợp với thầy giáo trẻ kia.",
+        "meaningEn": "That young teacher looks good in a black suit.",
+        "targetText": "あの",
+        "displayOrder": 11
+      },
+      {
+        "japaneseText": "あの四角い建物の向こうが学校です。",
+        "japaneseReading": "あのしかくいたてもののむこうががっこうです。",
+        "meaningVi": "Trường nằm sau tòa nhà vuông kia.",
+        "meaningEn": "The school is beyond that square building.",
+        "targetText": "あの",
+        "displayOrder": 12
+      }
+    ]
+  },
+  {
+    "word": "どの",
+    "normalizedWord": "どの",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 4
+      }
+    ],
+    "readings": [
+      {
+        "reading": "どの",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nào (trước danh từ)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "which",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "EXPRESSION"
+    ],
+    "examples": [
+      {
+        "japaneseText": "どの人が迎えに来たんですか。",
+        "japaneseReading": "どのひとがむかえにきたんですか。",
+        "meaningVi": "Người nào đến đón vậy ạ?",
+        "meaningEn": "Which person came to meet us?",
+        "targetText": "どの",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの階で降りますか。",
+        "japaneseReading": "どのかいでおりますか。",
+        "meaningVi": "Bạn xuống tầng nào?",
+        "meaningEn": "Which floor are you getting off at?",
+        "targetText": "どの",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "どの色が一番似合いますか。",
+        "japaneseReading": "どのいろがいちばんにあいますか。",
+        "meaningVi": "Màu nào hợp với tôi nhất?",
+        "meaningEn": "Which color suits me best?",
+        "targetText": "どの",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "どのポケットに切符を入れたか忘れました。",
+        "japaneseReading": "どのポケットにきっぷをいれたかわすれました。",
+        "meaningVi": "Tôi quên đã để vé vào túi nào.",
+        "meaningEn": "I forgot which pocket I put my ticket in.",
+        "targetText": "どの",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "どの女の子が妹さんですか。",
+        "japaneseReading": "どのおんなのこがいもうとさんですか。",
+        "meaningVi": "Bé gái nào là em gái bạn?",
+        "meaningEn": "Which girl is your little sister?",
+        "targetText": "どの",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "どの模様もきれいで、決められません。",
+        "japaneseReading": "どのもようもきれいで、きめられません。",
+        "meaningVi": "Họa tiết nào cũng đẹp nên tôi không chọn được.",
+        "meaningEn": "Every pattern is pretty. I can’t decide.",
+        "targetText": "どの",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "どの電車に乗ると早いですか。",
+        "japaneseReading": "どのでんしゃにのるとはやいですか。",
+        "meaningVi": "Đi tàu nào thì nhanh ạ?",
+        "meaningEn": "Which train will get me there quickly?",
+        "targetText": "どの",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "どの柱の前で会う約束でしたか。",
+        "japaneseReading": "どのはしらのまえであうやくそくでしたか。",
+        "meaningVi": "Mình đã hẹn gặp trước cột nào nhỉ?",
+        "meaningEn": "Which pillar did we agree to meet in front of?",
+        "targetText": "どの",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "どの荷物を先に届けますか。",
+        "japaneseReading": "どのにもつをさきにとどけますか。",
+        "meaningVi": "Giao kiện hàng nào trước ạ?",
+        "meaningEn": "Which package should I deliver first?",
+        "targetText": "どの",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "どの写真を見ても、父と私は似ているね。",
+        "japaneseReading": "どのしゃしんをみても、ちちとわたしはにているね。",
+        "meaningVi": "Nhìn ảnh nào cũng thấy bố và mình giống nhau nhỉ.",
+        "meaningEn": "Dad and I look alike in every photo, don’t we?",
+        "targetText": "どの",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "男",
+    "normalizedWord": "男",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 5
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おとこ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nam, đàn ông",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "man, male",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その店には男の人の服もありますか。",
+        "japaneseReading": "そのみせにはおとこのひとのふくもありますか。",
+        "meaningVi": "Cửa hàng đó có cả đồ nam không?",
+        "meaningEn": "Does that store sell men’s clothes too?",
+        "targetText": "男",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの男の人、こっちに手を振ってるよ。",
+        "japaneseReading": "あのおとこのひと、こっちにてをふってるよ。",
+        "meaningVi": "Người đàn ông kia đang vẫy tay về phía mình kìa.",
+        "meaningEn": "That man over there is waving at us.",
+        "targetText": "男",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "電話に出たのは若い男の人でした。",
+        "japaneseReading": "でんわにでたのはわかいおとこのひとでした。",
+        "meaningVi": "Người nghe máy là một người đàn ông trẻ.",
+        "meaningEn": "A young man answered the phone.",
+        "targetText": "男",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "男の人が二人、柱の向こうに立っています。",
+        "japaneseReading": "おとこのひとがふたり、はしらのむこうにたっています。",
+        "meaningVi": "Hai người đàn ông đang đứng bên kia cây cột.",
+        "meaningEn": "Two men are standing on the other side of the pillar.",
+        "targetText": "男",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "黒の上着を着た男の人が財布を届けてくれました。",
+        "japaneseReading": "くろのうわぎをきたおとこのひとがさいふをとどけてくれました。",
+        "meaningVi": "Một người đàn ông mặc áo khoác đen mang ví đến trả cho tôi.",
+        "meaningEn": "A man in a black jacket brought my wallet back.",
+        "targetText": "男",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "男の人の声がドアの向こうからしました。",
+        "japaneseReading": "おとこのひとのこえがドアのむこうからしました。",
+        "meaningVi": "Có tiếng đàn ông từ phía bên kia cửa.",
+        "meaningEn": "I heard a man’s voice on the other side of the door.",
+        "targetText": "男",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "このクラスは男の人より女の人のほうが多いです。",
+        "japaneseReading": "このクラスはおとこのひとよりおんなのひとのほうがおおいです。",
+        "meaningVi": "Lớp này có nhiều nữ hơn nam.",
+        "meaningEn": "There are more women than men in this class.",
+        "targetText": "男",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "男の人は眼鏡を外して、顔を洗いました。",
+        "japaneseReading": "おとこのひとはめがねをはずして、かおをあらいました。",
+        "meaningVi": "Người đàn ông tháo kính rồi rửa mặt.",
+        "meaningEn": "The man took off his glasses and washed his face.",
+        "targetText": "男",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "受付に男の人も女の人もいました。",
+        "japaneseReading": "うけつけにおとこのひともおんなのひともいました。",
+        "meaningVi": "Ở quầy tiếp tân có cả nam và nữ.",
+        "meaningEn": "There were both men and women at reception.",
+        "targetText": "男",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "男の人が重い物を持って階段を上がっています。",
+        "japaneseReading": "おとこのひとがおもいものをもってかいだんをあがっています。",
+        "meaningVi": "Một người đàn ông đang mang vật nặng lên cầu thang.",
+        "meaningEn": "A man is carrying something heavy up the stairs.",
+        "targetText": "男",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "女",
+    "normalizedWord": "女",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 6
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おんな",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nữ, phụ nữ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "woman, female",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの若い女の人は新しい先生です。",
+        "japaneseReading": "あのわかいおんなのひとはあたらしいせんせいです。",
+        "meaningVi": "Người phụ nữ trẻ kia là cô giáo mới.",
+        "meaningEn": "That young woman is our new teacher.",
+        "targetText": "女",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "このクラスは男の人より女の人のほうが多いです。",
+        "japaneseReading": "このクラスはおとこのひとよりおんなのひとのほうがおおいです。",
+        "meaningVi": "Lớp này có nhiều nữ hơn nam.",
+        "meaningEn": "There are more women than men in this class.",
+        "targetText": "女",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "受付に男の人も女の人もいました。",
+        "japaneseReading": "うけつけにおとこのひともおんなのひともいました。",
+        "meaningVi": "Ở quầy tiếp tân có cả nam và nữ.",
+        "meaningEn": "There were both men and women at reception.",
+        "targetText": "女",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "隣の席の女の人が道を教えてくれました。",
+        "japaneseReading": "となりのせきのおんなのひとがみちをおしえてくれました。",
+        "meaningVi": "Người phụ nữ ngồi cạnh chỉ đường giúp tôi.",
+        "meaningEn": "The woman in the next seat gave me directions.",
+        "targetText": "女",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "女の人が小さな声で子どもを呼んでいます。",
+        "japaneseReading": "おんなのひとがちいさなこえでこどもをよんでいます。",
+        "meaningVi": "Một người phụ nữ đang khẽ gọi con.",
+        "meaningEn": "A woman is quietly calling her child.",
+        "targetText": "女",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "赤のワンピースを着ている女の人が姉です。",
+        "japaneseReading": "あかのワンピースをきているおんなのひとがあねです。",
+        "meaningVi": "Người phụ nữ mặc váy liền đỏ là chị tôi.",
+        "meaningEn": "The woman in the red dress is my sister.",
+        "targetText": "女",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "女の人が首を横に振りました。",
+        "japaneseReading": "おんなのひとがくびをよこにふりました。",
+        "meaningVi": "Người phụ nữ lắc đầu.",
+        "meaningEn": "The woman shook her head.",
+        "targetText": "女",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "窓のそばの女の人に聞いてください。",
+        "japaneseReading": "まどのそばのおんなのひとにきいてください。",
+        "meaningVi": "Xin hỏi người phụ nữ cạnh cửa sổ.",
+        "meaningEn": "Please ask the woman by the window.",
+        "targetText": "女",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "女の人が預けたかばんは茶色でした。",
+        "japaneseReading": "おんなのひとがあずけたかばんはちゃいろでした。",
+        "meaningVi": "Túi người phụ nữ gửi có màu nâu.",
+        "meaningEn": "The bag the woman left with us was brown.",
+        "targetText": "女",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "眼鏡をかけた女の人が手を振っています。",
+        "japaneseReading": "めがねをかけたおんなのひとがてをふっています。",
+        "meaningVi": "Người phụ nữ đeo kính đang vẫy tay.",
+        "meaningEn": "The woman wearing glasses is waving.",
+        "targetText": "女",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "男の子",
+    "normalizedWord": "男の子",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 7
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おとこのこ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bé trai",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "boy",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この写真の男の子は誰ですか。",
+        "japaneseReading": "このしゃしんのおとこのこはだれですか。",
+        "meaningVi": "Bé trai trong bức ảnh này là ai?",
+        "meaningEn": "Who’s the boy in this picture?",
+        "targetText": "男の子",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの男の子はいつも赤い帽子をかぶっています。",
+        "japaneseReading": "あのおとこのこはいつもあかいぼうしをかぶっています。",
+        "meaningVi": "Cậu bé kia luôn đội mũ đỏ.",
+        "meaningEn": "That boy always wears a red hat.",
+        "targetText": "男の子",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "男の子が公園で丸い石を見つけました。",
+        "japaneseReading": "おとこのこがこうえんでまるいいしをみつけました。",
+        "meaningVi": "Một bé trai tìm được viên đá tròn trong công viên.",
+        "meaningEn": "A boy found a round stone in the park.",
+        "targetText": "男の子",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "男の子のポケットから小さい車が出てきました。",
+        "japaneseReading": "おとこのこのポケットからちいさいくるまがでてきました。",
+        "meaningVi": "Một chiếc xe nhỏ tuột ra từ túi quần bé trai.",
+        "meaningEn": "A little car came out of the boy’s pocket.",
+        "targetText": "男の子",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "男の子と女の子が一緒に絵を描いています。",
+        "japaneseReading": "おとこのことおんなのこがいっしょにえをかいています。",
+        "meaningVi": "Một bé trai và một bé gái đang vẽ cùng nhau.",
+        "meaningEn": "A boy and a girl are drawing together.",
+        "targetText": "男の子",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "泣いていた男の子のお母さんが見つかりました。",
+        "japaneseReading": "ないていたおとこのこのおかあさんがみつかりました。",
+        "meaningVi": "Đã tìm được mẹ của bé trai đang khóc lúc nãy.",
+        "meaningEn": "The mother of the boy who was crying has been found.",
+        "targetText": "男の子",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "男の子はお父さんの肩に乗っています。",
+        "japaneseReading": "おとこのこはおとうさんのかたにのっています。",
+        "meaningVi": "Cậu bé đang ngồi trên vai bố.",
+        "meaningEn": "The boy is riding on his father’s shoulders.",
+        "targetText": "男の子",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "男の子が犬に向かって手を振った。",
+        "japaneseReading": "おとこのこがいぬにむかっててをふった。",
+        "meaningVi": "Bé trai vẫy tay về phía chú chó.",
+        "meaningEn": "The boy waved at the dog.",
+        "targetText": "男の子",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "青のシャツを着ている男の子が先に着きました。",
+        "japaneseReading": "あおのシャツをきているおとこのこがさきにつきました。",
+        "meaningVi": "Cậu bé mặc áo xanh lam đến trước.",
+        "meaningEn": "The boy in the blue shirt arrived first.",
+        "targetText": "男の子",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "男の子は何歳ですか。",
+        "japaneseReading": "おとこのこはなんさいですか。",
+        "meaningVi": "Bé trai mấy tuổi rồi ạ?",
+        "meaningEn": "How old is the boy?",
+        "targetText": "男の子",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "女の子",
+    "normalizedWord": "女の子",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 8
+      }
+    ],
+    "readings": [
+      {
+        "reading": "おんなのこ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bé gái",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "girl",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その女の子はお母さんに似ていますね。",
+        "japaneseReading": "そのおんなのこはおかあさんににていますね。",
+        "meaningVi": "Bé gái ấy giống mẹ nhỉ.",
+        "meaningEn": "That girl looks like her mother, doesn’t she?",
+        "targetText": "女の子",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの女の子が妹さんですか。",
+        "japaneseReading": "どのおんなのこがいもうとさんですか。",
+        "meaningVi": "Bé gái nào là em gái bạn?",
+        "meaningEn": "Which girl is your little sister?",
+        "targetText": "女の子",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "男の子と女の子が一緒に絵を描いています。",
+        "japaneseReading": "おとこのことおんなのこがいっしょにえをかいています。",
+        "meaningVi": "Một bé trai và một bé gái đang vẽ cùng nhau.",
+        "meaningEn": "A boy and a girl are drawing together.",
+        "targetText": "女の子",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "女の子が迷子になって、受付で待っています。",
+        "japaneseReading": "おんなのこがまいごになって、うけつけでまっています。",
+        "meaningVi": "Một bé gái bị lạc đang đợi ở quầy tiếp tân.",
+        "meaningEn": "A lost little girl is waiting at reception.",
+        "targetText": "女の子",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "女の子は人形をしっかり持っていました。",
+        "japaneseReading": "おんなのこはにんぎょうをしっかりもっていました。",
+        "meaningVi": "Bé gái ôm chặt búp bê.",
+        "meaningEn": "The little girl held on tight to her doll.",
+        "targetText": "女の子",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "白のワンピースが女の子によく似合います。",
+        "japaneseReading": "しろのワンピースがおんなのこによくにあいます。",
+        "meaningVi": "Chiếc váy trắng rất hợp với bé gái.",
+        "meaningEn": "The white dress suits the girl very well.",
+        "targetText": "女の子",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "小さな女の子が指を一本出しました。",
+        "japaneseReading": "ちいさなおんなのこがゆびをいっぽんだしました。",
+        "meaningVi": "Bé gái nhỏ giơ một ngón tay.",
+        "meaningEn": "The little girl held up one finger.",
+        "targetText": "女の子",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "女の子がなくした帽子はどこにありましたか。",
+        "japaneseReading": "おんなのこがなくしたぼうしはどこにありましたか。",
+        "meaningVi": "Chiếc mũ bé gái làm mất nằm ở đâu?",
+        "meaningEn": "Where was the hat the girl lost?",
+        "targetText": "女の子",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "女の子は学校の門のそばで友達を待っていました。",
+        "japaneseReading": "おんなのこはがっこうのもんのそばでともだちをまっていました。",
+        "meaningVi": "Cô bé đợi bạn cạnh cổng trường.",
+        "meaningEn": "The girl was waiting for a friend by the school gate.",
+        "targetText": "女の子",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "黒い眼鏡の女の子は私によく似ています。",
+        "japaneseReading": "くろいめがねのおんなのこはわたしによくにています。",
+        "meaningVi": "Cô bé đeo kính đen trông rất giống tôi.",
+        "meaningEn": "The girl in black glasses looks a lot like me.",
+        "targetText": "女の子",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "若い",
+    "normalizedWord": "若い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 9
+      }
+    ],
+    "readings": [
+      {
+        "reading": "わかい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "trẻ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "young",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この腕時計は父が若いころに買った物です。",
+        "japaneseReading": "このうでどけいはちちがわかいころにかったものです。",
+        "meaningVi": "Chiếc đồng hồ đeo tay này là đồ bố tôi mua thời trẻ.",
+        "meaningEn": "My father bought this watch when he was young.",
+        "targetText": "若い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの若い女の人は新しい先生です。",
+        "japaneseReading": "あのわかいおんなのひとはあたらしいせんせいです。",
+        "meaningVi": "Người phụ nữ trẻ kia là cô giáo mới.",
+        "meaningEn": "That young woman is our new teacher.",
+        "targetText": "若い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "電話に出たのは若い男の人でした。",
+        "japaneseReading": "でんわにでたのはわかいおとこのひとでした。",
+        "meaningVi": "Người nghe máy là một người đàn ông trẻ.",
+        "meaningEn": "A young man answered the phone.",
+        "targetText": "若い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "母は若いころ、よく白のワンピースを着ていました。",
+        "japaneseReading": "はははわかいころ、よくしろのワンピースをきていました。",
+        "meaningVi": "Thời trẻ mẹ hay mặc váy liền trắng.",
+        "meaningEn": "My mother often wore white dresses when she was young.",
+        "targetText": "若い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あの若い先生には黒のスーツが似合います。",
+        "japaneseReading": "あのわかいせんせいにはくろのスーツがにあいます。",
+        "meaningVi": "Bộ com lê đen hợp với thầy giáo trẻ kia.",
+        "meaningEn": "That young teacher looks good in a black suit.",
+        "targetText": "若い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "若いときの父と兄は顔がよく似ています。",
+        "japaneseReading": "わかいときのちちとあにはかおがよくにています。",
+        "meaningVi": "Anh trai tôi rất giống bố thời trẻ.",
+        "meaningEn": "My brother looks a lot like my father did when he was young.",
+        "targetText": "若い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "丸い眼鏡をかけると若いころの姉に似ている。",
+        "japaneseReading": "まるいめがねをかけるとわかいころのあねににている。",
+        "meaningVi": "Đeo kính tròn vào trông giống chị tôi hồi trẻ.",
+        "meaningEn": "With round glasses on, she looks like my sister when she was young.",
+        "targetText": "若い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "店の若い人が忘れた上着を届けてくれました。",
+        "japaneseReading": "みせのわかいひとがわすれたうわぎをとどけてくれました。",
+        "meaningVi": "Bạn nhân viên trẻ mang trả áo khoác tôi bỏ quên.",
+        "meaningEn": "A young employee brought me the jacket I’d left behind.",
+        "targetText": "若い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "祖母は若いころから赤が好きです。",
+        "japaneseReading": "そぼはわかいころからあかがすきです。",
+        "meaningVi": "Bà tôi thích màu đỏ từ hồi trẻ.",
+        "meaningEn": "Grandma has liked red since she was young.",
+        "targetText": "若い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "一番若い選手が両手を振っています。",
+        "japaneseReading": "いちばんわかいせんしゅがりょうてをふっています。",
+        "meaningVi": "Vận động viên trẻ nhất đang vẫy cả hai tay.",
+        "meaningEn": "The youngest player is waving both hands.",
+        "targetText": "若い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "丸い",
+    "normalizedWord": "丸い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 10
+      }
+    ],
+    "readings": [
+      {
+        "reading": "まるい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tròn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "round",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この丸いボタンを押してください。",
+        "japaneseReading": "このまるいボタンをおしてください。",
+        "meaningVi": "Xin bấm nút tròn này.",
+        "meaningEn": "Please press this round button.",
+        "targetText": "丸い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの丸い窓がある建物は何ですか。",
+        "japaneseReading": "あのまるいまどがあるたてものはなんですか。",
+        "meaningVi": "Tòa nhà có cửa sổ tròn kia là gì vậy?",
+        "meaningEn": "What’s that building with the round windows?",
+        "targetText": "丸い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "男の子が公園で丸い石を見つけました。",
+        "japaneseReading": "おとこのこがこうえんでまるいいしをみつけました。",
+        "meaningVi": "Một bé trai tìm được viên đá tròn trong công viên.",
+        "meaningEn": "A boy found a round stone in the park.",
+        "targetText": "丸い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "丸い眼鏡をかけると若いころの姉に似ている。",
+        "japaneseReading": "まるいめがねをかけるとわかいころのあねににている。",
+        "meaningVi": "Đeo kính tròn vào trông giống chị tôi hồi trẻ.",
+        "meaningEn": "With round glasses on, she looks like my sister when she was young.",
+        "targetText": "丸い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "丸い腕時計と四角い腕時計、どちらが好き？",
+        "japaneseReading": "まるいうでどけいとしかくいうでどけい、どちらがすき？",
+        "meaningVi": "Cậu thích đồng hồ đeo tay mặt tròn hay mặt vuông?",
+        "meaningEn": "Do you prefer round or square watches?",
+        "targetText": "丸い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "丸いテーブルの横で財布を見つけました。",
+        "japaneseReading": "まるいテーブルのよこでさいふをみつけました。",
+        "meaningVi": "Tôi tìm thấy ví bên cạnh bàn tròn.",
+        "meaningEn": "I found a wallet next to the round table.",
+        "targetText": "丸い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "茶色の犬の首に丸い札がついています。",
+        "japaneseReading": "ちゃいろのいぬのくびにまるいふだがついています。",
+        "meaningVi": "Trên cổ chó nâu có đeo thẻ tròn.",
+        "meaningEn": "The brown dog has a round tag on its neck.",
+        "targetText": "丸い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "赤と白の丸い模様が目印です。",
+        "japaneseReading": "あかとしろのまるいもようがめじるしです。",
+        "meaningVi": "Dấu hiệu nhận ra là họa tiết tròn màu đỏ và trắng.",
+        "meaningEn": "Look for a pattern of red and white circles.",
+        "targetText": "丸い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "月が丸くて大きいですね。",
+        "japaneseReading": "つきがまるくておおきいですね。",
+        "meaningVi": "Trăng tròn và to nhỉ.",
+        "meaningEn": "The moon is big and round, isn’t it?",
+        "targetText": "丸くて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この丸いふたを外してから、水を入れます。",
+        "japaneseReading": "このまるいふたをはずしてから、みずをいれます。",
+        "meaningVi": "Tháo nắp tròn này ra rồi cho nước vào.",
+        "meaningEn": "Remove this round lid before adding water.",
+        "targetText": "丸い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "四角い",
+    "normalizedWord": "四角い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 11
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しかくい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vuông, có bốn góc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "square, rectangular",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その四角い箱の中には何が入っていますか。",
+        "japaneseReading": "そのしかくいはこのなかにはなにがはいっていますか。",
+        "meaningVi": "Trong hộp vuông đó có gì?",
+        "meaningEn": "What’s in that square box?",
+        "targetText": "四角い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "丸い腕時計と四角い腕時計、どちらが好き？",
+        "japaneseReading": "まるいうでどけいとしかくいうでどけい、どちらがすき？",
+        "meaningVi": "Cậu thích đồng hồ đeo tay mặt tròn hay mặt vuông?",
+        "meaningEn": "Do you prefer round or square watches?",
+        "targetText": "四角い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "四角い眼鏡をかけているのが店長です。",
+        "japaneseReading": "しかくいめがねをかけているのがてんちょうです。",
+        "meaningVi": "Người đeo kính vuông là quản lý cửa hàng.",
+        "meaningEn": "The one wearing square glasses is the store manager.",
+        "targetText": "四角い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "四角い物を入れるポケットがほしい。",
+        "japaneseReading": "しかくいものをいれるポケットがほしい。",
+        "meaningVi": "Mình muốn có túi áo để đựng vật hình vuông.",
+        "meaningEn": "I want a pocket for carrying something square.",
+        "targetText": "四角い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "四角い紙の真ん中に青で名前を書いて。",
+        "japaneseReading": "しかくいかみのまんなかにあおでなまえをかいて。",
+        "meaningVi": "Viết tên bằng màu xanh lam giữa tờ giấy vuông nhé.",
+        "meaningEn": "Write your name in blue in the middle of the square sheet.",
+        "targetText": "四角い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "教室の窓は四角くて、外がよく見えます。",
+        "japaneseReading": "きょうしつのまどはしかくくて、そとがよくみえます。",
+        "meaningVi": "Cửa sổ lớp học hình chữ nhật, nhìn ra ngoài rất rõ.",
+        "meaningEn": "The classroom windows are rectangular and give a clear view outside.",
+        "targetText": "四角くて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "柱のそばに四角い箱が置いてあります。",
+        "japaneseReading": "はしらのそばにしかくいはこがおいてあります。",
+        "meaningVi": "Có chiếc hộp vuông đặt cạnh cột.",
+        "meaningEn": "There’s a square box beside the pillar.",
+        "targetText": "四角い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "四角い形のパンを二つください。",
+        "japaneseReading": "しかくいかたちのパンをふたつください。",
+        "meaningVi": "Cho tôi hai chiếc bánh mì hình vuông.",
+        "meaningEn": "Two square rolls, please.",
+        "targetText": "四角い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "あの四角い建物の向こうが学校です。",
+        "japaneseReading": "あのしかくいたてもののむこうががっこうです。",
+        "meaningVi": "Trường nằm sau tòa nhà vuông kia.",
+        "meaningEn": "The school is beyond that square building.",
+        "targetText": "四角い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "四角い時計の横に小さい写真を置きました。",
+        "japaneseReading": "しかくいとけいのよこにちいさいしゃしんをおきました。",
+        "meaningVi": "Tôi đặt tấm ảnh nhỏ cạnh đồng hồ vuông.",
+        "meaningEn": "I put a small photo beside the square clock.",
+        "targetText": "四角い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "茶色",
+    "normalizedWord": "茶色",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 12
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちゃいろ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "màu nâu",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "brown",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その茶色のかばんを持ってもらえますか。",
+        "japaneseReading": "そのちゃいろのかばんをもってもらえますか。",
+        "meaningVi": "Bạn cầm giúp tôi chiếc túi nâu đó được không?",
+        "meaningEn": "Could you hold that brown bag for me?",
+        "targetText": "茶色",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "女の人が預けたかばんは茶色でした。",
+        "japaneseReading": "おんなのひとがあずけたかばんはちゃいろでした。",
+        "meaningVi": "Túi người phụ nữ gửi có màu nâu.",
+        "meaningEn": "The bag the woman left with us was brown.",
+        "targetText": "茶色",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "茶色の犬の首に丸い札がついています。",
+        "japaneseReading": "ちゃいろのいぬのくびにまるいふだがついています。",
+        "meaningVi": "Trên cổ chó nâu có đeo thẻ tròn.",
+        "meaningEn": "The brown dog has a round tag on its neck.",
+        "targetText": "茶色",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "靴は黒と茶色があります。",
+        "japaneseReading": "くつはくろとちゃいろがあります。",
+        "meaningVi": "Giày có màu đen và nâu.",
+        "meaningEn": "The shoes come in black and brown.",
+        "targetText": "茶色",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "茶色の上着のポケットに何が入っているの？",
+        "japaneseReading": "ちゃいろのうわぎのポケットになにがはいっているの？",
+        "meaningVi": "Có gì trong túi áo khoác nâu thế?",
+        "meaningEn": "What’s in the pocket of the brown jacket?",
+        "targetText": "茶色",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この茶色は少し赤に近いですね。",
+        "japaneseReading": "このちゃいろはすこしあかにちかいですね。",
+        "meaningVi": "Màu nâu này hơi ngả đỏ nhỉ.",
+        "meaningEn": "This shade of brown is a little reddish.",
+        "targetText": "茶色",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "秋になると葉が茶色に変わります。",
+        "japaneseReading": "あきになるとはがちゃいろにかわります。",
+        "meaningVi": "Sang thu lá chuyển nâu.",
+        "meaningEn": "The leaves turn brown in autumn.",
+        "targetText": "茶色",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "茶色のスーツに合うネクタイを探しています。",
+        "japaneseReading": "ちゃいろのスーツにあうネクタイをさがしています。",
+        "meaningVi": "Tôi đang tìm cà vạt hợp với bộ com lê nâu.",
+        "meaningEn": "I’m looking for a tie to go with a brown suit.",
+        "targetText": "茶色",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "猫の背中は茶色で、おなかは白です。",
+        "japaneseReading": "ねこのせなかはちゃいろで、おなかはしろです。",
+        "meaningVi": "Lưng mèo màu nâu, bụng màu trắng.",
+        "meaningEn": "The cat’s back is brown and its belly is white.",
+        "targetText": "茶色",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "腕時計のバンドを黒から茶色に変えました。",
+        "japaneseReading": "うでどけいのバンドをくろからちゃいろにかえました。",
+        "meaningVi": "Tôi đổi dây đồng hồ đeo tay từ đen sang nâu.",
+        "meaningEn": "I changed my watch strap from black to brown.",
+        "targetText": "茶色",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "黒",
+    "normalizedWord": "黒",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 13
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くろ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "màu đen",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "black",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの黒のスーツを試してもいいですか。",
+        "japaneseReading": "あのくろのスーツをためしてもいいですか。",
+        "meaningVi": "Tôi thử bộ com lê màu đen kia được không?",
+        "meaningEn": "May I try on that black suit?",
+        "targetText": "黒",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "黒の上着を着た男の人が財布を届けてくれました。",
+        "japaneseReading": "くろのうわぎをきたおとこのひとがさいふをとどけてくれました。",
+        "meaningVi": "Một người đàn ông mặc áo khoác đen mang ví đến trả cho tôi.",
+        "meaningEn": "A man in a black jacket brought my wallet back.",
+        "targetText": "黒",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "あの若い先生には黒のスーツが似合います。",
+        "japaneseReading": "あのわかいせんせいにはくろのスーツがにあいます。",
+        "meaningVi": "Bộ com lê đen hợp với thầy giáo trẻ kia.",
+        "meaningEn": "That young teacher looks good in a black suit.",
+        "targetText": "黒",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "靴は黒と茶色があります。",
+        "japaneseReading": "くつはくろとちゃいろがあります。",
+        "meaningVi": "Giày có màu đen và nâu.",
+        "meaningEn": "The shoes come in black and brown.",
+        "targetText": "黒",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "腕時計のバンドを黒から茶色に変えました。",
+        "japaneseReading": "うでどけいのバンドをくろからちゃいろにかえました。",
+        "meaningVi": "Tôi đổi dây đồng hồ đeo tay từ đen sang nâu.",
+        "meaningEn": "I changed my watch strap from black to brown.",
+        "targetText": "黒",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "黒のワンピースに赤の靴を合わせました。",
+        "japaneseReading": "くろのワンピースにあかのくつをあわせました。",
+        "meaningVi": "Tôi phối váy liền đen với giày đỏ.",
+        "meaningEn": "I paired a black dress with red shoes.",
+        "targetText": "黒",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この写真は白と黒だけです。",
+        "japaneseReading": "このしゃしんはしろとくろだけです。",
+        "meaningVi": "Ảnh này chỉ có hai màu đen trắng.",
+        "meaningEn": "This photo is in black and white.",
+        "targetText": "黒",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "文字は黒で、日付は赤で書いてください。",
+        "japaneseReading": "もじはくろで、ひづけはあかでかいてください。",
+        "meaningVi": "Xin viết chữ bằng màu đen và ngày tháng bằng màu đỏ.",
+        "meaningEn": "Write the text in black and the date in red.",
+        "targetText": "黒",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "ほかの色より黒のほうが私に似合うと思います。",
+        "japaneseReading": "ほかのいろよりくろのほうがわたしににあうとおもいます。",
+        "meaningVi": "Tôi thấy mình hợp màu đen hơn các màu khác.",
+        "meaningEn": "I think black suits me better than the other colors.",
+        "targetText": "黒",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "なくした上着は黒で、胸に小さいポケットがあります。",
+        "japaneseReading": "なくしたうわぎはくろで、むねにちいさいポケットがあります。",
+        "meaningVi": "Áo khoác tôi làm mất màu đen, có túi nhỏ trước ngực.",
+        "meaningEn": "The jacket I lost is black with a small chest pocket.",
+        "targetText": "黒",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "白",
+    "normalizedWord": "白",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 14
+      }
+    ],
+    "readings": [
+      {
+        "reading": "しろ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "màu trắng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "white",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの青と白の旗が目印です。",
+        "japaneseReading": "あのあおとしろのはたがめじるしです。",
+        "meaningVi": "Lá cờ xanh trắng kia là dấu hiệu để nhận ra.",
+        "meaningEn": "Look for that blue and white flag.",
+        "targetText": "白",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "白のワンピースが女の子によく似合います。",
+        "japaneseReading": "しろのワンピースがおんなのこによくにあいます。",
+        "meaningVi": "Chiếc váy trắng rất hợp với bé gái.",
+        "meaningEn": "The white dress suits the girl very well.",
+        "targetText": "白",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "母は若いころ、よく白のワンピースを着ていました。",
+        "japaneseReading": "はははわかいころ、よくしろのワンピースをきていました。",
+        "meaningVi": "Thời trẻ mẹ hay mặc váy liền trắng.",
+        "meaningEn": "My mother often wore white dresses when she was young.",
+        "targetText": "白",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "赤と白の丸い模様が目印です。",
+        "japaneseReading": "あかとしろのまるいもようがめじるしです。",
+        "meaningVi": "Dấu hiệu nhận ra là họa tiết tròn màu đỏ và trắng.",
+        "meaningEn": "Look for a pattern of red and white circles.",
+        "targetText": "白",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "猫の背中は茶色で、おなかは白です。",
+        "japaneseReading": "ねこのせなかはちゃいろで、おなかはしろです。",
+        "meaningVi": "Lưng mèo màu nâu, bụng màu trắng.",
+        "meaningEn": "The cat’s back is brown and its belly is white.",
+        "targetText": "白",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この写真は白と黒だけです。",
+        "japaneseReading": "このしゃしんはしろとくろだけです。",
+        "meaningVi": "Ảnh này chỉ có hai màu đen trắng.",
+        "meaningEn": "This photo is in black and white.",
+        "targetText": "白",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "白のシャツに青のネクタイをしました。",
+        "japaneseReading": "しろのシャツにあおのネクタイをしました。",
+        "meaningVi": "Tôi mặc áo sơ mi trắng và thắt cà vạt xanh lam.",
+        "meaningEn": "I wore a white shirt and a blue tie.",
+        "targetText": "白",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "雪で町が白一色になりました。",
+        "japaneseReading": "ゆきでまちがしろいっしょくになりました。",
+        "meaningVi": "Tuyết phủ khiến phố phường trắng xóa.",
+        "meaningEn": "Snow turned the whole town white.",
+        "targetText": "白",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "壁を白にすると、部屋が明るく見えます。",
+        "japaneseReading": "かべをしろにすると、へやがあかるくみえます。",
+        "meaningVi": "Sơn tường trắng giúp phòng trông sáng hơn.",
+        "meaningEn": "White walls make the room look brighter.",
+        "targetText": "白",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "白は汚れが目立ちますね。",
+        "japaneseReading": "しろはよごれがめだちますね。",
+        "meaningVi": "Màu trắng dễ lộ vết bẩn nhỉ.",
+        "meaningEn": "Stains really show on white, don’t they?",
+        "targetText": "白",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "青",
+    "normalizedWord": "青",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 15
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あお",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "màu xanh lam",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "blue",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの青と白の旗が目印です。",
+        "japaneseReading": "あのあおとしろのはたがめじるしです。",
+        "meaningVi": "Lá cờ xanh trắng kia là dấu hiệu để nhận ra.",
+        "meaningEn": "Look for that blue and white flag.",
+        "targetText": "青",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "青のシャツを着ている男の子が先に着きました。",
+        "japaneseReading": "あおのシャツをきているおとこのこがさきにつきました。",
+        "meaningVi": "Cậu bé mặc áo xanh lam đến trước.",
+        "meaningEn": "The boy in the blue shirt arrived first.",
+        "targetText": "青",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "四角い紙の真ん中に青で名前を書いて。",
+        "japaneseReading": "しかくいかみのまんなかにあおでなまえをかいて。",
+        "meaningVi": "Viết tên bằng màu xanh lam giữa tờ giấy vuông nhé.",
+        "meaningEn": "Write your name in blue in the middle of the square sheet.",
+        "targetText": "青",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "白のシャツに青のネクタイをしました。",
+        "japaneseReading": "しろのシャツにあおのネクタイをしました。",
+        "meaningVi": "Tôi mặc áo sơ mi trắng và thắt cà vạt xanh lam.",
+        "meaningEn": "I wore a white shirt and a blue tie.",
+        "targetText": "青",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "空の青と山の緑がきれいでした。",
+        "japaneseReading": "そらのあおとやまのみどりがきれいでした。",
+        "meaningVi": "Sắc xanh lam của trời và xanh lục của núi thật đẹp.",
+        "meaningEn": "The blue of the sky and the green of the mountains were beautiful.",
+        "targetText": "青",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この模様は青と赤の二色です。",
+        "japaneseReading": "このもようはあおとあかのにしょくです。",
+        "meaningVi": "Họa tiết này có hai màu xanh lam và đỏ.",
+        "meaningEn": "This pattern has two colors, blue and red.",
+        "targetText": "青",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "信号が青に変わってから渡りましょう。",
+        "japaneseReading": "しんごうがあおにかわってからわたりましょう。",
+        "meaningVi": "Hãy đợi đèn chuyển xanh rồi sang đường.",
+        "meaningEn": "Let’s cross once the light turns green.",
+        "targetText": "青",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "弟は青が好きで、かばんも青です。",
+        "japaneseReading": "おとうとはあおがすきで、かばんもあおです。",
+        "meaningVi": "Em trai thích màu xanh lam nên cặp cũng màu xanh lam.",
+        "meaningEn": "My brother loves blue, and his bag is blue too.",
+        "targetText": "青",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "青のワンピースはもう売れましたか。",
+        "japaneseReading": "あおのワンピースはもううれましたか。",
+        "meaningVi": "Váy liền xanh lam đã bán rồi ạ?",
+        "meaningEn": "Has the blue dress been sold?",
+        "targetText": "青",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "地図の青は川です。",
+        "japaneseReading": "ちずのあおはかわです。",
+        "meaningVi": "Màu xanh lam trên bản đồ là sông.",
+        "meaningEn": "Blue on the map represents rivers.",
+        "targetText": "青",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "赤と青を混ぜると紫になります。",
+        "japaneseReading": "あかとあおをまぜるとむらさきになります。",
+        "meaningVi": "Pha đỏ với xanh lam sẽ ra tím.",
+        "meaningEn": "Red and blue mix to make purple.",
+        "targetText": "青",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "赤",
+    "normalizedWord": "赤",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 16
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あか",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "màu đỏ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "red",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "赤のワンピースを着ている女の人が姉です。",
+        "japaneseReading": "あかのワンピースをきているおんなのひとがあねです。",
+        "meaningVi": "Người phụ nữ mặc váy liền đỏ là chị tôi.",
+        "meaningEn": "The woman in the red dress is my sister.",
+        "targetText": "赤",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "祖母は若いころから赤が好きです。",
+        "japaneseReading": "そぼはわかいころからあかがすきです。",
+        "meaningVi": "Bà tôi thích màu đỏ từ hồi trẻ.",
+        "meaningEn": "Grandma has liked red since she was young.",
+        "targetText": "赤",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "赤と白の丸い模様が目印です。",
+        "japaneseReading": "あかとしろのまるいもようがめじるしです。",
+        "meaningVi": "Dấu hiệu nhận ra là họa tiết tròn màu đỏ và trắng.",
+        "meaningEn": "Look for a pattern of red and white circles.",
+        "targetText": "赤",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この茶色は少し赤に近いですね。",
+        "japaneseReading": "このちゃいろはすこしあかにちかいですね。",
+        "meaningVi": "Màu nâu này hơi ngả đỏ nhỉ.",
+        "meaningEn": "This shade of brown is a little reddish.",
+        "targetText": "赤",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "黒のワンピースに赤の靴を合わせました。",
+        "japaneseReading": "くろのワンピースにあかのくつをあわせました。",
+        "meaningVi": "Tôi phối váy liền đen với giày đỏ.",
+        "meaningEn": "I paired a black dress with red shoes.",
+        "targetText": "赤",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "文字は黒で、日付は赤で書いてください。",
+        "japaneseReading": "もじはくろで、ひづけはあかでかいてください。",
+        "meaningVi": "Xin viết chữ bằng màu đen và ngày tháng bằng màu đỏ.",
+        "meaningEn": "Write the text in black and the date in red.",
+        "targetText": "赤",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この模様は青と赤の二色です。",
+        "japaneseReading": "このもようはあおとあかのにしょくです。",
+        "meaningVi": "Họa tiết này có hai màu xanh lam và đỏ.",
+        "meaningEn": "This pattern has two colors, blue and red.",
+        "targetText": "赤",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ここを赤で丸く囲んでください。",
+        "japaneseReading": "ここをあかでまるくかこんでください。",
+        "meaningVi": "Xin khoanh tròn chỗ này bằng màu đỏ.",
+        "meaningEn": "Please circle this part in red.",
+        "targetText": "赤",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "駅の入口には赤の大きな看板があります。",
+        "japaneseReading": "えきのいりぐちにはあかのおおきなかんばんがあります。",
+        "meaningVi": "Lối vào ga có tấm biển lớn màu đỏ.",
+        "meaningEn": "There’s a large red sign at the station entrance.",
+        "targetText": "赤",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "赤は少し明るすぎませんか。",
+        "japaneseReading": "あかはすこしあかるすぎませんか。",
+        "meaningVi": "Màu đỏ có hơi sáng quá không?",
+        "meaningEn": "Isn’t the red a bit too bright?",
+        "targetText": "赤",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "赤と青を混ぜると紫になります。",
+        "japaneseReading": "あかとあおをまぜるとむらさきになります。",
+        "meaningVi": "Pha đỏ với xanh lam sẽ ra tím.",
+        "meaningEn": "Red and blue mix to make purple.",
+        "targetText": "赤",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "模様",
+    "normalizedWord": "模様",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 17
+      }
+    ],
+    "readings": [
+      {
+        "reading": "もよう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "họa tiết",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "pattern",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この模様をどこかで見たことがあります。",
+        "japaneseReading": "このもようをどこかでみたことがあります。",
+        "meaningVi": "Tôi đã từng thấy họa tiết này ở đâu đó.",
+        "meaningEn": "I’ve seen this pattern somewhere before.",
+        "targetText": "模様",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの模様もきれいで、決められません。",
+        "japaneseReading": "どのもようもきれいで、きめられません。",
+        "meaningVi": "Họa tiết nào cũng đẹp nên tôi không chọn được.",
+        "meaningEn": "Every pattern is pretty. I can’t decide.",
+        "targetText": "模様",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "赤と白の丸い模様が目印です。",
+        "japaneseReading": "あかとしろのまるいもようがめじるしです。",
+        "meaningVi": "Dấu hiệu nhận ra là họa tiết tròn màu đỏ và trắng.",
+        "meaningEn": "Look for a pattern of red and white circles.",
+        "targetText": "模様",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この模様は青と赤の二色です。",
+        "japaneseReading": "このもようはあおとあかのにしょくです。",
+        "meaningVi": "Họa tiết này có hai màu xanh lam và đỏ.",
+        "meaningEn": "This pattern has two colors, blue and red.",
+        "targetText": "模様",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "花の模様のワンピースがよく似合っています。",
+        "japaneseReading": "はなのもようのワンピースがよくにあっています。",
+        "meaningVi": "Váy liền họa tiết hoa rất hợp với bạn.",
+        "meaningEn": "That floral dress looks great on you.",
+        "targetText": "模様",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "スーツには模様のないシャツを合わせます。",
+        "japaneseReading": "スーツにはもようのないシャツをあわせます。",
+        "meaningVi": "Tôi mặc áo sơ mi trơn với com lê.",
+        "meaningEn": "I wear a plain shirt with my suit.",
+        "targetText": "模様",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この皿の模様は祖母の着物に似ています。",
+        "japaneseReading": "このさらのもようはそぼのきものににています。",
+        "meaningVi": "Họa tiết trên đĩa này giống hoa văn áo kimono của bà.",
+        "meaningEn": "The pattern on this plate resembles the one on Grandma’s kimono.",
+        "targetText": "模様",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "布に自分で模様を描きました。",
+        "japaneseReading": "ぬのにじぶんでもようをかきました。",
+        "meaningVi": "Tôi tự vẽ họa tiết lên vải.",
+        "meaningEn": "I drew my own pattern on the fabric.",
+        "targetText": "模様",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "上着の裏にも同じ模様があります。",
+        "japaneseReading": "うわぎのうらにもおなじもようがあります。",
+        "meaningVi": "Mặt trong áo khoác cũng có họa tiết ấy.",
+        "meaningEn": "The inside of the jacket has the same pattern.",
+        "targetText": "模様",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "犬の背中の模様はハートに似ています。",
+        "japaneseReading": "いぬのせなかのもようはハートににています。",
+        "meaningVi": "Đốm trên lưng chó trông giống hình trái tim.",
+        "meaningEn": "The marking on the dog’s back looks like a heart.",
+        "targetText": "模様",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "上着",
+    "normalizedWord": "上着",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 18
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うわぎ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "áo khoác ngoài",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "jacket",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この青い上着、私に似合う？",
+        "japaneseReading": "このあおいうわぎ、わたしににあう？",
+        "meaningVi": "Áo khoác xanh này hợp với mình không?",
+        "meaningEn": "Does this blue jacket suit me?",
+        "targetText": "上着",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "その上着を外で着ると寒いよ。",
+        "japaneseReading": "そのうわぎをそとできるとさむいよ。",
+        "meaningVi": "Mặc áo khoác đó ra ngoài sẽ lạnh đấy.",
+        "meaningEn": "You’ll be cold outside in that jacket.",
+        "targetText": "上着",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "黒の上着を着た男の人が財布を届けてくれました。",
+        "japaneseReading": "くろのうわぎをきたおとこのひとがさいふをとどけてくれました。",
+        "meaningVi": "Một người đàn ông mặc áo khoác đen mang ví đến trả cho tôi.",
+        "meaningEn": "A man in a black jacket brought my wallet back.",
+        "targetText": "上着",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "店の若い人が忘れた上着を届けてくれました。",
+        "japaneseReading": "みせのわかいひとがわすれたうわぎをとどけてくれました。",
+        "meaningVi": "Bạn nhân viên trẻ mang trả áo khoác tôi bỏ quên.",
+        "meaningEn": "A young employee brought me the jacket I’d left behind.",
+        "targetText": "上着",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "茶色の上着のポケットに何が入っているの？",
+        "japaneseReading": "ちゃいろのうわぎのポケットになにがはいっているの？",
+        "meaningVi": "Có gì trong túi áo khoác nâu thế?",
+        "meaningEn": "What’s in the pocket of the brown jacket?",
+        "targetText": "上着",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "なくした上着は黒で、胸に小さいポケットがあります。",
+        "japaneseReading": "なくしたうわぎはくろで、むねにちいさいポケットがあります。",
+        "meaningVi": "Áo khoác tôi làm mất màu đen, có túi nhỏ trước ngực.",
+        "meaningEn": "The jacket I lost is black with a small chest pocket.",
+        "targetText": "上着",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "上着の裏にも同じ模様があります。",
+        "japaneseReading": "うわぎのうらにもおなじもようがあります。",
+        "meaningVi": "Mặt trong áo khoác cũng có họa tiết ấy.",
+        "meaningEn": "The inside of the jacket has the same pattern.",
+        "targetText": "上着",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "上着を脱いで、壁にかけました。",
+        "japaneseReading": "うわぎをぬいで、かべにかけました。",
+        "meaningVi": "Tôi cởi áo khoác rồi treo lên tường.",
+        "meaningEn": "I took off my jacket and hung it on the wall.",
+        "targetText": "上着",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "上着は入口で預けることができます。",
+        "japaneseReading": "うわぎはいりぐちであずけることができます。",
+        "meaningVi": "Bạn có thể gửi áo khoác ở cửa vào.",
+        "meaningEn": "You can check your jacket at the entrance.",
+        "targetText": "上着",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "寒くなるから上着を持って行こう。",
+        "japaneseReading": "さむくなるからうわぎをもっていこう。",
+        "meaningVi": "Trời sẽ lạnh nên mang áo khoác đi nhé.",
+        "meaningEn": "Let’s take jackets because it’s going to get cold.",
+        "targetText": "上着",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "スーツ",
+    "normalizedWord": "スーツ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 19
+      }
+    ],
+    "readings": [
+      {
+        "reading": "スーツ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bộ com lê",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "suit",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "そのスーツ、よく似合ってるよ。",
+        "japaneseReading": "そのスーツ、よくにあってるよ。",
+        "meaningVi": "Bộ com lê đó hợp với cậu lắm.",
+        "meaningEn": "That suit looks great on you.",
+        "targetText": "スーツ",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの黒のスーツを試してもいいですか。",
+        "japaneseReading": "あのくろのスーツをためしてもいいですか。",
+        "meaningVi": "Tôi thử bộ com lê màu đen kia được không?",
+        "meaningEn": "May I try on that black suit?",
+        "targetText": "スーツ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "あの若い先生には黒のスーツが似合います。",
+        "japaneseReading": "あのわかいせんせいにはくろのスーツがにあいます。",
+        "meaningVi": "Bộ com lê đen hợp với thầy giáo trẻ kia.",
+        "meaningEn": "That young teacher looks good in a black suit.",
+        "targetText": "スーツ",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "茶色のスーツに合うネクタイを探しています。",
+        "japaneseReading": "ちゃいろのスーツにあうネクタイをさがしています。",
+        "meaningVi": "Tôi đang tìm cà vạt hợp với bộ com lê nâu.",
+        "meaningEn": "I’m looking for a tie to go with a brown suit.",
+        "targetText": "スーツ",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "スーツには模様のないシャツを合わせます。",
+        "japaneseReading": "スーツにはもようのないシャツをあわせます。",
+        "meaningVi": "Tôi mặc áo sơ mi trơn với com lê.",
+        "meaningEn": "I wear a plain shirt with my suit.",
+        "targetText": "スーツ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "スーツの肩のところが少し大きいです。",
+        "japaneseReading": "スーツのかたのところがすこしおおきいです。",
+        "meaningVi": "Bộ com lê hơi rộng phần vai.",
+        "meaningEn": "The suit is a little big in the shoulders.",
+        "targetText": "スーツ",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "仕事でスーツを着るのは月に一度です。",
+        "japaneseReading": "しごとでスーツをきるのはつきにいちどです。",
+        "meaningVi": "Tôi mặc com lê đi làm mỗi tháng một lần.",
+        "meaningEn": "I wear a suit to work once a month.",
+        "targetText": "スーツ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "明日の面接のためにスーツを借りました。",
+        "japaneseReading": "あしたのめんせつのためにスーツをかりました。",
+        "meaningVi": "Tôi mượn com lê cho buổi phỏng vấn ngày mai.",
+        "meaningEn": "I borrowed a suit for tomorrow’s interview.",
+        "targetText": "スーツ",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "このスーツは家で洗えますか。",
+        "japaneseReading": "このスーツはいえであらえますか。",
+        "meaningVi": "Bộ com lê này giặt tại nhà được không?",
+        "meaningEn": "Can I wash this suit at home?",
+        "targetText": "スーツ",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "スーツの内側のポケットで腕時計を見つけました。",
+        "japaneseReading": "スーツのうちがわのポケットでうでどけいをみつけました。",
+        "meaningVi": "Tôi tìm thấy đồng hồ đeo tay trong túi trong của bộ com lê.",
+        "meaningEn": "I found my watch in the inside pocket of my suit.",
+        "targetText": "スーツ",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "ワンピース",
+    "normalizedWord": "ワンピース",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 20
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ワンピース",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "váy liền",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "dress",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "このワンピースは肩が少しきついです。",
+        "japaneseReading": "このワンピースはかたがすこしきついです。",
+        "meaningVi": "Váy liền này hơi chật ở vai.",
+        "meaningEn": "This dress is a little tight across the shoulders.",
+        "targetText": "ワンピース",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの店で買ったワンピースをなくしました。",
+        "japaneseReading": "あのみせでかったワンピースをなくしました。",
+        "meaningVi": "Tôi làm mất chiếc váy liền mua ở cửa hàng kia.",
+        "meaningEn": "I lost the dress I bought at that store.",
+        "targetText": "ワンピース",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "赤のワンピースを着ている女の人が姉です。",
+        "japaneseReading": "あかのワンピースをきているおんなのひとがあねです。",
+        "meaningVi": "Người phụ nữ mặc váy liền đỏ là chị tôi.",
+        "meaningEn": "The woman in the red dress is my sister.",
+        "targetText": "ワンピース",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "白のワンピースが女の子によく似合います。",
+        "japaneseReading": "しろのワンピースがおんなのこによくにあいます。",
+        "meaningVi": "Chiếc váy trắng rất hợp với bé gái.",
+        "meaningEn": "The white dress suits the girl very well.",
+        "targetText": "ワンピース",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "母は若いころ、よく白のワンピースを着ていました。",
+        "japaneseReading": "はははわかいころ、よくしろのワンピースをきていました。",
+        "meaningVi": "Thời trẻ mẹ hay mặc váy liền trắng.",
+        "meaningEn": "My mother often wore white dresses when she was young.",
+        "targetText": "ワンピース",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "黒のワンピースに赤の靴を合わせました。",
+        "japaneseReading": "くろのワンピースにあかのくつをあわせました。",
+        "meaningVi": "Tôi phối váy liền đen với giày đỏ.",
+        "meaningEn": "I paired a black dress with red shoes.",
+        "targetText": "ワンピース",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "青のワンピースはもう売れましたか。",
+        "japaneseReading": "あおのワンピースはもううれましたか。",
+        "meaningVi": "Váy liền xanh lam đã bán rồi ạ?",
+        "meaningEn": "Has the blue dress been sold?",
+        "targetText": "ワンピース",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "花の模様のワンピースがよく似合っています。",
+        "japaneseReading": "はなのもようのワンピースがよくにあっています。",
+        "meaningVi": "Váy liền họa tiết hoa rất hợp với bạn.",
+        "meaningEn": "That floral dress looks great on you.",
+        "targetText": "ワンピース",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "新しいワンピースにポケットが二つあります。",
+        "japaneseReading": "あたらしいワンピースにポケットがふたつあります。",
+        "meaningVi": "Váy mới có hai túi.",
+        "meaningEn": "My new dress has two pockets.",
+        "targetText": "ワンピース",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "肩のリボンを外すと、このワンピースは大人っぽく見えます。",
+        "japaneseReading": "かたのリボンをはずすと、このワンピースはおとなっぽくみえます。",
+        "meaningVi": "Tháo nơ vai ra thì chiếc váy trông chững chạc hơn.",
+        "meaningEn": "This dress looks more grown-up without the bow on the shoulder.",
+        "targetText": "ワンピース",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "ポケット",
+    "normalizedWord": "ポケット",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 21
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ポケット",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "túi quần áo",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "pocket",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "このポケットに鍵を入れると便利です。",
+        "japaneseReading": "このポケットにかぎをいれるとべんりです。",
+        "meaningVi": "Để chìa khóa vào túi áo này rất tiện.",
+        "meaningEn": "This pocket is handy for keeping keys.",
+        "targetText": "ポケット",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どのポケットに切符を入れたか忘れました。",
+        "japaneseReading": "どのポケットにきっぷをいれたかわすれました。",
+        "meaningVi": "Tôi quên đã để vé vào túi nào.",
+        "meaningEn": "I forgot which pocket I put my ticket in.",
+        "targetText": "ポケット",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "男の子のポケットから小さい車が出てきました。",
+        "japaneseReading": "おとこのこのポケットからちいさいくるまがでてきました。",
+        "meaningVi": "Một chiếc xe nhỏ tuột ra từ túi quần bé trai.",
+        "meaningEn": "A little car came out of the boy’s pocket.",
+        "targetText": "ポケット",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "四角い物を入れるポケットがほしい。",
+        "japaneseReading": "しかくいものをいれるポケットがほしい。",
+        "meaningVi": "Mình muốn có túi áo để đựng vật hình vuông.",
+        "meaningEn": "I want a pocket for carrying something square.",
+        "targetText": "ポケット",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "茶色の上着のポケットに何が入っているの？",
+        "japaneseReading": "ちゃいろのうわぎのポケットになにがはいっているの？",
+        "meaningVi": "Có gì trong túi áo khoác nâu thế?",
+        "meaningEn": "What’s in the pocket of the brown jacket?",
+        "targetText": "ポケット",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "なくした上着は黒で、胸に小さいポケットがあります。",
+        "japaneseReading": "なくしたうわぎはくろで、むねにちいさいポケットがあります。",
+        "meaningVi": "Áo khoác tôi làm mất màu đen, có túi nhỏ trước ngực.",
+        "meaningEn": "The jacket I lost is black with a small chest pocket.",
+        "targetText": "ポケット",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "新しいワンピースにポケットが二つあります。",
+        "japaneseReading": "あたらしいワンピースにポケットがふたつあります。",
+        "meaningVi": "Váy mới có hai túi.",
+        "meaningEn": "My new dress has two pockets.",
+        "targetText": "ポケット",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ポケットから腕時計を出しました。",
+        "japaneseReading": "ポケットからうでどけいをだしました。",
+        "meaningVi": "Tôi lấy đồng hồ đeo tay ra khỏi túi áo.",
+        "meaningEn": "I took a wristwatch out of my pocket.",
+        "targetText": "ポケット",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "小さい物は内側のポケットに入れましょう。",
+        "japaneseReading": "ちいさいものはうちがわのポケットにいれましょう。",
+        "meaningVi": "Để đồ nhỏ vào túi bên trong nhé.",
+        "meaningEn": "Keep small items in the inside pocket.",
+        "targetText": "ポケット",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "スーツの内側のポケットで腕時計を見つけました。",
+        "japaneseReading": "スーツのうちがわのポケットでうでどけいをみつけました。",
+        "meaningVi": "Tôi tìm thấy đồng hồ đeo tay trong túi trong của bộ com lê.",
+        "meaningEn": "I found my watch in the inside pocket of my suit.",
+        "targetText": "ポケット",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "腕時計",
+    "normalizedWord": "腕時計",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 22
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うでどけい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đồng hồ đeo tay",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "wristwatch",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この腕時計は父が若いころに買った物です。",
+        "japaneseReading": "このうでどけいはちちがわかいころにかったものです。",
+        "meaningVi": "Chiếc đồng hồ đeo tay này là đồ bố tôi mua thời trẻ.",
+        "meaningEn": "My father bought this watch when he was young.",
+        "targetText": "腕時計",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "丸い腕時計と四角い腕時計、どちらが好き？",
+        "japaneseReading": "まるいうでどけいとしかくいうでどけい、どちらがすき？",
+        "meaningVi": "Cậu thích đồng hồ đeo tay mặt tròn hay mặt vuông?",
+        "meaningEn": "Do you prefer round or square watches?",
+        "targetText": "腕時計",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "腕時計のバンドを黒から茶色に変えました。",
+        "japaneseReading": "うでどけいのバンドをくろからちゃいろにかえました。",
+        "meaningVi": "Tôi đổi dây đồng hồ đeo tay từ đen sang nâu.",
+        "meaningEn": "I changed my watch strap from black to brown.",
+        "targetText": "腕時計",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "ポケットから腕時計を出しました。",
+        "japaneseReading": "ポケットからうでどけいをだしました。",
+        "meaningVi": "Tôi lấy đồng hồ đeo tay ra khỏi túi áo.",
+        "meaningEn": "I took a wristwatch out of my pocket.",
+        "targetText": "腕時計",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "手を洗う前に腕時計を外します。",
+        "japaneseReading": "てをあらうまえにうでどけいをはずします。",
+        "meaningVi": "Tôi tháo đồng hồ trước khi rửa tay.",
+        "meaningEn": "I take off my watch before washing my hands.",
+        "targetText": "腕時計",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "誕生日にもらった腕時計をなくしてしまった。",
+        "japaneseReading": "たんじょうびにもらったうでどけいをなくしてしまった。",
+        "meaningVi": "Mình lỡ làm mất đồng hồ được tặng sinh nhật.",
+        "meaningEn": "I’ve lost the watch I got for my birthday.",
+        "targetText": "腕時計",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "腕時計がやっと見つかったよ。",
+        "japaneseReading": "うでどけいがやっとみつかったよ。",
+        "meaningVi": "Cuối cùng cũng tìm thấy đồng hồ đeo tay rồi.",
+        "meaningEn": "My watch finally turned up.",
+        "targetText": "腕時計",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "父の腕時計はまだ動いています。",
+        "japaneseReading": "ちちのうでどけいはまだうごいています。",
+        "meaningVi": "Đồng hồ của bố tôi vẫn chạy.",
+        "meaningEn": "My dad’s watch still works.",
+        "targetText": "腕時計",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "腕時計を見ながら、電車を待ちました。",
+        "japaneseReading": "うでどけいをみながら、でんしゃをまちました。",
+        "meaningVi": "Tôi vừa đợi tàu vừa nhìn đồng hồ đeo tay.",
+        "meaningEn": "I kept checking my watch as I waited for the train.",
+        "targetText": "腕時計",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "スーツの内側のポケットで腕時計を見つけました。",
+        "japaneseReading": "スーツのうちがわのポケットでうでどけいをみつけました。",
+        "meaningVi": "Tôi tìm thấy đồng hồ đeo tay trong túi trong của bộ com lê.",
+        "meaningEn": "I found my watch in the inside pocket of my suit.",
+        "targetText": "腕時計",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "指",
+    "normalizedWord": "指",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 23
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ゆび",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "ngón tay",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "finger",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この辺で指に合うサイズを探しています。",
+        "japaneseReading": "このへんでゆびにあうサイズをさがしています。",
+        "meaningVi": "Tôi đang tìm quanh đây một cỡ vừa ngón tay mình.",
+        "meaningEn": "I’m looking around here for a size that fits my finger.",
+        "targetText": "指",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "その指、どうしたの？痛い？",
+        "japaneseReading": "そのゆび、どうしたの？いたい？",
+        "meaningVi": "Ngón tay ấy bị sao thế? Đau không?",
+        "meaningEn": "What happened to that finger? Does it hurt?",
+        "targetText": "指",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "小さな女の子が指を一本出しました。",
+        "japaneseReading": "ちいさなおんなのこがゆびをいっぽんだしました。",
+        "meaningVi": "Bé gái nhỏ giơ một ngón tay.",
+        "meaningEn": "The little girl held up one finger.",
+        "targetText": "指",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "指で地図の駅を示してください。",
+        "japaneseReading": "ゆびでちずのえきをしめしてください。",
+        "meaningVi": "Xin dùng ngón tay chỉ vị trí ga trên bản đồ.",
+        "meaningEn": "Please point to the station on the map.",
+        "targetText": "指",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "指を切ったので、今日は料理ができません。",
+        "japaneseReading": "ゆびをきったので、きょうはりょうりができません。",
+        "meaningVi": "Tôi bị đứt tay nên hôm nay không nấu được.",
+        "meaningEn": "I cut my finger, so I can’t cook today.",
+        "targetText": "指",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "手袋を外すと、指が冷たくなりました。",
+        "japaneseReading": "てぶくろをはずすと、ゆびがつめたくなりました。",
+        "meaningVi": "Tháo găng tay ra, các ngón tay tôi lạnh đi.",
+        "meaningEn": "My fingers got cold when I took off my gloves.",
+        "targetText": "指",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ピアノを弾くときは指をよく動かします。",
+        "japaneseReading": "ピアノをひくときはゆびをよくうごかします。",
+        "meaningVi": "Khi chơi piano các ngón tay hoạt động nhiều.",
+        "meaningEn": "Your fingers move a lot when you play the piano.",
+        "targetText": "指",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "その指に何をつけているの？",
+        "japaneseReading": "そのゆびになにをつけているの？",
+        "meaningVi": "Cậu đeo gì ở ngón tay ấy thế?",
+        "meaningEn": "What are you wearing on that finger?",
+        "targetText": "指",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "小さい子が指を口に入れています。",
+        "japaneseReading": "ちいさいこがゆびをくちにいれています。",
+        "meaningVi": "Em bé đang cho ngón tay vào miệng.",
+        "meaningEn": "The little child has a finger in their mouth.",
+        "targetText": "指",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "指に絵の具がついていますよ。",
+        "japaneseReading": "ゆびにえのぐがついていますよ。",
+        "meaningVi": "Ngón tay bạn dính màu vẽ kìa.",
+        "meaningEn": "You’ve got paint on your finger.",
+        "targetText": "指",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "首",
+    "normalizedWord": "首",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 24
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くび",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cổ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "neck",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "女の人が首を横に振りました。",
+        "japaneseReading": "おんなのひとがくびをよこにふりました。",
+        "meaningVi": "Người phụ nữ lắc đầu.",
+        "meaningEn": "The woman shook her head.",
+        "targetText": "首",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "茶色の犬の首に丸い札がついています。",
+        "japaneseReading": "ちゃいろのいぬのくびにまるいふだがついています。",
+        "meaningVi": "Trên cổ chó nâu có đeo thẻ tròn.",
+        "meaningEn": "The brown dog has a round tag on its neck.",
+        "targetText": "首",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "首と肩が痛いので、少し休みます。",
+        "japaneseReading": "くびとかたがいたいので、すこしやすみます。",
+        "meaningVi": "Tôi đau cổ và vai nên sẽ nghỉ một chút.",
+        "meaningEn": "My neck and shoulders hurt, so I’ll take a short break.",
+        "targetText": "首",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "首にタオルをかけて走りました。",
+        "japaneseReading": "くびにタオルをかけてはしりました。",
+        "meaningVi": "Tôi vắt khăn quanh cổ rồi chạy.",
+        "meaningEn": "I went for a run with a towel around my neck.",
+        "targetText": "首",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "父は何も言わずに首を振りました。",
+        "japaneseReading": "ちちはなにもいわずにくびをふりました。",
+        "meaningVi": "Bố lắc đầu không nói gì.",
+        "meaningEn": "Dad shook his head without saying anything.",
+        "targetText": "首",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "首の長い動物は何ですか。",
+        "japaneseReading": "くびのながいどうぶつはなんですか。",
+        "meaningVi": "Con vật cổ dài là con gì?",
+        "meaningEn": "What animal has a long neck?",
+        "targetText": "首",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "首をゆっくり右に向けてください。",
+        "japaneseReading": "くびをゆっくりみぎにむけてください。",
+        "meaningVi": "Hãy từ từ xoay cổ sang phải.",
+        "meaningEn": "Slowly turn your head to the right.",
+        "targetText": "首",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "このシャツは首のところがきついです。",
+        "japaneseReading": "このシャツはくびのところがきついです。",
+        "meaningVi": "Áo sơ mi này chật ở cổ.",
+        "meaningEn": "This shirt is tight around the neck.",
+        "targetText": "首",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "カメラを首から外してください。",
+        "japaneseReading": "カメラをくびからはずしてください。",
+        "meaningVi": "Xin tháo máy ảnh đang đeo ở cổ.",
+        "meaningEn": "Please take the camera off your neck.",
+        "targetText": "首",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "風が冷たいから首を暖かくしてね。",
+        "japaneseReading": "かぜがつめたいからくびをあたたかくしてね。",
+        "meaningVi": "Gió lạnh đấy, giữ ấm cổ nhé.",
+        "meaningEn": "The wind’s cold, so keep your neck warm.",
+        "targetText": "首",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "肩",
+    "normalizedWord": "肩",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 25
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かた",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vai",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "shoulder",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "このワンピースは肩が少しきついです。",
+        "japaneseReading": "このワンピースはかたがすこしきついです。",
+        "meaningVi": "Váy liền này hơi chật ở vai.",
+        "meaningEn": "This dress is a little tight across the shoulders.",
+        "targetText": "肩",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "男の子はお父さんの肩に乗っています。",
+        "japaneseReading": "おとこのこはおとうさんのかたにのっています。",
+        "meaningVi": "Cậu bé đang ngồi trên vai bố.",
+        "meaningEn": "The boy is riding on his father’s shoulders.",
+        "targetText": "肩",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "スーツの肩のところが少し大きいです。",
+        "japaneseReading": "スーツのかたのところがすこしおおきいです。",
+        "meaningVi": "Bộ com lê hơi rộng phần vai.",
+        "meaningEn": "The suit is a little big in the shoulders.",
+        "targetText": "肩",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "首と肩が痛いので、少し休みます。",
+        "japaneseReading": "くびとかたがいたいので、すこしやすみます。",
+        "meaningVi": "Tôi đau cổ và vai nên sẽ nghỉ một chút.",
+        "meaningEn": "My neck and shoulders hurt, so I’ll take a short break.",
+        "targetText": "肩",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "かばんを肩にかけて、両手を空けます。",
+        "japaneseReading": "かばんをかたにかけて、りょうてをあけます。",
+        "meaningVi": "Tôi đeo túi lên vai để rảnh cả hai tay.",
+        "meaningEn": "I sling the bag over my shoulder to keep both hands free.",
+        "targetText": "肩",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "肩を軽くたたいて名前を呼びました。",
+        "japaneseReading": "かたをかるくたたいてなまえをよびました。",
+        "meaningVi": "Tôi vỗ nhẹ vai và gọi tên bạn ấy.",
+        "meaningEn": "I tapped her shoulder lightly and called her name.",
+        "targetText": "肩",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "重い荷物を持つと肩が疲れます。",
+        "japaneseReading": "おもいにもつをもつとかたがつかれます。",
+        "meaningVi": "Mang đồ nặng khiến vai tôi mỏi.",
+        "meaningEn": "My shoulders get tired when I carry heavy bags.",
+        "targetText": "肩",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "妹の髪は肩まであります。",
+        "japaneseReading": "いもうとのかみはかたまであります。",
+        "meaningVi": "Tóc em gái tôi dài đến vai.",
+        "meaningEn": "My sister’s hair comes down to her shoulders.",
+        "targetText": "肩",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "肩の力を抜いて、ゆっくり息をしてください。",
+        "japaneseReading": "かたのちからをぬいて、ゆっくりいきをしてください。",
+        "meaningVi": "Thả lỏng vai và thở chậm nhé.",
+        "meaningEn": "Relax your shoulders and breathe slowly.",
+        "targetText": "肩",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "肩のリボンを外すと、このワンピースは大人っぽく見えます。",
+        "japaneseReading": "かたのリボンをはずすと、このワンピースはおとなっぽくみえます。",
+        "meaningVi": "Tháo nơ vai ra thì chiếc váy trông chững chạc hơn.",
+        "meaningEn": "This dress looks more grown-up without the bow on the shoulder.",
+        "targetText": "肩",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "柱",
+    "normalizedWord": "柱",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 26
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はしら",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cột",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "pillar",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その柱の横で待っていてください。",
+        "japaneseReading": "そのはしらのよこでまっていてください。",
+        "meaningVi": "Xin chờ cạnh cây cột đó.",
+        "meaningEn": "Please wait beside that pillar.",
+        "targetText": "柱",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの柱のそばにいるのが兄です。",
+        "japaneseReading": "あのはしらのそばにいるのがあにです。",
+        "meaningVi": "Người đứng gần cây cột kia là anh tôi.",
+        "meaningEn": "The person near that pillar is my brother.",
+        "targetText": "柱",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "どの柱の前で会う約束でしたか。",
+        "japaneseReading": "どのはしらのまえであうやくそくでしたか。",
+        "meaningVi": "Mình đã hẹn gặp trước cột nào nhỉ?",
+        "meaningEn": "Which pillar did we agree to meet in front of?",
+        "targetText": "柱",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "男の人が二人、柱の向こうに立っています。",
+        "japaneseReading": "おとこのひとがふたり、はしらのむこうにたっています。",
+        "meaningVi": "Hai người đàn ông đang đứng bên kia cây cột.",
+        "meaningEn": "Two men are standing on the other side of the pillar.",
+        "targetText": "柱",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "柱のそばに四角い箱が置いてあります。",
+        "japaneseReading": "はしらのそばにしかくいはこがおいてあります。",
+        "meaningVi": "Có chiếc hộp vuông đặt cạnh cột.",
+        "meaningEn": "There’s a square box beside the pillar.",
+        "targetText": "柱",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "二階の柱の横で鍵を拾って、受付に届けました。",
+        "japaneseReading": "にかいのはしらのよこでかぎをひろって、うけつけにとどけました。",
+        "meaningVi": "Tôi nhặt được chìa khóa cạnh cột tầng hai và đem đến quầy tiếp tân.",
+        "meaningEn": "I found a key beside a pillar on the second floor and took it to reception.",
+        "targetText": "柱",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "一階の大きな柱の向こうに椅子があります。",
+        "japaneseReading": "いっかいのおおきなはしらのむこうにいすがあります。",
+        "meaningVi": "Có ghế phía sau cây cột lớn ở tầng một.",
+        "meaningEn": "There are chairs beyond the large pillar on the first floor.",
+        "targetText": "柱",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "柱に時計をかけるのを手伝ってください。",
+        "japaneseReading": "はしらにとけいをかけるのをてつだってください。",
+        "meaningVi": "Xin giúp tôi treo đồng hồ lên cột.",
+        "meaningEn": "Please help me hang the clock on the pillar.",
+        "targetText": "柱",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "人が多くて、柱の番号が見つかりません。",
+        "japaneseReading": "ひとがおおくて、はしらのばんごうがみつかりません。",
+        "meaningVi": "Đông người quá, tôi không tìm thấy số trên cột.",
+        "meaningEn": "It’s so crowded that I can’t find the pillar number.",
+        "targetText": "柱",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "子どもが柱の後ろから手を振っています。",
+        "japaneseReading": "こどもがはしらのうしろからてをふっています。",
+        "meaningVi": "Đứa trẻ đang vẫy tay từ sau cột.",
+        "meaningEn": "A child is waving from behind a pillar.",
+        "targetText": "柱",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "階",
+    "normalizedWord": "階",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 27
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tầng",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "floor",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "COUNTER"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この階にはお手洗いがありません。",
+        "japaneseReading": "このかいにはおてあらいがありません。",
+        "meaningVi": "Tầng này không có nhà vệ sinh.",
+        "meaningEn": "There are no restrooms on this floor.",
+        "targetText": "階",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの階で降りますか。",
+        "japaneseReading": "どのかいでおりますか。",
+        "meaningVi": "Bạn xuống tầng nào?",
+        "meaningEn": "Which floor are you getting off at?",
+        "targetText": "階",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "二階の柱の横で鍵を拾って、受付に届けました。",
+        "japaneseReading": "にかいのはしらのよこでかぎをひろって、うけつけにとどけました。",
+        "meaningVi": "Tôi nhặt được chìa khóa cạnh cột tầng hai và đem đến quầy tiếp tân.",
+        "meaningEn": "I found a key beside a pillar on the second floor and took it to reception.",
+        "targetText": "階",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "一階の大きな柱の向こうに椅子があります。",
+        "japaneseReading": "いっかいのおおきなはしらのむこうにいすがあります。",
+        "meaningVi": "Có ghế phía sau cây cột lớn ở tầng một.",
+        "meaningEn": "There are chairs beyond the large pillar on the first floor.",
+        "targetText": "階",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "荷物は何階で預けるんですか。",
+        "japaneseReading": "にもつはなんがいであずけるんですか。",
+        "meaningVi": "Mình gửi hành lý ở tầng mấy ạ?",
+        "meaningEn": "What floor do I leave my bags on?",
+        "targetText": "階",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "三階までこの箱を持って行きましょうか。",
+        "japaneseReading": "さんがいまでこのはこをもっていきましょうか。",
+        "meaningVi": "Tôi mang hộp này lên tầng ba giúp nhé?",
+        "meaningEn": "Shall I carry this box up to the third floor?",
+        "targetText": "階",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "売り場は一階から二階に変わりました。",
+        "japaneseReading": "うりばはいっかいからにかいにかわりました。",
+        "meaningVi": "Quầy bán hàng đã chuyển từ tầng một lên tầng hai.",
+        "meaningEn": "The sales counter moved from the first floor to the second.",
+        "targetText": "階",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "二階の窓から旗を振りました。",
+        "japaneseReading": "にかいのまどからはたをふりました。",
+        "meaningVi": "Tôi vẫy cờ từ cửa sổ tầng hai.",
+        "meaningEn": "I waved a flag from a second-floor window.",
+        "targetText": "階",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "このホテルは何階までありますか。",
+        "japaneseReading": "このホテルはなんがいまでありますか。",
+        "meaningVi": "Khách sạn này có mấy tầng ạ?",
+        "meaningEn": "How many floors does this hotel have?",
+        "targetText": "階",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "四階の事務所まで書類を届けてくれますか。",
+        "japaneseReading": "よんかいのじむしょまでしょるいをとどけてくれますか。",
+        "meaningVi": "Bạn chuyển giấy tờ lên văn phòng tầng bốn giúp nhé?",
+        "meaningEn": "Could you take the documents to the fourth-floor office?",
+        "targetText": "階",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "横",
+    "normalizedWord": "横",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 28
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よこ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bên cạnh, chiều ngang",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "side, width",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その柱の横で待っていてください。",
+        "japaneseReading": "そのはしらのよこでまっていてください。",
+        "meaningVi": "Xin chờ cạnh cây cột đó.",
+        "meaningEn": "Please wait beside that pillar.",
+        "targetText": "横",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "女の人が首を横に振りました。",
+        "japaneseReading": "おんなのひとがくびをよこにふりました。",
+        "meaningVi": "Người phụ nữ lắc đầu.",
+        "meaningEn": "The woman shook her head.",
+        "targetText": "横",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "丸いテーブルの横で財布を見つけました。",
+        "japaneseReading": "まるいテーブルのよこでさいふをみつけました。",
+        "meaningVi": "Tôi tìm thấy ví bên cạnh bàn tròn.",
+        "meaningEn": "I found a wallet next to the round table.",
+        "targetText": "横",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "四角い時計の横に小さい写真を置きました。",
+        "japaneseReading": "しかくいとけいのよこにちいさいしゃしんをおきました。",
+        "meaningVi": "Tôi đặt tấm ảnh nhỏ cạnh đồng hồ vuông.",
+        "meaningEn": "I put a small photo beside the square clock.",
+        "targetText": "横",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "二階の柱の横で鍵を拾って、受付に届けました。",
+        "japaneseReading": "にかいのはしらのよこでかぎをひろって、うけつけにとどけました。",
+        "meaningVi": "Tôi nhặt được chìa khóa cạnh cột tầng hai và đem đến quầy tiếp tân.",
+        "meaningEn": "I found a key beside a pillar on the second floor and took it to reception.",
+        "targetText": "横",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "机の横に大切な物を置かないで。",
+        "japaneseReading": "つくえのよこにたいせつなものをおかないで。",
+        "meaningVi": "Đừng để đồ quan trọng cạnh bàn.",
+        "meaningEn": "Don’t leave valuables beside the desk.",
+        "targetText": "横",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "写真は横にして見てください。",
+        "japaneseReading": "しゃしんはよこにしてみてください。",
+        "meaningVi": "Xin xoay ảnh nằm ngang để xem.",
+        "meaningEn": "Turn the photo sideways to view it.",
+        "targetText": "横",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "私の横に座っていた人をやっと見つけました。",
+        "japaneseReading": "わたしのよこにすわっていたひとをやっとみつけました。",
+        "meaningVi": "Cuối cùng tôi cũng tìm thấy người đã ngồi cạnh mình.",
+        "meaningEn": "I finally found the person who’d been sitting next to me.",
+        "targetText": "横",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "箱の横の長さを測りました。",
+        "japaneseReading": "はこのよこのながさをはかりました。",
+        "meaningVi": "Tôi đo chiều ngang của hộp.",
+        "meaningEn": "I measured the width of the box.",
+        "targetText": "横",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "二人は横に並んで歩いています。",
+        "japaneseReading": "ふたりはよこにならんであるいています。",
+        "meaningVi": "Hai người đang đi bộ cạnh nhau.",
+        "meaningEn": "The two are walking side by side.",
+        "targetText": "横",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "そば",
+    "normalizedWord": "そば",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 29
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そば",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "gần, bên cạnh",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "beside",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの柱のそばにいるのが兄です。",
+        "japaneseReading": "あのはしらのそばにいるのがあにです。",
+        "meaningVi": "Người đứng gần cây cột kia là anh tôi.",
+        "meaningEn": "The person near that pillar is my brother.",
+        "targetText": "そば",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "窓のそばの女の人に聞いてください。",
+        "japaneseReading": "まどのそばのおんなのひとにきいてください。",
+        "meaningVi": "Xin hỏi người phụ nữ cạnh cửa sổ.",
+        "meaningEn": "Please ask the woman by the window.",
+        "targetText": "そば",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "女の子は学校の門のそばで友達を待っていました。",
+        "japaneseReading": "おんなのこはがっこうのもんのそばでともだちをまっていました。",
+        "meaningVi": "Cô bé đợi bạn cạnh cổng trường.",
+        "meaningEn": "The girl was waiting for a friend by the school gate.",
+        "targetText": "そば",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "柱のそばに四角い箱が置いてあります。",
+        "japaneseReading": "はしらのそばにしかくいはこがおいてあります。",
+        "meaningVi": "Có chiếc hộp vuông đặt cạnh cột.",
+        "meaningEn": "There’s a square box beside the pillar.",
+        "targetText": "そば",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "駅のそばで新しい店を見つけたよ。",
+        "japaneseReading": "えきのそばであたらしいみせをみつけたよ。",
+        "meaningVi": "Mình tìm thấy một quán mới gần ga.",
+        "meaningEn": "I found a new place near the station.",
+        "targetText": "そば",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "犬はいつも私のそばにいます。",
+        "japaneseReading": "いぬはいつもわたしのそばにいます。",
+        "meaningVi": "Chó nhà tôi luôn ở bên tôi.",
+        "meaningEn": "My dog is always by my side.",
+        "targetText": "そば",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "母のそばを離れないでね。",
+        "japaneseReading": "ははのそばをはなれないでね。",
+        "meaningVi": "Con đừng rời mẹ nhé.",
+        "meaningEn": "Stay close to Mom, okay?",
+        "targetText": "そば",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "窓のそばで本を読んでいます。",
+        "japaneseReading": "まどのそばでほんをよんでいます。",
+        "meaningVi": "Tôi đang đọc sách bên cửa sổ.",
+        "meaningEn": "I’m reading by the window.",
+        "targetText": "そば",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "財布はベッドのそばで見つかりました。",
+        "japaneseReading": "さいふはベッドのそばでみつかりました。",
+        "meaningVi": "Ví được tìm thấy cạnh giường.",
+        "meaningEn": "The wallet turned up beside the bed.",
+        "targetText": "そば",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "家のそばに荷物を預ける場所があります。",
+        "japaneseReading": "いえのそばににもつをあずけるばしょがあります。",
+        "meaningVi": "Gần nhà tôi có chỗ gửi hành lý.",
+        "meaningEn": "There’s a luggage storage service near my house.",
+        "targetText": "そば",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "向こう",
+    "normalizedWord": "向こう",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 30
+      }
+    ],
+    "readings": [
+      {
+        "reading": "むこう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "phía bên kia",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "far side",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの赤い車の向こうに駅があります。",
+        "japaneseReading": "あのあかいくるまのむこうにえきがあります。",
+        "meaningVi": "Ga ở phía bên kia chiếc xe đỏ kia.",
+        "meaningEn": "The station is beyond that red car.",
+        "targetText": "向こう",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "男の人が二人、柱の向こうに立っています。",
+        "japaneseReading": "おとこのひとがふたり、はしらのむこうにたっています。",
+        "meaningVi": "Hai người đàn ông đang đứng bên kia cây cột.",
+        "meaningEn": "Two men are standing on the other side of the pillar.",
+        "targetText": "向こう",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "男の人の声がドアの向こうからしました。",
+        "japaneseReading": "おとこのひとのこえがドアのむこうからしました。",
+        "meaningVi": "Có tiếng đàn ông từ phía bên kia cửa.",
+        "meaningEn": "I heard a man’s voice on the other side of the door.",
+        "targetText": "向こう",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "あの四角い建物の向こうが学校です。",
+        "japaneseReading": "あのしかくいたてもののむこうががっこうです。",
+        "meaningVi": "Trường nằm sau tòa nhà vuông kia.",
+        "meaningEn": "The school is beyond that square building.",
+        "targetText": "向こう",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "一階の大きな柱の向こうに椅子があります。",
+        "japaneseReading": "いっかいのおおきなはしらのむこうにいすがあります。",
+        "meaningVi": "Có ghế phía sau cây cột lớn ở tầng một.",
+        "meaningEn": "There are chairs beyond the large pillar on the first floor.",
+        "targetText": "向こう",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "道の向こうで友達が手を振っています。",
+        "japaneseReading": "みちのむこうでともだちがてをふっています。",
+        "meaningVi": "Bạn tôi vẫy tay ở bên kia đường.",
+        "meaningEn": "My friend is waving from across the road.",
+        "targetText": "向こう",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "川の向こうに住んでいる人に届けます。",
+        "japaneseReading": "かわのむこうにすんでいるひとにとどけます。",
+        "meaningVi": "Tôi sẽ giao cho người sống bên kia sông.",
+        "meaningEn": "I’ll deliver it to someone who lives across the river.",
+        "targetText": "向こう",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ここは暗いから向こうで写真を撮ろう。",
+        "japaneseReading": "ここはくらいからむこうでしゃしんをとろう。",
+        "meaningVi": "Ở đây tối nên sang kia chụp ảnh nhé.",
+        "meaningEn": "It’s dark here. Let’s take a photo over there.",
+        "targetText": "向こう",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "山の向こうに海が見えます。",
+        "japaneseReading": "やまのむこうにうみがみえます。",
+        "meaningVi": "Có thể nhìn thấy biển phía bên kia núi.",
+        "meaningEn": "You can see the sea beyond the mountains.",
+        "targetText": "向こう",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "向こうから走ってくる人は誰？",
+        "japaneseReading": "むこうからはしってくるひとはだれ？",
+        "meaningVi": "Ai đang chạy tới từ đằng kia vậy?",
+        "meaningEn": "Who’s running over from over there?",
+        "targetText": "向こう",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "電話の向こうで赤ちゃんが泣いていました。",
+        "japaneseReading": "でんわのむこうであかちゃんがないていました。",
+        "meaningVi": "Có tiếng em bé khóc ở đầu dây bên kia.",
+        "meaningEn": "A baby was crying on the other end of the line.",
+        "targetText": "向こう",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "物",
+    "normalizedWord": "物",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 31
+      }
+    ],
+    "readings": [
+      {
+        "reading": "もの",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đồ vật",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "thing",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この腕時計は父が若いころに買った物です。",
+        "japaneseReading": "このうでどけいはちちがわかいころにかったものです。",
+        "meaningVi": "Chiếc đồng hồ đeo tay này là đồ bố tôi mua thời trẻ.",
+        "meaningEn": "My father bought this watch when he was young.",
+        "targetText": "物",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "男の人が重い物を持って階段を上がっています。",
+        "japaneseReading": "おとこのひとがおもいものをもってかいだんをあがっています。",
+        "meaningVi": "Một người đàn ông đang mang vật nặng lên cầu thang.",
+        "meaningEn": "A man is carrying something heavy up the stairs.",
+        "targetText": "物",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "四角い物を入れるポケットがほしい。",
+        "japaneseReading": "しかくいものをいれるポケットがほしい。",
+        "meaningVi": "Mình muốn có túi áo để đựng vật hình vuông.",
+        "meaningEn": "I want a pocket for carrying something square.",
+        "targetText": "物",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "小さい物は内側のポケットに入れましょう。",
+        "japaneseReading": "ちいさいものはうちがわのポケットにいれましょう。",
+        "meaningVi": "Để đồ nhỏ vào túi bên trong nhé.",
+        "meaningEn": "Keep small items in the inside pocket.",
+        "targetText": "物",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "机の横に大切な物を置かないで。",
+        "japaneseReading": "つくえのよこにたいせつなものをおかないで。",
+        "meaningVi": "Đừng để đồ quan trọng cạnh bàn.",
+        "meaningEn": "Don’t leave valuables beside the desk.",
+        "targetText": "物",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "壊れやすい物は自分で持ちます。",
+        "japaneseReading": "こわれやすいものはじぶんでもちます。",
+        "meaningVi": "Đồ dễ vỡ tôi sẽ tự cầm.",
+        "meaningEn": "I’ll carry the fragile things myself.",
+        "targetText": "物",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "なくした物の名前を書いてください。",
+        "japaneseReading": "なくしたもののなまえをかいてください。",
+        "meaningVi": "Xin ghi tên đồ bị mất.",
+        "meaningEn": "Please write down what you lost.",
+        "targetText": "物",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "人の物を勝手に使わないで。",
+        "japaneseReading": "ひとのものをかってにつかわないで。",
+        "meaningVi": "Đừng tự ý dùng đồ người khác.",
+        "meaningEn": "Don’t use other people’s things without asking.",
+        "targetText": "物",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "預けた物を取りに来ました。",
+        "japaneseReading": "あずけたものをとりにきました。",
+        "meaningVi": "Tôi đến lấy đồ đã gửi.",
+        "meaningEn": "I’m here to collect the items I left in your care.",
+        "targetText": "物",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "必要な物だけ机の上に出してください。",
+        "japaneseReading": "ひつようなものだけつくえのうえにだしてください。",
+        "meaningVi": "Chỉ lấy những thứ cần thiết đặt lên bàn nhé.",
+        "meaningEn": "Put only the things you need on the desk.",
+        "targetText": "物",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "持つ",
+    "normalizedWord": "持つ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 32
+      }
+    ],
+    "readings": [
+      {
+        "reading": "もつ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cầm, mang",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "hold, carry",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その茶色のかばんを持ってもらえますか。",
+        "japaneseReading": "そのちゃいろのかばんをもってもらえますか。",
+        "meaningVi": "Bạn cầm giúp tôi chiếc túi nâu đó được không?",
+        "meaningEn": "Could you hold that brown bag for me?",
+        "targetText": "持って",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "男の人が重い物を持って階段を上がっています。",
+        "japaneseReading": "おとこのひとがおもいものをもってかいだんをあがっています。",
+        "meaningVi": "Một người đàn ông đang mang vật nặng lên cầu thang.",
+        "meaningEn": "A man is carrying something heavy up the stairs.",
+        "targetText": "持って",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "女の子は人形をしっかり持っていました。",
+        "japaneseReading": "おんなのこはにんぎょうをしっかりもっていました。",
+        "meaningVi": "Bé gái ôm chặt búp bê.",
+        "meaningEn": "The little girl held on tight to her doll.",
+        "targetText": "持って",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "寒くなるから上着を持って行こう。",
+        "japaneseReading": "さむくなるからうわぎをもっていこう。",
+        "meaningVi": "Trời sẽ lạnh nên mang áo khoác đi nhé.",
+        "meaningEn": "Let’s take jackets because it’s going to get cold.",
+        "targetText": "持って",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "重い荷物を持つと肩が疲れます。",
+        "japaneseReading": "おもいにもつをもつとかたがつかれます。",
+        "meaningVi": "Mang đồ nặng khiến vai tôi mỏi.",
+        "meaningEn": "My shoulders get tired when I carry heavy bags.",
+        "targetText": "持つ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "三階までこの箱を持って行きましょうか。",
+        "japaneseReading": "さんがいまでこのはこをもっていきましょうか。",
+        "meaningVi": "Tôi mang hộp này lên tầng ba giúp nhé?",
+        "meaningEn": "Shall I carry this box up to the third floor?",
+        "targetText": "持って",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "壊れやすい物は自分で持ちます。",
+        "japaneseReading": "こわれやすいものはじぶんでもちます。",
+        "meaningVi": "Đồ dễ vỡ tôi sẽ tự cầm.",
+        "meaningEn": "I’ll carry the fragile things myself.",
+        "targetText": "持ちます",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "大きな傘を持った人を見つけましたか。",
+        "japaneseReading": "おおきなかさをもったひとをみつけましたか。",
+        "meaningVi": "Bạn đã tìm thấy người cầm ô to chưa?",
+        "meaningEn": "Did you find the person holding a large umbrella?",
+        "targetText": "持った",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "今日は何も持っていません。",
+        "japaneseReading": "きょうはなにももっていません。",
+        "meaningVi": "Hôm nay tôi không mang gì cả.",
+        "meaningEn": "I’m not carrying anything today.",
+        "targetText": "持って",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "かばんは私が持ちましょう。",
+        "japaneseReading": "かばんはわたしがもちましょう。",
+        "meaningVi": "Để tôi xách túi nhé.",
+        "meaningEn": "Let me carry the bag.",
+        "targetText": "持ちましょう",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "かける",
+    "normalizedWord": "かける",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 33
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かける",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "đeo (kính), treo",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "put on glasses, hang",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "眼鏡をかけた女の人が手を振っています。",
+        "japaneseReading": "めがねをかけたおんなのひとがてをふっています。",
+        "meaningVi": "Người phụ nữ đeo kính đang vẫy tay.",
+        "meaningEn": "The woman wearing glasses is waving.",
+        "targetText": "かけた",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "丸い眼鏡をかけると若いころの姉に似ている。",
+        "japaneseReading": "まるいめがねをかけるとわかいころのあねににている。",
+        "meaningVi": "Đeo kính tròn vào trông giống chị tôi hồi trẻ.",
+        "meaningEn": "With round glasses on, she looks like my sister when she was young.",
+        "targetText": "かける",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "四角い眼鏡をかけているのが店長です。",
+        "japaneseReading": "しかくいめがねをかけているのがてんちょうです。",
+        "meaningVi": "Người đeo kính vuông là quản lý cửa hàng.",
+        "meaningEn": "The one wearing square glasses is the store manager.",
+        "targetText": "かけて",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "上着を脱いで、壁にかけました。",
+        "japaneseReading": "うわぎをぬいで、かべにかけました。",
+        "meaningVi": "Tôi cởi áo khoác rồi treo lên tường.",
+        "meaningEn": "I took off my jacket and hung it on the wall.",
+        "targetText": "かけました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "首にタオルをかけて走りました。",
+        "japaneseReading": "くびにタオルをかけてはしりました。",
+        "meaningVi": "Tôi vắt khăn quanh cổ rồi chạy.",
+        "meaningEn": "I went for a run with a towel around my neck.",
+        "targetText": "かけて",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "かばんを肩にかけて、両手を空けます。",
+        "japaneseReading": "かばんをかたにかけて、りょうてをあけます。",
+        "meaningVi": "Tôi đeo túi lên vai để rảnh cả hai tay.",
+        "meaningEn": "I sling the bag over my shoulder to keep both hands free.",
+        "targetText": "かけて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "柱に時計をかけるのを手伝ってください。",
+        "japaneseReading": "はしらにとけいをかけるのをてつだってください。",
+        "meaningVi": "Xin giúp tôi treo đồng hồ lên cột.",
+        "meaningEn": "Please help me hang the clock on the pillar.",
+        "targetText": "かける",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "眼鏡を外して、サングラスをかけました。",
+        "japaneseReading": "めがねをはずして、サングラスをかけました。",
+        "meaningVi": "Tôi tháo kính thường rồi đeo kính râm.",
+        "meaningEn": "I took off my glasses and put on sunglasses.",
+        "targetText": "かけました",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "仕事のときだけ眼鏡をかけます。",
+        "japaneseReading": "しごとのときだけめがねをかけます。",
+        "meaningVi": "Tôi chỉ đeo kính khi làm việc.",
+        "meaningEn": "I only wear glasses for work.",
+        "targetText": "かけます",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "コートをここにかけてもいいですか。",
+        "japaneseReading": "コートをここにかけてもいいですか。",
+        "meaningVi": "Tôi treo áo khoác ở đây được không?",
+        "meaningEn": "May I hang my coat here?",
+        "targetText": "かけて",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "鍵をなくさないように、ここにかけています。",
+        "japaneseReading": "かぎをなくさないように、ここにかけています。",
+        "meaningVi": "Tôi treo chìa khóa ở đây cho khỏi mất.",
+        "meaningEn": "I hang my keys here so I don’t lose them.",
+        "targetText": "かけて",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "振る",
+    "normalizedWord": "振る",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 34
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "vẫy, lắc",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "wave, shake",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの男の人、こっちに手を振ってるよ。",
+        "japaneseReading": "あのおとこのひと、こっちにてをふってるよ。",
+        "meaningVi": "Người đàn ông kia đang vẫy tay về phía mình kìa.",
+        "meaningEn": "That man over there is waving at us.",
+        "targetText": "振って",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "女の人が首を横に振りました。",
+        "japaneseReading": "おんなのひとがくびをよこにふりました。",
+        "meaningVi": "Người phụ nữ lắc đầu.",
+        "meaningEn": "The woman shook her head.",
+        "targetText": "振りました",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "眼鏡をかけた女の人が手を振っています。",
+        "japaneseReading": "めがねをかけたおんなのひとがてをふっています。",
+        "meaningVi": "Người phụ nữ đeo kính đang vẫy tay.",
+        "meaningEn": "The woman wearing glasses is waving.",
+        "targetText": "振って",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "男の子が犬に向かって手を振った。",
+        "japaneseReading": "おとこのこがいぬにむかっててをふった。",
+        "meaningVi": "Bé trai vẫy tay về phía chú chó.",
+        "meaningEn": "The boy waved at the dog.",
+        "targetText": "振った",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "一番若い選手が両手を振っています。",
+        "japaneseReading": "いちばんわかいせんしゅがりょうてをふっています。",
+        "meaningVi": "Vận động viên trẻ nhất đang vẫy cả hai tay.",
+        "meaningEn": "The youngest player is waving both hands.",
+        "targetText": "振って",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "父は何も言わずに首を振りました。",
+        "japaneseReading": "ちちはなにもいわずにくびをふりました。",
+        "meaningVi": "Bố lắc đầu không nói gì.",
+        "meaningEn": "Dad shook his head without saying anything.",
+        "targetText": "振りました",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "子どもが柱の後ろから手を振っています。",
+        "japaneseReading": "こどもがはしらのうしろからてをふっています。",
+        "meaningVi": "Đứa trẻ đang vẫy tay từ sau cột.",
+        "meaningEn": "A child is waving from behind a pillar.",
+        "targetText": "振って",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "二階の窓から旗を振りました。",
+        "japaneseReading": "にかいのまどからはたをふりました。",
+        "meaningVi": "Tôi vẫy cờ từ cửa sổ tầng hai.",
+        "meaningEn": "I waved a flag from a second-floor window.",
+        "targetText": "振りました",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "道の向こうで友達が手を振っています。",
+        "japaneseReading": "みちのむこうでともだちがてをふっています。",
+        "meaningVi": "Bạn tôi vẫy tay ở bên kia đường.",
+        "meaningEn": "My friend is waving from across the road.",
+        "targetText": "振って",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "よく振ってから飲んでください。",
+        "japaneseReading": "よくふってからのんでください。",
+        "meaningVi": "Hãy lắc kỹ trước khi uống.",
+        "meaningEn": "Shake well before drinking.",
+        "targetText": "振って",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "似合う",
+    "normalizedWord": "似合う",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 35
+      }
+    ],
+    "readings": [
+      {
+        "reading": "にあう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "hợp với",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "suit, look good on",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この青い上着、私に似合う？",
+        "japaneseReading": "このあおいうわぎ、わたしににあう？",
+        "meaningVi": "Áo khoác xanh này hợp với mình không?",
+        "meaningEn": "Does this blue jacket suit me?",
+        "targetText": "似合う",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "そのスーツ、よく似合ってるよ。",
+        "japaneseReading": "そのスーツ、よくにあってるよ。",
+        "meaningVi": "Bộ com lê đó hợp với cậu lắm.",
+        "meaningEn": "That suit looks great on you.",
+        "targetText": "似合って",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "どの色が一番似合いますか。",
+        "japaneseReading": "どのいろがいちばんにあいますか。",
+        "meaningVi": "Màu nào hợp với tôi nhất?",
+        "meaningEn": "Which color suits me best?",
+        "targetText": "似合います",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "白のワンピースが女の子によく似合います。",
+        "japaneseReading": "しろのワンピースがおんなのこによくにあいます。",
+        "meaningVi": "Chiếc váy trắng rất hợp với bé gái.",
+        "meaningEn": "The white dress suits the girl very well.",
+        "targetText": "似合います",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あの若い先生には黒のスーツが似合います。",
+        "japaneseReading": "あのわかいせんせいにはくろのスーツがにあいます。",
+        "meaningVi": "Bộ com lê đen hợp với thầy giáo trẻ kia.",
+        "meaningEn": "That young teacher looks good in a black suit.",
+        "targetText": "似合います",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "ほかの色より黒のほうが私に似合うと思います。",
+        "japaneseReading": "ほかのいろよりくろのほうがわたしににあうとおもいます。",
+        "meaningVi": "Tôi thấy mình hợp màu đen hơn các màu khác.",
+        "meaningEn": "I think black suits me better than the other colors.",
+        "targetText": "似合う",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "花の模様のワンピースがよく似合っています。",
+        "japaneseReading": "はなのもようのワンピースがよくにあっています。",
+        "meaningVi": "Váy liền họa tiết hoa rất hợp với bạn.",
+        "meaningEn": "That floral dress looks great on you.",
+        "targetText": "似合って",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "短い髪も似合うね。",
+        "japaneseReading": "みじかいかみもにあうね。",
+        "meaningVi": "Tóc ngắn cũng hợp với cậu đấy.",
+        "meaningEn": "Short hair suits you too.",
+        "targetText": "似合う",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "似合わない色はあまり買いません。",
+        "japaneseReading": "にあわないいろはあまりかいません。",
+        "meaningVi": "Tôi ít khi mua màu không hợp với mình.",
+        "meaningEn": "I rarely buy colors that don’t suit me.",
+        "targetText": "似合わない",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "母に似合う帽子を見つけた。",
+        "japaneseReading": "ははににあうぼうしをみつけた。",
+        "meaningVi": "Mình đã tìm được chiếc mũ hợp với mẹ.",
+        "meaningEn": "I found a hat that suits Mom.",
+        "targetText": "似合う",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "似る",
+    "normalizedWord": "似る",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 36
+      }
+    ],
+    "readings": [
+      {
+        "reading": "にる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "giống",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "resemble",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その女の子はお母さんに似ていますね。",
+        "japaneseReading": "そのおんなのこはおかあさんににていますね。",
+        "meaningVi": "Bé gái ấy giống mẹ nhỉ.",
+        "meaningEn": "That girl looks like her mother, doesn’t she?",
+        "targetText": "似て",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの写真を見ても、父と私は似ているね。",
+        "japaneseReading": "どのしゃしんをみても、ちちとわたしはにているね。",
+        "meaningVi": "Nhìn ảnh nào cũng thấy bố và mình giống nhau nhỉ.",
+        "meaningEn": "Dad and I look alike in every photo, don’t we?",
+        "targetText": "似て",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "黒い眼鏡の女の子は私によく似ています。",
+        "japaneseReading": "くろいめがねのおんなのこはわたしによくにています。",
+        "meaningVi": "Cô bé đeo kính đen trông rất giống tôi.",
+        "meaningEn": "The girl in black glasses looks a lot like me.",
+        "targetText": "似て",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "若いときの父と兄は顔がよく似ています。",
+        "japaneseReading": "わかいときのちちとあにはかおがよくにています。",
+        "meaningVi": "Anh trai tôi rất giống bố thời trẻ.",
+        "meaningEn": "My brother looks a lot like my father did when he was young.",
+        "targetText": "似て",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "丸い眼鏡をかけると若いころの姉に似ている。",
+        "japaneseReading": "まるいめがねをかけるとわかいころのあねににている。",
+        "meaningVi": "Đeo kính tròn vào trông giống chị tôi hồi trẻ.",
+        "meaningEn": "With round glasses on, she looks like my sister when she was young.",
+        "targetText": "似て",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この皿の模様は祖母の着物に似ています。",
+        "japaneseReading": "このさらのもようはそぼのきものににています。",
+        "meaningVi": "Họa tiết trên đĩa này giống hoa văn áo kimono của bà.",
+        "meaningEn": "The pattern on this plate resembles the one on Grandma’s kimono.",
+        "targetText": "似て",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "犬の背中の模様はハートに似ています。",
+        "japaneseReading": "いぬのせなかのもようはハートににています。",
+        "meaningVi": "Đốm trên lưng chó trông giống hình trái tim.",
+        "meaningEn": "The marking on the dog’s back looks like a heart.",
+        "targetText": "似て",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "よく似たかばんが二つあります。",
+        "japaneseReading": "よくにたかばんがふたつあります。",
+        "meaningVi": "Có hai chiếc túi rất giống nhau.",
+        "meaningEn": "There are two very similar bags.",
+        "targetText": "似た",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "声が似ているので、電話では分かりません。",
+        "japaneseReading": "こえがにているので、でんわではわかりません。",
+        "meaningVi": "Giọng họ giống nhau nên qua điện thoại tôi không phân biệt được.",
+        "meaningEn": "Their voices sound alike, so I can’t tell them apart on the phone.",
+        "targetText": "似て",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "姉と私、どこが似ていますか。",
+        "japaneseReading": "あねとわたし、どこがにていますか。",
+        "meaningVi": "Chị gái và tôi giống nhau ở điểm nào?",
+        "meaningEn": "How do my sister and I look alike?",
+        "targetText": "似て",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "なくす",
+    "normalizedWord": "なくす",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 37
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なくす",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "làm mất",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "lose",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "あの店で買ったワンピースをなくしました。",
+        "japaneseReading": "あのみせでかったワンピースをなくしました。",
+        "meaningVi": "Tôi làm mất chiếc váy liền mua ở cửa hàng kia.",
+        "meaningEn": "I lost the dress I bought at that store.",
+        "targetText": "なくしました",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "女の子がなくした帽子はどこにありましたか。",
+        "japaneseReading": "おんなのこがなくしたぼうしはどこにありましたか。",
+        "meaningVi": "Chiếc mũ bé gái làm mất nằm ở đâu?",
+        "meaningEn": "Where was the hat the girl lost?",
+        "targetText": "なくした",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "なくした上着は黒で、胸に小さいポケットがあります。",
+        "japaneseReading": "なくしたうわぎはくろで、むねにちいさいポケットがあります。",
+        "meaningVi": "Áo khoác tôi làm mất màu đen, có túi nhỏ trước ngực.",
+        "meaningEn": "The jacket I lost is black with a small chest pocket.",
+        "targetText": "なくした",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "誕生日にもらった腕時計をなくしてしまった。",
+        "japaneseReading": "たんじょうびにもらったうでどけいをなくしてしまった。",
+        "meaningVi": "Mình lỡ làm mất đồng hồ được tặng sinh nhật.",
+        "meaningEn": "I’ve lost the watch I got for my birthday.",
+        "targetText": "なくして",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "なくした物の名前を書いてください。",
+        "japaneseReading": "なくしたもののなまえをかいてください。",
+        "meaningVi": "Xin ghi tên đồ bị mất.",
+        "meaningEn": "Please write down what you lost.",
+        "targetText": "なくした",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "駅でなくした財布が見つかったそうです。",
+        "japaneseReading": "えきでなくしたさいふがみつかったそうです。",
+        "meaningVi": "Nghe nói đã tìm thấy ví bị mất ở ga.",
+        "meaningEn": "I hear the wallet lost at the station has been found.",
+        "targetText": "なくした",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "鍵をなくさないように、ここにかけています。",
+        "japaneseReading": "かぎをなくさないように、ここにかけています。",
+        "meaningVi": "Tôi treo chìa khóa ở đây cho khỏi mất.",
+        "meaningEn": "I hang my keys here so I don’t lose them.",
+        "targetText": "なくさない",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "学生証をなくして困っています。",
+        "japaneseReading": "がくせいしょうをなくしてこまっています。",
+        "meaningVi": "Tôi đang gặp rắc rối vì mất thẻ sinh viên.",
+        "meaningEn": "I’m in trouble because I’ve lost my student ID.",
+        "targetText": "なくして",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "よく傘をなくすので、名前を書きました。",
+        "japaneseReading": "よくかさをなくすので、なまえをかきました。",
+        "meaningVi": "Tôi hay mất ô nên đã ghi tên lên đó.",
+        "meaningEn": "I often lose my umbrella, so I wrote my name on it.",
+        "targetText": "なくす",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "どこで切符をなくしたか分かりません。",
+        "japaneseReading": "どこできっぷをなくしたかわかりません。",
+        "meaningVi": "Tôi không biết làm mất vé ở đâu.",
+        "meaningEn": "I don’t know where I lost my ticket.",
+        "targetText": "なくした",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "手袋を片方なくしました。",
+        "japaneseReading": "てぶくろをかたほうなくしました。",
+        "meaningVi": "Tôi đã mất một chiếc găng tay.",
+        "meaningEn": "I lost one of my gloves.",
+        "targetText": "なくしました",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "見つける",
+    "normalizedWord": "見つける",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 38
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みつける",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tìm thấy",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "find",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その時計をどこで見つけたんですか。",
+        "japaneseReading": "そのとけいをどこでみつけたんですか。",
+        "meaningVi": "Bạn tìm thấy chiếc đồng hồ ấy ở đâu vậy?",
+        "meaningEn": "Where did you find that watch?",
+        "targetText": "見つけた",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "男の子が公園で丸い石を見つけました。",
+        "japaneseReading": "おとこのこがこうえんでまるいいしをみつけました。",
+        "meaningVi": "Một bé trai tìm được viên đá tròn trong công viên.",
+        "meaningEn": "A boy found a round stone in the park.",
+        "targetText": "見つけました",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "丸いテーブルの横で財布を見つけました。",
+        "japaneseReading": "まるいテーブルのよこでさいふをみつけました。",
+        "meaningVi": "Tôi tìm thấy ví bên cạnh bàn tròn.",
+        "meaningEn": "I found a wallet next to the round table.",
+        "targetText": "見つけました",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "スーツの内側のポケットで腕時計を見つけました。",
+        "japaneseReading": "スーツのうちがわのポケットでうでどけいをみつけました。",
+        "meaningVi": "Tôi tìm thấy đồng hồ đeo tay trong túi trong của bộ com lê.",
+        "meaningEn": "I found my watch in the inside pocket of my suit.",
+        "targetText": "見つけました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "私の横に座っていた人をやっと見つけました。",
+        "japaneseReading": "わたしのよこにすわっていたひとをやっとみつけました。",
+        "meaningVi": "Cuối cùng tôi cũng tìm thấy người đã ngồi cạnh mình.",
+        "meaningEn": "I finally found the person who’d been sitting next to me.",
+        "targetText": "見つけました",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "駅のそばで新しい店を見つけたよ。",
+        "japaneseReading": "えきのそばであたらしいみせをみつけたよ。",
+        "meaningVi": "Mình tìm thấy một quán mới gần ga.",
+        "meaningEn": "I found a new place near the station.",
+        "targetText": "見つけた",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "大きな傘を持った人を見つけましたか。",
+        "japaneseReading": "おおきなかさをもったひとをみつけましたか。",
+        "meaningVi": "Bạn đã tìm thấy người cầm ô to chưa?",
+        "meaningEn": "Did you find the person holding a large umbrella?",
+        "targetText": "見つけました",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "母に似合う帽子を見つけた。",
+        "japaneseReading": "ははににあうぼうしをみつけた。",
+        "meaningVi": "Mình đã tìm được chiếc mũ hợp với mẹ.",
+        "meaningEn": "I found a hat that suits Mom.",
+        "targetText": "見つけた",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "仕事を見つけるのに三か月かかりました。",
+        "japaneseReading": "しごとをみつけるのにさんかげつかかりました。",
+        "meaningVi": "Tôi mất ba tháng để tìm được việc.",
+        "meaningEn": "It took me three months to find a job.",
+        "targetText": "見つける",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "見つけた人は交番に届けてください。",
+        "japaneseReading": "みつけたひとはこうばんにとどけてください。",
+        "meaningVi": "Ai tìm thấy xin mang đến đồn cảnh sát nhỏ.",
+        "meaningEn": "If you find it, please take it to the police box.",
+        "targetText": "見つけた",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "見つかる",
+    "normalizedWord": "見つかる",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 39
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みつかる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "được tìm thấy",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "be found",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "泣いていた男の子のお母さんが見つかりました。",
+        "japaneseReading": "ないていたおとこのこのおかあさんがみつかりました。",
+        "meaningVi": "Đã tìm được mẹ của bé trai đang khóc lúc nãy.",
+        "meaningEn": "The mother of the boy who was crying has been found.",
+        "targetText": "見つかりました",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "腕時計がやっと見つかったよ。",
+        "japaneseReading": "うでどけいがやっとみつかったよ。",
+        "meaningVi": "Cuối cùng cũng tìm thấy đồng hồ đeo tay rồi.",
+        "meaningEn": "My watch finally turned up.",
+        "targetText": "見つかった",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "人が多くて、柱の番号が見つかりません。",
+        "japaneseReading": "ひとがおおくて、はしらのばんごうがみつかりません。",
+        "meaningVi": "Đông người quá, tôi không tìm thấy số trên cột.",
+        "meaningEn": "It’s so crowded that I can’t find the pillar number.",
+        "targetText": "見つかりません",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "財布はベッドのそばで見つかりました。",
+        "japaneseReading": "さいふはベッドのそばでみつかりました。",
+        "meaningVi": "Ví được tìm thấy cạnh giường.",
+        "meaningEn": "The wallet turned up beside the bed.",
+        "targetText": "見つかりました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "駅でなくした財布が見つかったそうです。",
+        "japaneseReading": "えきでなくしたさいふがみつかったそうです。",
+        "meaningVi": "Nghe nói đã tìm thấy ví bị mất ở ga.",
+        "meaningEn": "I hear the wallet lost at the station has been found.",
+        "targetText": "見つかった",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "やっと自分に合う靴が見つかりました。",
+        "japaneseReading": "やっとじぶんにあうくつがみつかりました。",
+        "meaningVi": "Cuối cùng tôi đã tìm được giày vừa chân.",
+        "meaningEn": "I finally found shoes that fit.",
+        "targetText": "見つかりました",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "駅の入口が見つからないんです。",
+        "japaneseReading": "えきのいりぐちがみつからないんです。",
+        "meaningVi": "Tôi không tìm ra lối vào ga.",
+        "meaningEn": "I can’t find the station entrance.",
+        "targetText": "見つからない",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "預けたかばんが見つかるまで、ここで待ちます。",
+        "japaneseReading": "あずけたかばんがみつかるまで、ここでまちます。",
+        "meaningVi": "Tôi sẽ đợi ở đây đến khi tìm thấy túi đã gửi.",
+        "meaningEn": "I’ll wait here until the bag I checked turns up.",
+        "targetText": "見つかる",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "いい部屋が見つかったら教えて。",
+        "japaneseReading": "いいへやがみつかったらおしえて。",
+        "meaningVi": "Tìm được phòng ưng ý thì báo mình nhé.",
+        "meaningEn": "Let me know if you find a good room.",
+        "targetText": "見つかった",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "指輪はまだ見つかっていません。",
+        "japaneseReading": "ゆびわはまだみつかっていません。",
+        "meaningVi": "Vẫn chưa tìm thấy nhẫn.",
+        "meaningEn": "The ring still hasn’t been found.",
+        "targetText": "見つかって",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "届ける",
+    "normalizedWord": "届ける",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 40
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とどける",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mang đến, giao",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "deliver",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "その紙を受付に届けてください。",
+        "japaneseReading": "そのかみをうけつけにとどけてください。",
+        "meaningVi": "Xin mang tờ giấy đó tới quầy tiếp tân.",
+        "meaningEn": "Please take that paper to reception.",
+        "targetText": "届けて",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "どの荷物を先に届けますか。",
+        "japaneseReading": "どのにもつをさきにとどけますか。",
+        "meaningVi": "Giao kiện hàng nào trước ạ?",
+        "meaningEn": "Which package should I deliver first?",
+        "targetText": "届けます",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "黒の上着を着た男の人が財布を届けてくれました。",
+        "japaneseReading": "くろのうわぎをきたおとこのひとがさいふをとどけてくれました。",
+        "meaningVi": "Một người đàn ông mặc áo khoác đen mang ví đến trả cho tôi.",
+        "meaningEn": "A man in a black jacket brought my wallet back.",
+        "targetText": "届けて",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "店の若い人が忘れた上着を届けてくれました。",
+        "japaneseReading": "みせのわかいひとがわすれたうわぎをとどけてくれました。",
+        "meaningVi": "Bạn nhân viên trẻ mang trả áo khoác tôi bỏ quên.",
+        "meaningEn": "A young employee brought me the jacket I’d left behind.",
+        "targetText": "届けて",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "二階の柱の横で鍵を拾って、受付に届けました。",
+        "japaneseReading": "にかいのはしらのよこでかぎをひろって、うけつけにとどけました。",
+        "meaningVi": "Tôi nhặt được chìa khóa cạnh cột tầng hai và đem đến quầy tiếp tân.",
+        "meaningEn": "I found a key beside a pillar on the second floor and took it to reception.",
+        "targetText": "届けました",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "四階の事務所まで書類を届けてくれますか。",
+        "japaneseReading": "よんかいのじむしょまでしょるいをとどけてくれますか。",
+        "meaningVi": "Bạn chuyển giấy tờ lên văn phòng tầng bốn giúp nhé?",
+        "meaningEn": "Could you take the documents to the fourth-floor office?",
+        "targetText": "届けて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "川の向こうに住んでいる人に届けます。",
+        "japaneseReading": "かわのむこうにすんでいるひとにとどけます。",
+        "meaningVi": "Tôi sẽ giao cho người sống bên kia sông.",
+        "meaningEn": "I’ll deliver it to someone who lives across the river.",
+        "targetText": "届けます",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "見つけた人は交番に届けてください。",
+        "japaneseReading": "みつけたひとはこうばんにとどけてください。",
+        "meaningVi": "Ai tìm thấy xin mang đến đồn cảnh sát nhỏ.",
+        "meaningEn": "If you find it, please take it to the police box.",
+        "targetText": "届けて",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "明日の午前中に届けることができます。",
+        "japaneseReading": "あしたのごぜんちゅうにとどけることができます。",
+        "meaningVi": "Chúng tôi có thể giao vào sáng mai.",
+        "meaningEn": "We can deliver it tomorrow morning.",
+        "targetText": "届ける",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この花を母の家に届けてほしいです。",
+        "japaneseReading": "このはなをははのいえにとどけてほしいです。",
+        "meaningVi": "Tôi muốn nhờ giao hoa này tới nhà mẹ.",
+        "meaningEn": "I’d like these flowers delivered to my mother’s house.",
+        "targetText": "届けて",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "預ける",
+    "normalizedWord": "預ける",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 41
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あずける",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "gửi nhờ trông",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "leave in someone’s care",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この荷物を夕方まで預けたいです。",
+        "japaneseReading": "このにもつをゆうがたまであずけたいです。",
+        "meaningVi": "Tôi muốn gửi hành lý này đến chiều muộn.",
+        "meaningEn": "I’d like to leave this luggage here until early evening.",
+        "targetText": "預けた",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "女の人が預けたかばんは茶色でした。",
+        "japaneseReading": "おんなのひとがあずけたかばんはちゃいろでした。",
+        "meaningVi": "Túi người phụ nữ gửi có màu nâu.",
+        "meaningEn": "The bag the woman left with us was brown.",
+        "targetText": "預けた",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "上着は入口で預けることができます。",
+        "japaneseReading": "うわぎはいりぐちであずけることができます。",
+        "meaningVi": "Bạn có thể gửi áo khoác ở cửa vào.",
+        "meaningEn": "You can check your jacket at the entrance.",
+        "targetText": "預ける",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "荷物は何階で預けるんですか。",
+        "japaneseReading": "にもつはなんがいであずけるんですか。",
+        "meaningVi": "Mình gửi hành lý ở tầng mấy ạ?",
+        "meaningEn": "What floor do I leave my bags on?",
+        "targetText": "預ける",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "家のそばに荷物を預ける場所があります。",
+        "japaneseReading": "いえのそばににもつをあずけるばしょがあります。",
+        "meaningVi": "Gần nhà tôi có chỗ gửi hành lý.",
+        "meaningEn": "There’s a luggage storage service near my house.",
+        "targetText": "預ける",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "預けた物を取りに来ました。",
+        "japaneseReading": "あずけたものをとりにきました。",
+        "meaningVi": "Tôi đến lấy đồ đã gửi.",
+        "meaningEn": "I’m here to collect the items I left in your care.",
+        "targetText": "預けた",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "預けたかばんが見つかるまで、ここで待ちます。",
+        "japaneseReading": "あずけたかばんがみつかるまで、ここでまちます。",
+        "meaningVi": "Tôi sẽ đợi ở đây đến khi tìm thấy túi đã gửi.",
+        "meaningEn": "I’ll wait here until the bag I checked turns up.",
+        "targetText": "預けた",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "旅行の間、犬を友達に預けました。",
+        "japaneseReading": "りょこうのあいだ、いぬをともだちにあずけました。",
+        "meaningVi": "Trong thời gian đi du lịch tôi gửi chó cho bạn trông.",
+        "meaningEn": "I left my dog with a friend while I was away.",
+        "targetText": "預けました",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "一時間だけ子どもを預けたいです。",
+        "japaneseReading": "いちじかんだけこどもをあずけたいです。",
+        "meaningVi": "Tôi muốn gửi con chỉ một tiếng.",
+        "meaningEn": "I’d like someone to look after my child for just one hour.",
+        "targetText": "預けた",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "荷物を預けてから町を歩きましょう。",
+        "japaneseReading": "にもつをあずけてからまちをあるきましょう。",
+        "meaningVi": "Gửi đồ xong mình đi dạo phố nhé.",
+        "meaningEn": "Let’s leave our bags and then walk around town.",
+        "targetText": "預けて",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "貴重品も預けられますか。",
+        "japaneseReading": "きちょうひんもあずけられますか。",
+        "meaningVi": "Tôi gửi cả đồ có giá trị được không?",
+        "meaningEn": "Can I leave valuables here too?",
+        "targetText": "預けられます",
+        "displayOrder": 11
+      }
+    ]
+  },
+  {
+    "word": "外す",
+    "normalizedWord": "外す",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 22,
+        "displayOrder": 42
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はずす",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tháo ra",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "remove",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "男の人は眼鏡を外して、顔を洗いました。",
+        "japaneseReading": "おとこのひとはめがねをはずして、かおをあらいました。",
+        "meaningVi": "Người đàn ông tháo kính rồi rửa mặt.",
+        "meaningEn": "The man took off his glasses and washed his face.",
+        "targetText": "外して",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この丸いふたを外してから、水を入れます。",
+        "japaneseReading": "このまるいふたをはずしてから、みずをいれます。",
+        "meaningVi": "Tháo nắp tròn này ra rồi cho nước vào.",
+        "meaningEn": "Remove this round lid before adding water.",
+        "targetText": "外して",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "手を洗う前に腕時計を外します。",
+        "japaneseReading": "てをあらうまえにうでどけいをはずします。",
+        "meaningVi": "Tôi tháo đồng hồ trước khi rửa tay.",
+        "meaningEn": "I take off my watch before washing my hands.",
+        "targetText": "外します",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "手袋を外すと、指が冷たくなりました。",
+        "japaneseReading": "てぶくろをはずすと、ゆびがつめたくなりました。",
+        "meaningVi": "Tháo găng tay ra, các ngón tay tôi lạnh đi.",
+        "meaningEn": "My fingers got cold when I took off my gloves.",
+        "targetText": "外す",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "カメラを首から外してください。",
+        "japaneseReading": "カメラをくびからはずしてください。",
+        "meaningVi": "Xin tháo máy ảnh đang đeo ở cổ.",
+        "meaningEn": "Please take the camera off your neck.",
+        "targetText": "外して",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "肩のリボンを外すと、このワンピースは大人っぽく見えます。",
+        "japaneseReading": "かたのリボンをはずすと、このワンピースはおとなっぽくみえます。",
+        "meaningVi": "Tháo nơ vai ra thì chiếc váy trông chững chạc hơn.",
+        "meaningEn": "This dress looks more grown-up without the bow on the shoulder.",
+        "targetText": "外す",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "眼鏡を外して、サングラスをかけました。",
+        "japaneseReading": "めがねをはずして、サングラスをかけました。",
+        "meaningVi": "Tôi tháo kính thường rồi đeo kính râm.",
+        "meaningEn": "I took off my glasses and put on sunglasses.",
+        "targetText": "外して",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "指輪を外すのを忘れました。",
+        "japaneseReading": "ゆびわをはずすのをわすれました。",
+        "meaningVi": "Tôi quên tháo nhẫn.",
+        "meaningEn": "I forgot to take off my ring.",
+        "targetText": "外す",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "壁から写真を外して箱に入れました。",
+        "japaneseReading": "かべからしゃしんをはずしてはこにいれました。",
+        "meaningVi": "Tôi gỡ ảnh trên tường xuống rồi cho vào hộp.",
+        "meaningEn": "I took the photo off the wall and put it in a box.",
+        "targetText": "外して",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "マスクを外してもいいですか。",
+        "japaneseReading": "マスクをはずしてもいいですか。",
+        "meaningVi": "Tôi tháo khẩu trang được không?",
+        "meaningEn": "May I take off my mask?",
+        "targetText": "外して",
+        "displayOrder": 10
+      },
+      {
+        "japaneseText": "ベルトを外すと少し楽になりました。",
+        "japaneseReading": "ベルトをはずすとすこしらくになりました。",
+        "meaningVi": "Tháo thắt lưng ra tôi thấy dễ chịu hơn một chút.",
+        "meaningEn": "I felt a little more comfortable after taking off my belt.",
+        "targetText": "外す",
+        "displayOrder": 11
+      }
+    ]
+  }
+]

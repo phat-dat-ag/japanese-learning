@@ -1,0 +1,2206 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 3,
+    "title": "Tìm quầy hàng và hỏi giá",
+    "description": "Trước khi quyết định mua cả hai món đồ, bạn cần biết quầy hàng ở đâu và số tiền mang theo có đủ không. Hãy bắt đầu bằng cách ghép số từ hàng đơn vị đến hàng vạn, chú ý những chỗ đổi âm khi đọc hàng trăm và hàng nghìn. Sau đó, bạn dùng どこ để hỏi vị trí, いくら để hỏi giá, đọc số tiền bằng yên trên nhãn và kiểm tra tiền thừa khi thanh toán.",
+    "displayOrder": 3,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l3_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Có đủ tiền mua cả hai món không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hôm nay Linh có một tờ 1.000 yên. Bạn sẽ giúp Linh hỏi vị trí quầy, đọc giá trên kệ, xác nhận số tiền cần trả và kiểm tra tiền thừa. Cuối bài, hãy thử làm lại các phép tính bằng tiếng Nhật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn bài 2. Khi cầm một quyển vở, nói これは何ですか nếu chưa biết đó là gì. Nếu biết đó là vở và chỉ muốn hỏi giá, hãy giữ これは và thay phần sau bằng いくらですか.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nghe số tiền theo từng nhịp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Âm ghép hình thành khi chữ hàng i như き, し, ち đứng trước ゃ, ゅ, ょ nhỏ. Đọc gộp hai chữ trong một nhịp. So sánh き・や (hai nhịp) với きゃ (một nhịp). Đừng kéo dài âm i ở giữa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_6",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Hàng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "a",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "u",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "o",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "K",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きゃ キャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きゅ キュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きょ キョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "G",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぎゃ ギャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぎゅ ギュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぎょ ギョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "S",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しゃ シャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しゅ シュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しょ ショ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "J",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じゃ ジャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じゅ ジュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じょ ジョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ch",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ちゃ チャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ちゅ チュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ちょ チョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "N",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "にゃ ニャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "にゅ ニュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "にょ ニョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "H",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひゃ ヒャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひゅ ヒュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひょ ヒョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "びゃ ビャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "びゅ ビュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "びょ ビョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "P",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぴゃ ピャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぴゅ ピュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぴょ ピョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "M",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みゃ ミャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みゅ ミュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みょ ミョ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "R",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "りゃ リャ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "りゅ リュ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "りょ リョ",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vỗ tay khi đọc ひゃ・く (một trăm), じゅ・う (mười) và きゅ・う (chín). Mỗi từ có hai nhịp. Ở hai từ sau, う kéo dài nguyên âm u. Chữ nhỏ ghép vào nhịp trước nhưng nguyên âm kéo dài lại có nhịp riêng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Với っ hoặc ッ nhỏ, chuẩn bị miệng cho phụ âm kế tiếp rồi giữ một nhịp trước khi phát âm. Đọc き・っ・ぷ (vé), が・っ・こ・う (trường học) và カ・ッ・プ (cốc). Không đọc っ nhỏ thành つ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_9",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "おばさん là cô hoặc dì, おばあさん là bà. Trong せんせい, えい thường nghe như e dài. Trong こうえん (công viên), おう ở âm đầu thường nghe như o dài. Một số từ lại viết おお như おおきい (to). Học cả âm lẫn chính tả. Với katakana, so sánh ビル (tòa nhà) và ビール (bia).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_10",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Từ không đến chín",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_11",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Số",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Chữ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc khi tính giá",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc khác thường gặp",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "0",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "零",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ゼロ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "れい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "一",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いっ trước một số đơn vị",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "2",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "二",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "に",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ふた trong ふたつ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "3",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "三",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "さん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みっ trong みっつ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "4",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "四",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "し, よ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "5",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "五",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ご",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いつ trong いつつ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "6",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "六",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ろく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ろっ trong ろっぴゃく",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "7",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "七",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "なな",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しち",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "8",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "八",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はっ trong はっせん",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "9",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "九",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きゅう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "く",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi đọc giá, bốn yên là 四円 (よえん). 40 yên là 四十円 (よんじゅうえん). Với bảy và chín, dùng なな và きゅう giúp người nghe phân biệt rõ. Những cách đọc khác sẽ trở lại khi học giờ và ngày tháng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_13",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Ghép hàng chục, trăm, nghìn và vạn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc từ hàng lớn đến hàng nhỏ. Số đứng trước đơn vị cho biết có bao nhiêu chục, trăm hoặc nghìn. Phần còn dư đặt sau. Không cần đọc số không nằm giữa. 105 là 百五, còn 150 là 百五十.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_15",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Giá trị",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Chữ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tách số",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "10",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "十",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じゅう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một chục",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "14",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "十四",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じゅうよん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "10 + 4",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "70",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "七十",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ななじゅう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "7 × 10",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "98",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "九十八",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きゅうじゅうはち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "90 + 8",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "100",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "百",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひゃく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một trăm",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "208",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "二百八",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "にひゃくはち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "200 + 8",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1.000",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "千",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "せん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một nghìn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "1.025",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "千二十五",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "せんにじゅうご",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "1.000 + 25",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "10.000",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "一万",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いちまん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một vạn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "12.500",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "一万二千五百",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いちまんにせんごひゃく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "10.000 + 2.000 + 500",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "100.000",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "十万",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "じゅうまん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "10 × 10.000",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_16",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong cách đọc số thông thường, dùng 十, 百, 千 khi hệ số là một. Với 万 cần có hệ số, nên 10.000 là 一万. Người quen nhóm ba chữ số trong tiếng Việt có thể viết nháp 12｜3456 để đọc 123.456 thành 十二万三千四百五十六.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_17",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Cần nhớ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điểm thay đổi",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "三百",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "さんびゃく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひ chuyển thành び",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "六百",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ろっぴゃく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ろく rút thành ろっ, theo sau là ぴゃく",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "八百",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はっぴゃく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はち rút thành はっ, theo sau là ぴゃく",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "三千",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "さんぜん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "せ chuyển thành ぜ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "八千",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はっせん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Âm ngắt trước せ",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_18",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc 3.680 yên theo ba cụm さんぜん・ろっぴゃく・はちじゅうえん. Với 8.300 yên, cả hai hàng đều biến âm, はっせん・さんびゃくえん. Đừng đọc chữ 円 hai lần khi ghép giá.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_19",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hỏi nơi bán trước khi hỏi giá",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_20",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Vị trí",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách nói thường dùng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách nói lịch sự hoặc chỉ hướng",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Gần người nói",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ここ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こちら",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Gần người nghe",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "そこ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "そちら",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Xa cả hai",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あそこ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あちら",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chưa biết",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どこ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どちら",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ở bài 2, これ thay một đồ vật. ここ thay một nơi. Vì vậy, これはレジです có nghĩa “Đây là máy hoặc quầy tính tiền”, còn ここはレジです cho biết “Chỗ này là quầy tính tiền”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_22",
+          "type": "example",
+          "japanese": "すみません、ノートはどこですか。",
+          "reading": "すみません、ノートはどこですか。",
+          "translations": {
+            "vi": "Xin hỏi, vở ở đâu ạ?",
+            "en": "Excuse me, where are the notebooks?"
+          }
+        },
+        {
+          "id": "l3_23",
+          "type": "example",
+          "japanese": "あそこです。新聞の右です。",
+          "reading": "あそこです。しんぶんのみぎです。",
+          "translations": {
+            "vi": "Ở đằng kia, bên phải chỗ để báo.",
+            "en": "Over there, to the right of the newspapers."
+          }
+        },
+        {
+          "id": "l3_24",
+          "type": "example",
+          "japanese": "お手洗いはどちらですか。",
+          "reading": "おてあらいはどちらですか。",
+          "translations": {
+            "vi": "Xin hỏi nhà vệ sinh ở phía nào ạ?",
+            "en": "Could you tell me where the restroom is?"
+          }
+        },
+        {
+          "id": "l3_25",
+          "type": "example",
+          "japanese": "こちらです。どうぞ。",
+          "reading": "こちらです。どうぞ。",
+          "translations": {
+            "vi": "Lối này ạ. Xin mời.",
+            "en": "This way, please."
+          }
+        },
+        {
+          "id": "l3_26",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi nhân viên chỉ vào kệ ngay bên cạnh bạn và nói そこ, bạn có thể xác nhận ここですか. Nếu cả hai đứng gần nhau, あそこ thường chỉ chỗ xa cả hai. どちら cũng có thể hỏi chọn bên nào giữa hai bên, tùy tình huống.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_27",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc nhãn và hỏi giá",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_28",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mẫu N はいくらですか hỏi giá một món đã xác định. 何円ですか cũng hỏi số yên cụ thể. Không dùng いくつ khi muốn hỏi giá vì いくつ thường hỏi số lượng hoặc tuổi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_29",
+          "type": "example",
+          "japanese": "この傘はいくらですか。",
+          "reading": "このかさはいくらですか。",
+          "translations": {
+            "vi": "Chiếc ô này giá bao nhiêu?",
+            "en": "How much is this umbrella?"
+          }
+        },
+        {
+          "id": "l3_30",
+          "type": "example",
+          "japanese": "税込みで八百八十円です。",
+          "reading": "ぜいこみではっぴゃくはちじゅうえんです。",
+          "translations": {
+            "vi": "Đã gồm thuế là 880 yên.",
+            "en": "It’s 880 yen including tax."
+          }
+        },
+        {
+          "id": "l3_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trên nhãn, 税込 hoặc 税込み nghĩa là đã gồm thuế. 税抜 hoặc 税抜き là chưa gồm thuế. Khi thấy hai giá, hãy tìm giá đã gồm thuế trước khi cộng. Ký hiệu ¥ thường đứng trước số, còn 円 đứng sau. Dấu phẩy trong 1,200円 chia hàng nghìn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_32",
+          "type": "example",
+          "japanese": "これとこれをください。",
+          "reading": "これとこれをください。",
+          "translations": {
+            "vi": "Cho tôi cái này và cái này.",
+            "en": "I’ll take this one and this one, please."
+          }
+        },
+        {
+          "id": "l3_33",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đây là cụm mua hàng có thể dùng ngay. と nối hai món. を viết là を nhưng đọc o. Đặt món cần lấy trước をください. Nếu chỉ hỏi giá, dừng ở いくらですか để tránh khiến người bán hiểu là bạn đã chọn mua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_34",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Hai giá trên cùng một kệ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_35",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh cầm một quyển vở xanh. Nhãn 120 yên ở bên cạnh dễ khiến bạn nhầm. Đọc lời nhân viên để xác định giá thực của vở xanh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_36",
+          "type": "example",
+          "japanese": "すみません。このノートも百二十円ですか。",
+          "reading": "すみません。このノートもひゃくにじゅうえんですか。",
+          "translations": {
+            "vi": "Xin hỏi, quyển vở này cũng 120 yên à?",
+            "en": "Excuse me, is this notebook 120 yen too?"
+          }
+        },
+        {
+          "id": "l3_37",
+          "type": "example",
+          "japanese": "いいえ、百二十円は白いノートです。",
+          "reading": "いいえ、ひゃくにじゅうえんはしろいノートです。",
+          "translations": {
+            "vi": "Không ạ, loại 120 yên là vở trắng.",
+            "en": "No, the white notebook is the one that costs 120 yen."
+          }
+        },
+        {
+          "id": "l3_38",
+          "type": "example",
+          "japanese": "じゃあ、この青いのはいくらですか。",
+          "reading": "じゃあ、このあおいのはいくらですか。",
+          "translations": {
+            "vi": "Vậy quyển xanh này giá bao nhiêu ạ?",
+            "en": "Then how much is this blue one?"
+          }
+        },
+        {
+          "id": "l3_39",
+          "type": "example",
+          "japanese": "そちらは税込みで百八十円です。",
+          "reading": "そちらはぜいこみでひゃくはちじゅうえんです。",
+          "translations": {
+            "vi": "Quyển chị đang cầm là 180 yên, đã gồm thuế.",
+            "en": "The one you’re holding is 180 yen including tax."
+          }
+        },
+        {
+          "id": "l3_40",
+          "type": "example",
+          "japanese": "では、青いのをください。",
+          "reading": "では、あおいのをください。",
+          "translations": {
+            "vi": "Vậy cho tôi quyển xanh.",
+            "en": "I’ll take the blue one, then."
+          }
+        },
+        {
+          "id": "l3_41",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "青いの thay cho 青いノート. Người nghe đã biết loại đồ vật nên chỉ cần nhắc màu để phân biệt. Để ý nhân viên dùng そちら vì khách đang giữ vở.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_42",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Tại quầy tính tiền",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_43",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh mua thêm một hộp cơm giá 520 yên. Hãy tính tổng trước khi đọc tiếp. お弁当 là cơm hộp, 袋 là túi đựng đồ và お釣り là tiền trả lại.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_44",
+          "type": "example",
+          "japanese": "ノートとお弁当ですね。袋はご利用ですか。",
+          "reading": "ノートとおべんとうですね。ふくろはごりようですか。",
+          "translations": {
+            "vi": "Một quyển vở và một hộp cơm, đúng không ạ? Chị có dùng túi không?",
+            "en": "A notebook and a boxed lunch, right? Would you like a bag?"
+          }
+        },
+        {
+          "id": "l3_45",
+          "type": "example",
+          "japanese": "いいえ、袋はいいです。全部でいくらですか。",
+          "reading": "いいえ、ふくろはいいです。ぜんぶでいくらですか。",
+          "translations": {
+            "vi": "Không cần túi ạ. Tổng cộng bao nhiêu vậy?",
+            "en": "No bag, thanks. How much is it altogether?"
+          }
+        },
+        {
+          "id": "l3_46",
+          "type": "example",
+          "japanese": "七百円です。",
+          "reading": "ななひゃくえんです。",
+          "translations": {
+            "vi": "Bảy trăm yên ạ.",
+            "en": "That’s 700 yen."
+          }
+        },
+        {
+          "id": "l3_47",
+          "type": "example",
+          "japanese": "千円でお願いします。",
+          "reading": "せんえんでおねがいします。",
+          "translations": {
+            "vi": "Tôi gửi anh 1.000 yên ạ.",
+            "en": "Here’s 1,000 yen."
+          }
+        },
+        {
+          "id": "l3_48",
+          "type": "example",
+          "japanese": "三百円のお釣りです。レシートもどうぞ。",
+          "reading": "さんびゃくえんのおつりです。レシートもどうぞ。",
+          "translations": {
+            "vi": "Xin gửi lại 300 yên tiền thừa. Đây là hóa đơn ạ.",
+            "en": "Here’s 300 yen in change, and your receipt."
+          }
+        },
+        {
+          "id": "l3_49",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Trong lời đáp いいえ、袋はいいです, いいです là từ chối lịch sự. Khi chưa quen ngữ điệu, thêm いいえ và nói rõ 袋 để giảm nhầm lẫn. Nếu muốn nhận túi, dùng はい、お願いします.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_50",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc bảng giá • Ngân sách của Minh",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Minh có 500 yên và cần mua một đồ uống cùng một món ăn. Hãy đọc bảng giá trước khi xem tin nhắn. Tất cả giá dưới đây đã gồm thuế.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_52",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "商品 • Mặt hàng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "読み方 • Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "税込価格 • Giá đã gồm thuế",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "水",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "みず",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nước • Water",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "100円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "お茶",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おちゃ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trà • Tea",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "140円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "おにぎり",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おにぎり",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Cơm nắm • Rice ball",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "160円",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "サンドイッチ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "サンドイッチ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Bánh mì kẹp • Sandwich",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "380円",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l3_53",
+          "type": "example",
+          "japanese": "リンさん、今、コンビニです。お茶とサンドイッチは全部で五百二十円です。",
+          "reading": "リンさん、いま、コンビニです。おちゃとサンドイッチはぜんぶでごひゃくにじゅうえんです。",
+          "translations": {
+            "vi": "Linh ơi, mình đang ở cửa hàng tiện lợi. Trà và bánh mì kẹp tổng cộng 520 yên.",
+            "en": "Linh, I’m at the convenience store. Tea and a sandwich cost 520 yen altogether."
+          }
+        },
+        {
+          "id": "l3_54",
+          "type": "example",
+          "japanese": "お金は五百円だけです。今日はお茶とおにぎりにします。",
+          "reading": "おかねはごひゃくえんだけです。きょうはおちゃとおにぎりにします。",
+          "translations": {
+            "vi": "Mình chỉ có 500 yên. Hôm nay mình chọn trà và cơm nắm.",
+            "en": "I only have 500 yen. I’ll go with tea and a rice ball today."
+          }
+        },
+        {
+          "id": "l3_55",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "だけ giới hạn số tiền ở mức 500 yên. N にします là cách chốt lựa chọn. Nếu muốn giữ bánh mì, Minh có thể đổi trà lấy nước. Hãy tính xem còn bao nhiêu tiền khi chọn cách đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_56",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Thực hành • Từ âm đến hóa đơn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_57",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. Đếm nhịp của きゃく và きやく.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • きゃ・く có hai nhịp, き・や・く có ba. Chữ ゃ nhỏ không đứng thành một nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_58",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Trong きっぷ, có đọc âm tsu thành tiếng không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Không. き・っ・ぷ có ba nhịp. Giữ môi khép một nhịp trước khi bật âm p.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_59",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Vì sao ビル và ビール không thể đọc giống nhau?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ビル có hai nhịp, nghĩa là tòa nhà. ビール có ba nhịp, nghĩa là bia. Dấu ー giữ âm i thêm một nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_60",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Đọc 4円 và 40円.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • よえん và よんじゅうえん. Trước 円 ở hàng đơn vị, 四 đọc よ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Đọc 300円, 600円 và 800円.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • さんびゃくえん, ろっぴゃくえん, はっぴゃくえん. Nhớ âm b ở 300, âm ngắt và p ở hai số sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Viết 3.080 bằng chữ Nhật và đọc.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 三千八十, さんぜんはちじゅう. Bỏ hàng trăm và hàng đơn vị bằng không.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. Giá はっせんろっぴゃくえん là bao nhiêu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 8.600 yên. はっせん là 8.000 và ろっぴゃく là 600.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_64",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Một bạn đọc 10.000 yên là まんえん. Hãy sửa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Phải đọc いちまんえん. 一 đứng trước 万 khi có đúng một vạn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Tách 24.305 yên rồi đọc.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 二万四千三百五円, にまんよんせんさんびゃくごえん. Ghép hai vạn với 4.305.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_66",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Bạn chỉ vị trí mình đang đứng. Chọn ここ hay これ trong ＿はレジです。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ここ, vì đang nói về địa điểm. これ dùng để nhận diện một vật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_67",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Bạn và bạn học đều đứng xa quầy báo. Chỉ quầy báo bằng một câu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 新聞はあそこです。あそこ chỉ vùng ở xa cả hai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Hỏi nhà vệ sinh ở đâu bằng cách lịch sự.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • お手洗いはどちらですか。どちら là cách hỏi hướng lịch sự ở đây.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Hỏi giá chiếc ô gần người nghe.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • その傘はいくらですか。Đặt その trước danh từ và dùng いくら để hỏi giá.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Nhãn ghi 税抜 200円 và 税込 220円. Cần chuẩn bị bao nhiêu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 220 yên. 税込 là mức đã gồm thuế, không cộng hai số trên nhãn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Gọi một quyển vở và một bút chì.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ノートと鉛筆をください。と nối hai món, を đứng sau cả cụm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Trong hội thoại 1, vì sao Linh không trả 120 yên cho vở xanh?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 120 yên là giá vở trắng. Vở xanh đã gồm thuế là 180 yên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Hãy nói rõ bạn không cần túi ở quầy.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • いいえ、袋はいいです。いいえ giúp người nghe hiểu đây là lời từ chối.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Linh đưa 1.000 yên. Hãy tính và đọc số tiền thừa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 1.000 − 180 − 520 = 300. Đọc 三百円 là さんびゃくえん.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Vì sao Minh không mua trà và bánh mì kẹp?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 140 + 380 = 520 yên. Minh chỉ có 500 yên nên thiếu 20 yên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_76",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Minh mua gì và còn lại bao nhiêu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • お茶とおにぎり. Hai món giá 140 + 160 = 300 yên nên còn 200 yên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_77",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Nếu Minh vẫn muốn ăn bánh mì, hãy chọn đồ uống và tính tiền thừa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Chọn 水. Nước và bánh mì là 100 + 380 = 480 yên. Còn 20 yên, にじゅうえん.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. Nói với nhân viên rằng bạn chọn nước.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 水にします。にします nêu quyết định sau khi cân nhắc các lựa chọn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_79",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra tại quầy",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tự viết ba nhãn có số 300, 600 hoặc 8.000. Đổi vai khách và nhân viên, hỏi vị trí, hỏi giá, xác nhận thuế, chọn món và đọc tiền trả lại. Nếu nghe sai, dùng すみません、もう一度お願いします (xin nhắc lại một lần nữa).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l3_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi đọc được giá không cần đổi từng chữ sang tiếng Việt, hãy thử nhìn đồng hồ ở quầy. Bài sau dùng lại các con số để nói giờ, phút và lịch mở cửa.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

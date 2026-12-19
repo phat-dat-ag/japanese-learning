@@ -1,0 +1,1154 @@
+[
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "これはなんのチケットですか。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "なん",
+      "explanationVi": "Trong 何の, chữ 何 đọc là なん. Người hỏi muốn biết vé dùng cho việc gì.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "誰",
+        "correct": false
+      },
+      {
+        "text": "何時",
+        "correct": false
+      },
+      {
+        "text": "何",
+        "correct": true
+      },
+      {
+        "text": "何人",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あのはこになにをいれましたか。",
+      "targetStart": 5,
+      "targetLength": 2,
+      "targetReading": "なに",
+      "explanationVi": "Trước を, 何 thường đọc なに. Người hỏi muốn biết vật đã bỏ vào hộp.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "何",
+        "correct": true
+      },
+      {
+        "text": "誰",
+        "correct": false
+      },
+      {
+        "text": "物",
+        "correct": false
+      },
+      {
+        "text": "本",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あめですから、かさをもっていきます。",
+      "targetStart": 7,
+      "targetLength": 2,
+      "targetReading": "かさ",
+      "explanationVi": "雨 là mưa. Vật mang theo để che mưa là 傘.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "靴",
+        "correct": false
+      },
+      {
+        "text": "雪",
+        "correct": false
+      },
+      {
+        "text": "雲",
+        "correct": false
+      },
+      {
+        "text": "傘",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "としょかんでほんをにさつかりました。",
+      "targetStart": 6,
+      "targetLength": 2,
+      "targetReading": "ほん",
+      "explanationVi": "冊 đếm sách. Chú ý nét ngang ngắn ở gốc chữ 本.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "木",
+        "correct": false
+      },
+      {
+        "text": "本",
+        "correct": true
+      },
+      {
+        "text": "休",
+        "correct": false
+      },
+      {
+        "text": "体",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "かべのとけいはさんじです。",
+      "targetStart": 3,
+      "targetLength": 3,
+      "targetReading": "とけい",
+      "explanationVi": "Vật trên tường chỉ ba giờ là đồng hồ. 時計 đọc là とけい.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "時計",
+        "correct": true
+      },
+      {
+        "text": "時間",
+        "correct": false
+      },
+      {
+        "text": "時代",
+        "correct": false
+      },
+      {
+        "text": "計画",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "へやのかぎをフロントにかえします。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "かぎ",
+      "explanationVi": "Khách trả chìa khóa phòng cho lễ tân. 鍵 có bộ kim bên trái.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "鏡",
+        "correct": false
+      },
+      {
+        "text": "銀",
+        "correct": false
+      },
+      {
+        "text": "鍵",
+        "correct": true
+      },
+      {
+        "text": "金",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "しけんのひはがくせいしょうをみせてください。",
+      "targetStart": 6,
+      "targetLength": 7,
+      "targetReading": "がくせいしょう",
+      "explanationVi": "証 gợi ý giấy tờ chứng minh. Ngày thi cần xuất trình thẻ sinh viên.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "学生",
+        "correct": false
+      },
+      {
+        "text": "学生証",
+        "correct": true
+      },
+      {
+        "text": "学校",
+        "correct": false
+      },
+      {
+        "text": "学生服",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このことばをじしょでしらべます。",
+      "targetStart": 6,
+      "targetLength": 3,
+      "targetReading": "じしょ",
+      "explanationVi": "辞書 là công cụ tra từ, đứng trước trợ từ で.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "図書",
+        "correct": false
+      },
+      {
+        "text": "教科書",
+        "correct": false
+      },
+      {
+        "text": "読書",
+        "correct": false
+      },
+      {
+        "text": "辞書",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "テストにはえんぴつをにほんもってきてください。",
+      "targetStart": 5,
+      "targetLength": 4,
+      "targetReading": "えんぴつ",
+      "explanationVi": "にほん ở đây là hai cây. 鉛筆 là bút chì, đọc えんぴつ.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "万年筆",
+        "correct": false
+      },
+      {
+        "text": "毛筆",
+        "correct": false
+      },
+      {
+        "text": "鉛筆",
+        "correct": true
+      },
+      {
+        "text": "鉛",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "まちがえたところをけしゴムでけします。",
+      "targetStart": 9,
+      "targetLength": 4,
+      "targetReading": "けしゴム",
+      "explanationVi": "Dụng cụ dùng xóa nét chì viết kết hợp kanji, hiragana và katakana.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "消します",
+        "correct": false
+      },
+      {
+        "text": "消しゴム",
+        "correct": true
+      },
+      {
+        "text": "消し方",
+        "correct": false
+      },
+      {
+        "text": "消し忘れ",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "しろいかみにえをかきます。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "かみ",
+      "explanationVi": "Cả 紙, 神 và 髪 đều có âm かみ. Bề mặt trắng để vẽ là giấy.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "神",
+        "correct": false
+      },
+      {
+        "text": "髪",
+        "correct": false
+      },
+      {
+        "text": "糸",
+        "correct": false
+      },
+      {
+        "text": "紙",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "じぶんのつくえをかたづけます。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "つくえ",
+      "explanationVi": "Người nói dọn bàn làm việc. 机 có bộ mộc.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "机",
+        "correct": true
+      },
+      {
+        "text": "木",
+        "correct": false
+      },
+      {
+        "text": "椅子",
+        "correct": false
+      },
+      {
+        "text": "棚",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "こちらのいすにおすわりください。",
+      "targetStart": 4,
+      "targetLength": 2,
+      "targetReading": "いす",
+      "explanationVi": "Lời mời ngồi cho biết đồ vật là chiếc ghế. 椅子 đọc いす.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "机",
+        "correct": false
+      },
+      {
+        "text": "帽子",
+        "correct": false
+      },
+      {
+        "text": "椅子",
+        "correct": true
+      },
+      {
+        "text": "子供",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "じゅぎょうのあとできょうしつをそうじします。",
+      "targetStart": 9,
+      "targetLength": 5,
+      "targetReading": "きょうしつ",
+      "explanationVi": "Nơi được dọn sau giờ học là phòng học. 室 chỉ phòng.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "教室",
+        "correct": true
+      },
+      {
+        "text": "教師",
+        "correct": false
+      },
+      {
+        "text": "教科書",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "おかねをさいふにしまいました。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "さいふ",
+      "explanationVi": "財布 là vật để cất tiền. Âm cuối của 布 trong từ này là ふ.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "布",
+        "correct": false
+      },
+      {
+        "text": "袋",
+        "correct": false
+      },
+      {
+        "text": "財産",
+        "correct": false
+      },
+      {
+        "text": "財布",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "でんしゃではけいたいでんわでのつうわをひかえましょう。",
+      "targetStart": 6,
+      "targetLength": 7,
+      "targetReading": "けいたいでんわ",
+      "explanationVi": "Thông báo nhắc hạn chế gọi bằng điện thoại di động trên tàu. Cần đọc đủ cả 携帯 và 電話.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "電話",
+        "correct": false
+      },
+      {
+        "text": "携帯電話",
+        "correct": true
+      },
+      {
+        "text": "携帯番号",
+        "correct": false
+      },
+      {
+        "text": "公衆電話",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "めがねをかけると、こくばんがよくみえます。",
+      "targetStart": 0,
+      "targetLength": 3,
+      "targetReading": "めがね",
+      "explanationVi": "Đeo kính giúp nhìn rõ bảng. Ghi nhớ cả cụm 眼鏡をかける.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "眼鏡",
+        "correct": true
+      },
+      {
+        "text": "鏡",
+        "correct": false
+      },
+      {
+        "text": "目",
+        "correct": false
+      },
+      {
+        "text": "時計",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "らいしゅうのよていをてちょうにかきました。",
+      "targetStart": 10,
+      "targetLength": 4,
+      "targetReading": "てちょう",
+      "explanationVi": "Lịch tuần sau được ghi trong sổ tay. 手紙 lại là thư.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "手紙",
+        "correct": false
+      },
+      {
+        "text": "切手",
+        "correct": false
+      },
+      {
+        "text": "手帳",
+        "correct": true
+      },
+      {
+        "text": "帳簿",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "けさのしんぶんにそのニュースがでています。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "しんぶん",
+      "explanationVi": "Cụm 今朝の新聞 nói đến tờ báo sáng nay với tư cách nguồn tin. 新聞紙 chỉ vật liệu giấy báo.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "新年",
+        "correct": false
+      },
+      {
+        "text": "新聞",
+        "correct": true
+      },
+      {
+        "text": "新聞社",
+        "correct": false
+      },
+      {
+        "text": "新聞紙",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このざっしはまいつきとおかにはつばいです。",
+      "targetStart": 2,
+      "targetLength": 3,
+      "targetReading": "ざっし",
+      "explanationVi": "Tạp chí phát hành ngày mười hằng tháng. Chú ý nhịp ngắt trong ざっし.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "日記",
+        "correct": false
+      },
+      {
+        "text": "記事",
+        "correct": false
+      },
+      {
+        "text": "雑貨",
+        "correct": false
+      },
+      {
+        "text": "雑誌",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "えきでおおさかまでのきっぷをかいました。",
+      "targetStart": 10,
+      "targetLength": 3,
+      "targetReading": "きっぷ",
+      "explanationVi": "Mua vé đi Osaka ở ga. 切手 là tem, còn 切符 là vé.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "切手",
+        "correct": false
+      },
+      {
+        "text": "切符売り場",
+        "correct": false
+      },
+      {
+        "text": "切符",
+        "correct": true
+      },
+      {
+        "text": "定期券",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "みちがわかりません。ちずをみせてください。",
+      "targetStart": 10,
+      "targetLength": 2,
+      "targetReading": "ちず",
+      "explanationVi": "Người hỏi cần bản đồ để tìm đường. 地図 đọc ちず.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "地理",
+        "correct": false
+      },
+      {
+        "text": "地図",
+        "correct": true
+      },
+      {
+        "text": "図書",
+        "correct": false
+      },
+      {
+        "text": "地下",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "くつをはこからだしました。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "はこ",
+      "explanationVi": "から chỉ nơi lấy giày ra. 箱 là hộp, có bộ trúc ở trên.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "竹",
+        "correct": false
+      },
+      {
+        "text": "筆",
+        "correct": false
+      },
+      {
+        "text": "棚",
+        "correct": false
+      },
+      {
+        "text": "箱",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "さいふのなかにしゃしんがあります。",
+      "targetStart": 4,
+      "targetLength": 2,
+      "targetReading": "なか",
+      "explanationVi": "Sau 財布の, 中 chỉ bên trong ví. 仲 chỉ quan hệ giữa người với người.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "中",
+        "correct": true
+      },
+      {
+        "text": "外",
+        "correct": false
+      },
+      {
+        "text": "仲",
+        "correct": false
+      },
+      {
+        "text": "内",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "つくえのうえにパソコンがあります。",
+      "targetStart": 4,
+      "targetLength": 2,
+      "targetReading": "うえ",
+      "explanationVi": "Máy tính đặt trên mặt bàn. 上 trong cấu trúc vị trí đọc là うえ.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "下",
+        "correct": false
+      },
+      {
+        "text": "止",
+        "correct": false
+      },
+      {
+        "text": "上",
+        "correct": true
+      },
+      {
+        "text": "右",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ねこはいすのしたにいます。",
+      "targetStart": 6,
+      "targetLength": 2,
+      "targetReading": "した",
+      "explanationVi": "Sau 椅子の, 下 đọc là した, nghĩa là phía dưới ghế.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "下",
+        "correct": true
+      },
+      {
+        "text": "上",
+        "correct": false
+      },
+      {
+        "text": "外",
+        "correct": false
+      },
+      {
+        "text": "左",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あかいしんごうでとまります。",
+      "targetStart": 0,
+      "targetLength": 3,
+      "targetReading": "あかい",
+      "explanationVi": "Tín hiệu phải dừng là đèn đỏ. 赤い là tính từ có đuôi い.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "青い",
+        "correct": false
+      },
+      {
+        "text": "白い",
+        "correct": false
+      },
+      {
+        "text": "明るい",
+        "correct": false
+      },
+      {
+        "text": "赤い",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "うみのうえにあおいそらがひろがっています。",
+      "targetStart": 6,
+      "targetLength": 3,
+      "targetReading": "あおい",
+      "explanationVi": "Bầu trời xanh phía trên biển. 青い đọc là あおい với ba nhịp riêng.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "赤い",
+        "correct": false
+      },
+      {
+        "text": "青い",
+        "correct": true
+      },
+      {
+        "text": "黒い",
+        "correct": false
+      },
+      {
+        "text": "白い",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ゆきのようにしろいシャツです。",
+      "targetStart": 6,
+      "targetLength": 3,
+      "targetReading": "しろい",
+      "explanationVi": "Chiếc áo được so sánh với tuyết. 白い chỉ màu trắng.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "白い",
+        "correct": true
+      },
+      {
+        "text": "黒い",
+        "correct": false
+      },
+      {
+        "text": "青い",
+        "correct": false
+      },
+      {
+        "text": "面白い",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "くろいペンでなまえをかいてください。",
+      "targetStart": 0,
+      "targetLength": 3,
+      "targetReading": "くろい",
+      "explanationVi": "Lời dặn yêu cầu bút màu đen. 黒い chỉ màu, còn 暗い chỉ độ tối.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "暗い",
+        "correct": false
+      },
+      {
+        "text": "白い",
+        "correct": false
+      },
+      {
+        "text": "黒い",
+        "correct": true
+      },
+      {
+        "text": "太い",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "これはわたしのかぎとちがう。",
+      "targetStart": 10,
+      "targetLength": 3,
+      "targetReading": "ちがう",
+      "explanationVi": "Mẫu A と違う nói rằng vật này khác với A. Chìa khóa không trùng với chìa của người nói.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "使う",
+        "correct": false
+      },
+      {
+        "text": "違う",
+        "correct": true
+      },
+      {
+        "text": "会う",
+        "correct": false
+      },
+      {
+        "text": "近い",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "えきのおとしものはどこできけばいいですか。",
+      "targetStart": 3,
+      "targetLength": 5,
+      "targetReading": "おとしもの",
+      "explanationVi": "Người nói muốn hỏi nơi tìm đồ đánh rơi ở ga. Phần 落とし gợi hành động làm rơi.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "買い物",
+        "correct": false
+      },
+      {
+        "text": "食べ物",
+        "correct": false
+      },
+      {
+        "text": "持ち物",
+        "correct": false
+      },
+      {
+        "text": "落とし物",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このほんはえがたくさんあります。",
+      "targetStart": 2,
+      "targetLength": 2,
+      "targetReading": "ほん",
+      "explanationVi": "Người nói đang tả quyển sách có nhiều tranh. 本 ở đây là danh từ, không phải loại từ.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "木",
+        "correct": false
+      },
+      {
+        "text": "休",
+        "correct": false
+      },
+      {
+        "text": "本",
+        "correct": true
+      },
+      {
+        "text": "体",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "いえのかぎがみつかりません。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "かぎ",
+      "explanationVi": "Vật nhỏ dùng để mở cửa nhà bị thất lạc là 鍵.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "鏡",
+        "correct": false
+      },
+      {
+        "text": "鍵",
+        "correct": true
+      },
+      {
+        "text": "戸",
+        "correct": false
+      },
+      {
+        "text": "窓",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このとけいはごふんすすんでいます。",
+      "targetStart": 2,
+      "targetLength": 3,
+      "targetReading": "とけい",
+      "explanationVi": "Vật chạy nhanh năm phút là đồng hồ. 時計 phân biệt với 時刻 là thời điểm.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "時間",
+        "correct": false
+      },
+      {
+        "text": "時刻",
+        "correct": false
+      },
+      {
+        "text": "時間割",
+        "correct": false
+      },
+      {
+        "text": "時計",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "じしょをひいて、よみかたをたしかめます。",
+      "targetStart": 0,
+      "targetLength": 3,
+      "targetReading": "じしょ",
+      "explanationVi": "辞書を引く là cách nói tự nhiên khi tra từ điển để kiểm tra cách đọc.",
+      "levelIds": [],
+      "lessonIds": [
+        2
+      ]
+    },
+    "options": [
+      {
+        "text": "辞書",
+        "correct": true
+      },
+      {
+        "text": "教室",
+        "correct": false
+      },
+      {
+        "text": "図書館",
+        "correct": false
+      },
+      {
+        "text": "読書",
+        "correct": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,1405 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 10,
+    "title": "Xem phòng và tìm hiểu khu phố",
+    "description": "Khi xem một căn phòng gần ga, bạn sẽ hỏi trong phòng có gì hay hỏi một món đồ cụ thể nằm ở đâu? Hai cách đặt câu ấy giúp bạn nhận ra vai trò của は và が. Dựa vào sơ đồ, bạn chọn mốc để mô tả vị trí đồ đạc, dùng あります và います cho từng đối tượng, rồi hỏi về tiện ích quanh nhà. Bài học cũng đối chiếu nơi có sự vật với nơi diễn ra hoạt động.",
+    "displayOrder": 10,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l10_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Một căn phòng gần ga",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn sẽ đọc tin cho thuê, hình dung sơ đồ căn hộ và hỏi xem quanh nhà có những gì. Cuối bài, hãy mô tả căn phòng của mình mà không nhìn mẫu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn nhanh • Ở bài 2, 中, 上, 下 và の giúp bạn tìm đồ thất lạc. Bây giờ ta dùng một mốc lớn hơn như nhà ga, rồi chỉ từ mốc đó tới tòa nhà và tới từng đồ vật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nơi nào có gì?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Địa điểm に + vật が + あります. Muốn nói có người hay con vật, thay あります bằng います. Trong tiếng Việt ta đều nói “có”, còn tiếng Nhật yêu cầu xác định thứ đang hiện diện.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_6",
+          "type": "example",
+          "japanese": "部屋に机があります。",
+          "reading": "へやにつくえがあります。",
+          "translations": {
+            "vi": "Trong phòng có bàn học.",
+            "en": "There’s a desk in the room."
+          }
+        },
+        {
+          "id": "l10_7",
+          "type": "example",
+          "japanese": "机の下に猫がいます。",
+          "reading": "つくえのしたにねこがいます。",
+          "translations": {
+            "vi": "Có con mèo dưới bàn.",
+            "en": "There’s a cat under the desk."
+          }
+        },
+        {
+          "id": "l10_8",
+          "type": "example",
+          "japanese": "庭に木があります。",
+          "reading": "にわにきがあります。",
+          "translations": {
+            "vi": "Trong vườn có cây.",
+            "en": "There’s a tree in the garden."
+          }
+        },
+        {
+          "id": "l10_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Cây là sinh vật nhưng thường dùng あります. Hãy nghĩ đến nhóm người và động vật tự di chuyển. Ảnh chụp một con mèo vẫn là đồ vật nên dùng あります.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_10",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Đối tượng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Có mặt",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Vắng mặt",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đã có",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đã không có",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Đồ vật",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ありません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ありました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ありませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Người và thú",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いませんでした",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_11",
+          "type": "example",
+          "japanese": "昨日は庭に犬がいました。",
+          "reading": "きのうはにわにいぬがいました。",
+          "translations": {
+            "vi": "Hôm qua có chó trong vườn.",
+            "en": "There was a dog in the garden yesterday."
+          }
+        },
+        {
+          "id": "l10_12",
+          "type": "example",
+          "japanese": "前はここに店がありませんでした。",
+          "reading": "まえはここにみせがありませんでした。",
+          "translations": {
+            "vi": "Trước đây chỗ này không có cửa hàng.",
+            "en": "There didn’t use to be a shop here."
+          }
+        },
+        {
+          "id": "l10_13",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "ある đã học ở bài 2. Dạng thông thường phủ định đặc biệt là ない. Với いる dùng いない. Trong giao dịch thuê nhà, hãy ưu tiên ありません và いません.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_14",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tìm thứ đã biết",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi giới thiệu vật mới, が đánh dấu điều người nghe chưa biết. Khi đã xác định vật cần tìm, đưa nó lên đầu với は rồi chỉ nơi bằng に.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_16",
+          "type": "example",
+          "japanese": "玄関に何がありますか。",
+          "reading": "げんかんになにがありますか。",
+          "translations": {
+            "vi": "Ở lối vào nhà có gì?",
+            "en": "What’s in the entrance area?"
+          }
+        },
+        {
+          "id": "l10_17",
+          "type": "example",
+          "japanese": "傘があります。",
+          "reading": "かさがあります。",
+          "translations": {
+            "vi": "Có một chiếc ô.",
+            "en": "There’s an umbrella."
+          }
+        },
+        {
+          "id": "l10_18",
+          "type": "example",
+          "japanese": "その傘はどこにありますか。",
+          "reading": "そのかさはどこにありますか。",
+          "translations": {
+            "vi": "Chiếc ô đó ở đâu?",
+            "en": "Where is that umbrella?"
+          }
+        },
+        {
+          "id": "l10_19",
+          "type": "example",
+          "japanese": "ドアの右にあります。",
+          "reading": "ドアのみぎにあります。",
+          "translations": {
+            "vi": "Nó ở bên phải cửa.",
+            "en": "It’s to the right of the door."
+          }
+        },
+        {
+          "id": "l10_20",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Để hỏi nhanh, その傘はどこですか cũng tự nhiên. Với người có thể hỏi 田中さんはどこですか. Khi trả lời đầy đủ về người hãy dùng います.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_21",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Xếp mốc trước vị trí",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_22",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mốc の + vị trí. Cụm này hoạt động như một địa điểm. Thêm に để nói thứ gì có ở đó, thêm で để kể việc làm tại đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_23",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Quan hệ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cụm từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách hình dung",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Trước",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "駅の前",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phía trước ga",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sau",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "家の後ろ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phía sau nhà",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Kề bên",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "銀行の隣",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "sát ngân hàng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Gần",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "駅の近く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "trong vùng quanh ga",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ở giữa",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "机とベッドの間",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khoảng giữa bàn và giường",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đối diện",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "店の向かい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phía bên kia nhìn sang cửa hàng",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_24",
+          "type": "example",
+          "japanese": "郵便局は銀行と本屋の間にあります。",
+          "reading": "ゆうびんきょくはぎんこうとほんやのあいだにあります。",
+          "translations": {
+            "vi": "Bưu điện nằm giữa ngân hàng và hiệu sách.",
+            "en": "The post office is between the bank and the bookstore."
+          }
+        },
+        {
+          "id": "l10_25",
+          "type": "example",
+          "japanese": "駅の近くにスーパーがあります。",
+          "reading": "えきのちかくにスーパーがあります。",
+          "translations": {
+            "vi": "Có siêu thị ở gần ga.",
+            "en": "There’s a supermarket near the station."
+          }
+        },
+        {
+          "id": "l10_26",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "隣 gợi hai vị trí kề nhau, thường là hai nhà, hai cửa hàng hoặc hai người ngồi cạnh. 近く cho biết ở gần mà chưa khẳng định liền kề. 間 đọc あいだ khi nói về khoảng giữa hai vật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_27",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Ba câu ở cùng một nơi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_28",
+          "type": "example",
+          "japanese": "公園に友達がいます。",
+          "reading": "こうえんにともだちがいます。",
+          "translations": {
+            "vi": "Bạn tôi đang ở công viên.",
+            "en": "My friend is in the park."
+          }
+        },
+        {
+          "id": "l10_29",
+          "type": "example",
+          "japanese": "公園で友達とテニスをします。",
+          "reading": "こうえんでともだちとテニスをします。",
+          "translations": {
+            "vi": "Tôi chơi quần vợt với bạn ở công viên.",
+            "en": "I play tennis with a friend in the park."
+          }
+        },
+        {
+          "id": "l10_30",
+          "type": "example",
+          "japanese": "公園で試合があります。",
+          "reading": "こうえんでしあいがあります。",
+          "translations": {
+            "vi": "Ở công viên có trận đấu.",
+            "en": "There’s a match in the park."
+          }
+        },
+        {
+          "id": "l10_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đừng chọn trợ từ chỉ vì thấy あります. Trận đấu là sự kiện diễn ra tại công viên, nên dùng で. Ghế đá là vật nằm ở công viên, nên dùng に.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_32",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Mẹo sửa lỗi • Nếu dịch được thành “diễn ra” hãy thử で. Nếu dịch được thành “nằm ở, có mặt” hãy thử に. Với 行きます, に lại đánh dấu đích đến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_33",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Kể đủ hay chỉ nêu vài thứ?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_34",
+          "type": "example",
+          "japanese": "机と椅子があります。",
+          "reading": "つくえといすがあります。",
+          "translations": {
+            "vi": "Có bàn và ghế.",
+            "en": "There’s a desk and a chair."
+          }
+        },
+        {
+          "id": "l10_35",
+          "type": "example",
+          "japanese": "机や椅子などがあります。",
+          "reading": "つくえやいすなどがあります。",
+          "translations": {
+            "vi": "Có những thứ như bàn, ghế.",
+            "en": "There are things like a desk and a chair."
+          }
+        },
+        {
+          "id": "l10_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "と nối các mục mà người nói xem như một danh sách trọn vẹn trong câu trả lời. や đưa ví dụ và để ngỏ những mục khác. Có thể bỏ など. Cả cụm mới nhận が.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_37",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Có gì hay có ai không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_38",
+          "type": "example",
+          "japanese": "冷蔵庫に何かありますか。",
+          "reading": "れいぞうこになにかありますか。",
+          "translations": {
+            "vi": "Trong tủ lạnh có gì không?",
+            "en": "Is there anything in the fridge?"
+          }
+        },
+        {
+          "id": "l10_39",
+          "type": "example",
+          "japanese": "いいえ、何もありません。",
+          "reading": "いいえ、なにもありません。",
+          "translations": {
+            "vi": "Không, chẳng có gì.",
+            "en": "No, there’s nothing."
+          }
+        },
+        {
+          "id": "l10_40",
+          "type": "example",
+          "japanese": "外に誰かいますか。",
+          "reading": "そとにだれかいますか。",
+          "translations": {
+            "vi": "Ngoài kia có ai không?",
+            "en": "Is anyone outside?"
+          }
+        },
+        {
+          "id": "l10_41",
+          "type": "example",
+          "japanese": "いいえ、誰もいません。",
+          "reading": "いいえ、だれもいません。",
+          "translations": {
+            "vi": "Không, chẳng có ai.",
+            "en": "No, nobody is there."
+          }
+        },
+        {
+          "id": "l10_42",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何がありますか yêu cầu gọi tên đồ vật. 何かありますか chỉ cần xác nhận có hay không. か trong 何か tạo từ bất định, còn か ở cuối câu đánh dấu câu hỏi. Với 何も và 誰も ở đây phải dùng phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_43",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Xem phòng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_44",
+          "type": "example",
+          "japanese": "こちらが駅から五分の部屋です。",
+          "reading": "こちらがえきからごふんのへやです。",
+          "translations": {
+            "vi": "Đây là phòng cách ga năm phút.",
+            "en": "This is the room five minutes from the station."
+          }
+        },
+        {
+          "id": "l10_45",
+          "type": "example",
+          "japanese": "窓が大きいですね。外に何がありますか。",
+          "reading": "まどがおおきいですね。そとになにがありますか。",
+          "translations": {
+            "vi": "Cửa sổ lớn nhỉ. Bên ngoài có gì vậy?",
+            "en": "What a big window. What’s outside?"
+          }
+        },
+        {
+          "id": "l10_46",
+          "type": "example",
+          "japanese": "小さい公園です。春は桜がきれいですよ。",
+          "reading": "ちいさいこうえんです。はるはさくらがきれいですよ。",
+          "translations": {
+            "vi": "Một công viên nhỏ. Mùa xuân hoa anh đào đẹp lắm.",
+            "en": "A small park. The cherry blossoms are lovely in spring."
+          }
+        },
+        {
+          "id": "l10_47",
+          "type": "example",
+          "japanese": "いいですね。あのう、猫も大丈夫ですか。",
+          "reading": "いいですね。あのう、ねこもだいじょうぶですか。",
+          "translations": {
+            "vi": "Thích quá. À, ở đây nuôi mèo được chứ ạ?",
+            "en": "Lovely. Um, are cats allowed too?"
+          }
+        },
+        {
+          "id": "l10_48",
+          "type": "example",
+          "japanese": "すみません。ここはペットはだめなんです。",
+          "reading": "すみません。ここはペットはだめなんです。",
+          "translations": {
+            "vi": "Rất tiếc, ở đây không cho nuôi thú cưng.",
+            "en": "I’m sorry, pets aren’t allowed here."
+          }
+        },
+        {
+          "id": "l10_49",
+          "type": "example",
+          "japanese": "そうですか。じゃ、ほかの部屋をお願いします。",
+          "reading": "そうですか。じゃ、ほかのへやをおねがいします。",
+          "translations": {
+            "vi": "Vậy ạ. Thế cho tôi xem phòng khác nhé.",
+            "en": "I see. Could you show me another room, then?"
+          }
+        },
+        {
+          "id": "l10_50",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mở rộng • だめなんです giải thích một điều không được phép. Khi thuê nhà, ペット可（ペットか）cho biết có thể nuôi thú theo điều kiện của nơi ở. Hỏi cụ thể về loài và số lượng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_51",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Nhờ bạn tìm chìa khóa",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_52",
+          "type": "example",
+          "japanese": "今、家に誰かいる？",
+          "reading": "いま、いえにだれかいる？",
+          "translations": {
+            "vi": "Giờ có ai ở nhà không?",
+            "en": "Is anyone home right now?"
+          }
+        },
+        {
+          "id": "l10_53",
+          "type": "example",
+          "japanese": "うん、私がいるよ。どうしたの？",
+          "reading": "うん、わたしがいるよ。どうしたの？",
+          "translations": {
+            "vi": "Ừ, có mình đây. Sao thế?",
+            "en": "Yeah, I’m here. What’s up?"
+          }
+        },
+        {
+          "id": "l10_54",
+          "type": "example",
+          "japanese": "机の上に鍵、ある？",
+          "reading": "つくえのうえにかぎ、ある？",
+          "translations": {
+            "vi": "Trên bàn có chìa khóa không?",
+            "en": "Are the keys on the desk?"
+          }
+        },
+        {
+          "id": "l10_55",
+          "type": "example",
+          "japanese": "ないよ。あ、ベッドと壁の間にある！",
+          "reading": "ないよ。あ、ベッドとかべのあいだにある！",
+          "translations": {
+            "vi": "Không. À, có ở khe giữa giường và tường này!",
+            "en": "No. Oh, they’re between the bed and the wall!"
+          }
+        },
+        {
+          "id": "l10_56",
+          "type": "example",
+          "japanese": "よかった。ありがとう！",
+          "reading": "よかった。ありがとう！",
+          "translations": {
+            "vi": "May quá. Cảm ơn nhé!",
+            "en": "What a relief. Thanks!"
+          }
+        },
+        {
+          "id": "l10_57",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai bạn thân dùng いる và ある với giọng lên ở cuối, lược が sau 鍵. Khi hỏi người môi giới, đổi thành 鍵がありますか. どうしたの là lời hỏi thăm khi thấy có chuyện.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_58",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc sơ đồ • Căn hộ thứ hai",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_59",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Mốc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Bên trái",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ở giữa",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Bên phải",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Phía bắc",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "台所",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "お風呂",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "トイレ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phía nam",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "部屋",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "部屋",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "玄関",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l10_60",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bản đồ nhìn từ trên xuống, phía bắc ở trên. Mỗi ô 部屋 là một phòng riêng. Hãy đọc ghi chú của Linh trước khi trả lời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_61",
+          "type": "example",
+          "japanese": "駅の前に本屋があります。その隣のアパートです。",
+          "reading": "えきのまえにほんやがあります。そのとなりのアパートです。",
+          "translations": {
+            "vi": "Trước ga có hiệu sách. Đó là tòa nhà căn hộ cạnh hiệu sách.",
+            "en": "There’s a bookstore in front of the station. It’s the apartment building next door."
+          }
+        },
+        {
+          "id": "l10_62",
+          "type": "example",
+          "japanese": "家賃は月に六万円です。猫も大丈夫です。",
+          "reading": "やちんはつきにろくまんえんです。ねこもだいじょうぶです。",
+          "translations": {
+            "vi": "Tiền thuê mỗi tháng là sáu mươi nghìn yên. Nuôi mèo cũng được.",
+            "en": "Rent is sixty thousand yen a month. Cats are welcome too."
+          }
+        },
+        {
+          "id": "l10_63",
+          "type": "example",
+          "japanese": "左の部屋にはベッドがあります。右の部屋には何もありません。",
+          "reading": "ひだりのへやにはベッドがあります。みぎのへやにはなにもありません。",
+          "translations": {
+            "vi": "Phòng bên trái có giường. Phòng bên phải trống trơn.",
+            "en": "There’s a bed in the room on the left. The room on the right is empty."
+          }
+        },
+        {
+          "id": "l10_64",
+          "type": "example",
+          "japanese": "右の部屋でギターの練習をします。猫のベッドはどこがいいですか。",
+          "reading": "みぎのへやでギターのれんしゅうをします。ねこのベッドはどこがいいですか。",
+          "translations": {
+            "vi": "Tôi sẽ tập ghi-ta trong phòng bên phải. Để giường mèo ở đâu thì tốt nhỉ?",
+            "en": "I’ll practice guitar in the room on the right. Where would be a good spot for the cat’s bed?"
+          }
+        },
+        {
+          "id": "l10_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "には ghép に chỉ vị trí với は để đối chiếu hai phòng. Câu hỏi cuối mời người đọc đề xuất, vì vậy đừng hiểu rằng đã có giường mèo ở một vị trí cố định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_66",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Luyện tập và ôn bài 6–9",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_67",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. Điền 台所＿冷蔵庫があります.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • に. Tủ lạnh là vật nằm ở bếp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Sửa 猫があります.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 猫がいます。Mèo là động vật. Nếu là ảnh, dùng 猫の写真があります.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Nói trong vườn có cây và chó bằng hai câu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 庭に木があります。犬もいます。Cây dùng あります, chó dùng います.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Hỏi chiếc ô đó ở đâu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • その傘はどこにありますか。Đã biết ô nào nên dùng は.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Dịch “ở sau nhà”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 家の後ろに nếu nói có vật ở đó. Mốc 家 đi trước 後ろ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Ghép 駅, 銀行, 間 thành “giữa ga và ngân hàng”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 駅と銀行の間. と nối hai đầu mốc trước の間.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. 近く có cho biết hai cửa hàng sát nhau không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Không. Nếu biết chúng kề nhau, dùng 隣.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Điền 公園＿コンサートがあります.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • で. Buổi hòa nhạc là một sự kiện.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Đổi “có buổi hòa nhạc” thành “có đàn ghi-ta” ở công viên.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 公園にギターがあります。Đổi で thành に vì đang tìm vật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_76",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Nêu tủ lạnh có trứng, sữa và các thứ khác.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 冷蔵庫に卵や牛乳などがあります。や và など để ngỏ danh sách.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_77",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Hỏi có ai ở lớp không rồi trả lời không.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 教室に誰かいますか。いいえ、誰もいません。Dùng も và phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Đổi 何がありますか thành câu chỉ hỏi có gì không.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 何かありますか。Thêm か vào 何 và bỏ が ở mẫu này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Tại sao Linh không chọn phòng đầu tiên?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ペットはだめですから。Phòng không cho nuôi mèo, dù có cửa sổ đẹp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Người bạn thấy chìa khóa ở đâu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ベッドと壁の間です。Người gọi đã đoán sai vị trí trên bàn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Chuyển câu 机の上に鍵、ある？ sang lịch sự.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 机の上に鍵がありますか。Khôi phục が và dùng ありますか.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_82",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Theo sơ đồ, bồn tắm nằm giữa những khu vực nào?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 台所とトイレの間です。Đọc hàng phía bắc từ trái sang phải.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_83",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Tiền thuê hai tháng, chưa tính khoản khác, là bao nhiêu?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 十二万円（じゅうにまんえん）. Sáu vạn nhân hai là mười hai vạn yên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_84",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Có thể kết luận bên phải đã có đàn không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Chưa. 何もありません nói phòng đang trống. 練習をします mô tả dự định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_85",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Gợi ý chỗ cho mèo, dùng lý do ngắn.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 左の部屋がいいです。静かですから。Đây là đề xuất nếu phòng trái yên tĩnh, không phải thông tin chắc chắn từ tin đăng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_86",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Ôn bài 6. Hỏi bạn ăn cơm trưa ở đâu.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • どこで昼ご飯を食べますか。Hỏi nơi thực hiện hành động nên dùng で.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_87",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Ôn bài 7. Nói được mẹ cho chiếc bàn này.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 母にこの机をもらいました。に đánh dấu người cho theo góc nhìn người nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_88",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. Ôn bài 8. Phủ định この部屋は明るいです.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • この部屋は明るくないです。Bỏ い thêm くない.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_89",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. Ôn bài 9. Nói thích phòng yên tĩnh.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 静かな部屋が好きです。な nối vào 部屋, が đánh dấu thứ được thích.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_90",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. Viết hai câu giới thiệu khu nhà và một hoạt động.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 近くに本屋があります。そこで雑誌を買います。に chỉ vị trí hiệu sách, で chỉ nơi mua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_91",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_92",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vẽ căn phòng từ trí nhớ rồi mô tả ba vật và một người. Hỏi một người khác về đồ bị thất lạc. Thử đổi một câu từ hỏi có gì sang hỏi vật đã biết ở đâu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l10_93",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi đọc lại, khoanh mốc trước の, gạch chân に hoặc で và giải thích vì sao bạn chọn あります hay います.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
