@@ -1083,6 +1083,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "止まれ ↔ 止めろ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • 止まれ yêu cầu đối phương dừng lại. 車を止めろ yêu cầu dừng xe. Với nhóm II, bỏ る thêm ろ như 見ろ・逃げろ・起きろ. 進め là lệnh tiến lên, 進める cũng có thể là thể khả năng của 進む.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_8_42",
           "type": "heading",
           "level": 2,
@@ -1708,6 +1724,198 @@
           "type": "divider"
         },
         {
+          "id": "orders",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Mệnh lệnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cấm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待て",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待つな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "通る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "通れ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "通るな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "進む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "進め",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "進むな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "急ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急げ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急ぐな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "書く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "書け",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "書くな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "止める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "止めろ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "止めるな",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来い（こい）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来るな（くるな）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しろ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "するな",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "n4_8_84",
           "type": "heading",
           "level": 2,
@@ -1787,6 +1995,46 @@
           "translations": {
             "vi": "Em bảo “Có người ở kia. Hỏi thử đi anh.”",
             "en": "Younger brother says, “There's someone over there. Let's ask.”"
+          }
+        },
+        {
+          "id": "ex_91_0",
+          "type": "example",
+          "japanese": "兄：ちょっと待って。あの人、今電話中だよ。",
+          "reading": "あに：ちょっとまって。あのひと、いまでんわちゅうだよ。",
+          "translations": {
+            "vi": "Anh — Chờ chút. Chú ấy đang nghe điện thoại.",
+            "en": "Brother — Wait, he’s on the phone."
+          }
+        },
+        {
+          "id": "ex_91_1",
+          "type": "example",
+          "japanese": "弟：あの紙に地図があるよ。",
+          "reading": "おとうと：あのかみにちずがあるよ。",
+          "translations": {
+            "vi": "Em — Tờ kia có bản đồ kìa.",
+            "en": "Brother — There’s a map on that sheet."
+          }
+        },
+        {
+          "id": "ex_91_2",
+          "type": "example",
+          "japanese": "兄：西門って書いてあるね。",
+          "reading": "あに：にしもんってかいてあるね。",
+          "translations": {
+            "vi": "Anh — Có ghi cổng tây này.",
+            "en": "Older brother — It says west gate."
+          }
+        },
+        {
+          "id": "ex_91_3",
+          "type": "example",
+          "japanese": "弟：西門って、川のそばの門？",
+          "reading": "おとうと：にしもんって、かわのそばのもん？",
+          "translations": {
+            "vi": "Em — Cổng tây là cổng cạnh sông à?",
+            "en": "Younger brother — Is that the one by the river?"
           }
         },
         {
@@ -1872,6 +2120,46 @@
           }
         },
         {
+          "id": "ex_99_0",
+          "type": "example",
+          "japanese": "兄：弟は明日、自転車で来るんですが。",
+          "reading": "あに：おとうとはあした、じてんしゃでくるんですが。",
+          "translations": {
+            "vi": "Anh — Mai em cháu đi xe đạp ạ.",
+            "en": "Brother — My brother is cycling here tomorrow."
+          }
+        },
+        {
+          "id": "ex_99_1",
+          "type": "example",
+          "japanese": "係員：門の前で降りてください。",
+          "reading": "かかりいん：もんのまえでおりてください。",
+          "translations": {
+            "vi": "Nhân viên — Nhớ xuống xe trước cổng nhé.",
+            "en": "Staff — Dismount before the gate."
+          }
+        },
+        {
+          "id": "ex_99_2",
+          "type": "example",
+          "japanese": "兄：中では押して歩くんですね。",
+          "reading": "あに：なかではおしてあるくんですね。",
+          "translations": {
+            "vi": "Anh — Vào trong thì dắt xe ạ?",
+            "en": "Brother — Walk the bike inside?"
+          }
+        },
+        {
+          "id": "ex_99_3",
+          "type": "example",
+          "japanese": "係員：はい。弟さんにもそう伝えてください。",
+          "reading": "かかりいん：はい。おとうとさんにもそうつたえてください。",
+          "translations": {
+            "vi": "Nhân viên — Đúng rồi. Nhớ dặn em cháu nữa nhé.",
+            "en": "Staff — Yes. Please tell your brother too."
+          }
+        },
+        {
           "id": "n4_8_100",
           "type": "heading",
           "level": 3,
@@ -1943,6 +2231,46 @@
           }
         },
         {
+          "id": "ex_106_0",
+          "type": "example",
+          "japanese": "兄：車は門の前に止めないでね。",
+          "reading": "あに：くるまはもんのまえにとめないでね。",
+          "translations": {
+            "vi": "Anh — Mẹ nhắc bố đừng dừng xe trước cổng nhé.",
+            "en": "Brother — Tell Dad not to stop at the gate."
+          }
+        },
+        {
+          "id": "ex_106_1",
+          "type": "example",
+          "japanese": "母：じゃあ、どこに止めるの？",
+          "reading": "はは：じゃあ、どこにとめるの？",
+          "translations": {
+            "vi": "Mẹ — Thế dừng ở đâu?",
+            "en": "Mother — Where can he park?"
+          }
+        },
+        {
+          "id": "ex_106_2",
+          "type": "example",
+          "japanese": "兄：駅の駐車場が近いよ。",
+          "reading": "あに：えきのちゅうしゃじょうがちかいよ。",
+          "translations": {
+            "vi": "Anh — Bãi xe ở ga gần đấy mẹ.",
+            "en": "Brother — The station car park is close."
+          }
+        },
+        {
+          "id": "ex_106_3",
+          "type": "example",
+          "japanese": "母：そこから歩くように言っておくね。",
+          "reading": "はは：そこからあるくようにいっておくね。",
+          "translations": {
+            "vi": "Mẹ — Mẹ sẽ dặn bố đi bộ từ đó.",
+            "en": "Mother — I’ll tell him to walk from there."
+          }
+        },
+        {
           "id": "n4_8_107",
           "type": "callout",
           "variant": "tip",
@@ -1990,6 +2318,26 @@
           }
         },
         {
+          "id": "ex_111_0",
+          "type": "example",
+          "japanese": "駅から来る方は、図書館の角にある青い矢印を見てください。「学校はこちら」と書いてあります。その先の橋は渡らずに、川に沿って右へ進んでください。",
+          "reading": "えきからくるかたは、としょかんのかどにあるあおいやじるしをみてください。「がっこうはこちら」とかいてあります。そのさきのはしはわたらずに、かわにそってみぎへすすんでください。",
+          "translations": {
+            "vi": "Nếu đi từ ga, xin nhìn mũi tên xanh ở góc thư viện có dòng chữ “Lối đến trường”. Đừng qua cầu phía trước, hãy rẽ phải đi dọc sông.",
+            "en": "From the station look for the blue arrow by the library marked “School this way.” Turn right along the river instead of crossing the bridge."
+          }
+        },
+        {
+          "id": "ex_111_1",
+          "type": "example",
+          "japanese": "西門の前は道が狭いので、車を止めないようにお願いします。工事の時間や道順について質問がある方は、地図の下の電話番号にお問い合わせください。",
+          "reading": "にしもんのまえはみちがせまいので、くるまをとめないようにおねがいします。こうじのじかんやみちじゅんについてしつもんがあるかたは、ちずのしたのでんわばんごうにおといあわせください。",
+          "translations": {
+            "vi": "Đường trước cổng tây hẹp nên xin đừng dừng ô tô ở đó. Nếu có thắc mắc về giờ thi công hoặc đường đi, vui lòng gọi số dưới sơ đồ.",
+            "en": "Please do not stop cars on the narrow road outside the west gate. For questions about construction hours or directions call the number under the map."
+          }
+        },
+        {
           "id": "n4_8_112",
           "type": "callout",
           "variant": "tip",
@@ -2022,1143 +2370,32 @@
           }
         },
         {
+          "id": "ex_114_0",
+          "type": "example",
+          "japanese": "今朝、何人かのお子さんが「明日は正門から入ってもいいと聞きました」と話していました。昨日までの予定と違いますので、今晩、ご家庭でもう一度お話しください。",
+          "reading": "けさ、なんにんかのおこさんが「あしたはせいもんからはいってもいいとききました」とはなしていました。きのうまでのよていとちがいますので、こんばん、ごかていでもういちどおはなしください。",
+          "translations": {
+            "vi": "Sáng nay có vài em nói “Em nghe bảo mai được vào cổng chính.” Lịch đã thay đổi so với hôm qua, kính mong gia đình nhắc lại với các em tối nay.",
+            "en": "Several children said this morning, “We heard we could use the main gate tomorrow.” The plan has changed since yesterday. Please discuss it again at home tonight."
+          }
+        },
+        {
+          "id": "ex_114_1",
+          "type": "example",
+          "japanese": "また、ご家族のほかの方がお迎えに来る場合は、午後一時から門が変わるとお伝えください。新しい地図は学校のホームページにも載せてあります。",
+          "reading": "また、ごかぞくのほかのかたがおむかえにくるばあいは、ごごいちじからもんがかわるとおつたえください。あたらしいちずはがっこうのホームページにものせてあります。",
+          "translations": {
+            "vi": "Nếu người khác trong gia đình đến đón, xin báo giúp rằng từ một giờ chiều sẽ đổi cổng. Sơ đồ mới cũng đã được đăng trên trang web của trường.",
+            "en": "If another relative is collecting your child please tell them the gate changes at one. The new map is also on the school website."
+          }
+        },
+        {
           "id": "n4_8_115",
           "type": "callout",
           "variant": "warning",
           "inlines": [
             {
               "text": "明日 tính từ thứ tư, ngày gửi tin. ただし giới hạn lời dặn ngay trước đó. Đừng áp dụng tin sáng cho cả ngày.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_116",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • Đọc biển rồi chuyển lời",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 急ぐ・押す・呼ぶ sang mệnh lệnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "急げ・押せ・呼べ。Đổi âm cuối sang hàng え và giữ dấu đục của ぐ, ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 待つ và 進む rồi viết câu hô tiến tới cờ đỏ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "待て・進め。赤い旗まで進め！まで đánh dấu điểm dừng của hành động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết mệnh lệnh của 止まる và 止める. Từ nào đi với 車を?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "止まれ và 止めろ. 車を止めろ yêu cầu làm xe dừng nên dùng tha động từ nhóm II.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 見る・逃げる・起きる sang dạng hô.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見ろ・逃げろ・起きろ。Ba từ nhóm II bỏ る thêm ろ. Không đổi sang hàng え.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 来る cả mệnh lệnh và lời cấm, ghi cách đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来い（こい）và 来るな（くるな）. Lời cấm giữ nguyên âm của từ điển.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hô “Bình tĩnh lại!” bằng 落ち着く rồi đổi thành câu lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "落ち着け！→ 落ち着いてください。く chuyển thành け ở mệnh lệnh, thành いて trong yêu cầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tại sao ここから進めますか không phải mệnh lệnh?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "進める là khả năng của 進む. Câu hỏi có ますか xin xác nhận đi tiếp được không. Lệnh dừng ở 進め.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa そこに入れな nếu muốn cấm bước vào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "そこに入るな。Lấy dạng từ điển 入る, không lấy mệnh lệnh 入れ rồi thêm な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 騒ぐな hay 騒ぎなさい để yêu cầu yên lặng. Đổi sang lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "騒ぐな cấm làm ồn. 騒がないでください nhẹ hơn. 騒ぎなさい lại yêu cầu làm ồn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai dạng đối lập của する dùng cho 勉強.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "勉強しろ là lệnh học. 勉強するな cấm học. する chỉ đổi thành しろ ở câu đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sắp xếp で／遊ぶな／ここ. Đổi câu thành lời nhắc về nội quy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ここで遊ぶな。→ ここで遊んではいけません。で chỉ nơi hành động diễn ra, 遊ぶ thành 遊んで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn trợ từ trong 係員＿指示＿従う.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "係員の指示に従う。の nối người đưa ra với lời chỉ dẫn. 従う dùng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ trong 看板＿「工事中」＿書いてあります。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "看板に「工事中」と書いてあります。に đánh dấu bề mặt ghi chữ, と chốt phần trích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn nghe âm của 非常口, bạn hỏi thế nào và đáp ra sao?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この言葉は何と読みますか。「ひじょうぐち」と読みます。口 đọc thành ぐち trong từ này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giải thích 駐車禁止 mà không lặp lại chữ 駐車.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ここに車を止めておいてはいけないという意味です。Dùng 止めておく để nhấn mạnh để xe lại ở đó.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Biển 一方通行 có nghĩa mọi người đều phải quay lại không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 一つの方向にしか進めないという意味です。しか đi với phủ định để giới hạn còn một hướng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giải thích 関係者以外立入禁止. Ai có thể vào theo biển?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "関係者だけが入れるという意味です。Người có phận sự được vào, 以外 đặt những người còn lại trong phạm vi cấm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 工事中 và 通行止め nếu chỉ thấy dòng thứ nhất.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "工事中 báo đang thi công. Chưa đủ để kết luận cấm lưu thông. Hãy hỏi ここは通れますか。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa cách nhờ một người lạ chỉ đường thay cho 道を教えろ。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "すみません。道を教えていただけませんか。Dùng dạng nhờ để người nghe có quyền lựa chọn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Nhân viên đã nói ‘Hãy chờ ở đây’” theo kiểu trích nguyên văn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "係員は「ここで待ってください」と言っていました。Giữ ください và ここ vì đang dẫn lại đúng lời nói.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thuật gián tiếp cùng câu trên từ nhà, biết người nói đứng ở cổng tây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "係員は西門で待つように言っていました。Đổi ここ sang 西門 và chuyển yêu cầu thành 待つように.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thuật lại 「橋を渡らないでください」 theo cách gián tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "橋を渡らないように言っていました。Đặt dạng ない trước ように để giữ ý dặn đừng làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch hai cách hiểu chính của 父は行かないと言っていました và 父は行かないように言っていました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu thường là bố nói bố không đi. Câu sau là bố dặn ai đó đừng đi. ように biến nội dung thành điều mong người khác thực hiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thuật tin 「会議は明日です」 ngay trong ngày nghe.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "会議は明日だと言っていました。Đổi です sang だ khi thuật gián tiếp. Nếu kể lại vào ngày họp thì dùng 今日.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ mẹ chuyển tin cho bố rằng bạn đã đến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "父さんに、もう着いたと伝えてくれる？父さんに đánh dấu người cuối cùng nhận tin. 着いた thuật sự việc đã hoàn tất.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ đồng nghiệp nhắn Tanaka gọi lại cho bạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "田中さんに、私に電話をかけ直すように伝えていただけませんか。に thứ nhất chỉ người nhận lời nhắn, に thứ hai chỉ người nhận cuộc gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong hội thoại đầu, vì sao em trai nghĩ không tới trường được? Người anh sửa cách hiểu ra sao?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Em hiểu đường bị chặn là không còn đường đến trường. この道が使えないだけ giới hạn trở ngại ở đoạn đường ấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dựa vào lời nhân viên, tóm tắt hai lần rẽ bằng tiếng Nhật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "左に曲がって、橋の手前を右に曲がります。Không qua cầu. 手前 là phía trước khi tới vật mốc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ai đi đón em, ai gọi điện chuyển lời và đợi ở đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bố đi đón và đợi ở cổng tây. Mẹ nhận gọi báo bố. Phân biệt người nghe điện thoại với người thực hiện lời dặn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đọc tờ dán. Thứ ba lúc tám giờ, người đi bộ có thể qua trước cổng chính không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Thứ ba nằm trong ba ngày thi công, tám giờ trong khung bảy tới mười bảy giờ và 歩行者も bao gồm cả người đi bộ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Một học sinh định đạp xe qua cổng tây rồi mới xuống xe. Sửa kế hoạch bằng lời nhờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "西門の手前で自転車を降りてください。手前 chỉ vị trí trước cổng. Sau đó còn phải dắt bộ theo 押して歩いてください.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo tin mới, thứ năm lúc mười một giờ và lúc mười bốn giờ phải đi cổng nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_180",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mười một giờ dùng 西門, mười bốn giờ dùng 正門. 明日 là thứ năm, mốc đổi là một giờ chiều.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_181",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao tin thứ tư cần đọc ngay cả khi đã có tờ dán? Trích một cụm làm bằng chứng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_182",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "雨で工事が遅れています。Mưa làm chậm tiến độ, vì thế hướng dẫn cũ kết thúc thứ tư không đủ cho thứ năm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_183",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết tin nhắn cho người đến đón lúc hai giờ chiều thứ năm, nhắc luôn điều sẽ xảy ra nếu thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_184",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "木曜日の午後二時なら、正門で待ってください。予定が変わったら、学校からまた連絡があります。Giờ đón sau mốc đổi cổng. Dùng たら để giữ điều kiện, tránh hứa chắc sẽ có tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_185",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tự chọn một biển báo, viết câu hỏi cách đọc, giải thích ý nghĩa và khuyên bạn đi lối khác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_8_186",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "「通行止め」は何と読みますか。「つうこうどめ」です。ここは通れないという意味です。別の道を通ったほうがいいよ。Chấp nhận phương án khác nếu tách rõ âm đọc, nội dung biển và lời khuyên của bạn.",
               "marks": []
             }
           ]

@@ -1042,6 +1042,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "仕事の最中に ↔ 食べている最中に",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Đúng lúc đang làm việc ↔ Đúng lúc đang ăn. Dùng の sau danh từ, nối thẳng sau ている. 届いた直後に nghĩa là ngay sau khi hàng đến.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_21_49",
           "type": "heading",
           "level": 2,
@@ -1836,6 +1852,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "積むところ → 積んでいるところ → 積んだところ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Sắp xếp hàng lên xe → Đang xếp hàng lên xe → Vừa xếp xong. 買ったばかり đánh giá khoảng thời gian còn ngắn theo cảm nhận, dù có thể đã một tuần.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_21_76",
           "type": "heading",
           "level": 2,
@@ -1937,6 +1969,26 @@
           }
         },
         {
+          "id": "ex_85_0",
+          "type": "example",
+          "japanese": "配達中になったら、画面でも分かりますか。",
+          "reading": "はいたつちゅうになったら、がめんでもわかりますか。",
+          "translations": {
+            "vi": "Khi hàng đi giao thì trên màn hình có hiện không ạ?",
+            "en": "Will the screen show when it’s out for delivery?"
+          }
+        },
+        {
+          "id": "ex_85_1",
+          "type": "example",
+          "japanese": "はい。少し遅れて表示されることもあります。",
+          "reading": "はい。すこしおくれてひょうじされることもあります。",
+          "translations": {
+            "vi": "Có, đôi khi thông tin hiện hơi chậm ạ.",
+            "en": "Yes, sometimes with a slight delay."
+          }
+        },
+        {
           "id": "n4_21_86",
           "type": "heading",
           "level": 2,
@@ -2025,6 +2077,36 @@
           "translations": {
             "vi": "Chưa. Tớ nghĩ có thể dùng nếu cần gửi trả nên giữ lại.",
             "en": "No. I kept it in case I need to send it back."
+          }
+        },
+        {
+          "id": "ex_94_0",
+          "type": "example",
+          "japanese": "保証書もある？",
+          "reading": "ほしょうしょもある？",
+          "translations": {
+            "vi": "Còn phiếu bảo hành không?",
+            "en": "Still have the warranty?"
+          }
+        },
+        {
+          "id": "ex_94_1",
+          "type": "example",
+          "japanese": "今、探してるところ。あ、箱の底だ。",
+          "reading": "いま、さがしてるところ。あ、はこのそこだ。",
+          "translations": {
+            "vi": "Mình đang tìm. À, dưới đáy hộp.",
+            "en": "I’m looking now. Oh, it’s at the bottom."
+          }
+        },
+        {
+          "id": "ex_94_2",
+          "type": "example",
+          "japanese": "箱を残しておいてよかったね。",
+          "reading": "はこをのこしておいてよかったね。",
+          "translations": {
+            "vi": "May mà cậu giữ hộp nhỉ.",
+            "en": "Good thing you kept it."
           }
         },
         {
@@ -2127,6 +2209,46 @@
           "translations": {
             "vi": "Có rồi! Ghi là tủ nhận hàng số năm. Giờ em đi lấy nhé.",
             "en": "Found it! It says parcel locker five. I'll go get it now."
+          }
+        },
+        {
+          "id": "ex_103_0",
+          "type": "example",
+          "japanese": "箱、重いかもしれないよ。",
+          "reading": "はこ、おもいかもしれないよ。",
+          "translations": {
+            "vi": "Có thể thùng nặng đấy.",
+            "en": "It might be heavy."
+          }
+        },
+        {
+          "id": "ex_103_1",
+          "type": "example",
+          "japanese": "今、開けたところ。小さい袋だよ。",
+          "reading": "いま、あけたところ。ちいさいふくろだよ。",
+          "translations": {
+            "vi": "Mình vừa mở tủ. Túi nhỏ thôi.",
+            "en": "I just opened it. It’s a small bag."
+          }
+        },
+        {
+          "id": "ex_103_2",
+          "type": "example",
+          "japanese": "宛名は私？",
+          "reading": "あてなはわたし？",
+          "translations": {
+            "vi": "Tên người nhận là mình à?",
+            "en": "Is it addressed to me?"
+          }
+        },
+        {
+          "id": "ex_103_3",
+          "type": "example",
+          "japanese": "うん。机に置いとくね。",
+          "reading": "うん。つくえにおいとくね。",
+          "translations": {
+            "vi": "Ừ. Mình để trên bàn nhé.",
+            "en": "Yes. I’ll leave it on the desk."
           }
         },
         {
@@ -2251,6 +2373,36 @@
           }
         },
         {
+          "id": "ex_109_0",
+          "type": "example",
+          "japanese": "追跡の画面には、荷物が営業所に着いた時刻と、配達の車が出た時刻が別々に表示されます。「到着」とだけ書いてある場合は、まだお客様の家に着いたという意味ではありません。",
+          "reading": "ついせきのがめんには、にもつがえいぎょうしょについたじこくと、はいたつのくるまがでたじこくがべつべつにひょうじされます。「とうちゃく」とだけかいてあるばあいは、まだおきゃくさまのいえについたといういみではありません。",
+          "translations": {
+            "vi": "Màn hình tra cứu hiện riêng giờ kiện hàng đến điểm giao nhận và giờ xe đi giao. Nếu chỉ ghi “Đã đến” thì chưa có nghĩa hàng đã tới nhà khách.",
+            "en": "Tracking shows depot arrival and van departure separately. “Arrived” alone does not mean the parcel has reached the customer’s home."
+          }
+        },
+        {
+          "id": "ex_109_1",
+          "type": "example",
+          "japanese": "また、担当者が情報を入力したばかりのときは、新しい時刻がまだ画面に出ていないことがあります。表示が変わらない場合は、少し時間を置いてもう一度確かめてください。",
+          "reading": "また、たんとうしゃがじょうほうをにゅうりょくしたばかりのときは、あたらしいじこくがまだがめんにでていないことがあります。ひょうじがかわらないばあいは、すこしじかんをおいてもういちどたしかめてください。",
+          "translations": {
+            "vi": "Khi nhân viên vừa nhập thông tin, đôi lúc giờ mới chưa hiện ngay trên màn hình. Nếu thông tin chưa đổi, xin đợi một lát rồi kiểm tra lại.",
+            "en": "New times may not show immediately after data entry. If the display is unchanged wait a little and check again."
+          }
+        },
+        {
+          "id": "ex_109_2",
+          "type": "example",
+          "japanese": "「配達完了」の場合は、受け取り場所の欄もご覧ください。玄関でお渡ししたか、宅配ボックスに入れたかが分かります。",
+          "reading": "「はいたつかんりょう」のばあいは、うけとりばしょのらんもごらんください。げんかんでおわたししたか、たくはいボックスにいれたかがわかります。",
+          "translations": {
+            "vi": "Nếu hiện “Đã giao”, xin xem cả mục nơi nhận để biết hàng được trao ở cửa hay để trong tủ nhận bưu kiện.",
+            "en": "For completed deliveries check the location field for the door or parcel locker."
+          }
+        },
+        {
           "id": "n4_21_110",
           "type": "callout",
           "variant": "note",
@@ -2303,1715 +2455,28 @@
           }
         },
         {
+          "id": "ex_114_0",
+          "type": "example",
+          "japanese": "写真の下には「今、時計を壁に掛けたところ。箱は片付けようと思ったんだけど、もう使っている人がいるよ」と書いてあった。私は思わず猫の名前を呼びながら笑ってしまった。",
+          "reading": "しゃしんのしたには「いま、とけいをかべにかけたところ。はこはかたづけようとおもったんだけど、もうつかっているひとがいるよ」とかいてあった。わたしはおもわずねこのなまえをよびながらわらってしまった。",
+          "translations": {
+            "vi": "Dưới ảnh có dòng “Em vừa treo đồng hồ lên tường xong. Định dọn hộp đi mà đã có người dùng mất rồi.” Tôi buột miệng gọi tên con mèo rồi bật cười.",
+            "en": "The caption read, “I just hung the clock. I was going to put the box away but someone is already using it.” I laughed and called out the cat’s name."
+          }
+        },
+        {
+          "id": "ex_114_1",
+          "type": "example",
+          "japanese": "時計を選ぶのに一時間もかかったのに、箱は家にあった物をそのまま使っただけだ。妹によると、猫は今でも毎晩その箱に入るそうだ。次に何か送るときは、箱の大きさも考えようと思う。",
+          "reading": "とけいをえらぶのにいちじかんもかかったのに、はこはいえにあったものをそのままつかっただけだ。いもうとによると、ねこはいまでもまいばんそのはこにはいるそうだ。つぎになにかおくるときは、はこのおおきさもかんがえようとおもう。",
+          "translations": {
+            "vi": "Chọn đồng hồ mất cả tiếng, còn hộp thì tôi tiện lấy cái có sẵn trong nhà. Em gái bảo tối nào mèo cũng chui vào hộp ấy. Lần sau gửi đồ chắc tôi phải để ý cả kích thước hộp nữa.",
+            "en": "I spent an hour choosing the clock but just reused a box at home. My sister says the cat still gets in it every evening. Next time I’ll consider the box size too."
+          }
+        },
+        {
           "id": "n4_21_115",
           "type": "divider"
-        },
-        {
-          "id": "n4_21_116",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • nói đúng mốc, nêu rõ căn cứ",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cho 積む ở ba giai đoạn với ",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "積む",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、積んでいる",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、積んだ",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。む đổi thành んで hoặc んだ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Làm tương tự với 開ける.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "開ける",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、開けている",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、開けた",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Nhóm hai bỏ る trước て và た.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 来る thành “vừa tới”, ghi cách đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来た",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です（きた",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です）。来 đổi từ く sang き.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn vừa cầm bút lên, chưa viết. Nói về phiếu gửi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今から送り状を書く",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。書く giữ thể từ điển vì chưa bắt đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chữ mới viết được nửa dòng. Báo tiến độ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "送り状を書いている",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。書く đổi thành 書いて, rồi thêm いる",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vừa đặt bút xuống sau khi viết xong.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "送り状を書いた",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。書いた đánh dấu đã kết thúc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 調べます",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "調べる",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。Đặt lịch sự ở cuối です, dùng thể thường trước ",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 家を出る",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "でした。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khi ấy tôi sắp ra khỏi nhà. でした chỉ mốc quan sát đã qua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 仕事中 thành “đúng giữa lúc làm việc thì có điện thoại”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "仕事の最中に電話が来ました。Danh từ nối 最中 qua の, sự việc xen vào dùng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 食べている＿に友達が来た, nhấn đúng giữa bữa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "最中。Trước 最中 là mệnh đề 食べている nên không thêm の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sắp xếp 届いた・電話した・に・直後・母に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "届いた直後に母に電話した。に thứ nhất chỉ mốc, に sau 母 đánh dấu người nhận cuộc gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mua tủ lạnh một tháng trước mà đã hỏng. Chọn ",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " hay ",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "一か月前に買った",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "なのに、もう壊れました。Một tháng là ngắn so với tuổi thọ tủ lạnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “quyển sách mới đọc xong” với ",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "読んだ",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "の本。読む có thể た là 読んだ, nối danh từ bằng の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 来た",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "のに、もう帰るんですか。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来た",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "なのに、もう帰るんですか。Cần な trước のに khi đứng sau ",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 弟は寝て",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "いる。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Em trai tôi suốt ngày chỉ ngủ. て",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "いる nhấn hoạt động lặp lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi sang em mới ngủ thiếp đi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "弟は寝た",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "です。寝た trước ",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " chỉ việc mới xảy ra.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Kết hợp 休みだ với ",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "休みの",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。Danh từ cần の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Kết hợp 便利だ với ",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "便利な",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。Tính từ な giữ な trước danh từ hình thức ",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Loại hộp này làm bằng giấy nên chắc nhẹ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "紙でできているので、軽い",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。軽い nối thẳng, chất liệu là căn cứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo lịch xe sẽ tới lúc mười giờ. Nói bằng ",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時刻表では、十時に着く",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。時刻表では nêu nguồn dự tính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đã qua giờ xe tới. Đổi để nói chắc giờ đã đến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "もう着いている",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。ている ở đây chỉ trạng thái sau khi tới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 来ない",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " và 来る",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "がない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cụm đầu dự đoán không đến theo căn cứ. Cụm sau bác bỏ khả năng đến mạnh hơn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn muốn khuyên bạn mình giữ phiếu. Sửa 取っておく",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "取っておいたほうがいいですよ。Lời khuyên dùng たほうがいい, câu ban đầu dự đoán hành động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nghe 出荷 và 集荷. Từ nào có âm ngắt?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "出荷（しゅっか）。集荷 đọc しゅうか với nguyên âm dài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đặt lại lần giao bị lỡ, chọn 返送 hay 再配達.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "再配達をお願いします。返送 chuyển hàng theo hướng trả về.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ghi câu rút tiền và câu xin xuống taxi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "銀行でお金を下ろします。ここで降ろしてください。Cùng âm おろす nhưng đối tượng khác nhau.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 1, bốn số cuối đủ chưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chưa. Nhân viên yêu cầu 番号を全部, tức toàn bộ mã.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 1, 9 giờ hàng ở đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "郵便局です。Đó là giờ đến bưu điện, bước tiếp theo mới đi giao.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 2, việc nào vừa xảy ra ngay lúc nói?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "写真を送った",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。Gửi ảnh vừa xong, còn mua máy đã một tuần.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 3, ngoài cửa không có hàng có đủ để kết luận chưa giao không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chưa. Phiếu trong hòm thư cho biết tủ số năm. Cần xem nơi nhận được chỉ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bảng theo dõi, xe đi từ kho đến điểm phía nam mất bao lâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "四十分です。Từ 9 giờ 10 đến 9 giờ 50 là 40 phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tính giờ tới nhà Tanaka, nói bằng ",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_180",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "十時四十五分ごろに着く",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。Khởi hành 10 giờ, đi 30 phút cộng thêm khoảng 15 phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_181",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lúc 10 giờ 05, có thể nói đã giao xong theo bảng không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_182",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Dòng cuối mới ghi rời điểm giao dịch. Có thể nói 配達に出た",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_183",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lúc 11 giờ 05 vẫn chưa có hàng, cần gọi ai và đọc gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_184",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "南営業所に電話して、追跡番号を伝えます。Mốc 11 giờ đã qua nên làm theo hướng dẫn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_185",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao người kể bài 2 không gọi lúc đầu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_186",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "妹は引っ越した",
-              "marks": []
-            },
-            {
-              "text": "ばかり",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "で忙しいと思ったからです。Người kể suy đoán em bận, chưa được em xác nhận.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_187",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phiếu gửi thiếu gì và vì sao chi tiết ấy hữu ích?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_188",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "部屋の番号です。Có người trùng họ cùng tòa nhà nên số phòng giúp xác định người nhận.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_189",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "37. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "その中 ở câu cuối chỉ đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_190",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "箱の中。Chiếc hộp nằm cạnh đồng hồ là nơi mèo ngủ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_191",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "38. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết tin nhắn hai câu phân biệt sự thật và dự tính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_21_192",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今、営業所を出た",
-              "marks": []
-            },
-            {
-              "text": "ところ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "です。道がすいていれば、三十分で着く",
-              "marks": []
-            },
-            {
-              "text": "はず",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。Báo tiến độ trước, rồi đặt điều kiện giao thông cho ước lượng.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_21_193",

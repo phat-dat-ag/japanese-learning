@@ -1700,6 +1700,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "子どもにこの道を歩かせます。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Cho trẻ đi theo đường này. を đã chỉ tuyến đường nên dùng に cho người đi. 行く dùng 行かせる dù thể て là 行って. 母を心配させました là đã làm mẹ lo.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_23_56",
           "type": "heading",
           "level": 3,
@@ -2122,6 +2138,208 @@
           "type": "divider"
         },
         {
+          "id": "causative",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Sai khiến",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Bị sai khiến",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "買う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買わせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買わせられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "持つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "持たせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "持たせられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "書く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "書かせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "書かせられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "走る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "走らせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "走らせられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "話す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話させる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話させられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "食べる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べさせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べさせられる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来させる（こさせる）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来させられる（こさせられる）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "させる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "させられる",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dạng đầy đủ 走らせられる thường rút thành 走らされる. Với 話す dùng 話させられる, không rút thành 話さされる.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_23_76",
           "type": "heading",
           "level": 2,
@@ -2200,6 +2418,46 @@
           "translations": {
             "vi": "Bố cầm túi. Nếu cần giúp thì gọi bố nhé.",
             "en": "I'll hold the bag. Call me if you need help."
+          }
+        },
+        {
+          "id": "ex_83_0",
+          "type": "example",
+          "japanese": "お財布も僕に持たせて。",
+          "reading": "おさいふもぼくにもたせて。",
+          "translations": {
+            "vi": "Cho con cầm cả ví nhé.",
+            "en": "Let me carry the wallet too."
+          }
+        },
+        {
+          "id": "ex_83_1",
+          "type": "example",
+          "japanese": "いいよ。どこに入れる？",
+          "reading": "いいよ。どこにいれる？",
+          "translations": {
+            "vi": "Được. Con để đâu?",
+            "en": "Sure. Where will you put it?"
+          }
+        },
+        {
+          "id": "ex_83_2",
+          "type": "example",
+          "japanese": "ここのポケット。",
+          "reading": "ここのポケット。",
+          "translations": {
+            "vi": "Túi này ạ.",
+            "en": "This pocket."
+          }
+        },
+        {
+          "id": "ex_83_3",
+          "type": "example",
+          "japanese": "じゃ、ファスナーを閉めておこうね。",
+          "reading": "じゃ、ファスナーをしめておこうね。",
+          "translations": {
+            "vi": "Vậy kéo khóa lại nhé con.",
+            "en": "Let’s zip it up then."
           }
         },
         {
@@ -2304,6 +2562,36 @@
           }
         },
         {
+          "id": "ex_93_0",
+          "type": "example",
+          "japanese": "はい、四十円のお釣りね。",
+          "reading": "はい、よんじゅうえんのおつりね。",
+          "translations": {
+            "vi": "Tiền thừa của cháu bốn mươi yên đây.",
+            "en": "Here’s forty yen change."
+          }
+        },
+        {
+          "id": "ex_93_1",
+          "type": "example",
+          "japanese": "レシートもください。",
+          "reading": "レシートもください。",
+          "translations": {
+            "vi": "Cho cháu xin cả hóa đơn ạ.",
+            "en": "May I have the receipt too?"
+          }
+        },
+        {
+          "id": "ex_93_2",
+          "type": "example",
+          "japanese": "はい、お父さんによろしくね。",
+          "reading": "はい、おとうさんによろしくね。",
+          "translations": {
+            "vi": "Đây nhé, gửi lời chào bố cháu.",
+            "en": "Here, say hello to your dad."
+          }
+        },
+        {
           "id": "n4_23_94",
           "type": "callout",
           "variant": "note",
@@ -2393,6 +2681,46 @@
           "translations": {
             "vi": "Buổi sáng thì được. Ta cùng kiểm tra nhé.",
             "en": "The morning works. Let's review them together."
+          }
+        },
+        {
+          "id": "ex_102_0",
+          "type": "example",
+          "japanese": "お客様の名前も出しますか。",
+          "reading": "おきゃくさまのなまえもだしますか。",
+          "translations": {
+            "vi": "Em có nêu tên khách không ạ?",
+            "en": "Should I include customer names?"
+          }
+        },
+        {
+          "id": "ex_102_1",
+          "type": "example",
+          "japanese": "いいえ、意見だけにしてください。",
+          "reading": "いいえ、いけんだけにしてください。",
+          "translations": {
+            "vi": "Không, chỉ trình bày ý kiến thôi.",
+            "en": "No, just the comments."
+          }
+        },
+        {
+          "id": "ex_102_2",
+          "type": "example",
+          "japanese": "では、二つの例を紹介します。",
+          "reading": "では、ふたつのれいをしょうかいします。",
+          "translations": {
+            "vi": "Vậy em sẽ nêu hai ví dụ.",
+            "en": "Then I’ll present two examples."
+          }
+        },
+        {
+          "id": "ex_102_3",
+          "type": "example",
+          "japanese": "最後にあなたの案も聞かせてください。",
+          "reading": "さいごにあなたのあんもきかせてください。",
+          "translations": {
+            "vi": "Cuối cùng, cho tôi nghe cả đề xuất của em nhé.",
+            "en": "Let me hear your idea at the end too."
           }
         },
         {
@@ -2537,6 +2865,36 @@
           }
         },
         {
+          "id": "ex_109_0",
+          "type": "example",
+          "japanese": "今朝、みかは「店員さんに何か聞かれても、今日は最後まで自分で答えたい」と言っていました。それで、家を出る前に、私がお店の人になって少し練習しました。",
+          "reading": "けさ、みかは「てんいんさんになにかきかれても、きょうはさいごまでじぶんでこたえたい」といっていました。それで、いえをでるまえに、わたしがおみせのひとになってすこしれんしゅうしました。",
+          "translations": {
+            "vi": "Sáng nay Mika bảo “Hôm nay dù cô bán hàng hỏi gì con cũng muốn tự trả lời cho hết.” Vì thế trước khi đi, em đóng vai người bán để hai mẹ con tập một chút.",
+            "en": "This morning Mika said she wanted to finish answering any questions from the clerk on her own. So I played shopkeeper and we practised before leaving."
+          }
+        },
+        {
+          "id": "ex_109_1",
+          "type": "example",
+          "japanese": "一番心配していたのは、お金が少し足りないときに、何と言えばいいかということでした。「これを一つ戻してもいいですか」と言えばいいと教えました。すぐに答えが出なくても、急がせないでくださいね。",
+          "reading": "いちばんしんぱいしていたのは、おかねがすこしたりないときに、なんといえばいいかということでした。「これをひとつもどしてもいいですか」といえばいいとおしえました。すぐにこたえがでなくても、いそがせないでくださいね。",
+          "translations": {
+            "vi": "Con lo nhất là không biết nói gì nếu thiếu một ít tiền. Em dạy con hỏi “Cháu để lại món này được không ạ?” Con chưa trả lời ngay được thì anh đừng giục nhé.",
+            "en": "Her biggest worry was what to say if she was a little short. I taught her to ask, “May I put this one back?” Don’t rush her if she can’t answer immediately."
+          }
+        },
+        {
+          "id": "ex_109_2",
+          "type": "example",
+          "japanese": "帰ったら、どんな話をしたか、みかの口から聞かせてください。楽しみにしています。",
+          "reading": "かえったら、どんなはなしをしたか、みかのくちからきかせてください。たのしみにしています。",
+          "translations": {
+            "vi": "Về nhà anh để Mika tự kể cho em nghe con đã nói những gì nhé. Em háo hức lắm.",
+            "en": "When you return let me hear from Mika herself how it went. I’m looking forward to it."
+          }
+        },
+        {
           "id": "n4_23_110",
           "type": "heading",
           "level": 2,
@@ -2578,1571 +2936,28 @@
           }
         },
         {
+          "id": "ex_113_0",
+          "type": "example",
+          "japanese": "家に帰ると、娘はレシートを広げて、母親に店でのことを話し始めた。「お父さんは何をしたの」と聞かれて、「袋を持って、ずっと待っててくれたよ」と答えた。",
+          "reading": "いえにかえると、むすめはレシートをひろげて、ははおやにみせでのことをはなしはじめた。「おとうさんはなにをしたの」ときかれて、「ふくろをもって、ずっとまっててくれたよ」とこたえた。",
+          "translations": {
+            "vi": "Về nhà, con gái tôi trải hóa đơn ra rồi kể với mẹ chuyện ở cửa hàng. Mẹ hỏi “Thế bố làm gì?”, con đáp “Bố cầm túi và kiên nhẫn đợi con suốt đấy.”",
+            "en": "At home my daughter spread out the receipt and told her mother about the shop. Asked what Dad did, she replied, “He held the bag and waited for me the whole time.”"
+          }
+        },
+        {
+          "id": "ex_113_1",
+          "type": "example",
+          "japanese": "私は何も手伝わなかったと思っていた。でも、娘には待つことも手伝いだったようだ。夕食のとき、娘は「今度はお父さんに買い物のメモを書かせてあげる」と言った。どうやら私にも新しい役ができたらしい。",
+          "reading": "わたしはなにもてつだわなかったとおもっていた。でも、むすめにはまつこともてつだいだったようだ。ゆうしょくのとき、むすめは「こんどはおとうさんにかいもののメモをかかせてあげる」といった。どうやらわたしにもあたらしいやくができたらしい。",
+          "translations": {
+            "vi": "Tôi cứ nghĩ mình chẳng giúp gì. Nhưng với con, đợi cũng là giúp. Đến bữa tối con nói “Lần sau con cho bố viết danh sách mua đồ nhé.” Xem ra tôi cũng có nhiệm vụ mới rồi.",
+            "en": "I thought I’d done nothing but waiting seemed to count as help to her. At dinner she said, “Next time I’ll let Dad write the shopping list.” Apparently I have a new role too."
+          }
+        },
+        {
           "id": "n4_23_114",
           "type": "divider"
-        },
-        {
-          "id": "n4_23_115",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • ai để ai làm gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 買う, 払う sang sai khiến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買わ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、払わ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。う chuyển thành わ trước ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 書く, 行く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "書か",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、行か",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。Đổi く sang か cho cả hai, dù 行って là ngoại lệ ở thể て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 泳ぐ, 遊ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "泳が",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、遊ば",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。Giữ âm đục của が và ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 話す và phân biệt 話",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "話",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " là bảo hoặc cho nói. 話",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " là có khả năng nói.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 待つ, 読む.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "待た",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、読ま",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。Lấy gốc phủ định 待た và 読ま.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 帰る với 変える ở thể sai khiến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "帰ら",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " thuộc nhóm một, 変え",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " thuộc nhóm hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 食べ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " và 見せ",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " khi muốn nói cho xem bằng động từ 見る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "食べ",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、見",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Nhóm hai bỏ る rồi thêm ",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ". 見せ",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " lại xuất phát từ 見",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ", bảo ai cho xem.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia する và 来る, ghi cách đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、来",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "（こ",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "）。Chú ý 来 dùng gốc こ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói lịch sự quá khứ của 手伝わ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "手伝わせました。Phần cuối ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " chia như nhóm hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phủ định 行か",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " ở lối thân mật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "行かせない。Bỏ る cuối, không phủ định động từ gốc trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 母は子ども＿店の前で待たせた。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "を。待つ ở đây là đợi tại một nơi, mẹ để con chờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 父は息子＿牛乳＿買わせた。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "に、を。Con là người mua, sữa là thứ được mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 先生は生徒＿教室＿来させた。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "を、に。Học sinh là người phải đến, lớp học là đích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 妹を本を読ませました。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "妹に本を読ませました。Giữ 本を và đổi người đọc sang に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đặt 子ども, この道, 歩か",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " thành câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "子どもにこの道を歩かせます。を đánh dấu đường đi nên người thực hiện dùng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 友達を一時間も待たせてしまった。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi lỡ để bạn chờ đến một tiếng. も nhấn thời gian dài, しまった gợi áy náy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trẻ xin chọn màu, mẹ đồng ý. Kể bằng 選ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "母は子どもに好きな色を選ばせました。Sự cho phép đến từ bối cảnh trẻ xin trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trẻ phản đối nhưng vẫn bị yêu cầu dọn phòng. Thêm tín hiệu từ chối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "嫌がっていたのに、父は子どもに部屋を掃除させました。嫌がっていたのに làm nổi bật ý ép buộc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi đã làm mẹ lo” bằng 心配する.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "母を心配させました。Mẹ chịu phản ứng cảm xúc nên ở đây dùng を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 変な顔をして、弟を笑わせた。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi làm mặt ngộ nghĩnh khiến em trai cười. 笑う chuyển thành 笑わ",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 子どもが元気に（育つ・育てる）。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "育つ。Con là chủ thể lớn lên. Nuôi con là 子どもを育てる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bảo bạn để mình trả hôm nay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今日は私に払わせて。Dạng て đứng cuối lời xin thân mật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ người nghe trả tiền và xin tự trả khác nhau thế nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "払ってください nhờ người nghe trả. 払わせてください xin để người nói trả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xin quản lý cho thử một lần nữa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "もう一度やらせていただけませんか。Mình là người thử, quản lý là người cho phép.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói với em nhỏ “để chị xem với”, có cần いただけませんか không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私にも見",
-              "marks": []
-            },
-            {
-              "text": "させて",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "。Dùng thân mật trong nhà. Nếu muốn em đưa vật ra cho xem thì 見せて cũng tự nhiên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 読まれる, 読める và 読ま",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " trong bối cảnh học tập.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "読まれる là bị động khi nói bài bị đọc, 読める là đọc được, 読ま",
-              "marks": []
-            },
-            {
-              "text": "せる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " là cho hoặc bắt ai đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhận diện 朝早く起きさせられた。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi bị bắt dậy sớm. 起き",
-              "marks": []
-            },
-            {
-              "text": "させる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " thêm bị động nêu góc nhìn của người phải dậy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Haru được tự làm đến đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "店の中では一人でやってみます。Con tự giao dịch trong cửa hàng, cả nhà cùng đi trên đường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Haru có mua khoai tây thay hành không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いいえ、にんじんだけです。Sau khi hỏi bố, Haru dùng だけ để giới hạn món.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Haru trả hai trăm yên. Nhận lại bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "四十円です。Hai củ giá tổng cộng 160 yên nên lấy 200 trừ 160.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong cuộc họp, ai trình bày và ai kiểm tra tài liệu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhân viên mới trình bày, quản lý cùng kiểm tra. 紹介",
-              "marks": []
-            },
-            {
-              "text": "させて",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " xin phép làm còn 見ていただけますか nhờ người nghe xem.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giới hạn thời lượng trình bày là gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "五分です。五分で chỉ khoảng thời gian hoàn thành việc trình bày.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_180",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mika mua đủ bánh và sữa. Còn bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_181",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "八十円です。Hai bánh 240 yên cộng 180 yên tiền sữa thành 420, còn 80.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_182",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu hết sữa và vẫn còn táo thì có đủ tiền mua táo không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_183",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có. 240 cộng 90 bằng 330 yên, còn 170. Táo là món mua thêm nếu đủ, không phải món thay sữa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_184",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao Mika nói thiếu mười yên dù vẫn có tiền thừa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_185",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "りんごは九十円なのに、八十円しか残っていません。Tiền thừa chưa đủ mua thêm táo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_186",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bố đã nhớ lại lời nhờ nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_187",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "最後まで私に言わせてね。Con xin tự nói cho hết, vì vậy bố dừng ý định trả lời hộ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_188",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "37. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điều khó nhất với Mika là gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_189",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "知らない人に自分から話しかけることです。Con tự mở lời với người lạ, không phải phép cộng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_190",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "38. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai câu về một lần được tự quyết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_23_191",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "母は私に旅行先を選ばせてくれました。自分で決めたので、切符も自分で買いました。くれました thể hiện người kể trân trọng cơ hội được trao.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_23_192",

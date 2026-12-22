@@ -774,7 +774,13 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Trong A は B です, A là điều đang nói đến, B là thông tin cần báo. Đọc trợ từ は là wa. Đặt です sau danh từ để nói lịch sự. Tiếng Việt có thể nói “mình là sinh viên”, còn tiếng Nhật đặt phần kết câu sau 学生.",
+              "text": "A は B です",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • A là chủ đề, B là danh từ (N) nêu thông tin về A. Đọc は là wa. Để nói lịch sự, đặt です sau B, như trong 学生です (là sinh viên).",
               "marks": []
             }
           ]
@@ -880,7 +886,9 @@
               [
                 {
                   "text": "N です",
-                  "marks": []
+                  "marks": [
+                    "bold"
+                  ]
                 }
               ],
               [
@@ -906,7 +914,9 @@
               [
                 {
                   "text": "N ですか",
-                  "marks": []
+                  "marks": [
+                    "bold"
+                  ]
                 }
               ],
               [
@@ -932,7 +942,9 @@
               [
                 {
                   "text": "N ではありません",
-                  "marks": []
+                  "marks": [
+                    "bold"
+                  ]
                 }
               ],
               [
@@ -958,7 +970,9 @@
               [
                 {
                   "text": "N じゃありません",
-                  "marks": []
+                  "marks": [
+                    "bold"
+                  ]
                 }
               ],
               [
@@ -982,6 +996,10 @@
           "inlines": [
             {
               "text": "Thêm か sau です, không đảo trật tự. では đọc là de wa. Khi phủ định, thay cả です bằng ではありません. Không nói 学生ですではありません. Các dạng này nói về hiện tại. Khi kể về nghề cũ, cần đổi sang dạng quá khứ ở bài 12.",
+              "marks": []
+            },
+            {
+              "text": " じゃ là dạng rút gọn của では. Trong hội thoại, 会社員じゃありません vẫn lịch sự.",
               "marks": []
             }
           ]
@@ -1089,6 +1107,32 @@
           ]
         },
         {
+          "id": "extra_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ユイさんは大学生ですか。 (Yui là sinh viên đại học à?) — はい、大学生です。 (Vâng.) Khi đáp, có thể lược chủ đề đã rõ. Để đính chính nghề của mình, dùng 教師ではありません。 (Tôi không phải giáo viên.)",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "お名前は？",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Câu hỏi lược phần cuối, thêm お để tỏ ý lịch sự. Với người khác dùng さん, còn tự giới thiệu chỉ cần リンです.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l1_35",
           "type": "heading",
           "level": 2,
@@ -1105,6 +1149,10 @@
           "inlines": [
             {
               "text": "Linh đến bàn tiếp đón. Hãy nghe trong đầu xem nhân viên nhầm phần nào. すみません dùng để mở lời hoặc xin lỗi nhẹ. どうぞ dùng khi mời ai nhận một vật.",
+              "marks": []
+            },
+            {
+              "text": " Nhân viên mở lời, sau đó hai bên nói xen kẽ.",
               "marks": []
             }
           ]
@@ -1185,7 +1233,7 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Minh thấy Linh đang nói chuyện với một người mới. Đọc luân phiên vai Minh và Linh, sau đó mời người thứ ba đóng vai Yui.",
+              "text": "Ở Nhật, Minh và Linh là du học sinh. Minh tưởng Yui là giáo viên. Thứ tự lời thoại là Minh → Linh → Minh → Yui → Minh → Yui → Minh. ベトナムからの nghĩa là “đến từ Việt Nam”.",
               "marks": []
             }
           ]
@@ -1231,6 +1279,36 @@
           }
         },
         {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "こちらこそ。ユイさんも留学生ですか。",
+          "reading": "こちらこそ。ユイさんもりゅうがくせいですか。",
+          "translations": {
+            "vi": "Mình cũng rất vui được làm quen. Yui cũng là du học sinh à?",
+            "en": "Likewise. Are you an international student too, Yui?"
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "いいえ、日本人です。ミンさんは留学生ですか。",
+          "reading": "いいえ、にほんじんです。ミンさんはりゅうがくせいですか。",
+          "translations": {
+            "vi": "Không, mình là người Nhật. Minh là du học sinh à?",
+            "en": "No, I’m Japanese. Are you an international student, Minh?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。ベトナムからの留学生です。",
+          "reading": "はい。ベトナムからのりゅうがくせいです。",
+          "translations": {
+            "vi": "Ừ, mình là du học sinh đến từ Việt Nam.",
+            "en": "Yes, I’m an international student from Vietnam."
+          }
+        },
+        {
           "id": "l1_49",
           "type": "paragraph",
           "inlines": [
@@ -1256,7 +1334,7 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Đọc một lượt để tìm người viết. Sau đó khoanh những chỗ đổi chủ đề. 写真 là ảnh, 左 là bên trái, 右 là bên phải. Trong 左の人, の nối vị trí với người trong ảnh.",
+              "text": "写真（しゃしん）là ảnh. 左（ひだり）là bên trái, 右（みぎ）là bên phải. Trong 左の人, の nối vị trí với người trong ảnh. Linh tự giới thiệu ngay sau lời chào.",
               "marks": []
             }
           ]
@@ -1264,11 +1342,11 @@
         {
           "id": "l1_52",
           "type": "example",
-          "japanese": "皆さん、こんにちは。リンです。ベトナムの大学生です。",
-          "reading": "みなさん、こんにちは。リンです。ベトナムのだいがくせいです。",
+          "japanese": "皆さん、こんにちは。リンです。ベトナム人です。ベトナムの大学の学生です。",
+          "reading": "みなさん、こんにちは。リンです。ベトナムじんです。ベトナムのだいがくのがくせいです。",
           "translations": {
-            "vi": "Chào cả lớp. Mình là Linh, sinh viên đại học ở Việt Nam.",
-            "en": "Hello, everyone. I’m Linh, a university student in Vietnam."
+            "vi": "Chào cả lớp. Mình là Linh, người Việt Nam. Mình học ở một trường đại học tại Việt Nam.",
+            "en": "Hello everyone. I’m Linh. I’m Vietnamese and study at a university in Vietnam."
           }
         },
         {
@@ -1292,351 +1370,35 @@
           }
         },
         {
-          "id": "l1_55",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Tự luyện • Che phần lời giải khi làm",
+              "text": "Bài đọc 2 • Lời giới thiệu của An ở câu lạc bộ",
               "marks": []
             }
           ]
         },
         {
-          "id": "l1_56",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. あさ có mấy nhịp?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hai, あ・さ. Mỗi chữ ở đây chiếm một nhịp.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "初めまして。アンです。会社員です。写真の右の人は私です。左の人は友達のユイさんです。",
+          "reading": "はじめまして。アンです。かいしゃいんです。しゃしんのみぎのひとはわたしです。ひだりのひとはともだちのユイさんです。",
+          "translations": {
+            "vi": "Rất vui được làm quen. Mình là An, nhân viên công ty. Người bên phải trong ảnh là mình. Bên trái là Yui, bạn mình.",
+            "en": "Nice to meet you. I’m An, a company employee. I’m on the right in the photo. My friend Yui is on the left."
+          }
         },
         {
-          "id": "l1_57",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Viết bằng hiragana hai âm i và nu để tạo từ “chó”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いぬ. Chữ cuối có vòng nhỏ, khác め trong あめ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_58",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Tách nhịp của ほん. Có cần đọc nu ở cuối không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ほ・ん gồm hai nhịp. ん chỉ là âm mũi, không có nguyên âm u.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_59",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Chọn cách viết đúng của lời chào ban ngày, こんにちわ hay こんにちは.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • こんにちは. Chữ cuối được đọc wa nhưng vẫn viết は.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_60",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Vì sao は trong はじめまして và 私は không đọc giống nhau?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Trong từ đầu, は đọc ha. Trong cụm sau, は đánh dấu chủ đề nên đọc wa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Ghép 学生／です／私／は thành câu lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 私は学生です。Đặt chủ đề trước は, danh từ chỉ nghề hoặc vai trò trước です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Bạn vừa được hỏi tên. Sửa câu リンさんです nếu bạn là Linh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • リンです。Không tự thêm さん vào tên mình.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Hỏi Yui có phải sinh viên đại học hay không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ユイさんは大学生ですか。Thêm か ở cuối, giữ nguyên trật tự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Đáp ngắn gọn khi câu hỏi trên đúng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • はい、大学生です。Không cần lặp lại tên người đang trả lời.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Đính chính một cách lịch sự rằng bạn không phải giáo viên.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 教師ではありません。Thay です bằng cụm phủ định, dùng 教師 để nói về nghề mình.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Đổi 会社員ではありません sang cách nói gần gũi hơn nhưng vẫn lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 会社員じゃありません。じゃ là dạng rút gọn của では.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Bạn cũng là người Việt như Minh. Điền vào 私＿ベトナム人です。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • も. Câu trước đã nêu một người có cùng quốc tịch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Dịch “giáo viên tiếng Nhật” và giải thích thứ tự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 日本語の先生. 先生 là danh từ chính đứng cuối, 日本語 chỉ môn học.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Chọn 日本, 日本人 hoặc 日本語 để nói “Tôi là người Nhật”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 私は日本人です。人 đọc じん sau tên nước. 日本語 chỉ ngôn ngữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Bạn muốn biết tên người đối diện trong buổi gặp đầu tiên. Nói thế nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • お名前は？ Câu hỏi lược phần cuối và dùng お để tỏ ý lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Ở bàn tiếp đón, nhân viên đã nghe nhầm tên nào? Dẫn lời sửa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Nhân viên nghe thành Minh. いいえ、リンです。Linh phủ nhận rồi nói tên đúng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Trong hội thoại thứ hai, ai bị nhầm là giáo viên?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Yui. Linh nói 友達のユイさん, sau đó Yui tự nhận là 大学生.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Ai viết lời nhắn trong nhóm? Từ đâu bạn biết?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Linh. リンです ngay sau lời chào là lời người viết tự giới thiệu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Trong ảnh, Minh đứng phía nào? Trả lời bằng tiếng Nhật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 左です。Cụm 左の人 gắn với tên Minh, còn 右の人 là người viết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Từ も trong lời nhắn cho biết điều gì về Linh?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Linh cũng là người Việt. ミンさんもベトナム人です đặt Minh cùng nhóm quốc tịch với người đã được ngầm nhắc đến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l1_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Bạn là An, nhân viên công ty. Hãy mở đầu và kết thúc lời giới thiệu ở câu lạc bộ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 初めまして。アンです。会社員です。よろしくお願いします。Nêu tên, nghề rồi dùng lời kết cho lần đầu gặp.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "ユイさんは大学生です。ユイさんの日本語の先生は田中先生です。私の先生も田中先生です。よろしくお願いします。",
+          "reading": "ユイさんはだいがくせいです。ユイさんのにほんごのせんせいはたなかせんせいです。わたしのせんせいもたなかせんせいです。よろしくおねがいします。",
+          "translations": {
+            "vi": "Yui là sinh viên đại học. Thầy Tanaka dạy tiếng Nhật cho Yui. Mình cũng học thầy Tanaka. Mong mọi người giúp đỡ.",
+            "en": "Yui is a university student. Mr. Tanaka teaches her Japanese. He’s my teacher too. I look forward to getting to know you."
+          }
         },
         {
           "id": "l1_77",

@@ -1014,6 +1014,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "よすぎる・静かすぎる・使いすぎる",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • いい dùng gốc よ, 静か bỏ な, 使います bỏ ます. すぎる hàm ý vượt mức. Muốn khen đẹp đơn thuần, dùng とてもきれいです.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_19_35",
           "type": "heading",
           "level": 2,
@@ -1846,6 +1862,198 @@
           "type": "divider"
         },
         {
+          "id": "ease",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Dễ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Khó",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "読みます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "押します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "押しやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "押しにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "使います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使いやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使いにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "比べます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "比べやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "比べにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "見分けます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見分けやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見分けにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "聞き取ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "聞き取りやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "聞き取りにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "入力します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入力しやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入力しにくい",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "持ち運びます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "持ち運びやすい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "持ち運びにくい",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "n4_19_67",
           "type": "heading",
           "level": 2,
@@ -1928,6 +2136,46 @@
           }
         },
         {
+          "id": "ex_74_0",
+          "type": "example",
+          "japanese": "うん。でも駅の名前が途中で切れてる。",
+          "reading": "うん。でもえきのなまえがとちゅうできれてる。",
+          "translations": {
+            "vi": "Ừ, nhưng tên ga bị cắt mất một đoạn.",
+            "en": "Yes, but the station name is cut off."
+          }
+        },
+        {
+          "id": "ex_74_1",
+          "type": "example",
+          "japanese": "横にしてみる？",
+          "reading": "よこにしてみる？",
+          "translations": {
+            "vi": "Bố thử xoay ngang nhé?",
+            "en": "Try turning it sideways?"
+          }
+        },
+        {
+          "id": "ex_74_2",
+          "type": "example",
+          "japanese": "あ、全部見えた。",
+          "reading": "あ、ぜんぶみえた。",
+          "translations": {
+            "vi": "À, thấy hết rồi.",
+            "en": "Oh, now I see it all."
+          }
+        },
+        {
+          "id": "ex_74_3",
+          "type": "example",
+          "japanese": "じゃ、この向きで比べてみよう。",
+          "reading": "じゃ、このむきでくらべてみよう。",
+          "translations": {
+            "vi": "Vậy mình thử so ở chiều này nhé.",
+            "en": "Let’s compare in this orientation."
+          }
+        },
+        {
           "id": "n4_19_75",
           "type": "heading",
           "level": 3,
@@ -1996,6 +2244,46 @@
           "translations": {
             "vi": "Vâng. Trước khi gửi mẹ nhớ xem cả tên nhé.",
             "en": "Okay. Check the name before sending too."
+          }
+        },
+        {
+          "id": "ex_81_0",
+          "type": "example",
+          "japanese": "この名前で合ってる？",
+          "reading": "このなまえであってる？",
+          "translations": {
+            "vi": "Đúng tên này chưa con?",
+            "en": "Is this the right name?"
+          }
+        },
+        {
+          "id": "ex_81_1",
+          "type": "example",
+          "japanese": "うん。今度はどこを押す？",
+          "reading": "うん。こんどはどこをおす？",
+          "translations": {
+            "vi": "Vâng. Giờ mẹ bấm đâu?",
+            "en": "Yes. Where do you tap next?"
+          }
+        },
+        {
+          "id": "ex_81_2",
+          "type": "example",
+          "japanese": "この矢印。あ、送れた！",
+          "reading": "このやじるし。あ、おくれた！",
+          "translations": {
+            "vi": "Mũi tên này. A, gửi được rồi!",
+            "en": "This arrow. Oh, it worked!"
+          }
+        },
+        {
+          "id": "ex_81_3",
+          "type": "example",
+          "japanese": "離したら押しやすくなったね。",
+          "reading": "はなしたらおしやすくなったね。",
+          "translations": {
+            "vi": "Tách ra dễ bấm hơn nhỉ.",
+            "en": "Spacing them helped, didn’t it?"
           }
         },
         {
@@ -2070,6 +2358,46 @@
           }
         },
         {
+          "id": "ex_88_0",
+          "type": "example",
+          "japanese": "今、試しに一つ送りますね。",
+          "reading": "いま、ためしにひとつおくりますね。",
+          "translations": {
+            "vi": "Giờ con gửi thử một tin nhé.",
+            "en": "I’ll send a test now."
+          }
+        },
+        {
+          "id": "ex_88_1",
+          "type": "example",
+          "japanese": "ちょっと待って。テレビを消すね。",
+          "reading": "ちょっとまって。テレビをけすね。",
+          "translations": {
+            "vi": "Khoan, để mẹ tắt tivi.",
+            "en": "Wait, I’ll turn the TV off."
+          }
+        },
+        {
+          "id": "ex_88_2",
+          "type": "example",
+          "japanese": "テレビがついていても聞こえるほうがいいですよ。",
+          "reading": "テレビがついていてもきこえるほうがいいですよ。",
+          "translations": {
+            "vi": "Để tivi bật mà vẫn nghe được thì tốt hơn mẹ ạ.",
+            "en": "Better if you can hear it with the TV on."
+          }
+        },
+        {
+          "id": "ex_88_3",
+          "type": "example",
+          "japanese": "あ、聞こえた。これで十分。",
+          "reading": "あ、きこえた。これでじゅうぶん。",
+          "translations": {
+            "vi": "À, nghe rồi. Thế này đủ rồi.",
+            "en": "Oh, I heard it. That’s enough."
+          }
+        },
+        {
           "id": "n4_19_89",
           "type": "divider"
         },
@@ -2126,6 +2454,36 @@
           }
         },
         {
+          "id": "ex_94_0",
+          "type": "example",
+          "japanese": "「決定」を押した後で、いつも使っている時刻表の画面を開いてください。数字が読めるかどうかだけでなく、駅の名前が最後まで見えるかどうかも確かめましょう。",
+          "reading": "「けってい」をおしたあとで、いつもつかっているじこくひょうのがめんをひらいてください。すうじがよめるかどうかだけでなく、えきのなまえがさいごまでみえるかどうかもたしかめましょう。",
+          "translations": {
+            "vi": "Sau khi nhấn “Xác nhận”, mở bảng giờ tàu thường dùng. Ngoài việc kiểm tra xem có đọc được số không, hãy xem tên ga có hiện đủ đến cuối không.",
+            "en": "After confirming open your usual timetable. Check that the numbers are readable and station names are visible in full."
+          }
+        },
+        {
+          "id": "ex_94_1",
+          "type": "example",
+          "japanese": "文字が大きすぎると、一度に見える行が少なくなります。二つの時間を比べにくいときは、一段階小さくしてみてください。反対に、数字を読み間違えやすいときは、一段階大きくしてみましょう。",
+          "reading": "もじがおおきすぎると、いちどにみえるぎょうがすくなくなります。ふたつのじかんをくらべにくいときは、いちだんかいちいさくしてみてください。はんたいに、すうじをよみまちがえやすいときは、いちだんかいおおきくしてみましょう。",
+          "translations": {
+            "vi": "Chữ quá lớn sẽ làm giảm số dòng nhìn thấy cùng lúc. Nếu khó so hai mốc giờ, hãy thử giảm một nấc. Ngược lại, nếu dễ đọc nhầm số, hãy thử tăng một nấc.",
+            "en": "Oversized text leaves fewer rows visible. Try going down a step if times are hard to compare or up a step if you misread numbers."
+          }
+        },
+        {
+          "id": "ex_94_2",
+          "type": "example",
+          "japanese": "最後に、選んだ大きさとその理由を最初のメモに書き足してください。",
+          "reading": "さいごに、えらんだおおきさとそのりゆうをさいしょのメモにかきたしてください。",
+          "translations": {
+            "vi": "Cuối cùng, ghi thêm cỡ đã chọn và lý do vào ghi chú ban đầu.",
+            "en": "Finally add your chosen size and reason to your original note."
+          }
+        },
+        {
           "id": "n4_19_95",
           "type": "heading",
           "level": 3,
@@ -2157,1381 +2515,38 @@
           }
         },
         {
+          "id": "ex_97_0",
+          "type": "example",
+          "japanese": "今朝、駅で実際に時刻表を開いてみた。家では読みやすかったのに、外では暗すぎて、青い字と黒い字の違いがよく分からなかった。昨日の夜、自分で明るさを下げたのを忘れていた。",
+          "reading": "けさ、えきでじっさいにじこくひょうをひらいてみた。いえではよみやすかったのに、そとではくらすぎて、あおいじとくろいじのちがいがよくわからなかった。きのうのよる、じぶんであかるさをさげたのをわすれていた。",
+          "translations": {
+            "vi": "Sáng nay tôi mở thử bảng giờ tàu ngay tại ga. Ở nhà dễ đọc thế mà ra ngoài màn hình tối quá, khó phân biệt chữ xanh với chữ đen. Tôi quên mất tối qua chính mình đã giảm độ sáng.",
+            "en": "This morning I tried the timetable at the station. It was easy to read at home but too dark outdoors to distinguish blue from black. I’d forgotten I turned down the brightness last night."
+          }
+        },
+        {
+          "id": "ex_97_1",
+          "type": "example",
+          "japanese": "少し明るくすると、今度は急行の時間もすぐに見つかった。帰りの電車では、隣に座った妻に同じ画面を見せた。妻は「私にはまだ字が小さすぎる」と言った。",
+          "reading": "すこしあかるくすると、こんどはきゅうこうのじかんもすぐにみつかった。かえりのでんしゃでは、となりにすわったつまにおなじがめんをみせた。つまは「わたしにはまだじがちいさすぎる」といった。",
+          "translations": {
+            "vi": "Tăng sáng lên một chút là tôi tìm ngay được giờ tàu tốc hành. Trên tàu về, tôi cho vợ ngồi cạnh xem cùng màn hình ấy. Vợ tôi bảo “Với em thì chữ vẫn nhỏ quá.”",
+            "en": "Turning it up a little helped me find the express time immediately. On the way home I showed the same screen to my wife beside me. She said the letters were still too small for her."
+          }
+        },
+        {
+          "id": "ex_97_2",
+          "type": "example",
+          "japanese": "同じ大きさでも、人によって見やすさが違う。次は妻のスマホで、妻自身に選んでもらおう。",
+          "reading": "おなじおおきさでも、ひとによってみやすさがちがう。つぎはつまのスマホで、つまじしんにえらんでもらおう。",
+          "translations": {
+            "vi": "Cùng cỡ chữ nhưng mỗi người thấy dễ nhìn một khác. Lần tới tôi sẽ để vợ tự chọn trên điện thoại của cô ấy.",
+            "en": "The same size works differently for different people. Next time I’ll let my wife choose on her phone."
+          }
+        },
+        {
           "id": "n4_19_98",
           "type": "divider"
-        },
-        {
-          "id": "n4_19_99",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • chỉnh một mục mỗi lần",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "小さい → quá nhỏ",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_101",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "小さ",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Bỏ い cuối trước khi nối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "静か → quá yên tĩnh",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_103",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "静か",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Không giữ な vì sau đó không phải danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "使います → dùng quá nhiều",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "使い",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Giữ 使い sau khi bỏ ます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 明るいすぎます。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明るすぎます。Chỉ chia lịch sự ở động từ cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói hôm qua âm thanh quá lớn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "昨日は音が大きすぎました。Đưa ",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " về quá khứ lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いい → tốt quá mức",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "よ",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Dùng gốc よ của よい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn とても hay ",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " khi chỉ khen màn hình rất đẹp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "とてもきれいです。",
-              "marks": []
-            },
-            {
-              "text": "すぎる",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " thường hàm ý vượt mức phù hợp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "押す → dễ bấm",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "押し",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。Dùng 押します bỏ ます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見る → khó nhìn",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "。Bỏ る của động từ nhóm hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "する → dễ thao tác với 操作",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "操作し",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。する chuyển thành し trước ",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch このケースは滑り",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ốp này dễ trượt. ",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " cũng diễn tả xu hướng bất lợi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 読む",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "読み",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "。Nối với 読み, không nối trực tiếp với thể từ điển.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 使い",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " sang phủ định lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "使いやすくないです。Đuôi chia như tính từ い.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói phím cũ khó bấm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "前のボタンは押しにくかったです。",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " đổi thành にくかった ở quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 聞こえない và 聞き",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vế đầu không nghe thấy, vế sau nghe khó, vẫn có thể nghe được phần nào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 画面・する・を・暗く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "画面を暗くする。Màn hình là đối tượng ta chỉnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 音＿小さくなった。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が。Âm thanh là thứ thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 音＿小さくした。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "を。Có người chủ động giảm âm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 文字を大きいにしてください。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "文字を大きくしてください。大きい chuyển sang trạng từ 大きく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đề nghị để chế độ im lặng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "マナーモードにしてください。Tên chế độ là danh từ nên dùng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói căn phòng đã yên tĩnh hơn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "部屋が静かになりました。静か đi với に và なる để báo kết quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi mẹ muốn chọn cỡ nào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どのサイズにする？ Dùng にする để hỏi lựa chọn trong gia đình.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 明るさはそのままにして。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cứ giữ nguyên độ sáng nhé. そのまま chỉ trạng thái hiện tại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 文字を太くした sang góc nhìn kết quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "文字が太くなった。Đổi cả trợ từ lẫn động từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nối “chữ nhỏ quá” với “khó đọc”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "文字が小さすぎて読み",
-              "marks": []
-            },
-            {
-              "text": "にくい",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "です。すぎて nối nguyên nhân với hệ quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bố nghe khó. Xin phép tăng âm lượng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "音量を上げてもいい？ Hỏi trước bằng てもいい thay vì tự đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch もう少しゆっくり話してくれる？",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói chậm hơn chút được không? くれる hỏi người thân làm giúp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ nhân viên chỉ cách đổi cỡ chữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "文字の大きさの変え方を教えていただけませんか。変え方 nêu cách làm, đuôi câu là lời nhờ lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo hướng dẫn, đọc gì trước khi xác nhận?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "下に出る短い文。Câu mẫu giúp thử cỡ vừa chọn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn hủy lựa chọn thì bấm gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "「戻る」。Điều kiện 前のままにしたいとき chỉ rõ mong muốn giữ cài đặt cũ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bố dùng cỡ nào trước khi thử cỡ lớn?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "「小」。昨日まで đánh dấu thời điểm cuối dùng cỡ nhỏ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao cỡ lớn bất tiện dù số rõ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "駅の名前が二行になったからです。Tên ga dài chiếm hai dòng che giờ ga kế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cỡ nào đáp ứng cả hai nhu cầu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "「中」。読めるし bổ sung khả năng đọc số vào lợi ích so giờ hai ga.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tối bố có đổi cỡ chữ nữa không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いいえ。変えずに nghĩa là không thay đổi, だけ giới hạn ở độ sáng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lời khuyên cho bạn hay bấm nhầm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "押し間違え",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "なら、ボタンを大きくしてみたら？ Dùng なら tiếp nhận vấn đề và てみたら gợi ý thử.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai câu kể việc chỉnh máy và hiệu quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_19_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "文字を太くしました。前より読みやすくなりました。Câu đầu kể thao tác, câu sau so sánh kết quả. Có thể thay bằng 音量 và 聞き",
-              "marks": []
-            },
-            {
-              "text": "やすい",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_19_172",

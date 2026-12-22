@@ -1209,6 +1209,32 @@
           ]
         },
         {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bỏ hàng có giá trị 0 khi đọc 三千八十 (さんぜんはちじゅう). Với 8.600, ghép はっせん và ろっぴゃく. Với 24.305 yên, tách 2 vạn và 4.305 thành 二万四千三百五円 (にまんよんせんさんびゃくごえん).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "四円・四十円",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Đọc よえん và よんじゅうえん. 300, 600, 800 yên lần lượt là さんびゃくえん, ろっぴゃくえん, はっぴゃくえん. Một vạn yên cần 一 trong 一万円（いちまんえん）.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l3_19",
           "type": "heading",
           "level": 2,
@@ -1401,7 +1427,13 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Mẫu N はいくらですか hỏi giá một món đã xác định. 何円ですか cũng hỏi số yên cụ thể. Không dùng いくつ khi muốn hỏi giá vì いくつ thường hỏi số lượng hoặc tuổi.",
+              "text": "N はいくらですか",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Hỏi giá món đã xác định. 何円ですか hỏi cụ thể bao nhiêu yên. いくつ thường hỏi số lượng hoặc tuổi.",
               "marks": []
             }
           ]
@@ -1452,6 +1484,16 @@
           "inlines": [
             {
               "text": "Đây là cụm mua hàng có thể dùng ngay. と nối hai món. を viết là を nhưng đọc o. Đặt món cần lấy trước をください. Nếu chỉ hỏi giá, dừng ở いくらですか để tránh khiến người bán hiểu là bạn đã chọn mua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "お手洗いはどちらですか。 (Xin hỏi nhà vệ sinh ở hướng nào?) • 新聞はあそこです。 (Báo ở đằng kia.) • その傘はいくらですか。 (Chiếc ô đó bao nhiêu tiền?) • ノートと鉛筆をください。 (Cho tôi vở và bút chì.) と nối hai món, を đánh dấu thứ muốn lấy.",
               "marks": []
             }
           ]
@@ -1525,6 +1567,16 @@
           "translations": {
             "vi": "Vậy cho tôi quyển xanh.",
             "en": "I’ll take the blue one, then."
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。お会計はあちらのレジでお願いします。",
+          "reading": "はい。おかいけいはあちらのレジでおねがいします。",
+          "translations": {
+            "vi": "Vâng. Mời chị thanh toán ở quầy bên kia.",
+            "en": "Certainly. Please pay at the register over there."
           }
         },
         {
@@ -1606,6 +1658,26 @@
           "translations": {
             "vi": "Xin gửi lại 300 yên tiền thừa. Đây là hóa đơn ạ.",
             "en": "Here’s 300 yen in change, and your receipt."
+          }
+        },
+        {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "ありがとうございます。出口はどちらですか。",
+          "reading": "ありがとうございます。でぐちはどちらですか。",
+          "translations": {
+            "vi": "Cảm ơn anh. Lối ra ở phía nào ạ?",
+            "en": "Thank you. Which way is the exit?"
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "あちらです。",
+          "reading": "あちらです。",
+          "translations": {
+            "vi": "Ở phía kia ạ.",
+            "en": "Over there."
           }
         },
         {
@@ -1803,371 +1875,43 @@
             {
               "text": "だけ giới hạn số tiền ở mức 500 yên. N にします là cách chốt lựa chọn. Nếu muốn giữ bánh mì, Minh có thể đổi trà lấy nước. Hãy tính xem còn bao nhiêu tiền khi chọn cách đó.",
               "marks": []
+            },
+            {
+              "text": " Trà và cơm nắm hết 300 yên. Nếu vẫn muốn ăn sandwich, Minh có thể nói 水にします (Mình chọn nước lọc), tổng cộng 480 yên.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l3_56",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Thực hành • Từ âm đến hóa đơn",
+              "text": "Bài đọc 2 • Tin nhắn từ cửa hàng văn phòng phẩm",
               "marks": []
             }
           ]
         },
         {
-          "id": "l3_57",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đếm nhịp của きゃく và きやく.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • きゃ・く có hai nhịp, き・や・く có ba. Chữ ゃ nhỏ không đứng thành một nhịp.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "ミンさん、今、駅のビルの文房具売り場です。白いノートは一冊百二十円、青いのは百八十円です。",
+          "reading": "ミンさん、いま、えきのビルのぶんぼうぐうりばです。しろいノートはいっさつひゃくにじゅうえん、あおいのはひゃくはちじゅうえんです。",
+          "translations": {
+            "vi": "Minh ơi, mình đang ở quầy văn phòng phẩm trong tòa nhà ga. Vở trắng 120 yên một quyển, vở xanh 180 yên.",
+            "en": "Minh, I’m in the stationery section of the station building. White notebooks cost 120 yen each and blue ones cost 180."
+          }
         },
         {
-          "id": "l3_58",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Trong きっぷ, có đọc âm tsu thành tiếng không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. き・っ・ぷ có ba nhịp. Giữ môi khép một nhịp trước khi bật âm p.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_59",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Vì sao ビル và ビール không thể đọc giống nhau?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ビル có hai nhịp, nghĩa là tòa nhà. ビール có ba nhịp, nghĩa là bia. Dấu ー giữ âm i thêm một nhịp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_60",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Đọc 4円 và 40円.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • よえん và よんじゅうえん. Trước 円 ở hàng đơn vị, 四 đọc よ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Đọc 300円, 600円 và 800円.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • さんびゃくえん, ろっぴゃくえん, はっぴゃくえん. Nhớ âm b ở 300, âm ngắt và p ở hai số sau.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Viết 3.080 bằng chữ Nhật và đọc.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 三千八十, さんぜんはちじゅう. Bỏ hàng trăm và hàng đơn vị bằng không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Giá はっせんろっぴゃくえん là bao nhiêu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 8.600 yên. はっせん là 8.000 và ろっぴゃく là 600.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Một bạn đọc 10.000 yên là まんえん. Hãy sửa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Phải đọc いちまんえん. 一 đứng trước 万 khi có đúng một vạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Tách 24.305 yên rồi đọc.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 二万四千三百五円, にまんよんせんさんびゃくごえん. Ghép hai vạn với 4.305.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Bạn chỉ vị trí mình đang đứng. Chọn ここ hay これ trong ＿はレジです。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ここ, vì đang nói về địa điểm. これ dùng để nhận diện một vật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Bạn và bạn học đều đứng xa quầy báo. Chỉ quầy báo bằng một câu.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 新聞はあそこです。あそこ chỉ vùng ở xa cả hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Hỏi nhà vệ sinh ở đâu bằng cách lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • お手洗いはどちらですか。どちら là cách hỏi hướng lịch sự ở đây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Hỏi giá chiếc ô gần người nghe.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • その傘はいくらですか。Đặt その trước danh từ và dùng いくら để hỏi giá.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Nhãn ghi 税抜 200円 và 税込 220円. Cần chuẩn bị bao nhiêu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 220 yên. 税込 là mức đã gồm thuế, không cộng hai số trên nhãn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Gọi một quyển vở và một bút chì.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ノートと鉛筆をください。と nối hai món, を đứng sau cả cụm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Trong hội thoại 1, vì sao Linh không trả 120 yên cho vở xanh?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 120 yên là giá vở trắng. Vở xanh đã gồm thuế là 180 yên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Hãy nói rõ bạn không cần túi ở quầy.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いいえ、袋はいいです。いいえ giúp người nghe hiểu đây là lời từ chối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Linh đưa 1.000 yên. Hãy tính và đọc số tiền thừa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 1.000 − 180 − 520 = 300. Đọc 三百円 là さんびゃくえん.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Vì sao Minh không mua trà và bánh mì kẹp?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 140 + 380 = 520 yên. Minh chỉ có 500 yên nên thiếu 20 yên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Minh mua gì và còn lại bao nhiêu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • お茶とおにぎり. Hai món giá 140 + 160 = 300 yên nên còn 200 yên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Nếu Minh vẫn muốn ăn bánh mì, hãy chọn đồ uống và tính tiền thừa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Chọn 水. Nước và bánh mì là 100 + 380 = 480 yên. Còn 20 yên, にじゅうえん.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l3_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Nói với nhân viên rằng bạn chọn nước.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 水にします。にします nêu quyết định sau khi cân nhắc các lựa chọn.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "どちらも税込みです。私は白いのにします。ミンさんはどちらがいいですか。",
+          "reading": "どちらもぜいこみです。わたしはしろいのにします。ミンさんはどちらがいいですか。",
+          "translations": {
+            "vi": "Cả hai giá đều đã gồm thuế. Mình chọn quyển trắng. Minh thích quyển nào?",
+            "en": "Both prices include tax. I’ll take the white one. Which would you like?"
+          }
         },
         {
           "id": "l3_79",

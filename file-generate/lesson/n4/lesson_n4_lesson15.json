@@ -1253,6 +1253,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "どれが便利か・新品かどうか",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Trong câu hỏi gián tiếp cơ bản, bỏ だ sau tính từ な và danh từ khẳng định hiện tại. Giữ quá khứ trong 写真を保存したかどうか (đã lưu ảnh hay chưa).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_15_60",
           "type": "heading",
           "level": 2,
@@ -1670,6 +1686,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何枚撮れるか ↔ 撮れるかどうか",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Hỏi chụp được bao nhiêu tấm ↔ Hỏi có chụp được không. Có từ hỏi 何枚 thì giữ か, không thêm どうか.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_15_73",
           "type": "heading",
           "level": 2,
@@ -1752,6 +1784,46 @@
           }
         },
         {
+          "id": "ex_80_0",
+          "type": "example",
+          "japanese": "あの、もう一ついいですか。",
+          "reading": "あの、もうひとついいですか。",
+          "translations": {
+            "vi": "À, tôi hỏi thêm một điều được không?",
+            "en": "One more question?"
+          }
+        },
+        {
+          "id": "ex_80_1",
+          "type": "example",
+          "japanese": "はい、どうぞ。",
+          "reading": "はい、どうぞ。",
+          "translations": {
+            "vi": "Vâng, chị cứ hỏi.",
+            "en": "Of course."
+          }
+        },
+        {
+          "id": "ex_80_2",
+          "type": "example",
+          "japanese": "保証にはレンズも入りますか。",
+          "reading": "ほしょうにはレンズもはいりますか。",
+          "translations": {
+            "vi": "Ống kính cũng được bảo hành chứ ạ?",
+            "en": "Is the lens covered?"
+          }
+        },
+        {
+          "id": "ex_80_3",
+          "type": "example",
+          "japanese": "いいえ、本体だけです。",
+          "reading": "いいえ、ほんたいだけです。",
+          "translations": {
+            "vi": "Không ạ, chỉ thân máy thôi.",
+            "en": "No, only the body."
+          }
+        },
+        {
           "id": "n4_15_81",
           "type": "heading",
           "level": 3,
@@ -1823,6 +1895,46 @@
           }
         },
         {
+          "id": "ex_87_0",
+          "type": "example",
+          "japanese": "今度は数字が読めます。",
+          "reading": "こんどはすうじがよめます。",
+          "translations": {
+            "vi": "Lần này tôi đọc được số rồi.",
+            "en": "I can read the numbers now."
+          }
+        },
+        {
+          "id": "ex_87_1",
+          "type": "example",
+          "japanese": "少し大きくしてみますか。",
+          "reading": "すこしおおきくしてみますか。",
+          "translations": {
+            "vi": "Chị muốn thử phóng to một chút không?",
+            "en": "Would you like to zoom in?"
+          }
+        },
+        {
+          "id": "ex_87_2",
+          "type": "example",
+          "japanese": "どこを押せばいいですか。",
+          "reading": "どこをおせばいいですか。",
+          "translations": {
+            "vi": "Tôi bấm chỗ nào ạ?",
+            "en": "Where do I press?"
+          }
+        },
+        {
+          "id": "ex_87_3",
+          "type": "example",
+          "japanese": "このプラスのボタンです。",
+          "reading": "このプラスのボタンです。",
+          "translations": {
+            "vi": "Nút dấu cộng này ạ.",
+            "en": "This plus button."
+          }
+        },
+        {
           "id": "n4_15_88",
           "type": "heading",
           "level": 3,
@@ -1891,6 +2003,46 @@
           "translations": {
             "vi": "À phải. Tớ chưa tính đến đó.",
             "en": "Good point. I hadn't thought that far."
+          }
+        },
+        {
+          "id": "ex_94_0",
+          "type": "example",
+          "japanese": "充電器も入れて計算した？",
+          "reading": "じゅうでんきもいれてけいさんした？",
+          "translations": {
+            "vi": "Cậu tính cả bộ sạc chưa?",
+            "en": "Did you include the charger?"
+          }
+        },
+        {
+          "id": "ex_94_1",
+          "type": "example",
+          "japanese": "あ、別売りだったね。",
+          "reading": "あ、べつうりだったね。",
+          "translations": {
+            "vi": "À, bán riêng nhỉ.",
+            "en": "Oh, it was sold separately."
+          }
+        },
+        {
+          "id": "ex_94_2",
+          "type": "example",
+          "japanese": "じゃ、必要な物を書いてみよう。",
+          "reading": "じゃ、ひつようなものをかいてみよう。",
+          "translations": {
+            "vi": "Vậy mình thử ghi ra những thứ cần mua nhé.",
+            "en": "Let’s list what we need."
+          }
+        },
+        {
+          "id": "ex_94_3",
+          "type": "example",
+          "japanese": "うん。予算に合うかどうか見てみよう。",
+          "reading": "うん。よさんにあうかどうかみてみよう。",
+          "translations": {
+            "vi": "Ừ, xem có vừa túi tiền không.",
+            "en": "Yes, let’s check the budget."
           }
         },
         {
@@ -2076,6 +2228,26 @@
           }
         },
         {
+          "id": "ex_101_0",
+          "type": "example",
+          "japanese": "次に、同じ場所から店の奥の時計を撮ってみました。一枚目は片手で持って撮ったので、数字が読めませんでした。両手で持ってもう一度撮ると、今度は小さな字まではっきり写りました。",
+          "reading": "つぎに、おなじばしょからみせのおくのとけいをとってみました。いちまいめはかたてでもってとったので、すうじがよめませんでした。りょうてでもってもういちどとると、こんどはちいさなじまではっきりうつりました。",
+          "translations": {
+            "vi": "Tiếp theo, tôi đứng nguyên chỗ thử chụp đồng hồ ở cuối tiệm. Tấm đầu tôi cầm một tay nên không đọc được số. Cầm cả hai tay chụp lại thì đến cả chữ nhỏ cũng rõ.",
+            "en": "Next I tried photographing the clock at the back from the same spot. Holding the camera in one hand left the numbers unreadable. With both hands even the small lettering came out clearly."
+          }
+        },
+        {
+          "id": "ex_101_1",
+          "type": "example",
+          "japanese": "最後に、店員と一緒に、どのボタンで写真を消すか確認しました。自分のカードでは試していないので、家にあるカードが使えるかどうかはまだ分かりません。",
+          "reading": "さいごに、てんいんといっしょに、どのボタンでしゃしんをけすかかくにんしました。じぶんのカードではためしていないので、いえにあるカードがつかえるかどうかはまだわかりません。",
+          "translations": {
+            "vi": "Cuối cùng tôi cùng nhân viên kiểm tra nút nào dùng để xóa ảnh. Vì chưa thử thẻ của mình nên tôi vẫn chưa biết thẻ ở nhà dùng được không.",
+            "en": "Finally I checked with staff which button deletes pictures. I haven’t tested my own card so I still don’t know if the card at home works."
+          }
+        },
+        {
           "id": "n4_15_102",
           "type": "heading",
           "level": 3,
@@ -2107,1307 +2279,28 @@
           }
         },
         {
+          "id": "ex_104_0",
+          "type": "example",
+          "japanese": "前の旅行では、朝、駅で写真を撮ろうとしたら、カードが入っていなかった。家を出る前に充電したかどうかは確かめたのに、カードをどこに置いたかはすっかり忘れていた。",
+          "reading": "まえのりょこうでは、あさ、えきでしゃしんをとろうとしたら、カードがはいっていなかった。いえをでるまえにじゅうでんしたかどうかはたしかめたのに、カードをどこにおいたかはすっかりわすれていた。",
+          "translations": {
+            "vi": "Chuyến trước, sáng ra ga định chụp ảnh thì máy không có thẻ. Trước khi ra khỏi nhà mình đã kiểm tra xem sạc chưa mà lại quên bẵng đã để thẻ ở đâu.",
+            "en": "Last trip when I tried to take a photo at the station in the morning there was no card. I had checked the charge before leaving but forgotten where I’d put the card."
+          }
+        },
+        {
+          "id": "ex_104_1",
+          "type": "example",
+          "japanese": "今回は、買った日に家の近くの公園で何枚か撮ってみたい。夕方の暗い所で、どのぐらいきれいに撮れるかも知りたい。土曜日、時間があったら付き合ってくれない？",
+          "reading": "こんかいは、かったひにいえのちかくのこうえんでなんまいかとってみたい。ゆうがたのくらいところで、どのぐらいきれいにとれるかもしりたい。どようび、じかんがあったらつきあってくれない？",
+          "translations": {
+            "vi": "Lần này mình muốn thử chụp vài tấm ở công viên gần nhà ngay hôm mua máy. Mình cũng muốn biết lúc chiều muộn thiếu sáng ảnh đẹp đến đâu. Thứ Bảy rảnh thì đi cùng mình nhé?",
+            "en": "This time I want to take some test shots in the park near home the day I buy it. I’d like to see how well it works in low evening light. Could you join me on Saturday if you’re free?"
+          }
+        },
+        {
           "id": "n4_15_105",
           "type": "divider"
-        },
-        {
-          "id": "n4_15_106",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • xác định điều còn chưa biết",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi どこで買いましたか thành nội dung của 覚えていますか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どこで買ったか覚えていますか。Giữ mốc quá khứ ở 買った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi lịch sự cách bật nguồn bằng 教えてください.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どうやって電源を入れるか教えてください。どうやって yêu cầu chỉ cách làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa いつ届きますか知っていますか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いつ届くか知っていますか。Bỏ ます trong câu nhỏ, giữ lịch sự ở cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 誰＿このカメラを使ったか分かりますか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が đánh dấu chủ thể chưa biết của 使った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 何が足りないか調べます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi sẽ kiểm tra xem thiếu gì. 何が hỏi chính vật bị thiếu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi どちらが安いですか thành lời nhờ so sánh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どちらが安いか比べてください。Giữ い của tính từ, bỏ です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa どれが便利だか分かりません theo mẫu trung tính đã học.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どれが便利か分かりません。Trước か ở mẫu này chỉ dùng gốc 便利.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết “Tôi quên đã mua với giá bao nhiêu”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いくらで買ったか忘れました。で gắn với mức giá, た giữ quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 分かりません・か・動かない・なぜ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "なぜ動かないか分かりません。なぜ hỏi lý do, giữ phủ định của điều đã quan sát.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn か hay ",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " trong 何時間持つ＿聞いた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "か. Đáp án cần số giờ, không phải có hoặc không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi xem pin có dùng được ba giờ không với 確かめる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "三時間使える",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "確かめます。三時間 là mốc cụ thể cần xác nhận.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền このカメラが新品＿調べる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ". Không dùng 新品だ trước cụm này trong mẫu cơ bản.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi xem máy có hoạt động bình thường không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "正常に動く",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "確認します。正常に bổ nghĩa cho 動く. Có thể dùng 正常",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " nếu đã rõ đối tượng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi bạn đã kiểm tra có kèm sạc chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "充電器がついている",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "確かめましたか。いる nói về tình trạng đi kèm hiện tại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 買う",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " và 買うか借りるか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cụm đầu hỏi mua hay không. Cụm sau đặt mua và thuê thành hai lựa chọn cụ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 写真を保存しましたか thành lời tự nhắc kiểm tra.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "写真を保存した",
-              "marks": []
-            },
-            {
-              "text": "かどうか",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "確認しよう。Giữ た vì đang kiểm tra thao tác trước đó.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 傷がないか見てください.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xin xem có vết xước nào không. ないか ở đây là kiểm tra nguy cơ có khuyết điểm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 試す, 撮る, 読む với ",
-              "marks": []
-            },
-            {
-              "text": "てみる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "試し",
-              "marks": []
-            },
-            {
-              "text": "てみる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、撮っ",
-              "marks": []
-            },
-            {
-              "text": "てみる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、読んでみる. Lần lượt là して, って, んで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 入れる, 使う, 聞く với てみたい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "入れてみたい、使ってみたい、聞いてみたい. たい gắn vào gốc み của みる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 撮りてみます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "撮ってみます。撮る thuộc nhóm I, đuôi る thành って.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xin phép chụp thử đồng hồ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時計を撮ってみてもいいですか。",
-              "marks": []
-            },
-            {
-              "text": "てみる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " đổi tiếp thành てみて trước もいい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mời khách thử dùng cả máy đen.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "黒いカメラも使ってみませんか。も thêm lựa chọn, ませんか là lời mời.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn chụp sẵn để mai gửi. Chọn ",
-              "marks": []
-            },
-            {
-              "text": "ておく",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " hay ",
-              "marks": []
-            },
-            {
-              "text": "てみる",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日送るので、撮っておきます。Mục đích là chuẩn bị trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn thử chụp để xem màu. Nói cả kết quả ảnh tối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "撮ってみたら、少し暗く写りました。たら nêu phát hiện sau thử nghiệm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 写る hay 映る trong 鏡に顔が＿.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "映る. Đây là phản chiếu trong gương, không phải hình trên ảnh chụp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 回る hay 回す trong リングを＿.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "回す là chủ động xoay vòng. Nếu vòng tự quay thì リングが回る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt ピントが合う và ピントを合わせる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cụm đầu mô tả đạt nét, cụm sau nói người chụp chỉnh nét. Chú ý が và を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tại sao khách không dùng thẻ riêng để chụp thử?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhân viên yêu cầu dùng thẻ cửa hàng. Chưa có bằng chứng thẻ riêng không tương thích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Máy trắng kèm thêm sạc giá bao nhiêu và có vừa ngân sách không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Một vạn cộng hai nghìn là 12.000 yên. Vượt ngân sách 11.000 yên đúng 1.000.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Máy đen nặng hơn bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "500 trừ 300 bằng 200 gam. Máy trắng thuận lợi hơn nếu chỉ xét cân nặng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Máy nào phù hợp hơn nếu cần hai trăm tấm và không sạc dọc đường?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Máy đen đạt khoảng 250 ảnh trong phép thử và kèm sạc. Máy trắng chỉ khoảng 100 ảnh, cửa hàng chưa có pin dự phòng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có thể đảm bảo chụp 250 ảnh với đèn flash không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Phiếu ghi フラッシュを使わずに, tức thử mà không dùng flash. 約 cũng chỉ số gần đúng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vết xước có xuất hiện trên ảnh thử không? Vì sao biết?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không thấy trên ảnh khi xem bằng máy tính. Thử trên màn khác tách lỗi hiển thị khỏi nội dung tệp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có chắc pin máy đen được bảo hành một tháng không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 保証は本体だけです giới hạn phạm vi ở thân máy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người mua đang đợi câu trả lời nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn biết thẻ nhớ sẵn có dùng được không. Đã nhờ nhân viên tra theo ảnh chụp thẻ, chưa quyết mua ngay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết ba câu hỏi nhân viên về giá, tình trạng và xin phép thử.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_15_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "全部でいくらか教えてください。傷がないか見てもいいですか。一枚撮ってみてもいいですか。Có thể thay vết xước bằng lỗi cụ thể khác. Tách nhu cầu thông tin khỏi lời xin phép.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_15_179",

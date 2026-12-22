@@ -1396,6 +1396,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "乗れば ↔ 乗れれば",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Nếu lên tàu ↔ Nếu có thể lên tàu. 時間がなければ là nếu không có thời gian, từ ない chứ không phải あらない. 定休日でなければ có dạng hội thoại 定休日じゃなければ.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_10_53",
           "type": "heading",
           "level": 2,
@@ -1815,6 +1831,198 @@
           "type": "divider"
         },
         {
+          "id": "conditional",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nếu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nếu không",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "買う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買えば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買わなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "急ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急げば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急がなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "取る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "取れば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "取らなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待てば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待たなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "降りる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "降りれば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "降りなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来れば（くれば）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来なければ（こなければ）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "すれば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しなければ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "いい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よければ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よくなければ",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "n4_10_85",
           "type": "heading",
           "level": 2,
@@ -1897,6 +2105,46 @@
           }
         },
         {
+          "id": "ex_92_0",
+          "type": "example",
+          "japanese": "客：近道はこの橋の向こうですか。",
+          "reading": "きゃく：ちかみちはこのはしのむこうですか。",
+          "translations": {
+            "vi": "Khách — Đường tắt bên kia cầu à?",
+            "en": "Guest — Is the shortcut across this bridge?"
+          }
+        },
+        {
+          "id": "ex_92_1",
+          "type": "example",
+          "japanese": "係員：いいえ。交番の横です。",
+          "reading": "かかりいん：いいえ。こうばんのよこです。",
+          "translations": {
+            "vi": "Nhân viên — Không, bên cạnh đồn cảnh sát nhỏ.",
+            "en": "Staff — No, beside the police box."
+          }
+        },
+        {
+          "id": "ex_92_2",
+          "type": "example",
+          "japanese": "客：川の横の道ですね。",
+          "reading": "きゃく：かわのよこのみちですね。",
+          "translations": {
+            "vi": "Khách — Đường ven sông phải không ạ?",
+            "en": "Guest — The riverside path?"
+          }
+        },
+        {
+          "id": "ex_92_3",
+          "type": "example",
+          "japanese": "係員：はい。まっすぐ行けば駅です。",
+          "reading": "かかりいん：はい。まっすぐいけばえきです。",
+          "translations": {
+            "vi": "Nhân viên — Vâng, đi thẳng sẽ tới ga.",
+            "en": "Staff — Yes. Straight ahead to the station."
+          }
+        },
+        {
           "id": "n4_10_93",
           "type": "heading",
           "level": 3,
@@ -1965,6 +2213,46 @@
           "translations": {
             "vi": "Tôi đáp “Cảm ơn. Lỡ tàu thì mình báo nhé.”",
             "en": "I reply, “Thanks. I'll let you know if I miss it.”"
+          }
+        },
+        {
+          "id": "ex_99_0",
+          "type": "example",
+          "japanese": "友人：元の券はある？",
+          "reading": "ゆうじん：もとのけんはある？",
+          "translations": {
+            "vi": "Bạn — Có vé gốc chưa?",
+            "en": "Friend — Got the original?"
+          }
+        },
+        {
+          "id": "ex_99_1",
+          "type": "example",
+          "japanese": "私：うん、財布に入れてある。",
+          "reading": "わたし：うん、さいふにいれてある。",
+          "translations": {
+            "vi": "Tôi — Ừ, mình để sẵn trong ví.",
+            "en": "Me — Yes, it’s in my wallet."
+          }
+        },
+        {
+          "id": "ex_99_2",
+          "type": "example",
+          "japanese": "友人：じゃ、着いたらすぐ買えるね、乗車券。",
+          "reading": "ゆうじん：じゃ、ついたらすぐかえるね、じょうしゃけん。",
+          "translations": {
+            "vi": "Bạn — Thế đến nơi mua vé tàu ngay được nhỉ.",
+            "en": "Friend — So you can buy your train ticket right away."
+          }
+        },
+        {
+          "id": "ex_99_3",
+          "type": "example",
+          "japanese": "私：うん。小銭もあるよ。",
+          "reading": "わたし：うん。こぜにもあるよ。",
+          "translations": {
+            "vi": "Tôi — Ừ. Có cả tiền lẻ rồi.",
+            "en": "Me — Yes, I have change too."
           }
         },
         {
@@ -2039,6 +2327,46 @@
           }
         },
         {
+          "id": "ex_106_0",
+          "type": "example",
+          "japanese": "係員：前から三列目なら空いています。",
+          "reading": "かかりいん：まえからさんれつめならあいています。",
+          "translations": {
+            "vi": "Nhân viên — Hàng thứ ba từ trên xuống còn chỗ ạ.",
+            "en": "Staff — Row three is available."
+          }
+        },
+        {
+          "id": "ex_106_1",
+          "type": "example",
+          "japanese": "客：そこから舞台全体が見えますか。",
+          "reading": "きゃく：そこからぶたいぜんたいがみえますか。",
+          "translations": {
+            "vi": "Khách — Từ đó có thấy toàn sân khấu không?",
+            "en": "Guest — Can I see the whole stage?"
+          }
+        },
+        {
+          "id": "ex_106_2",
+          "type": "example",
+          "japanese": "係員：はい。変更した後は元に戻せませんが、よろしいですか。",
+          "reading": "かかりいん：はい。へんこうしたあとはもとにもどせませんが、よろしいですか。",
+          "translations": {
+            "vi": "Nhân viên — Có ạ. Đổi rồi không đổi lại được, anh đồng ý chứ?",
+            "en": "Staff — Yes. The exchange is final. Is that all right?"
+          }
+        },
+        {
+          "id": "ex_106_3",
+          "type": "example",
+          "japanese": "客：はい、その席でお願いします。",
+          "reading": "きゃく：はい、そのせきでおねがいします。",
+          "translations": {
+            "vi": "Khách — Vâng, cho tôi ghế đó.",
+            "en": "Guest — Yes, I’ll take it."
+          }
+        },
+        {
           "id": "n4_10_107",
           "type": "divider"
         },
@@ -2075,6 +2403,26 @@
           }
         },
         {
+          "id": "ex_110_0",
+          "type": "example",
+          "japanese": "番号を取ったら、待合室でお待ちください。順番が来ると、画面に番号と窓口の場所が出ます。午後五時四十分を過ぎても、すでに番号をお持ちの方は手続きができます。",
+          "reading": "ばんごうをとったら、まちあいしつでおまちください。じゅんばんがくると、がめんにばんごうとまどぐちのばしょがでます。ごごごじよんじゅっぷんをすぎても、すでにばんごうをおもちのかたはてつづきができます。",
+          "translations": {
+            "vi": "Lấy số xong, xin đợi trong phòng chờ. Đến lượt, màn hình sẽ hiện số và vị trí quầy. Sau 17 giờ 40, khách đã có số vẫn có thể làm thủ tục.",
+            "en": "After taking a number wait in the waiting room. Your number and counter will appear when it’s your turn. Those with numbers may still complete the procedure after 5:40."
+          }
+        },
+        {
+          "id": "ex_110_1",
+          "type": "example",
+          "japanese": "なお、二人以上で並んで座りたい場合は、最初に係員にお知らせください。空席が少なければ、別々の列になることもあります。",
+          "reading": "なお、ふたりいじょうでならんですわりたいばあいは、さいしょにかかりいんにおしらせください。くうせきがすくなければ、べつべつのれつになることもあります。",
+          "translations": {
+            "vi": "Nếu đi từ hai người và muốn ngồi cạnh nhau, xin báo nhân viên ngay từ đầu. Khi ít ghế trống, quý khách có thể phải ngồi khác hàng.",
+            "en": "Tell staff at the start if two or more people want adjacent seats. With limited availability you may be seated in different rows."
+          }
+        },
+        {
           "id": "n4_10_111",
           "type": "callout",
           "variant": "warning",
@@ -2104,6 +2452,26 @@
           "translations": {
             "vi": "Giờ là 17 giờ 08. Từ đây đi bộ tới ga mất sáu phút. Mua vé và ra sân ga mất ba phút. Từ ga Trung tâm đi bộ tới quầy mất bảy phút. Nếu đi xe buýt thì đừng ra ga, lên ở đây rồi chuyển tại trạm trước công viên. Từ trạm trước hội trường đi bộ đến quầy hai phút. Tới quầy là lấy số ngay được.",
             "en": "It's 5:08 p.m. The station is six minutes away on foot. Buying a ticket and reaching the platform takes three minutes. The counter is a seven-minute walk from Central Station. For the bus, board here instead of going to the station and change at Park Front. It's two minutes on foot from Hall Front to the counter. You can take a number as soon as you arrive."
+          }
+        },
+        {
+          "id": "ex_113_0",
+          "type": "example",
+          "japanese": "近道が分からなければ、交番の前で左を見て。川の横に細い道があるよ。その道をまっすぐ行くと、西口の時計が見える。時計の下に私がいるよ。",
+          "reading": "ちかみちがわからなければ、こうばんのまえでひだりをみて。かわのよこにほそいみちがあるよ。そのみちをまっすぐいくと、にしぐちのとけいがみえる。とけいのしたにわたしがいるよ。",
+          "translations": {
+            "vi": "Nếu không biết đường tắt, cậu nhìn sang trái khi đến trước đồn cảnh sát nhỏ nhé. Có đường nhỏ ven sông. Đi thẳng đường đó sẽ thấy đồng hồ cửa tây. Mình ở dưới đồng hồ.",
+            "en": "If you don’t know the shortcut look left at the police box. There’s a narrow riverside path. Go straight and you’ll see the west exit clock. I’m under it."
+          }
+        },
+        {
+          "id": "ex_113_1",
+          "type": "example",
+          "japanese": "それから、元のチケットは持ってる？家に忘れたら、時間に間に合っても変更できないよ。出発する前に、もう一度かばんの中を見てね。",
+          "reading": "それから、もとのチケットはもってる？いえにわすれたら、じかんにまにあってもへんこうできないよ。しゅっぱつするまえに、もういちどかばんのなかをみてね。",
+          "translations": {
+            "vi": "À, cậu có mang vé gốc không? Quên ở nhà thì dù tới kịp cũng không đổi được đâu. Nhìn lại trong túi trước khi đi nhé.",
+            "en": "Do you have the original ticket? If you left it at home you can’t exchange it even if you arrive on time. Check your bag before leaving."
           }
         },
         {
@@ -2219,1201 +2587,6 @@
           "inlines": [
             {
               "text": "Hai tuyến buýt dừng cùng một vị trí ở công viên. Bến phía đông khác ga phía đông. Giả sử xe chạy đúng giờ, không phải xếp hàng trước máy lấy số. Tính giờ tới quầy cho cả ba phương án trước khi xem đáp án.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_116",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • Điều kiện nào thực sự quyết định?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 買う・急ぐ・待つ thành điều kiện khẳng định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買えば・急げば・待てば。Chuyển âm cuối sang hàng え rồi thêm ば. Khác với mệnh lệnh 買え・急げ・待て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 呼ぶ・話す・休む rồi nói đi taxi thì kịp bằng 呼ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "呼べば・話せば・休めば。タクシーを呼べば間に合います。呼べば nhấn điều kiện gọi xe.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 乗れば và 乗れれば. Dạng nào có nghĩa nếu lên được?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "乗れれば là điều kiện của khả năng 乗れる. 乗れば đặt điều kiện đi chuyến đó mà không nhấn chuyện có lên được không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 降りる và 乗る sang phủ định rồi điều kiện phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "降りない → 降りなければ。乗らない → 乗らなければ。Nhóm II bỏ る còn nhóm I thay bằng ら.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 来る・する cả hai chiều và đọc thành tiếng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来れば（くれば）・来なければ（こなければ）. すれば・しなければ. Không lấy âm của 来ます để ghép vào ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 時間があらなければ、電話してください。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時間がなければ、電話してください。ある có phủ định đặc biệt ない nên không dùng あらない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 遠い・いい và dạng phủ định của 高い sang ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "遠ければ・よければ・高くなければ。いい dùng gốc よい. Khi phủ định 高くない, chỉ đổi い cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 静かければ và きれいければ theo kiểu hội thoại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "静かなら và きれいなら. Cả hai là tính từ な, dù きれい kết thúc bằng âm い.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết “nếu không phải ngày nghỉ định kỳ” theo hai mức độ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "定休日でなければ và 定休日じゃなければ. じゃ là dạng hội thoại của では.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi しなければなりません thành câu có nghĩa “nếu không làm thì sẽ quên”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "しなければ、忘れてしまいます。Thay phần sau để cho thấy hậu quả thay vì nghĩa bắt buộc. Có thể thêm 今 để làm rõ thời điểm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn trợ từ trong この電車＿乗れば、会議＿間に合います。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この電車に乗れば、会議に間に合います。Động từ 乗る đánh dấu phương tiện bằng に. 間に合う cũng lấy に cho sự kiện cần kịp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Tôi nên hỏi ai thì biết?” bằng ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "誰に聞けば分かりますか。Người được hỏi đi với に. Nếu chỉ xin lời khuyên, dùng 誰に聞けばいいですか。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nêu cách hỏi cần làm thế nào khi lỡ chuyến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "乗り遅れたら、どうすればいいですか。たら đặt tình huống, どうすればいい hỏi cách xử lý.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mô tả nút bấm tự cho ra vé, dùng と.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "このボタンを押すと、切符が出ます。出ます diễn tả kết quả của hệ thống, không phải yêu cầu khách làm thêm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 駅に着くと、電話してください。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "駅に着いたら、電話してください。Hành động gọi được yêu cầu sau khi đến. 着いてから cũng được nếu nhấn thứ tự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền vào 安い＿＿買いたいです bằng cách chia ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "安ければ買いたいです。Giá rẻ là điều kiện trạng thái nên theo sau có thể là mong muốn của người nói.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển “nếu mua xong thì ra cửa tây nhé” sang lời nhờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "切符を買ったら、西口に来てください。Nếu người nói đang ở cửa tây hãy dùng 来て. Nếu chỉ hướng cho người khác đi, chọn 行って.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hai người sắp đi xa. Dùng なら khuyên đặt chỗ trước khi lên đường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "旅行に行くなら、先に予約したほうがいいですよ。Nhận dự định đi xa làm đề tài và khuyên việc cần làm trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 行ったら写真を送って và 行くならカメラを持っていって.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đi tới nơi thì gửi ảnh nhé. Nếu định đi thì mang máy ảnh theo. Tấm ảnh gửi sau, máy ảnh chuẩn bị trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tìm điểm khác giữa 窓口に行ったら、閉まっていた và 閉まっていたら、電話する.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu kể phát hiện thực tế ở quầy. Câu sau đặt tình huống giả sử đã đóng thì gọi điện. Kiểm tra động từ cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp よければ／都合が／行きませんか／一緒に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "都合がよければ、一緒に行きませんか。Điều kiện về sự thuận tiện mở ra lời mời, không phải hai hành động nối tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Nếu đổi vé được qua điện thoại thì tiện nhỉ”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "電話でチケットを変更できれば便利ですね。できれば là điều kiện của できる, cho thấy khả năng đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn それなら hay それとも khi nghe xe đã hết và đề nghị đi bộ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "それなら、歩きましょう。Phản ứng trước tin mới. それとも dùng để hỏi lựa chọn như 歩きますか。それとも待ちますか。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn vừa tròn sáu tuổi. Hai thông báo 六歳未満無料 và 六歳以下無料 cho kết quả gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "未満 loại tuổi sáu, nên thông báo đầu không cho miễn theo điều kiện đó. 以下 tính cả sáu nên thông báo sau miễn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhóm năm người được giảm theo 五人以上 hay 六人以上?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "五人以上. 以上 có tính mốc nhưng năm vẫn nhỏ hơn sáu. Nói 五人なら割引があります。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mất đúng mười phút có đạt 十分以内 không? Còn 十分未満?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đạt 十分以内 vì có tính phút thứ mười. Không đạt 十分未満 vì phải ít hơn mười phút. 十分 ở đây đọc じゅっぷん.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Từ hội thoại bến xe, tại sao khách đổi phương án và xe thẳng cuối rời lúc mấy giờ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "直通は五時が最終でした。Xe thẳng cuối rời lúc 17 giờ, trước thời điểm hiện tại tám phút. Không suy ra mọi tuyến buýt đều hết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Từ cuộc gọi, người bạn sẽ chờ ở đâu và vì sao nhắc đến cửa tây?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "改札の横の券売機の所です。Bạn đợi chỗ máy bán vé cạnh cổng soát vé. Cửa tây được gợi ý vì gần khi đi tàu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo cuộc trao đổi thứ ba, đổi vé cần có giấy gì? Có thể đổi bao nhiêu lần?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cần 元のチケット là vé gốc. Có thể đổi một lần nếu có ghế cùng giá. 領収書 không được nêu là giấy thay thế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đọc quy định. Đến lúc 17 giờ 45 với vé gốc có chắc đổi được không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Nếu chưa lấy số trước hoặc đúng 17 giờ 40 thì quá hạn dù quầy chưa đóng. 六時まで chỉ nêu giờ mở cửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người muốn hoàn tiền có cần tới quầy đổi trước 17 giờ 40 theo văn bản này không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không có hướng dẫn như vậy. 払い戻しは購入した店にご相談ください yêu cầu liên hệ nơi mua. Không có dữ kiện về hạn hoàn tiền.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khởi hành ngay lúc 17 giờ 08, mấy giờ có mặt trên sân ga? Có kịp tàu A không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_180",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đi sáu phút tới ga lúc 17 giờ 14. Mua vé và lên sân ga ba phút nữa là 17 giờ 17. Kịp tàu A lúc 17 giờ 19, dư hai phút trước khi lên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_181",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tính giờ lấy số khi đi tàu A và B.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_182",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "A tới ga Trung tâm lúc 17 giờ 30, thêm bảy phút thành 17 giờ 37, kịp. B tới lúc 17 giờ 39, thêm bảy phút thành 17 giờ 46, quá hạn sáu phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_183",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu đổi buýt trước công viên, bạn có bao nhiêu phút nối chuyến? Tới quầy khi nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_184",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xe 1 đến lúc 17 giờ 22, xe 2 chạy lúc 17 giờ 26 nên có bốn phút. Xuống trước hội trường lúc 17 giờ 37 rồi đi bộ hai phút, tới quầy lúc 17 giờ 39.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_185",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu buýt 2 đến trễ hai phút so với lịch còn kịp không? Giữ các yếu tố khác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_186",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Đến trạm lúc 17 giờ 39, đi bộ xong là 17 giờ 41. 二分遅れたら、間に合いません。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_187",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đề xuất hai lộ trình khả thi và cho biết phương án nào dư thời gian hơn ở quầy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_188",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "電車なら、五時十九分のに乗れば間に合います。バスなら、公園前で乗り換えてください。Tàu A dư ba phút ở quầy, buýt dư một phút. Có thể thay の bằng 電車.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_189",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "37. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai câu nhắn cho bạn xin đổi ghế nhưng chưa biết còn ghế cùng giá không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_10_190",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "同じ値段の席があれば、一度だけ無料で変更できるよ。窓口に着いたら、すぐ番号を取ってね。ば giữ điều kiện chưa rõ, たら nhờ làm ngay sau khi đến. Có thể thêm hạn 17 giờ 40.",
               "marks": []
             }
           ]

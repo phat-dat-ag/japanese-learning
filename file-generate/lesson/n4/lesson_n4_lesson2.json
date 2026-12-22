@@ -1010,6 +1010,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "行ける・切れる・着られる",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • 行く có thể て đặc biệt 行って nhưng thể khả năng vẫn theo quy tắc. Cùng đọc きる, 切る thành 切れる (cắt được), 着る thành 着られる (mặc được). 来られます đọc こられます.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_2_39",
           "type": "heading",
           "level": 3,
@@ -1422,6 +1438,198 @@
           "type": "divider"
         },
         {
+          "id": "potential",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Có thể",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Không thể",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "払う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "払える",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "払えない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "弾く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "弾ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "弾けない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "話す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話せる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話せない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待てる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待てない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "座る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "座れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "座れない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "借りる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りられる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りられない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来られる（こられる）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来られない（こられない）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "変更する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "変更できる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "変更できない",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "n4_2_71",
           "type": "heading",
           "level": 2,
@@ -1503,6 +1711,46 @@
           }
         },
         {
+          "id": "ex_78_0",
+          "type": "example",
+          "japanese": "その席に変更できますか。",
+          "reading": "そのせきにへんこうできますか。",
+          "translations": {
+            "vi": "Tôi đổi sang hai chỗ đó được không?",
+            "en": "Can I switch to those seats?"
+          }
+        },
+        {
+          "id": "ex_78_1",
+          "type": "example",
+          "japanese": "はい。差額だけお支払いください。",
+          "reading": "はい。さがくだけおしはらいください。",
+          "translations": {
+            "vi": "Được ạ. Chị chỉ cần trả phần chênh lệch.",
+            "en": "Yes, just pay the difference."
+          }
+        },
+        {
+          "id": "ex_78_2",
+          "type": "example",
+          "japanese": "カードで払えますか。",
+          "reading": "カードではらえますか。",
+          "translations": {
+            "vi": "Tôi thanh toán bằng thẻ được không?",
+            "en": "Can I pay by card?"
+          }
+        },
+        {
+          "id": "ex_78_3",
+          "type": "example",
+          "japanese": "申し訳ありません。こちらは現金しか使えません。",
+          "reading": "もうしわけありません。こちらはげんきんしかつかえません。",
+          "translations": {
+            "vi": "Rất tiếc, ở đây chỉ nhận tiền mặt ạ.",
+            "en": "Sorry, we take cash only here."
+          }
+        },
+        {
           "id": "n4_2_79",
           "type": "heading",
           "level": 2,
@@ -1559,7 +1807,7 @@
           "japanese": "今度は分かった。バイオリンも弾いてみて。",
           "reading": "こんどはわかった。バイオリンもひいてみて。",
           "translations": {
-            "vi": "Lần này nghe ra rồi. Thử kéo đàn nữa nhé.",
+            "vi": "Lần này mình nghe rõ rồi. Cậu thử kéo vĩ cầm nữa nhé.",
             "en": "I got it this time. Try playing the violin too."
           }
         },
@@ -1581,6 +1829,46 @@
           "translations": {
             "vi": "Vang thật đấy. Không cần micrô đâu.",
             "en": "It carries beautifully. You don't need a microphone."
+          }
+        },
+        {
+          "id": "ex_86_0",
+          "type": "example",
+          "japanese": "じゃ、歌のときだけ使おうか。",
+          "reading": "じゃ、うたのときだけつかおうか。",
+          "translations": {
+            "vi": "Vậy chỉ khi hát mới dùng nhé?",
+            "en": "Shall I use it only for singing?"
+          }
+        },
+        {
+          "id": "ex_86_1",
+          "type": "example",
+          "japanese": "うん。伴奏も流せる？",
+          "reading": "うん。ばんそうもながせる？",
+          "translations": {
+            "vi": "Ừ. Cậu bật cả nhạc đệm được không?",
+            "en": "Yes. Can you play the backing track too?"
+          }
+        },
+        {
+          "id": "ex_86_2",
+          "type": "example",
+          "japanese": "今、流してるよ。",
+          "reading": "いま、ながしてるよ。",
+          "translations": {
+            "vi": "Mình đang bật mà.",
+            "en": "It’s playing now."
+          }
+        },
+        {
+          "id": "ex_86_3",
+          "type": "example",
+          "japanese": "あれ、右のスピーカーからしか聞こえないよ。",
+          "reading": "あれ、みぎのスピーカーからしかきこえないよ。",
+          "translations": {
+            "vi": "Ơ, chỉ nghe thấy từ loa bên phải thôi.",
+            "en": "Oh, I only hear it from the right speaker."
           }
         },
         {
@@ -1665,6 +1953,46 @@
           }
         },
         {
+          "id": "ex_94_0",
+          "type": "example",
+          "japanese": "あ、今バスの音でよく聞こえなかった。正面？",
+          "reading": "あ、いまバスのおとでよくきこえなかった。しょうめん？",
+          "translations": {
+            "vi": "À, tiếng xe buýt ồn quá mình nghe không rõ. Cửa chính à?",
+            "en": "The bus was too loud. The main entrance?"
+          }
+        },
+        {
+          "id": "ex_94_1",
+          "type": "example",
+          "japanese": "うん。屋根の下で待てるよ。",
+          "reading": "うん。やねのしたでまてるよ。",
+          "translations": {
+            "vi": "Ừ, đợi dưới mái che được đấy.",
+            "en": "Yes, we can wait under the roof."
+          }
+        },
+        {
+          "id": "ex_94_2",
+          "type": "example",
+          "japanese": "赤い傘、見える？",
+          "reading": "あかいかさ、みえる？",
+          "translations": {
+            "vi": "Thấy ô đỏ không?",
+            "en": "Can you see a red umbrella?"
+          }
+        },
+        {
+          "id": "ex_94_3",
+          "type": "example",
+          "japanese": "まだ駅にも着いてないよ。着いたら電話するね。",
+          "reading": "まだえきにもついてないよ。ついたらでんわするね。",
+          "translations": {
+            "vi": "Mình còn chưa tới ga mà. Đến nơi mình gọi nhé.",
+            "en": "I’m not even at the station yet. I’ll call when I arrive."
+          }
+        },
+        {
           "id": "n4_2_95",
           "type": "divider"
         },
@@ -1697,6 +2025,26 @@
           "translations": {
             "vi": "Khu A gần sân khấu nhất. Khu B hơi xa nhưng có mái che. Bãi cỏ không có ghế. Từ cuối bãi cỏ chỉ nhìn được màn hình phía trên sân khấu. Ở đâu cũng nghe thấy nhạc.",
             "en": "Section A is closest to the stage. Section B is farther away but covered. The lawn has no chairs. From the back of the lawn only the screen above the stage is visible. The music is audible everywhere."
+          }
+        },
+        {
+          "id": "ex_98_0",
+          "type": "example",
+          "japanese": "小さいお子さんと一緒にいらっしゃる方には、芝生の前のほうが人気です。家族で並んで座れますし、途中で外に出ることもできます。後ろの人のために、大きな傘は開かないでください。",
+          "reading": "ちいさいおこさんといっしょにいらっしゃるかたには、しばふのまえのほうがにんきです。かぞくでならんですわれますし、とちゅうでそとにでることもできます。うしろのひとのために、おおきなかさはひらかないでください。",
+          "translations": {
+            "vi": "Các gia đình có con nhỏ thường thích phía trước bãi cỏ. Cả nhà có thể ngồi cạnh nhau và ra ngoài giữa chừng. Xin đừng mở ô lớn để tránh che người phía sau.",
+            "en": "Families with small children like the front lawn. They can sit together and leave partway through. Please keep large umbrellas closed for the people behind you."
+          }
+        },
+        {
+          "id": "ex_98_1",
+          "type": "example",
+          "japanese": "歌手の顔をはっきり見たい方は、入口で双眼鏡を借りられます。ただし、十台しかありません。使った後は同じ場所に返してください。",
+          "reading": "かしゅのかおをはっきりみたいかたは、いりぐちでそうがんきょうをかりられます。ただし、じゅうだいしかありません。つかったあとはおなじばしょにかえしてください。",
+          "translations": {
+            "vi": "Ai muốn nhìn rõ mặt ca sĩ có thể mượn ống nhòm ở lối vào. Tuy nhiên chỉ có mười chiếc. Dùng xong xin trả lại chỗ cũ.",
+            "en": "You can borrow binoculars at the entrance to see the singer’s face clearly. Only ten pairs are available. Return them there afterwards."
           }
         },
         {
@@ -1828,1079 +2176,32 @@
           }
         },
         {
+          "id": "ex_103_0",
+          "type": "example",
+          "japanese": "前売り券を二枚お持ちの方から「友達が仕事で遅れます。別々に入れますか」というご質問がありました。お一人ずつ券をお持ちでしたら、別々に入れます。",
+          "reading": "まえうりけんをにまいおもちのかたから「ともだちがしごとでおくれます。べつべつにはいれますか」というごしつもんがありました。おひとりずつけんをおもちでしたら、べつべつにはいれます。",
+          "translations": {
+            "vi": "Một khách có hai vé mua trước hỏi “Bạn tôi bận việc nên đến muộn. Chúng tôi vào riêng được không?” Nếu mỗi người cầm vé của mình thì có thể vào riêng.",
+            "en": "A guest with two advance tickets asked, “My friend is delayed at work. Can we enter separately?” Yes, if each of you has a ticket."
+          }
+        },
+        {
+          "id": "ex_103_1",
+          "type": "example",
+          "japanese": "なお、演奏中は客席のドアを開けられません。曲と曲の間に係の者がご案内します。ロビーのスピーカーからも演奏が聞こえます。",
+          "reading": "なお、えんそうちゅうはきゃくせきのドアをあけられません。きょくときょくのあいだにかかりのものがごあんないします。ロビーのスピーカーからもえんそうがきこえます。",
+          "translations": {
+            "vi": "Trong lúc biểu diễn, chúng tôi không thể mở cửa khán phòng. Nhân viên sẽ hướng dẫn quý khách vào giữa hai tiết mục. Ở sảnh cũng nghe được nhạc qua loa.",
+            "en": "We cannot open the auditorium doors during a performance. Staff will show you in between pieces. You can also hear the performance over the lobby speakers."
+          }
+        },
+        {
           "id": "n4_2_104",
           "type": "callout",
           "variant": "note",
           "inlines": [
             {
               "text": "お持ちの方 là cách lịch sự gọi người đang có vé. そのまま cho biết không cần làm thêm thủ tục mua vé, nhưng vẫn phải chờ đến giờ mở cửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_105",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • Thử trả lời trước khi đọc gợi ý",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 買う sang khả năng và phủ định lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買える → 買えません。Âm う đổi thành え. 買わない chỉ việc không mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 待つ sang dạng có thể đợi, rồi nói chỉ đợi được mười phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "待てる。十分しか待てません。つ chuyển thành て trước る, còn しか yêu cầu phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 泳ぐ và 選ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "泳げる và 選べる. Giữ âm đục khi chuyển từ ぐ sang げ và ぶ sang べ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 今日は行きます sang câu nói không thể đi hôm nay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今日は行けません。行く có thể て bất quy tắc là 行って nhưng khả năng theo quy tắc く → ける.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh khả năng của 切る và 着る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "切れる là cắt được, 着られる là mặc được. Hai động từ cùng đọc きる nhưng khác nhóm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi lịch bạn có thể đến vào chủ nhật không, dùng dạng chuẩn lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "日曜日に来られますか。Đọc こられますか. Không nói きられますか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 予約することができます được một bạn rút thành 予約しれます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "予約できます。する đổi thành できる, không chia như động từ nhóm I.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 見られる thành quá khứ phủ định lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見られませんでした。Bỏ る của dạng khả năng rồi thêm ませんでした.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lại ピアノを弾くことができます bằng một động từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ピアノが弾けます。Dùng が để nêu nhạc cụ mình biết chơi. 弾く đọc ひく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền vào ここ（　）チケット（　）買えますか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ここでチケットを買えますか。で chỉ nơi mua, を chỉ thứ mua. が cũng dùng được khi nhấn mạnh loại vé có thể mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 見える hay 見られる khi phía trước không có cột chắn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "舞台がよく見えます。Điều kiện là tầm mắt thông thoáng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trang phát lại chỉ mở đến tối nay. Dịch “Đến tối nay vẫn xem được”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今夜まで見られます。Đây là thời hạn có cơ hội xem chứ không phải khoảng cách nhìn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn ở ngoài phòng và nghe thấy đàn. Viết một câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "部屋の外でもピアノの音が聞こえます。でも nhấn mạnh cả bên ngoài cũng nghe thấy. 外から có thể khiến người nghe hiểu tiếng đàn từ ngoài vọng vào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Mai có thể nghe trực tiếp bản mới”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日は新しい曲が生で聞けます。生で đọc なまで, nhấn mạnh cơ hội nghe trực tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nghe giọng nhưng không nghe rõ số ghế. Hoàn thành 声は…が、座席番号が…。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "声は聞こえますが、座席番号が聞き取れません。Âm thanh tới tai nhưng nội dung chưa rõ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi nhân viên xem người dùng xe lăn có thể vào bằng cửa chính không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "車椅子で正面玄関から入れますか。で là phương tiện, から là đường vào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa チケットが一枚しかあります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "チケットが一枚しかありません。Nếu muốn giữ あります thì đổi しか thành だけ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Chỉ có thể mua tại quầy” với 窓口.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "窓口でしか買えません。Giữ で vì quầy là nơi mua vé.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có sáu người trong nhóm. 一人だけ来ませんでした. Bao nhiêu người đến?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Năm. だけ giới hạn số người không đến là một.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cũng nhóm ấy, 一人しか来ませんでした. Bao nhiêu người đến?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Một. しか đi với phủ định để loại mọi người ngoài người duy nhất đã đến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hết vé, chỉ còn cách đợi. Xếp ない／待つ／しか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "待つしかない。Động từ dạng từ điển đứng trước しかない, không chia 待てる ở đây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 1, vì sao người chị không chọn vé bãi cỏ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Em bị thương ở chân nên cần ghế. 芝生にしか入れません cho biết vé đó không vào khu ghế được.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 2, Mai nên tăng âm lượng hay thay tốc độ nói trước?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thử nói chậm trước. Jun nghe được giọng nhưng chưa nhận ra tên bản nhạc, sau khi nói chậm Jun hiểu ngay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 3, người đi xe buýt đã nhầm mốc nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người đó tưởng sáu giờ phải kịp xem diễn. Hà nói 六時は開場, tức sáu giờ mới mở cửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1, hai người có 3.000 yên, cần mái che. Mua gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hai vé B, mỗi vé 1.500 yên, vừa đủ tiền. B là khu duy nhất được mô tả có mái che.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1, mua hai vé bãi cỏ thì còn bao nhiêu tiền?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Còn 1.400 yên sau khi trả 800 × 2. Cần cân nhắc chuyện không có ghế trước khi chọn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1, có đúng là ngồi cuối bãi cỏ thì không nghe được gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sai. しか giới hạn thứ nhìn thấy. Câu cuối nói mọi vị trí đều nghe được nhạc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 2, bạn có vé mua trước và đến lúc 17 giờ 10. Bao lâu nữa mới vào được?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hai mươi phút. Không cần xếp hàng mua vé nhưng phải đến 17 giờ 30 cửa mới mở.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 2, ba người chưa có vé. Một người đi mua cho cả nhóm được không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 一人二枚まで giới hạn hai vé mỗi người. Ít nhất hai người phải tham gia mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết tin nhắn cho bạn chưa có vé, nói rõ chỗ và giờ xếp hàng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "五時から正面玄関の右に並ぼう。Dùng から cho giờ bắt đầu. Có thể thêm câu đề nghị gặp nhau sớm hơn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn đã nghe thông báo nhưng bỏ lỡ giờ mở cửa. Hỏi lại theo bài 1.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "開場時間が聞き取れなかったんですが、もう一度教えていただけませんか。Nêu chỗ nghe thiếu trước khi nhờ nhắc lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Kể một việc trước đây không làm được nhưng nay làm được, dùng chơi nhạc làm mẫu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "去年はこの曲が弾けませんでした。今は最後まで弾けます。Có thể thay nhạc cụ bằng kỹ năng khác và giữ sự tương phản thời gian.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lời khuyên chọn chỗ cho người muốn ngắm rõ nghệ sĩ ở công viên, không hạn chế tiền.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_2_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ａ席がいいですよ。舞台に一番近いですから。Dữ kiện là khoảng cách. Đừng hứa chắc ghế nào cũng không bị che khi sơ đồ chưa nói rõ.",
               "marks": []
             }
           ]

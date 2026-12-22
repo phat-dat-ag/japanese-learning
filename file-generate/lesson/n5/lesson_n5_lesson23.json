@@ -290,6 +290,178 @@
           ]
         },
         {
+          "id": "when",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Cách nối",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Mốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "N + の",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "学生のとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thời sinh viên",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "暇なとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khi rảnh",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "寒いとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khi trời lạnh",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "V từ điển",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日本に行くとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "lúc đi, chưa tới Nhật",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vた",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日本に行ったとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khi đã sang Nhật",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vている",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "電車を待っているとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "lúc đang đợi tàu",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "分からないとき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khi không hiểu",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l23_19",
           "type": "heading",
           "level": 2,
@@ -594,6 +766,16 @@
           ]
         },
         {
+          "id": "extra_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "道を歩いて、公園で休みます (Đi bộ trên đường rồi nghỉ ở công viên). を chỉ tuyến đường. 駅でバスを降ります (Xuống xe buýt tại ga). を chỉ phương tiện rời khỏi, で chỉ nơi xuống.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l23_33",
           "type": "heading",
           "level": 2,
@@ -771,12 +953,38 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "休みなので、家にいます。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Vì được nghỉ nên tôi ở nhà. Trước ので, danh từ khẳng định hiện tại dùng な. 切符がないと、入れません nêu điều kiện không có vé thì không vào được.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l23_39",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Máy trả lại tiền",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hành khách mở lời. Nếu máy giữ tiền nhưng không ra vé, nói お金を入れましたが、切符が出ません。見てもらえますか。 (Tôi đã cho tiền vào nhưng máy không ra vé. Chị kiểm tra giúp được không?)",
               "marks": []
             }
           ]
@@ -832,6 +1040,36 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "行き先はお分かりですか。",
+          "reading": "いきさきはおわかりですか。",
+          "translations": {
+            "vi": "Anh biết mình cần chọn điểm đến nào chưa ạ?",
+            "en": "Do you know which destination to select?"
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "初めてなので、教えてもらえますか。空港までです。",
+          "reading": "はじめてなので、おしえてもらえますか。くうこうまでです。",
+          "translations": {
+            "vi": "Lần đầu tôi đi nên nhờ chị chỉ giúp. Tôi muốn đến sân bay.",
+            "en": "It’s my first time. Could you help? I’m going to the airport."
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "では、こちらの「空港」を押してください。",
+          "reading": "では、こちらの「くうこう」をおしてください。",
+          "translations": {
+            "vi": "Vậy anh bấm nút “Sân bay” này nhé.",
+            "en": "Please press this Airport button."
+          }
+        },
+        {
           "id": "l23_45",
           "type": "paragraph",
           "inlines": [
@@ -848,6 +1086,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Nghe lại lối đi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hành khách hỏi đường đến bến xe buýt. Nhân viên chỉ thêm vị trí đón xe đi 市役所（しやくしょ）, tòa thị chính.",
               "marks": []
             }
           ]
@@ -900,6 +1148,36 @@
           "translations": {
             "vi": "Ra khỏi cửa rồi rẽ trái phải không ạ? May có anh giúp.",
             "en": "Left as I come out, right? That’s a big help."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "はい。どちらまでですか。",
+          "reading": "はい。どちらまでですか。",
+          "translations": {
+            "vi": "Vâng. Anh đi đâu ạ?",
+            "en": "Yes. Where are you headed?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "市役所までです。",
+          "reading": "しやくしょまでです。",
+          "translations": {
+            "vi": "Tôi đến tòa thị chính.",
+            "en": "City hall."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "それなら、三番乗り場ですよ。",
+          "reading": "それなら、さんばんのりばですよ。",
+          "translations": {
+            "vi": "Vậy anh ra bến số ba nhé.",
+            "en": "Then you want stop three."
           }
         },
         {
@@ -970,523 +1248,53 @@
             {
               "text": "Bổ sung • ご利用ください là cách lịch sự mời sử dụng, thường có trên biển. 修理中 đọc là しゅうりちゅう, nghĩa là đang sửa. Không suy ra cả nhà ga đóng cửa.",
               "marks": []
+            },
+            {
+              "text": " Lúc 9:20, người chưa có vé cần sang cửa đông. Lúc 10:30 có thể mua tại quầy cửa tây. Có vé rồi thì qua cổng cửa tây như thường lệ.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l23_59",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập có lời giải",
+              "text": "Bài đọc 2 • Cách nhận sách đã đặt",
               "marks": []
             }
           ]
         },
         {
-          "id": "l23_60",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Ghép 学生 và とき.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "図書館で予約した本が届くと、メールが来ます。メールには本の名前と番号があります。本を取りに来るとき、図書館のカードを忘れないでください。",
+          "reading": "としょかんでよやくしたほんがとどくと、メールがきます。メールにはほんのなまえとばんごうがあります。ほんをとりにくるとき、としょかんのカードをわすれないでください。",
+          "translations": {
+            "vi": "Khi sách bạn đặt ở thư viện về đến nơi, bạn sẽ nhận được email ghi tên sách và mã số. Khi đến lấy sách, xin đừng quên thẻ thư viện.",
+            "en": "When a book you reserved arrives, you’ll receive an email with the title and number. Remember your library card when coming to collect it."
+          }
         },
         {
-          "id": "l23_61",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "学生のとき。Danh từ cần の.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "入口を入って右に進むと、青い機械があります。カードを入れると、画面に自分の名前が出ます。名前を確認してから、メールの番号を入れてください。",
+          "reading": "いりぐちをはいってみぎにすすむと、あおいきかいがあります。カードをいれると、がめんにじぶんのなまえがでます。なまえをかくにんしてから、メールのばんごうをいれてください。",
+          "translations": {
+            "vi": "Qua cửa rồi đi sang phải, bạn sẽ thấy một máy màu xanh. Khi đưa thẻ vào, tên bạn sẽ hiện trên màn hình. Hãy kiểm tra tên rồi nhập mã trong email.",
+            "en": "Go in and turn right to find a blue machine. When you insert your card your name appears on the screen. Check it before entering the number from the email."
+          }
         },
         {
-          "id": "l23_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Sửa 暇のとき.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_63",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "暇なとき。暇 là tính từ な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Nói “lúc trời lạnh”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_65",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "寒いとき。Giữ đuôi い, không thêm の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Hỏi “Khi không hiểu bạn làm gì?”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_67",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "分からないとき、どうしますか。Thể ない bổ nghĩa とき.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Trước khi đi Nhật đã mua vali. Chọn 行く hay 行った trước とき.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_69",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "日本に行くとき、スーツケースを買いました。Tại mốc mua chưa hoàn tất chuyến đi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Kể việc thăm Kyoto trong chuyến đi Nhật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_71",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "日本に行ったとき、京都に行きました。Đã đến Nhật trước khi thăm Kyoto.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Nhờ gọi khi về đến nhà.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_73",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "家に着いたとき、電話してください。Dạng た cho biết đã tới ở mốc gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Nói “Khi đang đợi tàu, tôi đọc sách”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_75",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "電車を待っているとき、本を読みました。ている biểu thị đang chờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Ghép 押す và ドアが開く thành mô tả cơ chế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_77",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "このボタンを押すと、ドアが開きます。と nối thao tác và kết quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Sửa 駅に着くと、電話してください theo nghĩa lời nhờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_79",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "駅に着いたら、電話してください。Có thể dùng 着いたとき. Vế sau không phải kết quả tự nhiên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Dịch “Không có vé thì không vào được” theo quy định của sự kiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_81",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "切符がないと、入れません。ないと giới thiệu điều kiện thiếu vé.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Phân biệt 友達と歩く và 歩くと疲れる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_83",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "と thứ nhất chỉ bạn đồng hành. と thứ hai nối đi bộ với kết quả mệt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Điền 道（ ）歩いて、公園（ ）休みます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_85",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "道を歩いて、公園で休みます。Đường là lộ trình, công viên là nơi nghỉ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Điền 駅（ ）バス（ ）降ります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_87",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "駅でバスを降ります。Ga là địa điểm, xe buýt là phương tiện rời khỏi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Sửa 休みだので、家にいます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_89",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "休みなので、家にいます。Đổi だ thành な trước ので.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Nhờ chỉ dẫn vì mới đến lần đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_91",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "初めてなので、教えてもらえますか。Nêu hoàn cảnh trước lời nhờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Vì sao khách ở hội thoại đầu không mua được vé?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_93",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Máy chỉ nhận tiền xu, khách dùng tiền giấy. Chưa có bằng chứng máy bị hỏng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_94",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Khách thử mấy lần? Giải pháp là gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_95",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "二回. Dùng máy bên cạnh nhận お札.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Ở hội thoại thứ hai, vị trí nào ở bên phải?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_97",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "本屋. Lên cầu thang sẽ thấy hiệu sách bên phải.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_98",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Nói lại yêu cầu khi nghe không kịp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_99",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "すみません、もう一度ゆっくりお願いします。Lời này yêu cầu cả nhắc lại và nói chậm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Theo thông báo, 9 giờ 20 ở cửa tây chưa có vé thì nên đi đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_101",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Đến máy cửa đông vì quầy cửa tây 10 giờ mới mở. Nếu đi ngay thì đến nơi khoảng 9 giờ 25.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Lúc 10 giờ 30 có thể mua vé ở cửa tây không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_103",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Có, mua tại 窓口. Máy vẫn đang được sửa đến trưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Có vé rồi có cần đi vòng sang cửa đông không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_105",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Không. 西口の改札はいつもどおり使えます xác nhận cổng soát vẫn dùng được.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết lời báo máy không ra vé dù đã cho tiền.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l23_107",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "お金を入れましたが、切符が出ません。見てもらえますか。Nêu thao tác, hiện tượng và yêu cầu hỗ trợ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "番号が正しいと、隣のロッカーのドアが開きます。本を取り出した後で、ドアを閉めてください。ドアが開かないときは、受付の職員を呼んでください。",
+          "reading": "ばんごうがただしいと、となりのロッカーのドアがひらきます。ほんをとりだしたあとで、ドアをしめてください。ドアがひらかないときは、うけつけのしょくいんをよんでください。",
+          "translations": {
+            "vi": "Nếu mã đúng, cửa tủ bên cạnh sẽ mở. Lấy sách xong, bạn đóng cửa tủ lại nhé. Nếu cửa không mở, xin gọi nhân viên ở quầy tiếp đón.",
+            "en": "If the number is correct the locker beside the machine opens. Close it after taking out your book. If the door fails to open, call a staff member at reception."
+          }
         },
         {
           "id": "l23_108",

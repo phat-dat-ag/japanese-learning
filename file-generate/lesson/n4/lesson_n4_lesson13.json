@@ -1268,6 +1268,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "鳥が飛ぶのを見ました ↔ 歌っているのが聞こえます",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi thấy chim bay ↔ Tôi nghe thấy tiếng hát. 見る nhận đối tượng với を, 聞こえる dùng が. Trong 人が写っているのに気づいた, に đi với 気づく.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_13_70",
           "type": "heading",
           "level": 2,
@@ -1679,6 +1695,22 @@
           ]
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "鍵をかけるのを忘れた ↔ 鍵をかけたのを忘れた",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Quên khóa cửa ↔ Đã khóa rồi nhưng quên mất mình đã làm. Mốc hoàn thành nằm ở かけた.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_13_80",
           "type": "heading",
           "level": 2,
@@ -1761,6 +1793,46 @@
           }
         },
         {
+          "id": "ex_95_0",
+          "type": "example",
+          "japanese": "窓を開けるのを手伝いましょうか。",
+          "reading": "まどをあけるのをてつだいましょうか。",
+          "translations": {
+            "vi": "Để tôi giúp bạn mở cửa sổ nhé?",
+            "en": "Shall I help open the window?"
+          }
+        },
+        {
+          "id": "ex_95_1",
+          "type": "example",
+          "japanese": "いえ、ガラスに映る光も撮りたいんです。",
+          "reading": "いえ、ガラスにうつるひかりもとりたいんです。",
+          "translations": {
+            "vi": "Thôi ạ, tôi muốn chụp cả ánh sáng phản chiếu trên kính.",
+            "en": "No, I want the reflection too."
+          }
+        },
+        {
+          "id": "ex_95_2",
+          "type": "example",
+          "japanese": "面白いですね。どの光ですか。",
+          "reading": "おもしろいですね。どのひかりですか。",
+          "translations": {
+            "vi": "Thú vị đấy. Ánh sáng nào vậy?",
+            "en": "Interesting. Which light?"
+          }
+        },
+        {
+          "id": "ex_95_3",
+          "type": "example",
+          "japanese": "あの丸いランプの光です。",
+          "reading": "あのまるいランプのひかりです。",
+          "translations": {
+            "vi": "Ánh đèn tròn kia ạ.",
+            "en": "The round lamp over there."
+          }
+        },
+        {
           "id": "n4_13_88",
           "type": "heading",
           "level": 3,
@@ -1829,6 +1901,46 @@
           "translations": {
             "vi": "Ừ. Điều tớ muốn cho mọi người thấy là khoảnh khắc đó.",
             "en": "Yes. That's the moment I want people to see."
+          }
+        },
+        {
+          "id": "ex_102_0",
+          "type": "example",
+          "japanese": "この光ってるのは何？",
+          "reading": "このひかってるのはなに？",
+          "translations": {
+            "vi": "Chỗ lấp lánh này là gì?",
+            "en": "What’s shining here?"
+          }
+        },
+        {
+          "id": "ex_102_1",
+          "type": "example",
+          "japanese": "雨のしずくだよ。",
+          "reading": "あめのしずくだよ。",
+          "translations": {
+            "vi": "Giọt mưa đấy.",
+            "en": "A raindrop."
+          }
+        },
+        {
+          "id": "ex_102_2",
+          "type": "example",
+          "japanese": "撮るときに気づいたの？",
+          "reading": "とるときにきづいたの？",
+          "translations": {
+            "vi": "Lúc chụp cậu có để ý không?",
+            "en": "Did you notice it when shooting?"
+          }
+        },
+        {
+          "id": "ex_102_3",
+          "type": "example",
+          "japanese": "ううん、家で大きくして初めて分かった。",
+          "reading": "ううん、いえでおおきくしてはじめてわかった。",
+          "translations": {
+            "vi": "Không, về phóng to mình mới thấy.",
+            "en": "No, only when I enlarged it at home."
           }
         },
         {
@@ -1903,6 +2015,46 @@
           }
         },
         {
+          "id": "ex_109_0",
+          "type": "example",
+          "japanese": "もう一枚の題名は見えますか。",
+          "reading": "もういちまいのだいめいはみえますか。",
+          "translations": {
+            "vi": "Anh thấy tiêu đề bức kia không ạ?",
+            "en": "Can you see the other title?"
+          }
+        },
+        {
+          "id": "ex_109_1",
+          "type": "example",
+          "japanese": "はい、「朝の橋」ですね。",
+          "reading": "はい、「あさのはし」ですね。",
+          "translations": {
+            "vi": "Có, “Cây cầu buổi sáng” phải không?",
+            "en": "Yes, “Morning Bridge”, right?"
+          }
+        },
+        {
+          "id": "ex_109_2",
+          "type": "example",
+          "japanese": "そうです。番号をつけるのは明日ですか。",
+          "reading": "そうです。ばんごうをつけるのはあしたですか。",
+          "translations": {
+            "vi": "Đúng rồi. Mai mới đánh số ạ?",
+            "en": "Yes. Will you number them tomorrow?"
+          }
+        },
+        {
+          "id": "ex_109_3",
+          "type": "example",
+          "japanese": "ええ、全員の写真が届いてからです。",
+          "reading": "ええ、ぜんいんのしゃしんがとどいてからです。",
+          "translations": {
+            "vi": "Vâng, khi nhận đủ ảnh của mọi người.",
+            "en": "Yes, after everyone’s pictures arrive."
+          }
+        },
+        {
           "id": "n4_13_102",
           "type": "callout",
           "variant": "information",
@@ -1970,6 +2122,26 @@
           }
         },
         {
+          "id": "ex_116_0",
+          "type": "example",
+          "japanese": "前回は、上手な人の名前を見ると、すぐにその人の写真を選んでしまうという意見がありました。今回、名前を最後まで出さないのは、一枚ずつゆっくり見る時間を大切にしたいからです。",
+          "reading": "ぜんかいは、じょうずなひとのなまえをみると、すぐにそのひとのしゃしんをえらんでしまうといういけんがありました。こんかい、なまえをさいごまでださないのは、いちまいずつゆっくりみるじかんをたいせつにしたいからです。",
+          "translations": {
+            "vi": "Lần trước có ý kiến rằng cứ thấy tên người chụp giỏi là dễ chọn ngay ảnh của họ. Lần này chúng ta giữ kín tên đến cuối để dành thời gian ngắm kỹ từng bức.",
+            "en": "Last time some said they automatically chose a picture when they recognised a skilled photographer’s name. We’re keeping names hidden until the end to give each picture time."
+          }
+        },
+        {
+          "id": "ex_116_1",
+          "type": "example",
+          "japanese": "感想を話すのが苦手な方は、気になった所を紙に書いてください。「窓の光がきれいです」のような短い文でも十分です。誰がどこで撮ったのかは、投票の後で聞きましょう。",
+          "reading": "かんそうをはなすのがにがてなかたは、きになったところをかみにかいてください。「まどのひかりがきれいです」のようなみじかいぶんでもじゅうぶんです。だれがどこでとったのかは、とうひょうのあとでききましょう。",
+          "translations": {
+            "vi": "Ai ngại nói cảm nhận có thể viết ra giấy điều mình chú ý. Chỉ cần câu ngắn như “Ánh sáng bên cửa sổ đẹp quá.” Hãy đợi bỏ phiếu xong mới hỏi ai chụp và chụp ở đâu.",
+            "en": "If speaking is difficult write down what caught your eye. A brief line like “The window light is beautiful” is enough. Ask who took it and where after voting."
+          }
+        },
+        {
           "id": "n4_13_109",
           "type": "heading",
           "level": 3,
@@ -2021,1411 +2193,28 @@
           }
         },
         {
+          "id": "ex_121_0",
+          "type": "example",
+          "japanese": "翌日、もう一度花屋を訪ねた。店の人に写真を見せると、「あの子は近くのパン屋の息子さんですよ」と教えてくれた。そこで、二人でパン屋へ行った。",
+          "reading": "よくじつ、もういちどはなやをたずねた。みせのひとにしゃしんをみせると、「あのこはちかくのパンやのむすこさんですよ」とおしえてくれた。そこで、ふたりでパンやへいった。",
+          "translations": {
+            "vi": "Hôm sau tôi quay lại tiệm hoa. Khi tôi cho xem ảnh, chủ tiệm bảo “Cậu bé đó là con nhà bán bánh mì gần đây đấy.” Thế là hai chúng tôi cùng sang tiệm bánh.",
+            "en": "The next day I returned to the florist. When I showed the picture the florist said the boy was the nearby baker’s son. We went to the bakery together."
+          }
+        },
+        {
+          "id": "ex_121_1",
+          "type": "example",
+          "japanese": "写真を見て一番喜んだのは、お母さんではなく、男の子自身だった。「これ、僕の手だよ」と何度も言った。二人に展覧会の話をすると、ぜひ見に行きたいと言ってくれた。",
+          "reading": "しゃしんをみていちばんよろこんだのは、おかあさんではなく、おとこのこじしんだった。「これ、ぼくのてだよ」となんどもいった。ふたりにてんらんかいのはなしをすると、ぜひみにいきたいといってくれた。",
+          "translations": {
+            "vi": "Người vui nhất khi thấy ảnh lại là chính cậu bé chứ không phải mẹ cậu. Cậu nhắc đi nhắc lại “Tay con này!” Khi tôi kể về triển lãm, cả hai bảo rất muốn đến xem.",
+            "en": "It was the boy himself who was happiest to see it. “That’s my hand!” he kept saying. When I told him and his mother about the exhibition both said they’d love to come."
+          }
+        },
+        {
           "id": "n4_13_114",
           "type": "divider"
-        },
-        {
-          "id": "n4_13_115",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • che phần gợi ý trước khi trả lời",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 撮ります thành cụm “việc chụp”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "撮るの. Đưa động từ nhóm I về dạng từ điển rồi thêm の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tạo cụm “việc đã chụp” với 撮る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "撮ったの. Đuôi る của động từ nhóm I này chuyển thành った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phủ định hiện tại của 写る trước の?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "写らないの. Đổi る thành ら rồi thêm ない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 見ています vào trước の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見ているの. Giữ ý đang xem, chỉ bỏ lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền vào 部屋が静か＿",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "どうしてですか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "な. 静か là tính từ đuôi な ở khẳng định hiện tại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 暗いな",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "困ります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "暗い",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "困ります. Đuôi い nối thẳng với の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dùng 休み để nói “đã là ngày nghỉ” trước の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "休みだったの. Quá khứ danh từ dùng だった, bỏ な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ trung tính trong 踊るの＿好きです.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が chỉ hoạt động yêu thích. は cũng có thể dùng khi đem nhảy đối chiếu với hoạt động khác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 写真が撮る",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "好きです nếu muốn nói thích chụp ảnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "写真を撮る",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "好きです. 写真 là đối tượng của 撮る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 上手です・",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "・姉は・絵を・描く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "姉は絵を描く",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "上手です. Giữ 絵を描く thành một cụm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Tôi thích xem nhưng không giỏi vẽ”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "見る",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "好きですが、描く",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "苦手です. Hai は làm nổi bật đối chiếu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 私が撮りました thành câu nhấn mạnh người chụp tấm này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この写真を撮った",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私です. Đặt người cần nhấn mạnh cuối câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi thời điểm chụp theo cùng cách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この写真を撮った",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いつですか。Đổi phần sau は thành từ hỏi thời gian.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 部長が笑う",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "見ました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi thấy trưởng nhóm cười. が chỉ người cười, を đánh dấu cảnh được thấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trong 鳥が飛ぶの＿見えます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が. Cảnh chim bay tự hiện ra trong tầm mắt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi câu trên sang chủ động quan sát ở quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "鳥が飛ぶ",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "見ました. 見る nhận đối tượng với を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói mình nghe thấy tiếng ai đó đang hát từ xa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "遠くで誰かが歌っている",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "聞こえます. 聞こえる diễn tả âm thanh tự lọt vào tai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 人が写っている",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "気づいた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "人が写っているのに気づいた. Giữ に như trong それに気づく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn định gửi ảnh nhưng quên. Chọn 送る hay 送った trước ",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "忘れた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "送る",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "忘れた. Việc dự định chưa làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn đã gửi nhưng quên mất và gửi lần nữa. Viết cả câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "送った",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "忘れて、もう一度送りました. た đặt lần gửi đầu trước lúc quên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhắc hội viên nhớ nộp hội phí.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "会費を払う",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "忘れないでください. Phủ định đặt ở 忘れる, không phải 払う.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 趣味は星を見る＿です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "こと. Đây là định nghĩa sở thích, khác với 星を見る",
-              "marks": []
-            },
-            {
-              "text": "のが",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "好きです.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 来月参加するのにしました với ý đã quyết định tham gia.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来月参加することにしました. Quyết định hành động dùng ことにする.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lại 撮影できます bằng 撮ること.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "写真を撮ることができます. Mẫu khả năng dùng ことができる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 写す hay 移す khi chuyển bàn sang phòng bên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "机を隣の部屋に移す. Vật đổi vị trí, không phải sao chép.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hoàn thành lời đáp cho 題名がありませんよ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "すみません。書く",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "忘れました。Lời xin lỗi đi trước lời giải thích. Có thể thêm 今書きます nếu sẽ viết ngay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tin nhắn yêu cầu mỗi người gửi mấy tấm và hạn nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hai tấm chậm nhất tối thứ Sáu. ずつ phân bổ theo người, までに đặt hạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ai đánh số và vào lúc nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trưởng nhóm vào sáng thứ Bảy. 私が chỉ người viết thông báo, không phải từng hội viên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có được chọn cả hai ảnh của mình không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Được chọn ảnh mình theo てもかまいません nhưng 一枚だけ giới hạn một tấm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao lại dùng số trước buổi nhận xét?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có thể để mọi người bình ảnh mà không nhìn tên. Đây là suy luận từ 名前を見ないで, không có câu nói rõ động cơ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong nhật ký, ai nhận ô? Dẫn chứng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người bán hoa. Trong 店の人に傘を渡す, に đánh dấu người nhận, còn cậu bé là người trao.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người kể có chỉ nghe thuật lại không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 渡す",
-              "marks": []
-            },
-            {
-              "text": "のを",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "見た xác nhận người kể tận mắt thấy hành động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_180",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điều gì lúc đầu bị coi là thất bại?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_181",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không thấy mặt cả hai vì chụp vội. 写っていなかった tả kết quả trong ảnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_182",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chi tiết nào đổi cách nhìn của tác giả?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_183",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giọt mưa lấp lánh trên tay nhỏ khi phóng to ảnh. Bàn tay gợi lòng tốt, dù khuôn mặt không hiện ra.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_184",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai câu chọn ảnh khác với tác giả và giải thích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_185",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私が選んだ",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "花の写真です。色が美しいからです。Có thể chọn ảnh khác nếu sau ",
-              "marks": []
-            },
-            {
-              "text": "のは",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " là lựa chọn cụ thể và câu sau có lý do phù hợp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_186",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xin phép trưng bày ảnh vừa chụp và nói rõ địa điểm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_13_187",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今撮った写真を学校の展覧会に出してもいいですか。Mệnh đề 今撮った bổ nghĩa cho ảnh. Có thể thay địa điểm nhưng hãy chờ câu trả lời trước khi gửi.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_13_188",

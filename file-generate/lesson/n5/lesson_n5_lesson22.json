@@ -407,6 +407,138 @@
           ]
         },
         {
+          "id": "relative",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Mốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cụm danh từ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Ý nghĩa",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Sắp tới",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "明日着るシャツ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "áo sơ mi sẽ mặc ngày mai",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đã xong",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "昨日着たシャツ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "áo sơ mi đã mặc hôm qua",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đang diễn ra",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読んでいる本",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "sách đang đọc",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Trạng thái cũ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "私が住んでいた家",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nhà tôi từng ở",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phủ định",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "もう着ない服",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "quần áo không mặc nữa",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l22_21",
           "type": "heading",
           "level": 2,
@@ -579,6 +711,22 @@
           "inlines": [
             {
               "text": "ている ở đây tả trạng thái sau khi đã mặc hoặc đeo, không nhất thiết là đang thực hiện động tác. 着る là mặc, 来る là đến. 着て và 来て đều đọc きて nên cần dựa vào tân ngữ và ngữ cảnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "眼鏡をかける・帽子をかぶる・靴を履く",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Đeo kính, đội mũ, đi giày dùng ba động từ khác nhau. 背が高くて髪が長い人 là người cao, tóc dài. 高い đổi thành 高くて để nối hai đặc điểm.",
               "marks": []
             }
           ]
@@ -772,12 +920,32 @@
           ]
         },
         {
+          "id": "extra_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "電話をかける時間がありません (Tôi không có thời gian gọi điện) phủ định あります. 資料を見る時間がありますか (Bạn có thời gian xem tài liệu không?) dùng 見る bổ nghĩa cho 時間.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l22_36",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Đón người quen của bạn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người vừa ra khỏi cổng soát vé gọi cho bạn. Hai người nói xen kẽ đến lượt bảy. Lượt cuối chị gái người bạn cầm máy.",
               "marks": []
             }
           ]
@@ -833,6 +1001,36 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "そう。姉に電話を代わってくれる？",
+          "reading": "そう。あねにでんわをかわってくれる？",
+          "translations": {
+            "vi": "Đúng rồi. Cậu chuyển máy cho chị mình được không?",
+            "en": "Yes. Can you put my sister on?"
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "うん、ちょっと待って。",
+          "reading": "うん、ちょっとまって。",
+          "translations": {
+            "vi": "Ừ, chờ chút nhé.",
+            "en": "Sure, one moment."
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "もしもし、私。無事に会えたよ。",
+          "reading": "もしもし、わたし。ぶじにあえたよ。",
+          "translations": {
+            "vi": "A lô, chị đây. Chị gặp được bạn em rồi nhé.",
+            "en": "Hi, it’s me. We found each other all right."
+          }
+        },
+        {
           "id": "l22_42",
           "type": "paragraph",
           "inlines": [
@@ -848,7 +1046,17 @@
           "level": 2,
           "inlines": [
             {
-              "text": "Hội thoại 2 • Mượn ô ở quầy",
+              "text": "Hội thoại 2 • Mang nhầm ô đến trả",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người mượn ô nói trước. Nhân viên phát hiện tên trên chiếc ô đen.",
               "marks": []
             }
           ]
@@ -901,6 +1109,36 @@
           "translations": {
             "vi": "Vâng, của bố tôi. Xin lỗi, mai tôi quay lại.",
             "en": "Yes, it’s my father’s. Sorry, I’ll come back tomorrow."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "明日は休みです。あさってはいかがですか。",
+          "reading": "あしたはやすみです。あさってはいかがですか。",
+          "translations": {
+            "vi": "Ngày mai chúng tôi nghỉ. Ngày kia có tiện cho anh không?",
+            "en": "We’re closed tomorrow. Would the day after work?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "では、あさっての朝、返しに来ます。",
+          "reading": "では、あさってのあさ、かえしにきます。",
+          "translations": {
+            "vi": "Vậy sáng ngày kia tôi sẽ đến trả.",
+            "en": "Then I’ll come back the morning after tomorrow."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "はい、お願いします。",
+          "reading": "はい、おねがいします。",
+          "translations": {
+            "vi": "Vâng, nhờ anh nhé.",
+            "en": "Thank you."
           }
         },
         {
@@ -971,523 +1209,53 @@
             {
               "text": "Đánh dấu riêng nơi mất và nơi giao lại. 若いとき là khi còn trẻ, sẽ học ở bài sau. もの thay cho vật đã nhắc đến.",
               "marks": []
+            },
+            {
+              "text": " Khoảng 16 giờ ở tầng hai thư viện. 青い bổ nghĩa cho 花, chiếc túi vẫn màu trắng. Ảnh chỉ có một bản. Người nhặt mang túi xuống quầy tầng một. Với ví bỏ quên trên tàu, nói 電車に忘れた財布を探しています (Tôi đang tìm chiếc ví bỏ quên trên tàu).",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l22_56",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Bài tập có lời giải",
+              "text": "Bài đọc 2 • Triển lãm ảnh khu phố cũ",
               "marks": []
             }
           ]
         },
         {
-          "id": "l22_57",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Ghép 兄が買いました và かばん.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "今、駅の近くの小さい美術館で、町の人が撮った写真を見ることができます。入口の右にある大きい写真は、五十年前の駅の前です。今、銀行がある場所に、昔は映画館がありました。",
+          "reading": "いま、えきのちかくのちいさいびじゅつかんで、まちのひとがとったしゃしんをみることができます。いりぐちのみぎにあるおおきいしゃしんは、ごじゅうねんまえのえきのまえです。いま、ぎんこうがあるばしょに、むかしはえいがかんがありました。",
+          "translations": {
+            "vi": "Hiện bảo tàng mỹ thuật nhỏ gần ga đang trưng bày ảnh do người dân trong phố chụp. Bức ảnh lớn bên phải lối vào là cảnh trước ga năm mươi năm về trước. Chỗ ngân hàng bây giờ ngày xưa là rạp phim.",
+            "en": "The small art museum near the station now displays photographs taken by local residents. The large photo to the right of the entrance shows the station square fifty years ago. A cinema once stood where the bank is now."
+          }
         },
         {
-          "id": "l22_58",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "兄が買ったかばん。Giữ が, đổi 買いました thành 買った rồi đặt trước danh từ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "映画館の前で自転車に乗っている男の子は私の父です。隣で白い帽子をかぶっている女の子は父の妹です。二人が持っている丸い物は何でしょう。",
+          "reading": "えいがかんのまえでじてんしゃにのっているおとこのこはわたしのちちです。となりでしろいぼうしをかぶっているおんなのこはちちのいもうとです。ふたりがもっているまるいものはなんでしょう。",
+          "translations": {
+            "vi": "Cậu bé ngồi trên xe đạp trước rạp là bố tôi. Cô bé đội mũ trắng bên cạnh là em gái bố. Vật tròn hai người đang cầm là gì nhỉ?",
+            "en": "The boy on the bicycle outside the cinema is my father. The girl in a white hat beside him is his younger sister. What are the round things they’re holding?"
+          }
         },
         {
-          "id": "l22_59",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Sửa 昨日見ました映画.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_60",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日見た映画。Trong mệnh đề bổ nghĩa dùng thể thường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Sửa 母が作ったの料理.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_62",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "母が作った料理。Khi đã có 料理 thì không cần の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Nói “ngôi nhà tôi từng sống”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_64",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "私が住んでいた家。Bỏ 家に trong phần mô tả, dùng ていた cho trạng thái trước đây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Chọn trợ từ trong 妹（ ）撮った写真（ ）見ました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_66",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "妹が撮った写真を見ました。Em gái chụp, còn bức ảnh là thứ tôi xem.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Dịch “Đây là nơi tôi mua vé”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_68",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "ここは私が切符を買う場所です。Dùng 買う nếu thường mua. Nếu đã mua một lần, dùng 買った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Tả chiếc áo ngày mai sẽ mặc bằng một cụm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_70",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "明日着るシャツ。Chưa mặc nên dùng 着る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Dịch “Tôi đã giặt áo hôm qua mặc”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_72",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日着たシャツを洗いました。着た bổ nghĩa シャツ, を nối với 洗う.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Dịch “sách tôi đang đọc”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_74",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "私が読んでいる本。ている diễn tả hành động đang tiếp diễn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nói “quần áo tôi không mặc nữa”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_76",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "もう着ない服。ない phủ định hành động trong phần bổ nghĩa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Chọn động từ cho kính, mũ, giày.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_78",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "眼鏡をかける、帽子をかぶる、靴を履く。Không dùng một động từ 着る cho tất cả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Ghép hai dấu hiệu cao và tóc dài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_80",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "背が高くて髪が長い人。Đổi 高い thành 高くて để nối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Sửa 静かの部屋.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_82",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "静かな部屋。静か thuộc nhóm な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Dịch “Không có thời gian gọi điện”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_84",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "電話をかける時間がありません。Phủ định ở あります vì thời gian không có.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Hỏi bạn có thời gian xem tài liệu không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_86",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "資料を見る時間がありますか。見る bổ nghĩa cho 時間.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Vì sao nói đứng cạnh cột chưa đủ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_88",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "柱のそばに二人います。Có hai người cùng đứng đó.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Người đón là ai, có dấu hiệu gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_90",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Bạn của người gọi nhờ chị gái đón. Chị cầm túi đỏ và đang vẫy tay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_91",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Người trả ô mang nhầm ô của ai?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_92",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "父の傘です。Ô của bố màu đen, còn ô đã mượn màu xanh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_93",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Nhân viên phát hiện điều gì trước tiên?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_94",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "名前が書いてあります。Có ghi tên trên ô nên nhân viên hỏi lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_95",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Túi mất ở đâu, vào khoảng mấy giờ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_96",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "図書館の二階、午後四時ごろ。ごろ chỉ giờ gần đúng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_97",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Túi xanh hay trắng?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_98",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "白い袋です。青い bổ nghĩa cho 花, không phải 袋.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_99",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Điều gì khiến tấm ảnh khó thay thế?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_100",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "同じ写真はほかにありません。Đây là bản duy nhất của bức ảnh bà chụp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_101",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Ai làm gì nếu thấy túi?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_102",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "見つけた人が一階の受付に届けます。Mang xuống tầng một, không phải tầng hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_103",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết một câu nhờ tìm chiếc ví bạn để quên trên tàu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l22_104",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "電車に忘れた財布を探しています。Đặt nơi quên trong cụm trước 財布, sau đó dùng を với 探す.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "昨日、父に聞きました。近くの店で買ったパンだそうです。写真を撮った祖父の店です。今はもうありませんが、父は今でもそのパンの味を覚えています。",
+          "reading": "きのう、ちちにききました。ちかくのみせでかったパンだそうです。しゃしんをとったそふのみせです。いまはもうありませんが、ちちはいまでもそのパンのあじをおぼえています。",
+          "translations": {
+            "vi": "Hôm qua tôi hỏi bố. Bố bảo đó là bánh mì mua ở tiệm gần đấy. Tiệm là của ông nội, người chụp bức ảnh. Tiệm không còn nữa nhưng bố vẫn nhớ hương vị bánh.",
+            "en": "I asked Dad yesterday. He said they were rolls bought nearby. The shop belonged to my grandfather, who took the photo. It’s gone now but Dad still remembers the taste."
+          }
         },
         {
           "id": "l22_105",

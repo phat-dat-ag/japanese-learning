@@ -1262,6 +1262,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "よさそう・なさそう・よくなさそう",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Có vẻ tốt • Có vẻ không có • Có vẻ không tốt. かわいいですね khen dễ thương. かわいそう thường là đáng thương. Khi mưa đã lất phất, dùng ぽつぽつ降り出しました.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_18_55",
           "type": "heading",
           "level": 2,
@@ -1709,6 +1725,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "降りそうです ↔ 降るそうです",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Nhìn mây và đoán trời sắp mưa dùng 降り. Thuật lại dự báo có mưa dùng 降る. おいしそう là trông ngon, おいしいそう là nghe nói ngon.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_18_76",
           "type": "heading",
           "level": 2,
@@ -1791,6 +1823,46 @@
           }
         },
         {
+          "id": "ex_83_0",
+          "type": "example",
+          "japanese": "あの、どこで食べられますか。",
+          "reading": "あの、どこでたべられますか。",
+          "translations": {
+            "vi": "Cho hỏi tôi ăn ở đâu được ạ?",
+            "en": "Where can I eat?"
+          }
+        },
+        {
+          "id": "ex_83_1",
+          "type": "example",
+          "japanese": "木の下の席が空いていますよ。",
+          "reading": "きのしたのせきがあいていますよ。",
+          "translations": {
+            "vi": "Còn chỗ dưới gốc cây đấy ạ.",
+            "en": "There are seats under the tree."
+          }
+        },
+        {
+          "id": "ex_83_2",
+          "type": "example",
+          "japanese": "あそこなら涼しそうですね。",
+          "reading": "あそこならすずしそうですね。",
+          "translations": {
+            "vi": "Chỗ ấy trông mát nhỉ.",
+            "en": "That looks cool."
+          }
+        },
+        {
+          "id": "ex_83_3",
+          "type": "example",
+          "japanese": "はい。お盆もお使いください。",
+          "reading": "はい。おぼんもおつかいください。",
+          "translations": {
+            "vi": "Vâng, mời chị dùng cả khay nhé.",
+            "en": "Yes, please use a tray too."
+          }
+        },
+        {
           "id": "n4_18_84",
           "type": "heading",
           "level": 3,
@@ -1859,6 +1931,46 @@
           "translations": {
             "vi": "Cảm ơn. Hạ hộp trên xuống trước đi.",
             "en": "Thanks. Let's take down the top box first."
+          }
+        },
+        {
+          "id": "ex_90_0",
+          "type": "example",
+          "japanese": "中の紙は大丈夫？",
+          "reading": "なかのかみはだいじょうぶ？",
+          "translations": {
+            "vi": "Giấy bên trong có sao không?",
+            "en": "Is the paper inside okay?"
+          }
+        },
+        {
+          "id": "ex_90_1",
+          "type": "example",
+          "japanese": "うん、袋に入ってるからね。",
+          "reading": "うん、ふくろにはいってるからね。",
+          "translations": {
+            "vi": "Không sao, vì có túi bọc mà.",
+            "en": "Yes, it’s in a bag."
+          }
+        },
+        {
+          "id": "ex_90_2",
+          "type": "example",
+          "japanese": "じゃ、袋ごと運ぼう。",
+          "reading": "じゃ、ふくろごとはこぼう。",
+          "translations": {
+            "vi": "Vậy mang cả túi đi nhé.",
+            "en": "Let’s move the whole bag."
+          }
+        },
+        {
+          "id": "ex_90_3",
+          "type": "example",
+          "japanese": "そうだね。箱より軽そうだ。",
+          "reading": "そうだね。はこよりかるそうだ。",
+          "translations": {
+            "vi": "Ừ, có vẻ nhẹ hơn cái hộp.",
+            "en": "Yes, it looks lighter than the box."
           }
         },
         {
@@ -1933,6 +2045,46 @@
           }
         },
         {
+          "id": "ex_97_0",
+          "type": "example",
+          "japanese": "どこに案内を出しますか。",
+          "reading": "どこにあんないをだしますか。",
+          "translations": {
+            "vi": "Mình treo thông báo ở đâu?",
+            "en": "Where shall we post the notice?"
+          }
+        },
+        {
+          "id": "ex_97_1",
+          "type": "example",
+          "japanese": "入口がよさそうですね。",
+          "reading": "いりぐちがよさそうですね。",
+          "translations": {
+            "vi": "Cửa vào có vẻ hợp đấy.",
+            "en": "The entrance looks good."
+          }
+        },
+        {
+          "id": "ex_97_2",
+          "type": "example",
+          "japanese": "何時から開けられそうですか。",
+          "reading": "なんじからあけられそうですか。",
+          "translations": {
+            "vi": "Có vẻ mấy giờ mình mở lại được?",
+            "en": "When might we reopen?"
+          }
+        },
+        {
+          "id": "ex_97_3",
+          "type": "example",
+          "japanese": "店長に聞いてきますね。",
+          "reading": "てんちょうにきいてきますね。",
+          "translations": {
+            "vi": "Để tôi đi hỏi quản lý.",
+            "en": "I’ll go ask the manager."
+          }
+        },
+        {
           "id": "n4_18_98",
           "type": "divider"
         },
@@ -1979,6 +2131,26 @@
           }
         },
         {
+          "id": "ex_102_0",
+          "type": "example",
+          "japanese": "体育館に着くと、さっきまで店の前にいた男の子が、お母さんと一緒に窓の外を見ていた。手には空のかき氷のカップを持っていた。私の顔を見ると、心配そうに「もう店は終わり？」と聞いた。",
+          "reading": "たいいくかんにつくと、さっきまでみせのまえにいたおとこのこが、おかあさんといっしょにまどのそとをみていた。てにはからのかきごおりのカップをもっていた。わたしのかおをみると、しんぱいそうに「もうみせはおわり？」ときいた。",
+          "translations": {
+            "vi": "Tới nhà thi đấu, tôi thấy cậu bé lúc nãy còn đứng trước quầy đang cùng mẹ nhìn ra ngoài cửa sổ. Tay cậu cầm cốc đá bào đã hết. Thấy tôi, cậu lo lắng hỏi “Quầy nghỉ rồi ạ?”",
+            "en": "At the gym the boy from our stall was looking out the window with his mother, holding an empty shaved ice cup. Seeing me he asked anxiously whether we were closed."
+          }
+        },
+        {
+          "id": "ex_102_1",
+          "type": "example",
+          "japanese": "「今、店長に聞いてくるね」と言って、入口まで走った。四時からまた店を開くと伝えると、男の子はうれしそうに笑った。今度はお母さんに温かいスープを買ってあげたいそうだ。",
+          "reading": "「いま、てんちょうにきいてくるね」といって、いりぐちまではしった。よじからまたみせをひらくとつたえると、おとこのこはうれしそうにわらった。こんどはおかあさんにあたたかいスープをかってあげたいそうだ。",
+          "translations": {
+            "vi": "Tôi bảo “Để cô đi hỏi quản lý nhé” rồi chạy ra cửa. Nghe tôi báo bốn giờ quầy mở lại, cậu cười rất tươi. Cậu bảo lần này muốn mua súp nóng cho mẹ.",
+            "en": "I said I’d go ask the manager and ran to the entrance. He beamed when I told him we’d reopen at four. He said this time he wanted to buy hot soup for his mother."
+          }
+        },
+        {
           "id": "n4_18_103",
           "type": "heading",
           "level": 3,
@@ -2010,1361 +2182,28 @@
           }
         },
         {
+          "id": "ex_105_0",
+          "type": "example",
+          "japanese": "鈴木さんは、体育館の入口に案内の紙を貼ってください。外に出してあったメニューは、端が少しぬれています。乾いたら使えそうですが、字が読みにくい所があったら、新しい紙に書き直してください。",
+          "reading": "すずきさんは、たいいくかんのいりぐちにあんないのかみをはってください。そとにだしてあったメニューは、はしがすこしぬれています。かわいたらつかえそうですが、じがよみにくいところがあったら、あたらしいかみにかきなおしてください。",
+          "translations": {
+            "vi": "Suzuki dán thông báo ở cửa nhà thi đấu giúp nhé. Thực đơn bày ngoài trời hơi ướt ở mép. Có vẻ phơi khô là dùng được, nhưng nếu có chữ khó đọc thì viết lại trên giấy mới nhé.",
+            "en": "Suzuki, please put a notice at the gym entrance. The menu displayed outside is damp at the edges. It looks reusable once dry, but rewrite it if anything is hard to read."
+          }
+        },
+        {
+          "id": "ex_105_1",
+          "type": "example",
+          "japanese": "さっき、スープを買いに来た方が二人いました。四時にまた来てくださるそうです。私は倉庫から戻ったら、残りのスープが何人分あるか確かめます。四時に間に合いそうにない人は、先に連絡をお願いします。",
+          "reading": "さっき、スープをかいにきたかたがふたりいました。よじにまたきてくださるそうです。わたしはそうこからもどったら、のこりのスープがなんにんぶんあるかたしかめます。よじにまにあいそうにないひとは、さきにれんらくをおねがいします。",
+          "translations": {
+            "vi": "Vừa có hai khách đến mua súp. Họ bảo bốn giờ sẽ quay lại. Từ kho về tôi sẽ kiểm tra xem còn đủ súp cho mấy người. Ai thấy có lẽ không kịp bốn giờ thì báo trước nhé.",
+            "en": "Two people came for soup and said they’d return at four. When I get back from storage I’ll count the remaining servings. Please let us know in advance if you’re unlikely to make it by four."
+          }
+        },
+        {
           "id": "n4_18_106",
           "type": "divider"
-        },
-        {
-          "id": "n4_18_107",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • quan sát hay nghe kể?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 降る, 飛ぶ, 落ちる với ",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " chỉ dấu hiệu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "降り",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、飛び",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "、落ち",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Lấy phần trước ます, không lấy dạng từ điển.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 来る và する với そう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来そう（きそう） và しそう. Dùng gốc き của 来ます, không đọc くそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 箱が倒れる",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " nếu chính bạn thấy nó nghiêng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "箱が倒れ",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。倒れる",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " là đang thuật lời người khác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 暑い và 熱い sang dạng vẻ ngoài. Khi nào dùng chữ nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "暑そう dùng khi trông ai đó nóng vì thời tiết, 熱そう dùng cho món có vẻ nóng. Cả hai đọc あつそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 忙しい và おいしい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "忙しそう、おいしそう. Chỉ bỏ い cuối, giữ し.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 元気な",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "元気",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Không để な trước そう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dùng いい trong câu nhận xét vị trí quầy trông ổn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この場所はよさ",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。いい có dạng đặc biệt よさそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dùng ない để nói có vẻ không có thời gian.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時間がなさ",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。ない chỉ sự vắng mặt đổi thành なさそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển よくない sang vẻ ngoài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "よくなさ",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。Giữ よく rồi đổi ない thành なさそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn cách khen mèo dễ thương giữa かわいい và かわいそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "かわいいですね。かわいそう thường bày tỏ thương hại, dễ gây hiểu nhầm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn nói có vẻ không đủ thời gian, dùng 足りる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時間が足り",
-              "marks": []
-            },
-            {
-              "text": "そうに",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "ありません。Phủ định khả năng đủ, khác với hẳn không có thời gian.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 雨がやむ sang có vẻ chưa tạnh ngay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "雨はすぐにはやみ",
-              "marks": []
-            },
-            {
-              "text": "そうに",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "ありません。やむ thuộc nhóm I nên dùng やみ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sắp xếp 人・楽しそう・が・な・います.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "楽し",
-              "marks": []
-            },
-            {
-              "text": "そうな",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "人がいます。Có người trông vui. な nối với danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 楽しそう＿話しています.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "に. Phần sau là động từ chỉ cách trò chuyện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 心配",
-              "marks": []
-            },
-            {
-              "text": "そうに",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "見ていた và 心配なので見ていた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu quan sát dáng vẻ lo âu. Câu sau đưa ra nỗi lo làm nguyên nhân nhìn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Một chiếc ghế có vẻ sắp hỏng”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "壊れ",
-              "marks": []
-            },
-            {
-              "text": "そうな",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "椅子. 壊れる đổi thành 壊れそう rồi nối な với 椅子.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn giữa 赤い và 赤そう khi thấy rõ màu hộp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "この箱は赤いです。Nói thẳng thuộc tính đã thấy rõ. そう cần có chỗ cho suy đoán.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Biến lời nhận xét về súp thành hai giai đoạn trước và sau khi ăn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "おいし",
-              "marks": []
-            },
-            {
-              "text": "そうです",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "。食べてみたら、おいしかったです。Ban đầu dự đoán, sau đó xác nhận bằng nếm thử.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 今にも泣き",
-              "marks": []
-            },
-            {
-              "text": "そうな",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "子.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đứa trẻ trông như sắp khóc đến nơi. 今にも nhấn mạnh thời điểm rất gần.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 降りそう và 降るそう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "降りそう suy từ dấu hiệu. 降るそう thuật điều nghe được. So gốc ます với thể thường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hãy báo đã thấy những giọt mưa đầu tiên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ぽつぽつ降り出しました。Sự việc đã bắt đầu nên không dùng dự đoán sắp mưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn chữ trong のどがかわく và シャツがかわく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "喉が渇く chỉ khát, シャツが乾く chỉ áo khô. Hai động từ cùng âm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn đi lấy khăn rồi quay lại. Nói với đồng đội.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "タオルを取ってきます。てくる bao gồm ý trở lại chỗ đang đứng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ bạn đi hỏi giờ mở cửa rồi về báo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "何時に開くか聞いてきてくれますか。Ghép câu hỏi nhúng bài 15 với yêu cầu giúp bài 16.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 持ってきます khi muốn nói mang đồ từ đây tới nhà thi đấu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "体育館へ持っていきます。Chuyển động rời điểm mốc nên dùng いく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 寒くなってきました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trời đã bắt đầu lạnh dần. てきた diễn tả thay đổi đến lúc nói, không có chuyến đi nào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ trong 音楽＿流れる và 音楽＿流す.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が đi với 流れる tự vang lên. を đi với 流す khi chủ động bật nhạc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nguồn dự báo ban đầu là gì và lúc nào nghe được?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nghe đài lúc một giờ. Năm giờ là mốc dự báo mưa, không phải lúc nghe.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điều gì thay đổi lúc hai giờ rưỡi?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Gió trở lạnh. Không có thông tin lúc ấy đã mưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao người bán cất thực đơn giấy?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thấy mây đen trên quầy và đoán sắp mưa. 降りそうだったので giải thích phán đoán lúc ấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mưa thực sự bắt đầu lúc nào? Sớm bao lâu so với mốc dự báo?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ba giờ mười, mười phút sau ba giờ. Sớm khoảng một giờ năm mươi phút so với mốc năm giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ai giúp hàng khỏi ướt?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn của người viết chuyển hộp. 運んでくれた chỉ hành động hướng về phía người kể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đến ba giờ hai mươi, điều nào là nhận định và điều nào là lời quản lý?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mưa khó tạnh ngay là nhận định của người viết. Bán lại lúc bốn giờ trong nhà thi đấu là thông tin quản lý gửi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ai lấy gì và phải mang về khi nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người viết lấy cốc giấy trong kho, không ghi hạn riêng. Tanaka mua đá mang về chậm nhất 3 giờ 50, sớm hơn lúc bán lại mười phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thay người viết báo cho khách nơi bán mới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "四時から体育館の入口の右側で販売します。Cần đủ giờ, tòa nhà và bên phải cửa vào. Có thể dùng 再開します để nhấn bán trở lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết ba câu báo hiện tượng, nhờ giúp và nói mình đi lấy gì.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_18_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "風が強くなってきました。紙を押さえてくれませんか。私は箱を取ってきます。Có thể thay đồ vật nếu liên hệ rõ ràng giữa dấu hiệu và việc cần làm.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_18_180",

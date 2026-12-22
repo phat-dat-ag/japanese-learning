@@ -1029,6 +1029,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "具合と体調",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • カメラの具合はどうですか hỏi máy ảnh hoạt động thế nào. 体調 chỉ tình trạng cơ thể. 滑ったが、転ばなかった nghĩa là trượt nhưng không ngã.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_7_46",
           "type": "heading",
           "level": 2,
@@ -1598,6 +1614,22 @@
           ]
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "連絡したほうがいい ↔ 連絡しないほうがいい",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Nên liên hệ ↔ Nên tránh liên hệ. 連絡しなくてもいい là không bắt buộc liên hệ, người nghe vẫn có thể làm nếu muốn.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_7_70",
           "type": "heading",
           "level": 2,
@@ -1625,7 +1657,7 @@
           "japanese": "健：明日の登山、どうする？",
           "reading": "けん：あしたのとざん、どうする？",
           "translations": {
-            "vi": "Ken hỏi chuyện leo núi ngày mai tính sao.",
+            "vi": "Ken — Mai đi leo núi thế nào đây?",
             "en": "Ken asks what they should do about tomorrow's climb."
           }
         },
@@ -1635,7 +1667,7 @@
           "japanese": "美香：実は、まだ足首が痛いんだ。",
           "reading": "みか：じつは、まだあしくびがいたいんだ。",
           "translations": {
-            "vi": "Mika nói thật ra cổ chân vẫn đau.",
+            "vi": "Mika — Thật ra cổ chân mình vẫn còn đau.",
             "en": "Mika says her ankle actually still hurts."
           }
         },
@@ -1645,7 +1677,7 @@
           "japanese": "健：じゃ、無理しないほうがいいよ。",
           "reading": "けん：じゃ、むりしないほうがいいよ。",
           "translations": {
-            "vi": "Ken bảo vậy thì đừng cố.",
+            "vi": "Ken — Vậy cậu đừng cố quá nhé.",
             "en": "Ken says she'd better not push herself."
           }
         },
@@ -1655,7 +1687,7 @@
           "japanese": "美香：でも、私のために予定を変えなくてもいいよ。",
           "reading": "みか：でも、わたしのためによていをかえなくてもいいよ。",
           "translations": {
-            "vi": "Mika bảo mọi người không cần đổi kế hoạch vì mình.",
+            "vi": "Mika — Nhưng mọi người không cần đổi kế hoạch vì mình đâu.",
             "en": "Mika says they don't have to change their plans for her."
           }
         },
@@ -1665,7 +1697,7 @@
           "japanese": "健：天気も悪くなりそうだし、みんなに聞いてみよう。",
           "reading": "けん：てんきもわるくなりそうだし、みんなにきいてみよう。",
           "translations": {
-            "vi": "Ken nói trời trông cũng sắp xấu đi, thử hỏi mọi người xem.",
+            "vi": "Ken — Trời cũng có vẻ sắp xấu đi rồi. Để mình hỏi thử mọi người nhé.",
             "en": "Ken says the weather looks set to worsen too and suggests asking everyone."
           }
         },
@@ -1675,8 +1707,48 @@
           "japanese": "美香：ありがとう。来週なら私も行けるかも。",
           "reading": "みか：ありがとう。らいしゅうならわたしもいけるかも。",
           "translations": {
-            "vi": "Mika cảm ơn và nói tuần sau có thể mình cũng đi được.",
+            "vi": "Mika — Cảm ơn cậu. Nếu là tuần sau thì có khi mình cũng đi được.",
             "en": "Mika thanks him and says she might be able to join next week."
+          }
+        },
+        {
+          "id": "ex_83_0",
+          "type": "example",
+          "japanese": "健：林さんはもう出発したかな。",
+          "reading": "けん：はやしさんはもうしゅっぱつしたかな。",
+          "translations": {
+            "vi": "Ken — Không biết anh Hayashi đi chưa.",
+            "en": "Ken — I wonder if Hayashi has left."
+          }
+        },
+        {
+          "id": "ex_83_1",
+          "type": "example",
+          "japanese": "美香：まだ会社にいるかもしれないよ。",
+          "reading": "みか：まだかいしゃにいるかもしれないよ。",
+          "translations": {
+            "vi": "Mika — Có khi anh ấy vẫn ở công ty.",
+            "en": "Mika — He might still be at work."
+          }
+        },
+        {
+          "id": "ex_83_2",
+          "type": "example",
+          "japanese": "健：じゃ、先にメッセージを送るよ。",
+          "reading": "けん：じゃ、さきにメッセージをおくるよ。",
+          "translations": {
+            "vi": "Ken — Thế mình nhắn trước nhé.",
+            "en": "Ken — I’ll text first."
+          }
+        },
+        {
+          "id": "ex_83_3",
+          "type": "example",
+          "japanese": "美香：私も五時半なら話せるよ。",
+          "reading": "みか：わたしもごじはんならはなせるよ。",
+          "translations": {
+            "vi": "Mika — Năm rưỡi mình cũng nói chuyện được.",
+            "en": "Mika — I’m free to talk at five thirty too."
           }
         },
         {
@@ -1762,6 +1834,46 @@
           }
         },
         {
+          "id": "ex_91_0",
+          "type": "example",
+          "japanese": "客：来週の空きはネットで見られますか。",
+          "reading": "きゃく：らいしゅうのあきはネットでみられますか。",
+          "translations": {
+            "vi": "Khách — Tôi xem phòng trống tuần tới trên mạng được không?",
+            "en": "Guest — Can I check next week’s availability online?"
+          }
+        },
+        {
+          "id": "ex_91_1",
+          "type": "example",
+          "japanese": "係：はい。ただ、情報が少し古いかもしれません。",
+          "reading": "かかり：はい。ただ、じょうほうがすこしふるいかもしれません。",
+          "translations": {
+            "vi": "Nhân viên — Được ạ. Nhưng có thể thông tin chưa cập nhật.",
+            "en": "Staff — Yes, though it may be out of date."
+          }
+        },
+        {
+          "id": "ex_91_2",
+          "type": "example",
+          "japanese": "客：では、先に友達に相談します。",
+          "reading": "きゃく：では、さきにともだちにそうだんします。",
+          "translations": {
+            "vi": "Khách — Vậy tôi bàn với bạn trước.",
+            "en": "Guest — I’ll consult my friends first."
+          }
+        },
+        {
+          "id": "ex_91_3",
+          "type": "example",
+          "japanese": "係：次のお電話のときに空きを確認しますね。",
+          "reading": "かかり：つぎのおでんわのときにあきをかくにんしますね。",
+          "translations": {
+            "vi": "Nhân viên — Lần tới anh gọi tôi sẽ kiểm tra phòng nhé.",
+            "en": "Staff — We’ll check availability when you call back."
+          }
+        },
+        {
           "id": "n4_7_86",
           "type": "callout",
           "variant": "information",
@@ -1844,6 +1956,46 @@
           }
         },
         {
+          "id": "ex_99_0",
+          "type": "example",
+          "japanese": "林：予約番号を送りますね。",
+          "reading": "はやし：よやくばんごうをおくりますね。",
+          "translations": {
+            "vi": "Hayashi — Tôi gửi mã đặt phòng nhé.",
+            "en": "Hayashi — I’ll send the booking number."
+          }
+        },
+        {
+          "id": "ex_99_1",
+          "type": "example",
+          "japanese": "美香：部屋がないかもしれないね。",
+          "reading": "みか：へやがないかもしれないね。",
+          "translations": {
+            "vi": "Mika — Có khi hết phòng rồi nhỉ.",
+            "en": "Mika — They might be full."
+          }
+        },
+        {
+          "id": "ex_99_2",
+          "type": "example",
+          "japanese": "健：その場合は日帰りにしない？",
+          "reading": "けん：そのばあいはひがえりにしない？",
+          "translations": {
+            "vi": "Ken — Vậy thì đi về trong ngày nhé?",
+            "en": "Ken — How about a day trip then?"
+          }
+        },
+        {
+          "id": "ex_99_3",
+          "type": "example",
+          "japanese": "美香：うん。電話の後で知らせるね。",
+          "reading": "みか：うん。でんわのあとでしらせるね。",
+          "translations": {
+            "vi": "Mika — Ừ. Gọi xong mình báo nhé.",
+            "en": "Mika — Yes. I’ll update you after I call."
+          }
+        },
+        {
           "id": "n4_7_94",
           "type": "callout",
           "variant": "note",
@@ -1888,6 +2040,26 @@
           "translations": {
             "vi": "Sáng mai thị trấn có lẽ trời quang. Trên núi có thể có sương từ rạng sáng. Khoảng trưa trở đi gió gần đỉnh có lẽ mạnh lên. Chiều còn có khả năng mưa. Bản tin tiếp theo phát lúc sáu giờ sáng mai.",
             "en": "Tomorrow morning will probably be clear in town. There may be fog in the mountains from dawn. Winds near the summit will probably pick up around noon. Rain is also possible in the afternoon. The next forecast is due at six tomorrow morning."
+          }
+        },
+        {
+          "id": "ex_104_0",
+          "type": "example",
+          "japanese": "町の最高気温は二十二度の予想ですが、山小屋の周りでは昼間も十度ぐらいでしょう。先週の土曜日と比べると、町では三度ほど高く、山では二度ほど低くなる見込みです。",
+          "reading": "まちのさいこうきおんはにじゅうにどのよそうですが、やまごやのまわりではひるまもじゅうどぐらいでしょう。せんしゅうのどようびとくらべると、まちではさんどほどたかく、やまではにどほどひくくなるみこみです。",
+          "translations": {
+            "vi": "Nhiệt độ cao nhất trong thị trấn dự kiến là 22 độ, nhưng quanh nhà nghỉ trên núi có lẽ ban ngày cũng chỉ khoảng 10 độ. So với thứ Bảy trước, thị trấn dự kiến ấm hơn khoảng ba độ, trên núi lạnh hơn khoảng hai độ.",
+            "en": "The town high is forecast at 22 degrees but temperatures by the lodge will likely be around 10 even by day. Compared with last Saturday the town should be three degrees warmer and the mountain two degrees cooler."
+          }
+        },
+        {
+          "id": "ex_104_1",
+          "type": "example",
+          "japanese": "日曜日は風が弱くなるでしょう。山の北側では朝まで雨が残るかもしれません。南側では朝から青い空が見えるでしょう。",
+          "reading": "にちようびはかぜがよわくなるでしょう。やまのきたがわではあさまであめがのこるかもしれません。みなみがわではあさからあおいそらがみえるでしょう。",
+          "translations": {
+            "vi": "Chủ nhật gió có lẽ sẽ yếu đi. Phía bắc núi có thể còn mưa đến sáng. Phía nam có lẽ sẽ thấy trời xanh ngay từ sáng.",
+            "en": "Winds will likely ease on Sunday. Rain may linger until morning on the north side. Blue sky is expected on the south side from morning."
           }
         },
         {
@@ -2001,11 +2173,31 @@
         {
           "id": "n4_7_102",
           "type": "example",
-          "japanese": "みなさんへ。山小屋に電話しました。来週の土曜日は部屋が空いていませんでした。そこで、今回は日帰りのハイキングに変更しました。集合は来週の土曜日、朝九時に駅の西口です。雨の場合は中止です。その場合だけ、当日の朝七時までに連絡します。美香",
-          "reading": "みなさんへ。やまごやにでんわしました。らいしゅうのどようびはへやがあいていませんでした。そこで、こんかいはひがえりのハイキングにへんこうしました。しゅうごうはらいしゅうのどようび、あさくじにえきのにしぐちです。あめのばあいはちゅうしです。そのばあいだけ、とうじつのあさしちじまでにれんらくします。みか",
+          "japanese": "みなさんへ。山小屋に電話しました。来週の土曜日は部屋が空いていませんでした。そこで、今回は日帰りのハイキングに変更しました。集合は来週の土曜日、朝九時に駅の西口です。雨の場合は中止です。その場合だけ、当日の朝七時までに連絡します。",
+          "reading": "みなさんへ。やまごやにでんわしました。らいしゅうのどようびはへやがあいていませんでした。そこで、こんかいはひがえりのハイキングにへんこうしました。しゅうごうはらいしゅうのどようび、あさくじにえきのにしぐちです。あめのばあいはちゅうしです。そのばあいだけ、とうじつのあさしちじまでにれんらくします。",
           "translations": {
-            "vi": "Gửi mọi người. Mình gọi nhà nghỉ rồi. Thứ bảy tuần sau không còn phòng. Vì vậy lần này đã đổi thành đi bộ dã ngoại trong ngày. Tập trung lúc chín giờ sáng thứ bảy tuần sau ở cửa tây nhà ga. Nếu mưa thì hủy. Chỉ khi đó mình mới báo chậm nhất lúc bảy giờ sáng hôm ấy. Mika.",
-            "en": "Hi everyone. I called the hut. They had no rooms available next Saturday, so we've switched to a day hike. Meet at the west exit of the station at nine next Saturday morning. If it rains, the hike is canceled. Only in that case will I contact you by seven that morning. Mika."
+            "vi": "Gửi mọi người. Mình gọi nhà nghỉ rồi. Thứ bảy tuần sau không còn phòng. Vì vậy lần này đã đổi thành đi bộ dã ngoại trong ngày. Tập trung lúc chín giờ sáng thứ bảy tuần sau ở cửa tây nhà ga. Nếu mưa thì hủy. Chỉ khi đó mình mới báo chậm nhất lúc bảy giờ sáng hôm ấy.",
+            "en": "Hi everyone. I called the hut. They had no rooms available next Saturday, so we've switched to a day hike. Meet at the west exit of the station at nine next Saturday morning. If it rains, the hike is canceled. Only in that case will I contact you by seven that morning."
+          }
+        },
+        {
+          "id": "ex_108_0",
+          "type": "example",
+          "japanese": "先週と同じ道だと思っている人もいるかもしれませんが、今度は駅の近くの湖を一周します。途中に小さい食堂があります。土曜日は混むでしょうから、お昼は各自で持ってきたほうがいいと思います。",
+          "reading": "せんしゅうとおなじみちだとおもっているひともいるかもしれませんが、こんどはえきのちかくのみずうみをいっしゅうします。とちゅうにちいさいしょくどうがあります。どようびはこむでしょうから、おひるはかくじでもってきたほうがいいとおもいます。",
+          "translations": {
+            "vi": "Có bạn có thể nghĩ mình đi đường cũ như tuần trước, nhưng lần này nhóm sẽ đi một vòng quanh hồ gần ga. Dọc đường có quán ăn nhỏ. Thứ Bảy có lẽ đông nên mình nghĩ mỗi người nên tự mang bữa trưa.",
+            "en": "Some of you may expect last week’s route, but we’ll walk around the lake near the station this time. There’s a small café along the way. It’ll probably be busy on Saturday so I suggest bringing your own lunch."
+          }
+        },
+        {
+          "id": "ex_108_1",
+          "type": "example",
+          "japanese": "帰りは三時ごろの予定です。途中でバスに乗って駅に戻ることもできます。私は足の調子を見て、途中までみんなと歩くつもりです。美香",
+          "reading": "かえりはさんじごろのよていです。とちゅうでバスにのってえきにもどることもできます。わたしはあしのちょうしをみて、とちゅうまでみんなとあるくつもりです。みか",
+          "translations": {
+            "vi": "Dự kiến khoảng ba giờ mình về. Giữa đường cũng có thể đón xe buýt về ga. Mình định tùy tình hình chân mà đi cùng mọi người một đoạn. Mika.",
+            "en": "We plan to return around three. You can also take a bus back to the station partway. Depending on my ankle I plan to walk part of the way with you. Mika."
           }
         },
         {
@@ -2015,1105 +2207,6 @@
           "inlines": [
             {
               "text": "そこで nối trở ngại với cách xử lý. その場合だけ giới hạn trường hợp có tin nhắn. Trước khi trả lời, xác định その thay cho điều kiện nào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_104",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Tự luyện • Từ dự báo đến lời nhắn",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 急ぐ thành lời khuyên đừng vội.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "急がないほうがいい。ぐ chuyển thành が trước ない. 急いだ lại khuyên nhanh lên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khuyên bạn nên nghỉ bằng 休む.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "休んだほうがいいよ。休んで đổi で thành だ trước ほう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khuyên mua vé trước, dùng 買う và ておく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "切符を買っておいたほうがいいです。Chia おく ở cuối cụm thành おいた vì lời khuyên bao trùm việc chuẩn bị trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khuyên người bạn ngày mai không nên đến đây. Đọc 来 trong câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日はここに来ないほうがいいよ。来ない đọc こない, khác 来た là きた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi もう少し待ちます thành câu xin ý kiến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "もう少し待ったほうがいいですか。待つ thành 待った, thêm か để hỏi về lựa chọn đã nghĩ tới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 明日は行きましたほうがいいです。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日は行ったほうがいいです。Giữ lịch sự ở cuối. 行く có dạng đặc biệt 行った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền を hay に vào 山頂＿着く và 坂道＿下る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "山頂に着く chỉ đích, 坂道を下る chỉ đường đi qua. Không suy trợ từ chỉ từ nghĩa “đi”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn nghe あしくびがはれた. Viết chữ Hán và dịch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "足首が腫れた。Cổ chân sưng rồi. Chọn 腫 dựa vào bộ phận cơ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 滑った hay 転んだ khi trượt nhưng không ngã.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "滑ったが、転ばなかった。Sự cố trượt đã xảy ra còn kết quả ngã thì không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 体調 hay 具合 để hỏi về máy ảnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "カメラの具合はどうですか。体調 chỉ tình trạng cơ thể nên không dùng với thiết bị.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 明日は雨です thành dự báo với でしょう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日は雨でしょう。Bỏ です trước でしょう, cũng không chèn だ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dự đoán đường sẽ không đông bằng 混む.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "道は混まないでしょう。Phủ định động từ trước, rồi thêm đuôi dự đoán.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 山小屋は静かなかもしれません。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "山小屋は静かかもしれません。静か không bổ nghĩa danh từ ở đây nên bỏ な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 昨日は休みでした thành phỏng đoán ít chắc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "昨日は休みだったかもしれません。Danh từ quá khứ cần だった để giữ mốc hôm qua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói có thể trời đã không lạnh bằng 寒い.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "寒くなかったかもしれません。Chuyển い thành くなかった, giữ trọn dạng phủ định quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 出る／が／かもしれません／霧／明け方に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明け方に霧が出るかもしれません。が đi sau hiện tượng, かもしれません đứng sau cả mệnh đề. Đặt 明け方に ngay trước 出る cũng được.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch もしかしたら、まだ電車に間に合うかも。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Biết đâu vẫn kịp tàu. まだ giữ ý cơ hội vẫn còn, かも là cách ngắn khi nói thân mật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Tối có lẽ sẽ lạnh nên bạn nên mang áo khoác.”",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "夜は冷えるでしょうから、上着を持っていったほうがいいですよ。から gắn dự đoán với lời khuyên. Có thể tách thành hai câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 行かなくてもいい và 行かないほうがいい khi nói với bạn đang đau chân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu cho phép nghỉ đi, còn đi hay không vẫn tùy bạn. Câu sau khuyên không đi vì người nói thấy thế có lợi hơn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 行かないかもしれません rồi thêm ý khuyên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có thể sẽ không đi. 行かないほうがいいかもしれません là “Có lẽ không đi thì hơn”. Thêm ほうがいい để đánh giá phương án.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 休んだほうがいい thành lời mời cùng nghỉ với đồng nghiệp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "少し休みませんか。Mẫu phủ định nghi vấn ở đây mời cùng nghỉ, giảm cảm giác chỉ đạo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có thể suy chính xác xác suất từ 雨でしょう không? Hãy hỏi để có con số.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 雨の降る確率は何パーセントですか。でしょう chỉ cho biết người nói nghiêng về dự đoán mưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người vừa lên dốc quay sang nói 長いでしょう？ Họ muốn nghe gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Họ muốn xác nhận cảm nhận chung về dốc dài. Có thể đáp そうですね。思ったより長いです。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong hội thoại đầu, Mika có yêu cầu các bạn phải đi đúng lịch không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 変えなくてもいい giải phóng nhóm khỏi việc buộc đổi lịch vì cô ấy. Cô vẫn để ngỏ tuần sau.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Kết hợp hai cuộc gọi. Lúc nhóm bắt đầu bàn, còn bao nhiêu phút để báo nhà nghỉ? Ai sẽ gọi?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Còn ba mươi phút từ 17 giờ 30 đến 18 giờ. Mika nhận gọi bằng 私が, dù Hayashi nhắc giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đọc bản tin. Có thể suy trời trên núi cũng quang vào sáng mai không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 町では giới hạn dự báo trời quang ở thị trấn. 山では dẫn sang khả năng có sương.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong bản tin, hiện tượng nào dự đoán mạnh lên từ khoảng trưa? Ở đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "山頂付近で風が強くなるでしょう。Gió gần đỉnh sẽ mạnh lên. 昼ごろから chỉ mốc bắt đầu ước chừng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có thể đợi bản tin tiếp theo rồi báo đổi ngày trước hạn nhà nghỉ không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Hạn là sáu giờ tối thứ sáu, bản tin sau là sáu giờ sáng thứ bảy. Hai mốc cách nhau mười hai tiếng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đọc thư. Vì sao cả nhóm chuyển sang đi về trong ngày?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来週の土曜日は部屋が空いていなかったからです。Không còn phòng hôm đó. そこで kết nối nguyên nhân này với phương án thay thế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo thư, nếu mưa thì chuyến mới bị hoãn tiếp hay hủy?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "雨の場合は中止です。中止 là hủy, khác 延期 là dời sang ngày khác. Thư không đưa ra ngày thay thế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo thư, sáng hôm đi trời đẹp, bảy giờ mười chưa có tin. Phải đến đâu, khi nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "九時に駅の西口に集合します。Tập trung chín giờ tại cửa tây. Chỉ trường hợp hủy mới gửi tin nên im lặng phù hợp với kế hoạch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết tin nhắn hai câu cho bạn vừa đổi lộ trình. Hỏi có cần mang bình nước rồi đề nghị cùng đi từ ga.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "水筒を持っていったほうがいい？駅から一緒に歩こうか。Câu đầu xin ý kiến, câu sau dùng thể ý chí. Với đồng nghiệp có thể dùng 歩きませんか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn đoán đường có thể đóng băng. Khuyên bạn mình đừng vội và giải thích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "道が凍っているかもしれないから、急がないほうがいいよ。ている tả trạng thái đã đóng băng. Nếu dự đoán về đêm tới, có thể dùng 今夜は凍るかもしれない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tự viết ba câu nêu kế hoạch cũ, khả năng thay đổi và quyết định chung. Không biến dự đoán thành sự thật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_7_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "山に行く予定でした。午後は雷が鳴るかもしれません。みんなで相談して、来週に延期することにしました。予定でした nhìn lại lịch cũ. かもしれません giữ độ bất định. ことにしました đánh dấu quyết định đã chốt.",
               "marks": []
             }
           ]

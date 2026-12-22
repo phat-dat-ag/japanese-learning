@@ -260,6 +260,36 @@
           }
         },
         {
+          "id": "ex_14_0",
+          "type": "example",
+          "japanese": "売り場には長い机が二台あります。窓側の机には絵本を、入口に近い机にはそのほかの本を並べてください。値段はどの本も同じです。遠くからでも分かるように、それぞれの机に一枚ずつ値段の紙を貼ってください。",
+          "reading": "うりばにはながいつくえがにだいあります。まどがわのつくえにはえほんを、いりぐちにちかいつくえにはそのほかのほんをならべてください。ねだんはどのほんもおなじです。とおくからでもわかるように、それぞれのつくえにいちまいずつねだんのかみをはってください。",
+          "translations": {
+            "vi": "Khu bán sách có hai bàn dài. Xin bày sách tranh trên bàn cạnh cửa sổ, các sách khác trên bàn gần lối vào. Mọi cuốn đều đồng giá. Hãy dán mỗi bàn một bảng giá để từ xa cũng nhìn thấy.",
+            "en": "There are two long tables. Put picture books by the window and the others near the entrance. All books cost the same. Post one price sign per table so people can see from afar."
+          }
+        },
+        {
+          "id": "ex_14_1",
+          "type": "example",
+          "japanese": "交代のときに困らないように、売れた本の数を記録する紙も用意しました。休憩に入る前に、残っている本の数と合わせて百冊になるかどうか確かめてください。",
+          "reading": "こうたいのときにこまらないように、うれたほんのかずをきろくするかみもよういしました。きゅうけいにはいるまえに、のこっているほんのかずとあわせてひゃくさつになるかどうかたしかめてください。",
+          "translations": {
+            "vi": "Để tiện bàn giao, tôi đã chuẩn bị phiếu ghi số sách bán được. Trước khi nghỉ, hãy kiểm tra xem cộng với số sách còn lại có đủ một trăm cuốn không.",
+            "en": "I prepared a sales sheet for handovers. Before your break check that sales and remaining stock add up to one hundred."
+          }
+        },
+        {
+          "id": "ex_14_2",
+          "type": "example",
+          "japanese": "雨の場合は、開会式の場所が変わるかもしれません。朝、受付の掲示板に新しいお知らせが出ていたら、もう一人にもすぐに伝えてください。",
+          "reading": "あめのばあいは、かいかいしきのばしょがかわるかもしれません。あさ、うけつけのけいじばんにあたらしいおしらせがでていたら、もうひとりにもすぐにつたえてください。",
+          "translations": {
+            "vi": "Nếu trời mưa, lễ khai mạc có thể đổi địa điểm. Sáng mai nếu có thông báo mới ở bảng tin quầy tiếp đón, xin báo ngay cho bạn cùng ca.",
+            "en": "Rain may change the ceremony venue. If there is a new notice at reception in the morning tell your partner immediately."
+          }
+        },
+        {
           "id": "n4_25_15",
           "type": "heading",
           "level": 3,
@@ -757,6 +787,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "昨日、時間があったら、手伝ったのに。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Giá hôm qua có thời gian thì tôi đã giúp. Khác với điều kiện còn có thể thực hiện, のに ở cuối gợi tiếc nuối. 急げば từ 急ぐ, 来れば（くれば）từ 来る.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_25_28",
           "type": "heading",
           "level": 3,
@@ -773,7 +819,7 @@
           "japanese": "マイ：ケンさん、明日はどちらから入りますか。",
           "reading": "マイ：ケンさん、あしたはどちらからはいりますか。",
           "translations": {
-            "vi": "Mai hỏi Ken ngày mai vào từ phía nào.",
+            "vi": "Mai — Ken, ngày mai anh vào từ phía nào?",
             "en": "Mai asks Ken which way he'll come in tomorrow."
           }
         },
@@ -828,6 +874,46 @@
           }
         },
         {
+          "id": "ex_34_0",
+          "type": "example",
+          "japanese": "マイ：机の下の箱も見ておいてください。",
+          "reading": "マイ：つくえのしたのはこもみておいてください。",
+          "translations": {
+            "vi": "Mai — Anh xem giúp cả hộp dưới bàn nhé.",
+            "en": "Mai — Please check the box under the table too."
+          }
+        },
+        {
+          "id": "ex_34_1",
+          "type": "example",
+          "japanese": "ケン：値段の紙が入っている箱ですか。",
+          "reading": "ケン：ねだんのかみがはいっているはこですか。",
+          "translations": {
+            "vi": "Ken — Hộp đựng bảng giá à?",
+            "en": "Ken — The one with the price signs?"
+          }
+        },
+        {
+          "id": "ex_34_2",
+          "type": "example",
+          "japanese": "マイ：そうです。足りなければ私に知らせてください。",
+          "reading": "マイ：そうです。たりなければわたしにしらせてください。",
+          "translations": {
+            "vi": "Mai — Vâng. Thiếu thì báo tôi nhé.",
+            "en": "Mai — Yes. Tell me if any are missing."
+          }
+        },
+        {
+          "id": "ex_34_3",
+          "type": "example",
+          "japanese": "ケン：では、数を確認してから連絡します。",
+          "reading": "ケン：では、かずをかくにんしてかられんらくします。",
+          "translations": {
+            "vi": "Ken — Vậy tôi kiểm tra số lượng rồi báo.",
+            "en": "Ken — I’ll count them and get in touch."
+          }
+        },
+        {
           "id": "n4_25_35",
           "type": "callout",
           "variant": "tip",
@@ -871,6 +957,36 @@
           "translations": {
             "vi": "Chúng tôi phát thẻ số cho khách tại lối vào. Xin đợi ở khu nghỉ đến khi được gọi số. Riêng khách dùng xe lăn xin liên hệ trực tiếp với nhân viên.",
             "en": "We'll give visitors numbered tickets at the entrance. Please wait in the rest area until your number is called. Wheelchair users should speak directly to a staff member."
+          }
+        },
+        {
+          "id": "ex_39_0",
+          "type": "example",
+          "japanese": "ご家族で一緒にお入りになる場合は、番号札は一枚で結構です。休憩所を離れる場合は、お連れの方に番号を聞いておいてもらってください。番号が過ぎてしまった場合は、入口の係員にご相談ください。",
+          "reading": "ごかぞくでいっしょにおはいりになるばあいは、ばんごうふだはいちまいでけっこうです。きゅうけいじょをはなれるばあいは、おつれのかたにばんごうをきいておいてもらってください。ばんごうがすぎてしまったばあいは、いりぐちのかかりいんにごそうだんください。",
+          "translations": {
+            "vi": "Gia đình cùng vào chỉ cần một thẻ số. Khi rời khu nghỉ, xin nhờ người đi cùng nghe số giúp. Nếu đã qua lượt, xin liên hệ nhân viên ở cửa.",
+            "en": "Families entering together need only one number. Ask someone with you to listen for your number if you leave. If you miss your turn speak with entrance staff."
+          }
+        },
+        {
+          "id": "ex_39_1",
+          "type": "example",
+          "japanese": "開会式の間は、会場の中央を通ることができません。休憩所へ行く方は、右側の廊下をご利用ください。青い上着を着た係員が角に立っています。",
+          "reading": "かいかいしきのあいだは、かいじょうのちゅうおうをとおることができません。きゅうけいじょへいくかたは、みぎがわのろうかをごりようください。あおいうわぎをきたかかりいんがかどにたっています。",
+          "translations": {
+            "vi": "Trong lễ khai mạc, quý khách không thể đi qua giữa hội trường. Đến khu nghỉ, xin đi theo hành lang bên phải. Nhân viên mặc áo khoác xanh đứng ở góc hành lang.",
+            "en": "During the ceremony the centre aisle is closed. Use the right corridor for the rest area. A staff member in blue is at the corner."
+          }
+        },
+        {
+          "id": "ex_39_2",
+          "type": "example",
+          "japanese": "昨日配った紙には九時半から販売すると書いてありますが、新しい開始時刻は十時です。これから来る方にも変更をお伝えいただけると助かります。",
+          "reading": "きのうくばったかみにはくじはんからはんばいするとかいてありますが、あたらしいかいしじこくはじゅうじです。これからくるかたにもへんこうをおつたえいただけるとたすかります。",
+          "translations": {
+            "vi": "Tờ thông tin phát hôm qua ghi bán từ 9 giờ 30, nhưng giờ mới là 10 giờ. Mong quý khách báo giúp thay đổi này cho những người đến sau.",
+            "en": "Yesterday’s leaflet said sales start at 9:30. The new time is ten. Please pass the change on to anyone yet to arrive."
           }
         },
         {
@@ -1367,6 +1483,46 @@
           }
         },
         {
+          "id": "ex_62_0",
+          "type": "example",
+          "japanese": "客：子どもにも一枚必要ですか。",
+          "reading": "きゃく：こどもにもいちまいひつようですか。",
+          "translations": {
+            "vi": "Khách — Trẻ em cũng cần một thẻ à?",
+            "en": "Guest — Does my child need a ticket too?"
+          }
+        },
+        {
+          "id": "ex_62_1",
+          "type": "example",
+          "japanese": "マイ：ご一緒でしたら、一枚で結構です。",
+          "reading": "マイ：ごいっしょでしたら、いちまいでけっこうです。",
+          "translations": {
+            "vi": "Mai — Nếu đi cùng nhau thì một thẻ là đủ ạ.",
+            "en": "Mai — One is fine if you’re together."
+          }
+        },
+        {
+          "id": "ex_62_2",
+          "type": "example",
+          "japanese": "客：番号札はどこで返しますか。",
+          "reading": "きゃく：ばんごうふだはどこでかえしますか。",
+          "translations": {
+            "vi": "Khách — Tôi trả thẻ ở đâu?",
+            "en": "Guest — Where do I return it?"
+          }
+        },
+        {
+          "id": "ex_62_3",
+          "type": "example",
+          "japanese": "マイ：売り場に入るときに係員にお渡しください。",
+          "reading": "マイ：うりばにはいるときにかかりいんにおわたしください。",
+          "translations": {
+            "vi": "Mai — Khi vào khu bán sách, xin đưa cho nhân viên ạ.",
+            "en": "Mai — Hand it to staff as you enter the sales area."
+          }
+        },
+        {
           "id": "n4_25_63",
           "type": "heading",
           "level": 3,
@@ -1591,6 +1747,62 @@
           }
         },
         {
+          "id": "ex_75_0",
+          "type": "example",
+          "japanese": "ケン：次の人には何を伝えればいいですか。",
+          "reading": "ケン：つぎのひとにはなにをつたえればいいですか。",
+          "translations": {
+            "vi": "Ken — Tôi cần báo người trực sau những gì?",
+            "en": "Ken — What should I tell the next person?"
+          }
+        },
+        {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "売れた本 ↔ 売った本",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • 売れた本 tập trung vào số sách bán được. 私たちが売った本 nêu người bán. 100 − 8 = 92 cuốn, 92 × 100 − 1.200 = 8.000 yên dự kiến quyên góp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "ex_75_1",
+          "type": "example",
+          "japanese": "マイ：まず、この表を見せてください。",
+          "reading": "マイ：まず、このひょうをみせてください。",
+          "translations": {
+            "vi": "Mai — Trước hết anh cho họ xem bảng này.",
+            "en": "Mai — Show them this sheet first."
+          }
+        },
+        {
+          "id": "ex_75_2",
+          "type": "example",
+          "japanese": "ケン：残りの数も一緒に確認しましょうか。",
+          "reading": "ケン：のこりのかずもいっしょにかくにんしましょうか。",
+          "translations": {
+            "vi": "Ken — Tôi cùng họ kiểm tra số còn lại nhé?",
+            "en": "Ken — Shall I check the remainder with them?"
+          }
+        },
+        {
+          "id": "ex_75_3",
+          "type": "example",
+          "japanese": "マイ：ええ。終わったら、ここに名前をお願いします。",
+          "reading": "マイ：ええ。おわったら、ここになまえをおねがいします。",
+          "translations": {
+            "vi": "Mai — Vâng. Xong rồi anh ghi tên vào đây nhé.",
+            "en": "Mai — Yes, then sign here."
+          }
+        },
+        {
           "id": "n4_25_76",
           "type": "paragraph",
           "inlines": [
@@ -1674,6 +1886,26 @@
           "translations": {
             "vi": "Có ý kiến trong phiếu khảo sát cho rằng khu nghỉ khó tìm. Lần tới tôi định dán sơ đồ cả ở lối vào lẫn hành lang để người mới đến cũng không lạc.",
             "en": "A survey response said the rest area was hard to find. Next time I intend to put maps in the hallway as well as at the entrance so even first-time visitors won't get lost."
+          }
+        },
+        {
+          "id": "ex_84_0",
+          "type": "example",
+          "japanese": "特に助かったのは、交代のたびに、売れた数と残った数を一緒に書いてくださったことです。最後に記録と机の上の本を比べたとき、数がぴったり合いました。",
+          "reading": "とくにたすかったのは、こうたいのたびに、うれたかずとのこったかずをいっしょにかいてくださったことです。さいごにきろくとつくえのうえのほんをくらべたとき、かずがぴったりあいました。",
+          "translations": {
+            "vi": "Điều đặc biệt hữu ích là mỗi lần đổi ca, mọi người đều ghi cả số sách bán được lẫn số còn lại. Cuối buổi đối chiếu sổ với sách trên bàn, số lượng khớp hoàn toàn.",
+            "en": "It was particularly helpful that each shift recorded both sales and remaining copies. At closing the records matched the books on the table exactly."
+          }
+        },
+        {
+          "id": "ex_84_1",
+          "type": "example",
+          "japanese": "また、小学生から「自分のお小遣いで初めて本を買いました」という手紙が届きました。選んだのは魚の絵本だったそうです。残った八冊は、来月の交流会で子どもたちと一緒に読むことにしました。",
+          "reading": "また、しょうがくせいから「じぶんのおこづかいではじめてほんをかいました」というてがみがとどきました。えらんだのはさかなのえほんだったそうです。のこったはっさつは、らいげつのこうりゅうかいでこどもたちといっしょによむことにしました。",
+          "translations": {
+            "vi": "Chúng tôi cũng nhận thư của một em học sinh tiểu học viết “Đây là lần đầu cháu tự mua sách bằng tiền tiêu vặt.” Em cho biết đã chọn sách tranh về cá. Chúng tôi quyết định sẽ đọc tám cuốn còn lại cùng các em trong buổi giao lưu tháng tới.",
+            "en": "A primary pupil wrote, “I bought a book with my own pocket money for the first time.” It was a picture book about fish. We decided to read the eight remaining books with children at next month’s gathering."
           }
         },
         {
@@ -1883,1285 +2115,6 @@
         {
           "id": "n4_25_94",
           "type": "divider"
-        },
-        {
-          "id": "n4_25_95",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • Tự điều phối một ca trực",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1 yêu cầu cả hai cùng đến lấy chìa không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_97",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 一人で十分です nói một người là đủ. ほかの人 chỉ những người được phép đến thẳng quầy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_98",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tính giờ Mai đến quầy nếu nhận chìa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_99",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "8 giờ 58. Cộng hai phút tới bàn, hai phút làm thủ tục và sáu phút tới quầy vào 8 giờ 48.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ken có thể nhận chìa rồi vẫn đến đúng giờ không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_101",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. 8 giờ 53 cộng 10, 2 và 6 phút thành 9 giờ 11, muộn 11 phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu đến thẳng quầy thì Ken có bao lâu trước bàn giao?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_103",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ba phút. Ken đến lúc 8 giờ 57, còn bàn giao bắt đầu lúc 9 giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mai có thể đến cửa bắc muộn nhất lúc nào nếu không chừa thời gian dự phòng?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "8 giờ 50. Lấy hạn 9 giờ trừ mười phút. ",
-              "marks": []
-            },
-            {
-              "text": "までに",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " cho phép vừa đúng hạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 受付に着く thành điều kiện để nhờ gọi khi đến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "受付に着いたら、電話してください。Dùng thể た rồi thêm ら vì đến xong mới gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sắp xếp 行く・地図を・なら・見て・先に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "行くなら、先に地図を見て。Lấy dự định đi làm tiền đề cho việc xem trước. Đây là lời thân mật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ khi chỉ đường. 右に曲がる（　）受付があります。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "と. Bàn tiếp đón là thứ sẽ thấy khi rẽ, không phải mệnh lệnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 急ぐ và 来る sang điều kiện ば.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "急げば và 来れば（くれば）. Đổi ぐ sang げ, còn 来る chia bất quy tắc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 時間があったら、昨日手伝います để nói tiếc hôm qua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "昨日、時間があったら、手伝ったのに。Vế sau ở quá khứ với のに bỏ lửng điều đáng tiếc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói nếu không có chìa thì không mở được cửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "鍵がなければ、ドアが開けられません。ない chuyển thành なければ, còn 開けられる chỉ khả năng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 2 thay đổi hai điều gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Địa điểm khai mạc chuyển từ sân khấu ngoài trời vào nhà thể chất và giờ bán chuyển sang mười giờ. ",
-              "marks": []
-            },
-            {
-              "text": "予定どおり",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": " chỉ áp dụng cho giờ khai mạc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khách tới 9 giờ 40. Bao lâu nữa mở bán?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hai mươi phút. Thông báo lúc 9 giờ 10 mới hơn thư phân công nên dùng mốc 10 giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khách dùng xe lăn được yêu cầu làm gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Liên hệ trực tiếp nhân viên. ただし nêu ngoại lệ, không nói khách được mua trước giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 実行委員が時間を変更しました sang bị động, giữ người thực hiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "時間は実行委員によって変更されました。Dùng によって để nêu tác nhân của thay đổi trong văn báo cáo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ. 私は係員（　）番号（　）呼ばれました。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "に và を. Nhân viên là tác nhân, số là đối tượng được gọi trong cấu trúc bị động có người chịu tác động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh ここから見られます và 友達に日記を見られました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu cho biết có thể nhìn từ đây. Câu sau nói bị bạn xem nhật ký. Tác nhân に và tân ngữ を giúp giải nghĩa cùng một dạng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 待つ sang sai khiến rồi xin lỗi vì đã để khách chờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "待たせる → お待たせして申し訳ございません。Dạng lịch sự quen dùng đặt お trước thân 待たせ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cho trẻ tự chọn một cuốn sách. Dùng 子ども và 一冊.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "子どもに自分で本を一冊選ばせます。Trẻ là người chọn, 本 đã nhận を nên dùng に cho trẻ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa lời xin phép mình về sớm 早く帰ってもらえませんか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "早く帰らせてもらえませんか。Câu gốc nhờ đối phương về. Thể sai khiến giúp người nói xin quyền về.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đưa thông tin 今日は休みです vào lời truyền lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今日は休みだそうです。Danh từ giữ だ ở thể thường trước そうです truyền tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhìn mây đen, nói sắp mưa. Sau đó kể nghe nói hôm qua đã mưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "雨が降りそうです。昨日は雨が降ったそうです。Thân 降り cho dấu hiệu, 降った giữ quá khứ của thông tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 明日は天気がよさそうです.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Có vẻ ngày mai trời sẽ đẹp. いい đổi thành よさ trước そう chỉ vẻ ngoài, khác いいそうです là nghe nói tốt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lịch ghi khách đến lúc mười. Nói dự kiến có căn cứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "お客様は十時にいらっしゃるはずです。Dùng kính ngữ cho khách và はず cho suy luận dựa trên lịch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 見てください thành lời mời khách xem sơ đồ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "こちらの案内図をご覧ください。ご覧 là dạng tôn kính dùng cho hành động của khách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 私がそちらにいらっしゃいます khi nói với khách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私がそちらに伺います。Người đi là mình nên dùng khiêm nhường ngữ thay vì tôn mình lên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hoàn thành lời dẫn khách. 休憩所までご案内（　）。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いたします. Có thể dùng します ở mức lịch sự thông thường. Đây là hành động phục vụ của mình.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi đồng nghiệp đã xác nhận ai sẽ đến chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "誰が来るか、確認しましたか。Có 誰 nên kết thúc câu hỏi lồng bằng か.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hứa sẽ thử hỏi liệu có thể đổi ca không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "交代できるかどうか、聞いてみます。Đây là câu hỏi có hoặc không. てみる diễn tả thử làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 値札が付けてあります và 値札を付けておきます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu tả nhãn đã được gắn có chủ ý. Câu sau nói sẽ gắn sẵn để chuẩn bị. Chú ý cả trợ từ lẫn thời điểm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 3 bán bao nhiêu cuốn và thu bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "92 cuốn, doanh thu 9.200 yên. Lấy 100 trừ 8 rồi nhân với giá 100 yên mỗi cuốn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thư viện đã nhận 9.200 yên đúng không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Dự định tặng 8.000 yên sau khi trừ 1.200 yên. 予定です chưa xác nhận việc chuyển tiền.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tìm dữ kiện trái kỳ vọng trong báo cáo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "販売時間が短くなったのに、去年より多くの本が売れました。Thời gian ngắn hơn mà bán được nhiều hơn. Không suy ra được số cuốn cụ thể năm ngoái.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lại nhận xét của khách bằng mẫu khó làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "休憩所の場所が分かりにくかったです。Ghép thân 分かり với にくい rồi chia quá khứ như tính từ đuôi い.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 入口だけでなく、廊下にも案内図を貼ります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sẽ dán sơ đồ ở cả lối vào lẫn hành lang. に đánh dấu vị trí, も bổ sung địa điểm thứ hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền ために hoặc ように. 迷わない（　）地図を渡します。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ように. Người nhận tránh lạc là kết quả mong muốn, khác hành động có chủ ý của người trao.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "37. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết tin nhắn hai câu cho người đến muộn, nêu giờ mới và việc cần làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "販売は十時からになりました。着いたら、入口で番号札を配ってください。Có thể thay việc phát thẻ bằng dẫn khách nếu nêu rõ nơi làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "38. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Soạn lời cảm ơn, kết quả bán và việc sẽ làm tiếp theo trong ba câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今日は手伝ってくださってありがとうございました。本が九十二冊売れました。次回は地図を増やそうと思います。Giữ sự biết ơn, số liệu đã biết và ý định ở ba câu riêng để tránh lẫn trạng thái.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "39. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tự đánh giá một điểm yếu rồi đặt mục tiêu học tuần sau.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_25_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "長い文を読むのが苦手です。来週は毎日お知らせを一つ読むようにします。の biến hành động thành đối tượng đánh giá. Có thể thay bằng kỹ năng khác kèm việc luyện tập cụ thể.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_25_174",

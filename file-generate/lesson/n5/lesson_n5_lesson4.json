@@ -520,6 +520,16 @@
           ]
         },
         {
+          "id": "extra_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6:01 → ろくじいっぷん, 6:06 → ろくじろっぷん (đều có âm ngắt). 8:24 → はちじにじゅうよんぷん. 16:30 → 午後四時半.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l4_16",
           "type": "heading",
           "level": 2,
@@ -851,7 +861,13 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Giữ nguyên phần trước ます rồi thay đuôi theo hai câu hỏi. Việc này thuộc quá khứ hay không? Người nói khẳng định hay phủ định? Bài 14 sẽ hướng dẫn tìm phần đứng trước ます từ dạng từ điển.",
+              "text": "ます・ません・ました・ませんでした",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Giữ phần trước ます. Chọn đuôi theo thời (quá khứ hay không) và ý khẳng định hoặc phủ định. Bài 14 hướng dẫn tìm phần này từ thể từ điển.",
               "marks": []
             }
           ]
@@ -1051,6 +1067,102 @@
                   "marks": []
                 }
               ]
+            ],
+            [
+              [
+                {
+                  "text": "Kết thúc",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "終わります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "終わりません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "終わりました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "終わりませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đọc",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読みませんでした",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）ません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）ました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）ませんでした",
+                  "marks": []
+                }
+              ]
             ]
           ]
         },
@@ -1239,6 +1351,32 @@
           ]
         },
         {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "毎日六時に起きます。 (Ngày nào tôi cũng dậy lúc sáu giờ.) Không thêm に sau 毎日 hay です sau ます. 火曜日に図書館で勉強します。 (Thứ Ba tôi học ở thư viện.) に chỉ thời điểm, で chỉ nơi học.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "水・金",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Dấu ・ tách hai ngày riêng biệt, thứ Tư và thứ Sáu. 四時・七時・九時 đọc よじ・しちじ・くじ. 店は午前十時から午後七時までです nghĩa là cửa hàng mở từ 10 giờ sáng tới 7 giờ tối.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l4_48",
           "type": "heading",
           "level": 2,
@@ -1297,6 +1435,26 @@
           "translations": {
             "vi": "Đúng là thường như vậy, nhưng riêng tuần này chỉ mở đến sáu giờ.",
             "en": "Usually, yes. Just this week we close at six."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "土曜日も六時までですか。",
+          "reading": "どようびもろくじまでですか。",
+          "translations": {
+            "vi": "Thứ Bảy cũng đến sáu giờ ạ?",
+            "en": "Until six on Saturday too?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "土曜日はいつもと同じです。",
+          "reading": "どようびはいつもとおなじです。",
+          "translations": {
+            "vi": "Thứ Bảy vẫn như thường lệ ạ.",
+            "en": "Saturday hours are unchanged."
           }
         },
         {
@@ -1388,6 +1546,36 @@
           "translations": {
             "vi": "Được. Hai giờ ở cửa vào thư viện nhé.",
             "en": "Sure. See you at two at the library entrance."
+          }
+        },
+        {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "何時まで勉強しますか。",
+          "reading": "なんじまでべんきょうしますか。",
+          "translations": {
+            "vi": "Mình học đến mấy giờ?",
+            "en": "How late shall we study?"
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "四時まででどうですか。",
+          "reading": "よじまででどうですか。",
+          "translations": {
+            "vi": "Đến bốn giờ nhé?",
+            "en": "How about until four?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。四時半から授業ですから、ちょうどいいです。",
+          "reading": "はい。よじはんからじゅぎょうですから、ちょうどいいです。",
+          "translations": {
+            "vi": "Ừ, vừa hay mình có tiết lúc bốn rưỡi.",
+            "en": "Yes, that’s perfect because my class starts at four thirty."
           }
         },
         {
@@ -1554,371 +1742,43 @@
             {
               "text": "お知らせ là thông báo, いつもと同じ là giống như thường lệ. Trong câu cuối, から và まで nối hai nơi chứ không nối hai giờ. 歩いて cho biết cách di chuyển, còn 十分 cho biết thời lượng.",
               "marks": []
+            },
+            {
+              "text": " Nếu đi ngay, Linh đến lúc 17:40, còn 20 phút. Nếu đến lúc 18:05 thì đã muộn 5 phút. 月 ghi 休み nên thứ Hai thư viện đóng cửa.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l4_70",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập • Đối chiếu với lời giải",
+              "text": "Bài đọc 2 • Nhật ký sau một ngày đi làm",
               "marks": []
             }
           ]
         },
         {
-          "id": "l4_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đọc 4:00, 7:00, 9:00 theo thứ tự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • よじ、しちじ、くじ. Đây là ba giờ phải nhớ riêng.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "昨日は休みませんでした。朝七時に起きました。午前九時から午後六時まで働きました。夜は勉強しませんでした。",
+          "reading": "きのうはやすみませんでした。あさしちじにおきました。ごぜんくじからごごろくじまではたらきました。よるはべんきょうしませんでした。",
+          "translations": {
+            "vi": "Hôm qua mình không nghỉ. Mình dậy lúc bảy giờ sáng, làm từ chín giờ sáng đến sáu giờ chiều. Tối qua mình không học.",
+            "en": "Yesterday I didn’t take the day off. I got up at seven and worked from nine to six. I didn’t study in the evening."
+          }
         },
         {
-          "id": "l4_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Đọc 6:01 rồi 6:06.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ろくじいっぷん và ろくじろっぷん. Cả hai cụm phút đều có âm ngắt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đọc 8:24.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • はちじにじゅうよんぷん. Số cuối là bốn nên dùng よんぷん.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Viết 16:30 theo hệ 12 giờ bằng chữ Nhật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 午後四時半. Lấy 16 trừ 12, đặt 午後 trước 四時.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Hỏi hôm nay là thứ mấy.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 今日は何曜日ですか。何曜日 hỏi thứ, không hỏi giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Trên lịch có 水・金. Đó là hai ngày nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Thứ tư và thứ sáu, 水曜日 và 金曜日. Dấu chấm ngăn hai ngày riêng biệt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Chọn 時 hay 時間 để nói ngủ tám tiếng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 八時間寝ます。時間 chỉ độ dài. 八時に寝ます là đi ngủ lúc tám giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Chuyển 起きます sang câu kể hôm qua dậy lúc bảy giờ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日は七時に起きました。Thay ます bằng ました, đặt に sau mốc giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Đổi 働きます sang phủ định cho ngày mai.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 明日は働きません。明日 cho biết tương lai, không cần thêm に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nói tối qua không học.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日の夜は勉強しませんでした。Phần し giữ nguyên, đuôi là ませんでした.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Sửa 毎日に六時起きますです。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 毎日六時に起きます。Bỏ に sau 毎日, thêm に sau 六時 và bỏ です cuối câu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Hỏi bạn hôm qua có nghỉ không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日は休みましたか。Dùng dạng quá khứ rồi thêm か.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Trả lời câu trên nếu hôm qua bạn đã đi làm.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いいえ、休みませんでした。働きました。Phủ định việc nghỉ rồi nêu việc thật sự xảy ra.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Dịch “Tôi học ở thư viện vào thứ ba”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 火曜日に図書館で勉強します。に cho thời điểm, で cho nơi thực hiện hành động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Hỏi giờ bắt đầu lớp học khi đã biết ngày.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 授業は何時からですか。から đánh dấu mốc đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Nói cửa hàng mở từ mười giờ đến bảy giờ tối.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 店は午前十時から午後七時までです。Nêu rõ 午後 để tránh hiểu nhầm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Chọn まで hay までに nếu muốn nói ngồi học liên tục đến bốn giờ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 四時まで勉強します。Việc học kéo dài đến mốc đó nên dùng まで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Vì sao Linh tưởng thư viện đóng cửa lúc tám giờ?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Bảng giờ thường lệ ghi thứ sáu mở đến 20 giờ. Thông báo riêng của tuần này thay đổi giờ đóng cửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Nếu đi ngay sau giờ học, Linh đến thư viện khi nào và còn bao nhiêu phút?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 17:30 cộng 10 phút là 17:40. Đến 18:00 còn 20 phút, đủ để trả sách nếu không phải chờ lâu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Nếu Linh rời trường lúc 17:55 thì sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Đến lúc 18:05, muộn năm phút. Có thể quay lại lúc 10 giờ sáng thứ bảy theo lịch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_91",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Minh và Yui hẹn ở đâu, lúc nào? Vì sao không hẹn buổi sáng?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hai giờ chiều tại cửa vào thư viện. Yui nói 午前中だけです, nghĩa là buổi sáng vẫn phải làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l4_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Thứ hai lúc mười một giờ có thể đến học không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Dòng 月 ghi 休み. Giờ 9–18 chỉ áp dụng từ thứ ba đến thứ năm.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "明日は働きません。午後四時半から図書館で勉強します。今晩は早く寝ます。",
+          "reading": "あしたははたらきません。ごごよじはんからとしょかんでべんきょうします。こんばんははやくねます。",
+          "translations": {
+            "vi": "Ngày mai mình không đi làm. Mình sẽ học ở thư viện từ bốn rưỡi chiều. Tối nay mình sẽ đi ngủ sớm.",
+            "en": "I’m not working tomorrow. I’ll study at the library from 4:30 p.m. I’ll go to bed early tonight."
+          }
         },
         {
           "id": "l4_93",

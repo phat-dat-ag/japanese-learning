@@ -800,6 +800,264 @@
           }
         },
         {
+          "id": "te_pairs",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Từ điển",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Lịch sự",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể て",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "切る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "切ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "切って",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "着る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "着ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "着て",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入って",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開けます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開けて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "歩く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "歩きます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "歩いて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行って",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来て（きて）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "確認する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "確認します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "確認して",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "extra_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Cùng đọc きる nhưng khác nhóm. 紙を切ってください (Hãy cắt giấy) và シャツを着てください (Hãy mặc áo sơ mi).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l14_26",
           "type": "heading",
           "level": 2,
@@ -928,6 +1186,16 @@
           "inlines": [
             {
               "text": "Không dịch mọi ています là “đang”. Với 住んでいます, người nói mô tả nơi cư trú. Bài 15 sẽ phân biệt thêm quá trình với trạng thái sau hành động.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "今、母と話しています (Giờ tôi đang nói chuyện với mẹ) và さっき、本を読んでいました (Lúc nãy tôi đang đọc sách) khác nhau ở います và いました.",
               "marks": []
             }
           ]
@@ -1110,12 +1378,38 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "角を右に曲がってください。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Xin rẽ phải ở góc đường. を chỉ điểm rẽ, に chỉ hướng. 東口で待ってください là nhờ người nghe đợi, còn 地図の写真を送りましょうか là đề nghị tự gửi ảnh bản đồ.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l14_45",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Hai cửa ga",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người đang chờ gọi cho bạn vừa xuống tàu. 着いたら（ついたら）nghĩa là khi đến nơi.",
               "marks": []
             }
           ]
@@ -1181,6 +1475,26 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "じゃあ、東口に着いたら電話してください。",
+          "reading": "じゃあ、ひがしぐちについたらでんわしてください。",
+          "translations": {
+            "vi": "Vậy đến cửa đông thì gọi mình nhé.",
+            "en": "Then call me when you reach the east exit."
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "はい、そうします。",
+          "reading": "はい、そうします。",
+          "translations": {
+            "vi": "Ừ, mình sẽ gọi.",
+            "en": "Yes, I will."
+          }
+        },
+        {
           "id": "l14_52",
           "type": "paragraph",
           "inlines": [
@@ -1197,6 +1511,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Qua cầu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người vừa đến cửa đông gọi lại. Người bạn ở bưu điện hướng dẫn qua cầu. ポスト là hòm thư.",
               "marks": []
             }
           ]
@@ -1249,6 +1573,36 @@
           "translations": {
             "vi": "À, mình thấy rồi. Sắp đến rồi nhỉ.",
             "en": "Oh, I see it. I’m almost there, right?"
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "はい。ポストの前で待ってください。",
+          "reading": "はい。ポストのまえでまってください。",
+          "translations": {
+            "vi": "Vâng. Đợi mình trước hòm thư nhé.",
+            "en": "Yes. Please wait by the postbox."
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "今、どこですか。",
+          "reading": "いま、どこですか。",
+          "translations": {
+            "vi": "Giờ bạn ở đâu rồi?",
+            "en": "Where are you now?"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "郵便局を出ます。そちらに行きますね。",
+          "reading": "ゆうびんきょくをでます。そちらにいきますね。",
+          "translations": {
+            "vi": "Mình ra khỏi bưu điện đây. Mình đi về phía bạn nhé.",
+            "en": "I’m leaving the post office. I’ll come over to you."
           }
         },
         {
@@ -1309,403 +1663,53 @@
             {
               "text": "奥 là phần sâu bên trong, ngược với 手前 là phía gần người quan sát. とき là lúc hoặc khi, sẽ học ở bài 23. Cần xem giờ đến để chọn đúng điểm hẹn.",
               "marks": []
+            },
+            {
+              "text": " Trước 5 giờ, tìm ở cửa bưu điện. Từ 5 giờ, vào quán bên cạnh và nhìn chiếc túi xanh ở bàn phía trong.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l14_65",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Bài tập có hướng dẫn",
+              "text": "Bài đọc 2 • Đón khách tại hội trường",
               "marks": []
             }
           ]
         },
         {
-          "id": "l14_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Viết 買う, 待つ, 帰る ở dạng て.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 買って、待って、帰って. Cả ba đuôi う, つ, る nhóm I đều cho って.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "今日の会場は市民センターの二階です。駅の西口を出て、銀行の前の横断歩道を渡ってください。交番の手前を左に曲がってください。",
+          "reading": "きょうのかいじょうはしみんセンターのにかいです。えきのにしぐちをでて、ぎんこうのまえのおうだんほどうをわたってください。こうばんのてまえをひだりにまがってください。",
+          "translations": {
+            "vi": "Hôm nay sự kiện diễn ra ở tầng hai trung tâm sinh hoạt cộng đồng. Xin ra cửa tây của ga và qua đường ở vạch sang đường trước ngân hàng. Rẽ trái ngay trước đồn cảnh sát nhỏ.",
+            "en": "Today’s venue is on the second floor of the community centre. Leave the station by the west exit and cross at the crosswalk in front of the bank. Turn left just before the police box."
+          }
         },
         {
-          "id": "l14_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Đổi 読む và 遊ぶ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 読んで、遊んで. Nhóm む, ぶ, ぬ dùng んで.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "センターの正面の入口は今、工事中です。建物の右側に小さいドアがあります。そこから入って、奥のエレベーターを使ってください。",
+          "reading": "センターのしょうめんのいりぐちはいま、こうじちゅうです。たてもののみぎがわにちいさいドアがあります。そこからはいって、おくのエレベーターをつかってください。",
+          "translations": {
+            "vi": "Lối vào chính của trung tâm đang thi công. Bên phải tòa nhà có một cửa nhỏ. Xin vào bằng cửa đó và đi thang máy phía trong.",
+            "en": "The main entrance is under construction. There is a small door on the right side of the building. Please enter there and use the lift at the back."
+          }
         },
         {
-          "id": "l14_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đổi 書く và 泳ぐ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 書いて、泳いで. Phân biệt いて và いで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Sửa 駅へ行いてください.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 駅へ行ってください。行く bất quy tắc ở dạng て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Tại sao không dùng 話いて?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 話す kết thúc す, nên 話して. Không theo quy tắc く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Viết dạng て của 来る kèm cách đọc.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 来て（きて）. Đổi âm く thành き.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Đổi 勉強する và 確認する.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 勉強して、確認して. Danh từ giữ nguyên, する thành して.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Phân biệt 切る và 着る khi nhờ cắt giấy và mặc áo.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 紙を切ってください。シャツを着てください。Nhóm I và II khác nhau dù cùng đọc きる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Sửa 食べってください.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 食べてください。Nhóm II bỏ る rồi thêm て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Chuyển 入る sang lịch sự rồi dạng て.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 入ります、入って. Đây là nhóm I, không phải 入て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Nhờ bạn chờ ở cửa đông.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 東口で待ってください。で đánh dấu nơi chờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Đề nghị gửi ảnh bản đồ cho bạn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 地図の写真を送りましょうか。Người nói đề nghị tự gửi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Dịch “Bây giờ tôi đang nói chuyện với mẹ”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 今、母と話しています。話す thành 話して rồi thêm います.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Nói lúc nãy đang đọc sách.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • さっき、本を読んでいました。Thì quá khứ nằm ở いました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Hỏi bạn có đang đi bộ không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 今、歩いていますか。歩く theo mẫu く→いて.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Điền 角＿右＿曲がります.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • を rồi に. Góc là điểm rẽ, bên phải là hướng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Dịch “Đi qua cầu rồi rẽ trái”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 橋を渡って、左に曲がってください。Hành động đầu nối bằng て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Dấu hiệu nào cho biết người gọi ra sai cửa?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 前に銀行があります。Ngân hàng cho biết đây là cửa tây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Người bạn có cần đến đón không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Người gọi đã thấy biển chỉ cửa đông và đáp 大丈夫です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Có rẽ ngay góc đầu tiên sau cầu không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. 二つ目の角 là góc thứ hai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Vật đỏ bên trái là gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 赤いポスト. Đây là hòm thư, không phải bản thân tòa bưu điện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Đến 4 giờ 50 thì tìm ở đâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 郵便局の入口です。Trước năm giờ người viết chờ ở lối vào bưu điện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Đến 5 giờ 10 thì tìm ai bằng dấu hiệu nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Vào quán cạnh bưu điện, nhìn bàn trong cùng và tìm cặp xanh. Tin nhắn không nêu tên người viết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l14_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Hãy nhờ người kia nói chậm rồi xác nhận hướng rẽ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ゆっくり話してください。右ですね。Câu đầu là yêu cầu, ね ở câu sau xin xác nhận.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "二階では赤いシャツの学生が案内しています。受付でお名前をお願いします。",
+          "reading": "にかいではあかいシャツのがくせいがあんないしています。うけつけでおなまえをおねがいします。",
+          "translations": {
+            "vi": "Trên tầng hai có sinh viên mặc áo đỏ đang hướng dẫn. Xin cho biết tên tại bàn tiếp đón.",
+            "en": "Students in red shirts are giving directions upstairs. Please give your name at reception."
+          }
         },
         {
           "id": "l14_90",
