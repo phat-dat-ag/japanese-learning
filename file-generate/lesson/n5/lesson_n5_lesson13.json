@@ -477,6 +477,198 @@
           ]
         },
         {
+          "id": "want_forms",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Động từ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Muốn làm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Đã muốn làm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "買います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買いたいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買いたかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "見ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見たいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見たかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来（き）ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）たいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来（き）たかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "したいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "したかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "休みます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みたいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みたかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "撮ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "撮りたいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "撮りたかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "借ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りたいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りたかったです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "行きます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きたいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行きたかったです",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l13_21",
           "type": "heading",
           "level": 2,
@@ -544,6 +736,22 @@
           "inlines": [
             {
               "text": "Sửa lỗi • 食べますたい thừa ます. 食べたいでした dùng sai thì. Nói 食べたいです, nếu đã từng muốn thì 食べたかったです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "どこにも行きたくないです。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi chẳng muốn đi đâu cả. Giữ に trước も và phủ định たい. Trong 友達に会いたい (muốn gặp bạn), に vẫn đánh dấu người muốn gặp.",
               "marks": []
             }
           ]
@@ -635,6 +843,16 @@
           "inlines": [
             {
               "text": "Trong câu cuối, 買いに nêu mục đích, 行きたい nêu mong muốn di chuyển. Chỉ động từ cuối nhận たい trong cách ghép này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "図書館へ本を借りに行きます (Đi thư viện mượn sách) dùng 借り từ 借ります. 友達がうちに遊びに来ます (Bạn đến nhà tôi chơi) hướng về phía người nói. 買い物に行きます (Đi mua sắm) nối danh từ hoạt động trực tiếp với に.",
               "marks": []
             }
           ]
@@ -743,6 +961,16 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai người bạn bàn cách đi chơi tiết kiệm. Người mở lời đề xuất bảo tàng và nhận làm cơm hộp.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l13_47",
           "type": "example",
           "japanese": "連休、どこかへ行きたい？",
@@ -783,6 +1011,46 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "帰りに何か食べに行かない？",
+          "reading": "かえりになにかたべにいかない？",
+          "translations": {
+            "vi": "Lúc về đi ăn gì nhé?",
+            "en": "Want to grab a bite on the way home?"
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "お昼は公園で食べたいな。",
+          "reading": "おひるはこうえんでたべたいな。",
+          "translations": {
+            "vi": "Mình muốn ăn trưa ở công viên.",
+            "en": "I’d like to have lunch in the park."
+          }
+        },
+        {
+          "id": "ex_11",
+          "type": "example",
+          "japanese": "じゃ、お弁当を作ろうか。",
+          "reading": "じゃ、おべんとうをつくろうか。",
+          "translations": {
+            "vi": "Thế để mình làm cơm hộp nhé?",
+            "en": "Shall I make us boxed lunches?"
+          }
+        },
+        {
+          "id": "ex_12",
+          "type": "example",
+          "japanese": "ありがとう。飲み物は私が持って行くね。",
+          "reading": "ありがとう。のみものはわたしがもっていくね。",
+          "translations": {
+            "vi": "Cảm ơn nhé. Để mình mang đồ uống.",
+            "en": "Thanks. I’ll bring the drinks."
+          }
+        },
+        {
           "id": "l13_51",
           "type": "paragraph",
           "inlines": [
@@ -799,6 +1067,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Chọn quà cho mẹ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một đồng nghiệp gợi ý nhà trọ cho chuyến đi mừng sinh nhật mẹ của người kia. Hai mẹ con chưa đặt phòng.",
               "marks": []
             }
           ]
@@ -841,6 +1119,46 @@
           "translations": {
             "vi": "Đẹp quá nhỉ. Trước tiên mình sẽ hỏi lịch của mẹ.",
             "en": "It looks lovely. I’ll ask my mother about her plans first."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "いつごろ行きたいですか。",
+          "reading": "いつごろいきたいですか。",
+          "translations": {
+            "vi": "Bạn muốn đi khoảng khi nào?",
+            "en": "Around when would you like to go?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "来月の連休がいいですね。",
+          "reading": "らいげつのれんきゅうがいいですね。",
+          "translations": {
+            "vi": "Kỳ nghỉ dài tháng sau thì hay quá.",
+            "en": "The long weekend next month would be nice."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "連休は人気ですよ。予約は早いほうがいいですよ。",
+          "reading": "れんきゅうはにんきですよ。よやくははやいほうがいいですよ。",
+          "translations": {
+            "vi": "Dịp đó nhiều người đi lắm. Bạn nên đặt sớm đấy.",
+            "en": "That weekend is popular. It’s best to book early."
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "じゃあ、今晩、母に電話します。",
+          "reading": "じゃあ、こんばん、ははにでんわします。",
+          "translations": {
+            "vi": "Vậy tối nay mình gọi cho mẹ.",
+            "en": "Then I’ll call my mother tonight."
           }
         },
         {
@@ -911,403 +1229,53 @@
             {
               "text": "Mở rộng • Sau câu dạng thường, そうです có thể dẫn tin nghe được. 買いたいそうです cho biết người viết nghe về ý định của Linh. Lời mời cuối tin vẫn chưa được trả lời.",
               "marks": []
+            },
+            {
+              "text": " Từ lúc nhóm gặp nhau đến lúc Ken tới là hai tiếng. 撮ります bỏ ます thành 撮り trong 写真を撮りに行きます. Câu cuối là lời mời, kế hoạch buổi chiều vẫn chưa chốt.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l13_64",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Thực hành và đáp án",
+              "text": "Bài đọc 2 • Vì sao tôi đổi ý về chiếc máy ảnh",
               "marks": []
             }
           ]
         },
         {
-          "id": "l13_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Dịch “Tôi muốn một chiếc xe đạp”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 自転車が欲しいです。Nêu vật bằng が.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "去年の誕生日には新しいカメラが欲しかったです。旅行の写真をきれいに撮りたかったです。でも、いいカメラはとても高かったです。",
+          "reading": "きょねんのたんじょうびにはあたらしいカメラがほしかったです。りょこうのしゃしんをきれいにとりたかったです。でも、いいカメラはとてもたかかったです。",
+          "translations": {
+            "vi": "Sinh nhật năm ngoái mình muốn có máy ảnh mới. Mình muốn chụp ảnh du lịch thật đẹp. Nhưng máy tốt thì đắt quá.",
+            "en": "Last birthday I wanted a new camera. I wanted to take beautiful travel photos, but good cameras were very expensive."
+          }
         },
         {
-          "id": "l13_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Phủ định 欲しいです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 欲しくないです。Đổi đuôi như tính từ い.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "先月、友達と川へ桜の写真を撮りに行きました。友達は携帯電話で撮りました。私の一番好きな写真は、その友達の写真です。",
+          "reading": "せんげつ、ともだちとかわへさくらのしゃしんをとりにいきました。ともだちはけいたいでんわでとりました。わたしのいちばんすきなしゃしんは、そのともだちのしゃしんです。",
+          "translations": {
+            "vi": "Tháng trước mình cùng bạn ra bờ sông chụp hoa anh đào. Bạn mình chụp bằng điện thoại. Tấm mình thích nhất lại là ảnh bạn ấy chụp.",
+            "en": "Last month I went to the river with a friend to photograph cherry blossoms. My friend used a phone. My favourite picture was one my friend took."
+          }
         },
         {
-          "id": "l13_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Kể lại đã muốn có thời gian nghỉ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 休みが欲しかったです。欲しかった ghi mong muốn trong quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Đổi 買います thành muốn mua.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 買いたいです。Bỏ ます, giữ い trong 買い.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Đổi 来ます thành muốn đến và ghi cách đọc.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 来たいです（きたいです）. Không đọc くたい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Sửa 見ますたいでした.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 見たかったです。Bỏ ます rồi chia たい ở quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Hỏi bạn muốn làm gì vào ngày nghỉ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 休みに何をしたいですか。何を hỏi hoạt động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Dịch “Tôi không muốn đi đâu cả”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どこにも行きたくないです。も kết hợp phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Chọn trợ từ trong 先生＿会いたいです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • に. Người mình muốn gặp đi với に trong mẫu này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. 水が飲みたい và 水を飲みたい có dùng được không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Cả hai đều dùng được. が dễ nhấn mạnh nước là thứ đang muốn uống.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Dịch “Đến thư viện để mượn sách”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 図書館へ本を借りに行きます。借ります bỏ ます, thêm に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Đổi うちに遊びに行きます khi bạn đến nhà mình.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 友達がうちに遊びに来ます。Di chuyển về phía người nói dùng 来ます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Sửa 買い物をに行きます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 買い物に行きます。Danh từ hoạt động nối trực tiếp với に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Phân biệt どこへ行きますか và どこかへ行きますか.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Câu đầu cần tên nơi. Câu sau hỏi có đi đâu đó không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Bạn vừa biết tin quán miễn phí. Báo cho bạn mình bằng trợ từ nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 無料ですよ。よ nêu thông tin mới. Nếu cùng ngạc nhiên có thể nói 無料ですね.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Mời bạn đi ăn, tránh hỏi trực tiếp mong muốn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 一緒に食べに行きませんか。ませんか mở lời mời.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Vì sao hai bạn chọn bảo tàng?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • お金をあまり使いたくないですから。Bảo tàng hiện miễn phí, phù hợp với mong muốn tiết kiệm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Người con đã đặt nhà trọ chưa?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Chưa có thông tin đã đặt. Người con nói trước tiên sẽ hỏi lịch của mẹ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Ai muốn mua bưu thiếp? Tìm dấu hiệu nguồn tin.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • リンさん. そうです cho biết người viết nghe lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Ken có hẹn ở bảo tàng lúc mười giờ không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Ken bận buổi sáng và đến quán ở ga lúc mười hai giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Khoảng cách giữa hai giờ hẹn là bao lâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 二時間です。Mười hai giờ trừ mười giờ, chưa trừ thời gian đi bộ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Nêu mục đích ra sông.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 写真を撮りに行きます。撮り lấy từ 撮ります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Chiều chắc chắn cả nhóm ra sông chưa?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Chưa. 行きませんか là lời mời đang chờ phản hồi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l13_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết lời từ chối và đề xuất khác.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • すみません。今日は遠くへ行きたくないです。近くの公園はどうですか。Nêu lý do rồi mời cân nhắc địa điểm gần.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "今はカメラより時間が欲しいです。週末にまた二人で出かけたいです。今度は海で夕日の写真を撮りたいです。",
+          "reading": "いまはカメラよりじかんがほしいです。しゅうまつにまたふたりででかけたいです。こんどはうみでゆうひのしゃしんをとりたいです。",
+          "translations": {
+            "vi": "Giờ mình muốn có thời gian hơn là máy ảnh. Cuối tuần mình muốn hai đứa lại cùng đi chơi. Lần này mình muốn chụp hoàng hôn ở biển.",
+            "en": "Now I want time more than a camera. I’d like us to go out again this weekend. This time I want to photograph the sunset at the beach."
+          }
         },
         {
           "id": "l13_89",

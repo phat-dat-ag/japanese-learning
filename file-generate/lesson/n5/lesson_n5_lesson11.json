@@ -112,6 +112,16 @@
           ]
         },
         {
+          "id": "extra_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "卵を三個買います ↔ 三個の卵を買います (Tôi mua ba quả trứng). Lượng đứng sau を hoặc nối với danh từ bằng の.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l11_11",
           "type": "heading",
           "level": 2,
@@ -1195,6 +1205,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "一匹・三匹・六匹",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Đọc いっぴき・さんびき・ろっぴき. 六枚 đọc ろくまい, không có âm ngắt. Với cách đếm chung, mười là とお, không thêm つ. Hai người là ふたり, bốn người là よにん.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l11_33",
           "type": "heading",
           "level": 2,
@@ -1443,12 +1469,38 @@
           ]
         },
         {
+          "id": "extra_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "八時ごろ ↔ 八時間ぐらい",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Khoảng tám giờ (mốc) và khoảng tám tiếng (thời lượng). 一日三回（いちにちさんかい）là ba lần mỗi ngày. 準備にどのぐらいかかりますか (Chuẩn bị mất bao lâu?) dùng に sau việc cần tính thời gian.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l11_44",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Kiểm tra túi đồ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai bạn chia nhau chuẩn bị đồ. Người kiểm tra cốc và đĩa hỏi trước, người kia nhận mua thêm đĩa.",
               "marks": []
             }
           ]
@@ -1494,6 +1546,46 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "飲み物はどうしましょうか。",
+          "reading": "のみものはどうしましょうか。",
+          "translations": {
+            "vi": "Còn đồ uống thì sao?",
+            "en": "What about drinks?"
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "水は駅で買いましょう。重いですから。",
+          "reading": "みずはえきでかいましょう。おもいですから。",
+          "translations": {
+            "vi": "Mua nước ở ga nhé, mang nặng lắm.",
+            "en": "Let’s buy water at the station. It’s heavy."
+          }
+        },
+        {
+          "id": "ex_11",
+          "type": "example",
+          "japanese": "じゃあ、何時に集まりますか。",
+          "reading": "じゃあ、なんじにあつまりますか。",
+          "translations": {
+            "vi": "Vậy mấy giờ mình tập trung?",
+            "en": "What time shall we meet then?"
+          }
+        },
+        {
+          "id": "ex_12",
+          "type": "example",
+          "japanese": "九時に駅の前でどうですか。",
+          "reading": "くじにえきのまえでどうですか。",
+          "translations": {
+            "vi": "Chín giờ trước ga nhé?",
+            "en": "How about nine in front of the station?"
+          }
+        },
+        {
           "id": "l11_49",
           "type": "paragraph",
           "inlines": [
@@ -1510,6 +1602,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Mua đồ ăn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khách gọi món trước. Nhân viên hỏi loại nhân. 別々に（べつべつに）nghĩa là để riêng.",
               "marks": []
             }
           ]
@@ -1552,6 +1654,46 @@
           "translations": {
             "vi": "Khoảng mười phút. Xin chờ ở đây.",
             "en": "About ten minutes. Please wait here."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "今、八時三十五分ですね。八時四十五分ごろですか。",
+          "reading": "いま、はちじさんじゅうごふんですね。はちじよんじゅうごふんごろですか。",
+          "translations": {
+            "vi": "Bây giờ là tám giờ ba mươi lăm. Vậy khoảng tám giờ bốn mươi lăm phải không ạ?",
+            "en": "It’s eight thirty-five now. So around eight forty-five?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。袋は一つでいいですか。",
+          "reading": "はい。ふくろはひとつでいいですか。",
+          "translations": {
+            "vi": "Vâng. Một túi được không ạ?",
+            "en": "Yes. Will one bag do?"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "二つお願いします。卵と野菜は別々に。",
+          "reading": "ふたつおねがいします。たまごとやさいはべつべつに。",
+          "translations": {
+            "vi": "Cho tôi hai túi nhé. Tách riêng bánh trứng và bánh rau giúp tôi.",
+            "en": "Two, please. Please separate the egg and vegetable sandwiches."
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "はい、三つずつですね。",
+          "reading": "はい、みっつずつですね。",
+          "translations": {
+            "vi": "Vâng, mỗi túi ba chiếc nhé.",
+            "en": "Certainly, three in each bag."
           }
         },
         {
@@ -1622,403 +1764,53 @@
             {
               "text": "Đây là bản cập nhật sau hai cuộc nói chuyện. Khi đọc tin nhắn nhóm, luôn đối chiếu tổng mới với số vật dụng đã chuẩn bị.",
               "marks": []
+            },
+            {
+              "text": " Bảy người cần 七本（ななほん）, hết 七百円（ななひゃくえん）. Hai đĩa cộng bốn mới được sáu, còn thiếu một đĩa. Tám cốc thì 一つ余ります (dư một chiếc). Em gái Linh ăn hai cơm nắm.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l11_62",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Thực hành có lời giải",
+              "text": "Bài đọc 2 • Thông báo của câu lạc bộ đọc sách",
               "marks": []
             }
           ]
         },
         {
-          "id": "l11_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đọc 4, 6, 8 theo hệ つ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • よっつ、むっつ、やっつ. Giữ một nhịp ngắt ở mỗi từ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "読書クラブは一か月に二回、土曜日の午後に集まります。会員は今、十二人です。毎回、一人一冊ずつ好きな本を持って来ます。",
+          "reading": "どくしょクラブはいっかげつににかい、どようびのごごにあつまります。かいいんはいま、じゅうににんです。まいかい、ひとりいっさつずつすきなほんをもってきます。",
+          "translations": {
+            "vi": "Câu lạc bộ đọc sách gặp nhau mỗi tháng hai lần vào chiều thứ Bảy. Hiện có mười hai thành viên. Mỗi lần, mỗi người mang đến một quyển sách mình thích.",
+            "en": "The reading club meets twice a month on Saturday afternoons. We have twelve members. Each time everyone brings one favourite book."
+          }
         },
         {
-          "id": "l11_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Sửa とおつ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • とお. Mười không thêm つ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "今度の土曜日は二時ごろから一時間ぐらい、駅前の喫茶店で本の話をします。飲み物は一人一杯ずつ注文してください。",
+          "reading": "こんどのどようびはにじごろからいちじかんぐらい、えきまえのきっさてんでほんのはなしをします。のみものはひとりいっぱいずつちゅうもんしてください。",
+          "translations": {
+            "vi": "Thứ Bảy này, khoảng hai giờ, chúng ta sẽ trò chuyện về sách chừng một tiếng ở quán cà phê trước ga. Mỗi người vui lòng gọi một đồ uống.",
+            "en": "This Saturday we’ll talk about books for about an hour starting around two at the café by the station. Please order one drink each."
+          }
         },
         {
-          "id": "l11_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đặt câu mua ba quả trứng với 卵を.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 卵を三個買います。Đặt 三個 sau を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Đưa 三個 lên đầu câu trên.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 三個の卵を買います。Nối với danh từ bằng の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Đọc hai người và bốn người.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 二人（ふたり）, 四人（よにん）. Cả hai cần lưu ý cách đọc đặc biệt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Chọn đơn vị cho ba chai nước và ba cuốn vở.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 水を三本（さんぼん）, ノートを三冊（さんさつ）. Chai dài khác tập giấy đóng gáy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Đọc 一匹、三匹、六匹.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いっぴき、さんびき、ろっぴき. Sau ba dùng âm b, sau một và sáu dùng âm p.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Phân biệt コップ二つ và 水二杯.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hai cốc là vật chứa, hai cốc nước là hai phần nước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Hỏi số xe đạp.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 自転車は何台ありますか。台 đếm phương tiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nói có sáu tờ giấy.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 紙が六枚あります。Đọc ろくまい, không ngắt trước ま.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Dịch “học từ bảy giờ trong một tiếng”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 七時から一時間勉強します。から sau mốc, khoảng thời gian đứng trước động từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Đổi hai lần một tuần sang tiếng Nhật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 一週間に二回. に đặt chu kỳ tính số lần.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Đọc 一日 trong 一日三回.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いちにちさんかい. Một ngày ba lần, khác ngày mùng một.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Chọn ごろ hay ぐらい cho 八時 và 八時間.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 八時ごろ là khoảng tám giờ, 八時間ぐらい là khoảng tám tiếng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Diễn đạt chỉ còn một quả táo.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • りんごは一個だけあります。だけ giới hạn số còn lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Theo hội thoại đầu, thiếu bao nhiêu đĩa?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 四枚. Cần sáu, có hai, thiếu bốn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Vì sao 三つずつ là sáu ở cửa hàng?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Có hai loại, mỗi loại ba. Nếu có ba loại thì tổng sẽ là chín.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Đặt bánh lúc 8 giờ 35. Khi nào có bánh theo ước tính?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 八時四十五分ごろ. Thêm khoảng mười phút vào giờ đặt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Theo phiếu mới cần bao nhiêu chai và hết bao nhiêu tiền?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 七本（ななほん）, 七百円（ななひゃくえん）. Bảy người mỗi người một chai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Nếu đã mua bốn đĩa như dự tính ban đầu thì còn thiếu bao nhiêu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 一枚. Hai cộng bốn là sáu, nhưng đã có bảy người.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Tám cốc còn đủ không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • はい、一つ余ります。Dư một chiếc vì tám trừ bảy bằng một. 余ります nghĩa là còn dư.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Ai ăn cơm nắm và mấy cái?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • リンさんの妹さんが二つ食べます。Sáu phần bánh đã dành cho nhóm ban đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Nếu đi bộ khoảng 15 phút, xuất phát 8 giờ 50 có kịp không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không theo dự tính. 九時五分ごろに着きます。Muộn khoảng năm phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l11_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Hỏi thời gian chuẩn bị bằng tiếng Nhật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 準備にどのぐらいかかりますか。に đánh dấu việc cần thời gian.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "席はあと二つだけあります。初めての方もどうぞ。",
+          "reading": "せきはあとふたつだけあります。はじめてのかたもどうぞ。",
+          "translations": {
+            "vi": "Chỉ còn hai chỗ. Mời cả những bạn lần đầu tham gia.",
+            "en": "Only two seats remain. First-time visitors are welcome too."
+          }
         },
         {
           "id": "l11_87",

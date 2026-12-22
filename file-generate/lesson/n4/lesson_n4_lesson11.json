@@ -1014,6 +1014,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "読めるようになりました。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Giờ đã đọc được. 読める đã có nghĩa khả năng, không ghép thêm ことができる. Dạng chuẩn 来られるようになった（こられるようになった）đôi khi được nói gọn thành 来れるようになった.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_11_47",
           "type": "heading",
           "level": 2,
@@ -1355,6 +1371,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "聞き取れるようになった ↔ 聞き返すようにしている",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Giờ đã nghe ra được (khả năng thay đổi) ↔ Luôn cố gắng hỏi lại (thói quen có chủ đích).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_11_75",
           "type": "heading",
           "level": 2,
@@ -1437,6 +1469,46 @@
           }
         },
         {
+          "id": "ex_82_0",
+          "type": "example",
+          "japanese": "ラン：はい、さくら教室です。",
+          "reading": "ラン：はい、さくらきょうしつです。",
+          "translations": {
+            "vi": "Lan — Vâng, lớp Sakura xin nghe.",
+            "en": "Lan — Sakura School."
+          }
+        },
+        {
+          "id": "ex_82_1",
+          "type": "example",
+          "japanese": "健：森田と申します。",
+          "reading": "けん：もりたともうします。",
+          "translations": {
+            "vi": "Ken — Tôi tên Morita.",
+            "en": "Ken — My name is Morita."
+          }
+        },
+        {
+          "id": "ex_82_2",
+          "type": "example",
+          "japanese": "ラン：森さん、ですか。",
+          "reading": "ラン：もりさん、ですか。",
+          "translations": {
+            "vi": "Lan — Anh Mori ạ?",
+            "en": "Lan — Mr Mori?"
+          }
+        },
+        {
+          "id": "ex_82_3",
+          "type": "example",
+          "japanese": "健：森田です。最後に「た」がつきます。",
+          "reading": "けん：もりたです。さいごに「た」がつきます。",
+          "translations": {
+            "vi": "Ken — Morita ạ. Có âm “ta” ở cuối.",
+            "en": "Ken — Morita, with a final ta."
+          }
+        },
+        {
           "id": "n4_11_83",
           "type": "heading",
           "level": 3,
@@ -1495,6 +1567,46 @@
           "translations": {
             "vi": "Lễ tân đáp “Từ ba giờ trở đi tôi nghĩ có thể nối máy.”",
             "en": "Reception replies, “I think I can put you through from three onward.”"
+          }
+        },
+        {
+          "id": "ex_88_0",
+          "type": "example",
+          "japanese": "ラン：担当の方のお名前を伺ってもよろしいですか。",
+          "reading": "ラン：たんとうのかたのおなまえをうかがってもよろしいですか。",
+          "translations": {
+            "vi": "Lan — Cho tôi hỏi tên người phụ trách được không ạ?",
+            "en": "Lan — May I ask who’s in charge?"
+          }
+        },
+        {
+          "id": "ex_88_1",
+          "type": "example",
+          "japanese": "受付：田中です。",
+          "reading": "うけつけ：たなかです。",
+          "translations": {
+            "vi": "Lễ tân — Anh Tanaka ạ.",
+            "en": "Reception — Tanaka."
+          }
+        },
+        {
+          "id": "ex_88_2",
+          "type": "example",
+          "japanese": "ラン：すみません、もう一度お願いします。",
+          "reading": "ラン：すみません、もういちどおねがいします。",
+          "translations": {
+            "vi": "Lan — Xin lỗi, chị nhắc lại giúp tôi nhé.",
+            "en": "Lan — Sorry, could you repeat that?"
+          }
+        },
+        {
+          "id": "ex_88_3",
+          "type": "example",
+          "japanese": "受付：た・な・か、です。",
+          "reading": "うけつけ：た・な・か、です。",
+          "translations": {
+            "vi": "Lễ tân — Ta-na-ka ạ.",
+            "en": "Reception — Ta-na-ka."
           }
         },
         {
@@ -1600,6 +1712,36 @@
           }
         },
         {
+          "id": "ex_98_0",
+          "type": "example",
+          "japanese": "ラン：新しい予約票は届きますか。",
+          "reading": "ラン：あたらしいよやくひょうはとどきますか。",
+          "translations": {
+            "vi": "Lan — Tôi có nhận phiếu mới không ạ?",
+            "en": "Lan — Will I get a new slip?"
+          }
+        },
+        {
+          "id": "ex_98_1",
+          "type": "example",
+          "japanese": "担当：メールでお送りします。",
+          "reading": "たんとう：メールでおおくりします。",
+          "translations": {
+            "vi": "Phụ trách — Chúng tôi sẽ gửi qua email.",
+            "en": "Staff — We’ll email it."
+          }
+        },
+        {
+          "id": "ex_98_2",
+          "type": "example",
+          "japanese": "ラン：では、そちらを確認します。ありがとうございました。",
+          "reading": "ラン：では、そちらをかくにんします。ありがとうございました。",
+          "translations": {
+            "vi": "Lan — Vâng, tôi sẽ kiểm tra email. Cảm ơn anh.",
+            "en": "Lan — I’ll check my email. Thank you."
+          }
+        },
+        {
           "id": "n4_11_99",
           "type": "callout",
           "variant": "note",
@@ -1644,6 +1786,36 @@
           "translations": {
             "vi": "Tuần đầu trước khi gọi tôi viết hết từng câu. Từ tuần hai tôi cố chỉ nhìn tên và nội dung cần trao đổi. Tuần này lần đầu tôi đổi ngày giờ được mà không nhìn gì. Nhưng tên người phụ trách tôi phải hỏi lại một lần. Lần tới tôi muốn tập ghi ngay tên vừa nghe.",
             "en": "In week one I wrote out every sentence before calling. From week two I tried to look only at the name and the purpose of the call. This week I managed to change the date and time without looking at anything for the first time. But I asked once for the staff member's name again. Next I want to make a habit of writing down the name immediately."
+          }
+        },
+        {
+          "id": "ex_103_0",
+          "type": "example",
+          "japanese": "最初は聞き返さないことが目標だった。ところが、先週の練習で、分かったつもりで書いた電話番号が一つ違っていた。最後の「しち」を「いち」と聞き間違えたのだ。",
+          "reading": "さいしょはききかえさないことがもくひょうだった。ところが、せんしゅうのれんしゅうで、わかったつもりでかいたでんわばんごうがひとつちがっていた。さいごの「しち」を「いち」とききまちがえたのだ。",
+          "translations": {
+            "vi": "Ban đầu mục tiêu của mình là không phải hỏi lại. Thế mà tuần trước khi luyện tập, mình tưởng đã nghe rõ nhưng lại ghi sai một chữ số điện thoại. Mình nghe nhầm số bảy cuối cùng thành số một.",
+            "en": "At first my aim was never to ask for repetition. But last week I wrote down a number I thought I understood and got one digit wrong. I mistook the final seven for one."
+          }
+        },
+        {
+          "id": "ex_103_1",
+          "type": "example",
+          "japanese": "それからは、数字を聞いたら、必ず自分でもう一度言うようにしている。今日も「八日の午後四時ですね」と確認した。相手が「はい」と答えてくれたので、安心して電話を切ることができた。",
+          "reading": "それからは、すうじをきいたら、かならずじぶんでもういちどいうようにしている。きょうも「ようかのごごよじですね」とかくにんした。あいてが「はい」とこたえてくれたので、あんしんしてでんわをきることができた。",
+          "translations": {
+            "vi": "Từ đó cứ nghe số là mình cố gắng nhắc lại. Hôm nay mình cũng xác nhận “Bốn giờ chiều ngày tám phải không ạ?” Đầu dây bên kia đáp vâng nên mình yên tâm gác máy.",
+            "en": "Since then I make a point of repeating numbers. Today I checked, “Four on the eighth, right?” Hearing yes let me hang up with confidence."
+          }
+        },
+        {
+          "id": "ex_103_2",
+          "type": "example",
+          "japanese": "今は、分からないときにすぐに聞き返せるようになることも、大切な目標の一つだと思っている。",
+          "reading": "いまは、わからないときにすぐにききかえせるようになることも、たいせつなもくひょうのひとつだとおもっている。",
+          "translations": {
+            "vi": "Giờ mình nghĩ có thể hỏi lại ngay khi chưa hiểu cũng là một mục tiêu quan trọng.",
+            "en": "Now I think learning to ask right away when unsure is also an important goal."
           }
         },
         {
@@ -1755,1143 +1927,42 @@
           }
         },
         {
+          "id": "ex_107_0",
+          "type": "example",
+          "japanese": "以前の予約票には六月四日と書いてありますが、そちらの予約はすでに取り消してあります。日付を間違えないように、新しいメールを保存しておいてください。印刷する必要はありません。",
+          "reading": "いぜんのよやくひょうにはろくがつよっかとかいてありますが、そちらのよやくはすでにとりけしてあります。ひづけをまちがえないように、あたらしいメールをほぞんしておいてください。いんさつするひつようはありません。",
+          "translations": {
+            "vi": "Phiếu cũ ghi ngày 4 tháng 6 nhưng lịch đó đã được hủy. Để tránh nhầm ngày, xin lưu lại email mới. Không cần in ra giấy.",
+            "en": "The old slip shows June 4 but that booking has been cancelled. Save the new email to avoid mixing up dates. No printout is needed."
+          }
+        },
+        {
+          "id": "ex_107_1",
+          "type": "example",
+          "japanese": "講座では、二人ずつ組になって電話の練習をします。実際の会話に近い形で練習できるように、相手の顔が見えない席を用意しています。筆記用具をお持ちください。",
+          "reading": "こうざでは、ふたりずつくみになってでんわのれんしゅうをします。じっさいのかいわにちかいかたちでれんしゅうできるように、あいてのかおがみえないせきをよういしています。ひっきようぐをおもちください。",
+          "translations": {
+            "vi": "Trong buổi học, học viên sẽ luyện gọi điện theo cặp. Để giống cuộc gọi thật, chúng tôi bố trí chỗ ngồi sao cho hai người không thấy mặt nhau. Xin mang theo dụng cụ viết.",
+            "en": "You’ll practise calls in pairs. To simulate a real call we have arranged seats so partners cannot see each other. Bring writing materials."
+          }
+        },
+        {
+          "id": "ex_107_2",
+          "type": "example",
+          "japanese": "会場の入口は少し分かりにくいので、駅からの地図も一緒にお送りします。",
+          "reading": "かいじょうのいりぐちはすこしわかりにくいので、えきからのちずもいっしょにおおくりします。",
+          "translations": {
+            "vi": "Lối vào hơi khó tìm nên chúng tôi gửi kèm sơ đồ đường đi từ nhà ga.",
+            "en": "The entrance is hard to find so we’ve attached a map from the station."
+          }
+        },
+        {
           "id": "n4_11_108",
           "type": "callout",
           "variant": "note",
           "inlines": [
             {
               "text": "承りました xác nhận đã nhận yêu cầu. お越しください mời người nhận đến. Tách giờ đến, giờ học và hạn gọi thành ba dòng riêng như khi đọc quy định ở bài 10.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_109",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • Nhận ra tiến bộ và xác nhận đúng lịch",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 話す・聞き取る・書く sang khả năng rồi thêm ようになった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "話せるようになった、聞き取れるようになった、書けるようになった。Cả ba đổi sang hàng え rồi thêm る trước mẫu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi đã có thể tự đổi lịch” bằng 変更する.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "自分で予約を変更できるようになりました。する đổi thành できる. Nếu giữ する, câu nói về thói quen.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 来れるようになった theo dạng chuẩn đang luyện và đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来られるようになった（こられるようになった）. Dạng rút gọn 来れる có trong lời nói, nhưng bài luyện dùng đủ ら.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Rút gọn 読めることができるようになりました。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "読めるようになりました。読める đã có nghĩa khả năng nên bỏ ことができる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 毎朝新聞を読むようになった và 新聞が読めるようになった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu có nếp đọc báo mỗi sáng. Câu sau đạt khả năng đọc báo. Tần suất không tự suy ra từ 読める.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn する hoặc できる cho người trước nhờ chị, nay lần nào cũng tự gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "自分で電話するようになりました。“Lần nào cũng” nhấn thói quen. Nếu chỉ cần nêu đã đủ khả năng, dùng 電話できるようになりました。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi không còn căng thẳng như trước”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "以前ほど緊張しなくなりました。ほど đi cùng phủ định để so sánh mức độ, しない đổi thành しなくなる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 通わなくなった với 通えなくなった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "通わなくなった là không đi đều nữa. 通えなくなった là nay không thể tiếp tục đi. Âm え chỉ khả năng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi “giọng tôi to hơn” và “tôi đã trở thành phiên dịch viên” bằng なる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "声が大きくなりました。通訳になりました。Tính từ い thành く, danh từ nối に. Không cần よう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 聞く／一つ／ようにしています／毎日／会話を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "毎日会話を一つ聞くようにしています。Cụm trước ように là việc chủ động cố thực hiện đều.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 忘れなくようにします。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "忘れないようにします。Trước ように giữ nguyên ない. なく dùng trong 忘れなくなりました khi nêu sự thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Từ nay tôi sẽ cố không gọi lúc tối muộn”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今後は夜遅く電話しないようにします。今後 mở cam kết cho tương lai, しない chỉ hành động cần tránh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Dạo này tôi cố ngày nào cũng ôn”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "最近は毎日復習するようにしています。しています cho thấy đây là nếp đang duy trì chứ chưa khẳng định kết quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Diễn đạt quyết định hôm nay sẽ gọi đúng ba giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今日は三時に電話することにしました。ことにしました nhấn quyết định cụ thể. Có thể bỏ ことにしました và dùng 電話します nếu chỉ thông báo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ bạn nhắc lại số vừa đọc bằng một câu lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "すみません。番号をもう一度言っていただけませんか。Đây là lời nhờ ngay nên không cần chỉ dẫn dài hạn ようにしてください.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhắc nhân viên mới từ lần sau luôn xác nhận họ tên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "次から必ず氏名を確認するようにしてください。Lời dặn có tính lặp lại nên dùng ようにしてください.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền đúng dạng 聞き取る trong 数字がよく＿＿ように静かな場所に移った。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "聞き取れる。Kết quả mong muốn là có thể nghe ra, biện pháp là chuyển chỗ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi viết to để bà cũng đọc được”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "祖母も読めるように、大きく書きました。祖母 là người đọc, tôi là người viết. ように cho phép đổi chủ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dùng ように để diễn đạt “Tôi ghi lại để khỏi quên”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "忘れないように、メモしました。Trước ように là kết quả cần tránh, sau đó là hành động phòng trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn ために hay ように cho hai mục tiêu 予約を取る và 予約が取れる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "予約を取るために電話する nhấn chủ ý gọi để đặt. 予約が取れるように早く電話する nhấn điều kiện tăng cơ hội đặt được.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tách hai vai trò trong 話せるように、毎日練習するようにしています。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "話せるように nêu mục tiêu nói được. 毎日練習するようにしています nêu thói quen chủ động hướng đến mục tiêu ấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 聞き返す hay 言い直す khi bạn lỡ nói 七時 thay vì 四時. Viết câu đính chính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "言い直す. すみません、七時ではなく、四時です。Tự nói sai thì tự sửa. 聞き返す dành cho người nghe cần hỏi lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nghe よっかのよじ và ようかのよじ. Ghi hai thời điểm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "四日の四時 và 八日の四時. Cả hai cùng bốn giờ, khác ngày bốn có âm ngắt và ngày tám có âm dài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết “Tôi học cách tiếp điện thoại từ đàn chị”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "先輩に電話の応対を教わりました。に chỉ người dạy. Có thể dùng から. Nếu đổi sang 教える phải đổi vai chủ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giải thích vì sao 練習する機械が増えた không hợp khi muốn nói có thêm dịp luyện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "機械 là máy móc. Dùng 練習する機会が増えた。Hai từ cùng đọc きかい, chọn theo ý cơ hội.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong hội thoại thứ nhất, Lan làm gì khi chưa nghe được tên? Lời gợi ý nào thay thế?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lan tiếp tục vì ngại hỏi lại. Ken gợi ý お名前をもう一度お願いします để xin nhắc đúng phần bị thiếu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong cuộc gọi thứ hai, ai sẽ gọi lại và vào lúc nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lan tự gọi lại khoảng 15 giờ 30. Nhân viên chỉ nói 三時以降, Lan mới là người chọn mốc cụ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Từ cuộc gọi cuối, ghi lịch trước và sau thay đổi. Có biết giờ cũ không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Lịch cũ ngày bốn tháng sáu, chưa cho biết giờ. Lịch mới ngày tám tháng sáu lúc 16 giờ. 四時 chỉ xuất hiện khi bàn lịch mới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sổ luyện tập cho thấy tuần thứ hai đã bỏ hoàn toàn giấy ghi chú chưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chưa. 名前と用件だけを見る cho biết vẫn nhìn tên và nội dung cần nói. 何も見ないで thuộc tuần này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu nào trong sổ cho biết kế hoạch chưa được xác nhận thành thói quen?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "すぐに書き取るようにしたい。たい nói mong muốn cho lần tới. Nếu đang duy trì thì dùng しています.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tính hạn đến quầy và địa điểm dựa vào tin xác nhận.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "六月八日午後三時五十分までに二階の受付へ行きます。Lấy 16 giờ trừ mười phút. Đây là mốc muộn nhất, không phải lúc bắt đầu lớp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu không nhớ mã đặt chỗ, Lan cần cho biết những gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "名前と電話番号の最後の四桁。Họ tên và bốn chữ số cuối của số điện thoại. 四桁 không phải bốn chữ số đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn đổi lịch thêm thì theo thư phải liên hệ thế nào và trước lúc nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "六月七日の午後五時までに電話します。前日 là ngày bảy vì ngày học là ngày tám. Thư yêu cầu gọi, không nói gửi email.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_176",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Gọi lại vì đường dây đứt, tự giới thiệu rồi xin gặp người phụ trách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_177",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "先ほどお電話したグエン・ランです。講座の担当の方をお願いします。先ほど nối cuộc gọi trước. Có thể thêm 途中で電話が切れてしまいました。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_178",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết nhật ký ba dòng về khó khăn cũ, nếp luyện và kết quả gần đây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_11_179",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "前は数字が聞き取れませんでした。今は毎日番号を書き取るようにしています。最近は一度で分かるようになりました。Dòng giữa là biện pháp, dòng cuối là kết quả. Có thể thay bằng một kỹ năng thực tế khác.",
               "marks": []
             }
           ]

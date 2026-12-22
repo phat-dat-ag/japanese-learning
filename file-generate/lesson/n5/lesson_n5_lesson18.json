@@ -417,6 +417,198 @@
           ]
         },
         {
+          "id": "dictionary",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể ます",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Từ điển",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "習います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "習う",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待ちます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳ぎます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳ぐ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "帰ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "帰る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借ります",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りる",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "覚えます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "覚える",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ます（きます）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来る（くる）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "復習します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "復習する",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l18_8",
           "type": "heading",
           "level": 2,
@@ -590,6 +782,22 @@
           "inlines": [
             {
               "text": "Khả năng có thể do kỹ năng, phương tiện hoặc lịch mở cửa. Khi muốn xin phép người quản lý, mẫu bài 15 てもいいですか rõ hơn. Không dùng ことができます để kết luận mọi dịch vụ đều miễn phí.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "カタカナで名前を書くことができます。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi có thể viết tên bằng katakana. で chỉ hệ chữ, を chỉ nội dung. Trong 昨日は学校に行くことができませんでした (hôm qua không đi học được), chỉ できる đổi sang quá khứ phủ định.",
               "marks": []
             }
           ]
@@ -803,6 +1011,16 @@
           ]
         },
         {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "授業の前に cũng có dạng ghép 授業前（じゅぎょうまえ）. 三年前に không dùng の sau khoảng thời gian. Trong 日本に来る前に一年間勉強しました, 来る giữ thể từ điển dù việc học đã diễn ra.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l18_33",
           "type": "heading",
           "level": 2,
@@ -861,6 +1079,16 @@
           "inlines": [
             {
               "text": "Hội thoại 1 • Gọi hỏi điều kiện",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người muốn dự thính gọi trước. Nhân viên giải thích điều kiện đầu vào.",
               "marks": []
             }
           ]
@@ -926,6 +1154,26 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "木曜日に見学したいんですが、今、予約できますか。",
+          "reading": "もくようびにけんがくしたいんですが、いま、よやくできますか。",
+          "translations": {
+            "vi": "Tôi muốn dự thính thứ Năm. Tôi đăng ký ngay được không ạ?",
+            "en": "I’d like to observe on Thursday. Can I book now?"
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "はい。お名前と電話番号をお願いします。",
+          "reading": "はい。おなまえとでんわばんごうをおねがいします。",
+          "translations": {
+            "vi": "Được ạ. Xin cho biết tên và số điện thoại.",
+            "en": "Yes. May I have your name and phone number?"
+          }
+        },
+        {
           "id": "l18_45",
           "type": "paragraph",
           "inlines": [
@@ -942,6 +1190,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Ghép bạn luyện tập",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh bắt chuyện với Aki. Hai người hẹn luyện thuyết minh trước buổi học tới.",
               "marks": []
             }
           ]
@@ -994,6 +1252,36 @@
           "translations": {
             "vi": "Rất sẵn lòng. Mình gặp trước buổi học tới nhé.",
             "en": "I’d love to. Let’s meet before the next class."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "何時ごろなら大丈夫ですか。",
+          "reading": "なんじごろならだいじょうぶですか。",
+          "translations": {
+            "vi": "Khoảng mấy giờ thì Linh tiện?",
+            "en": "What time works for you?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "六時半に教室に行くことができます。",
+          "reading": "ろくじはんにきょうしつにいくことができます。",
+          "translations": {
+            "vi": "Sáu rưỡi mình đến lớp được.",
+            "en": "I can get to class at six thirty."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "じゃあ、動画を一つ持って来ますね。",
+          "reading": "じゃあ、どうがをひとつもってきますね。",
+          "translations": {
+            "vi": "Vậy mình sẽ mang theo một video nhé.",
+            "en": "Then I’ll bring a video."
           }
         },
         {
@@ -1064,403 +1352,53 @@
             {
               "text": "見学 có thể miễn phí nhưng khóa học có học phí. できる人 là người có khả năng làm việc nêu trước đó, một cách bổ nghĩa danh từ sẽ học ở bài 22.",
               "marks": []
+            },
+            {
+              "text": " Mỗi tuần hai buổi, tổng cộng 180 phút. Ba tháng học phí là 六千円（ろくせんえん）. Muốn dự thính thứ Năm thì gọi chậm nhất lúc 17 giờ thứ Tư. Có thể mượn giáo trình.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l18_59",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Thực hành và giải đáp",
+              "text": "Bài đọc 2 • Tìm bạn trao đổi ngôn ngữ",
               "marks": []
             }
           ]
         },
         {
-          "id": "l18_60",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đổi 習います、待ちます、泳ぎます về từ điển.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 習う、待つ、泳ぐ. Trở về cột う của từng dòng.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "三年前にベトナムから日本に来ました。日本に来る前に一年間、日本語を勉強しました。今は日本語で簡単なメールを書くことができます。でも、電話の会話はまだ苦手です。",
+          "reading": "さんねんまえにベトナムからにほんにきました。にほんにくるまえにいちねんかん、にほんごをべんきょうしました。いまはにほんごでかんたんなメールをかくことができます。でも、でんわのかいわはまだにがてです。",
+          "translations": {
+            "vi": "Mình từ Việt Nam sang Nhật ba năm trước. Trước khi sang, mình học tiếng Nhật một năm. Hiện mình có thể viết email đơn giản bằng tiếng Nhật nhưng vẫn chưa giỏi nói chuyện qua điện thoại.",
+            "en": "I came to Japan from Vietnam three years ago. I studied Japanese for a year before coming. I can now write simple emails in Japanese but I still struggle on the phone."
+          }
         },
         {
-          "id": "l18_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Phân biệt 帰ります và 借ります khi đổi về từ điển.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 帰る nhóm I đổi り thành る. 借りる nhóm II giữ り rồi thêm る.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "趣味は町の写真を撮ることです。休みの日は朝ご飯の前にカメラを持って散歩します。古い店の看板が特に好きです。",
+          "reading": "しゅみはまちのしゃしんをとることです。やすみのひはあさごはんのまえにカメラをもってさんぽします。ふるいみせのかんばんがとくにすきです。",
+          "translations": {
+            "vi": "Mình thích chụp phố phường. Ngày nghỉ mình mang máy ảnh đi dạo trước bữa sáng. Mình đặc biệt thích biển hiệu của các cửa hàng lâu đời.",
+            "en": "My hobby is photographing the town. On days off I take my camera for a walk before breakfast. I especially like the signs on old shops."
+          }
         },
         {
-          "id": "l18_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Dạng từ điển của 来ます và します là gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 来る（くる）và する. Chú ý cách đọc thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Sửa 読みますことができます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 読むことができます。Trước こと dùng thể từ điển.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Dịch “Tôi biết viết tên bằng katakana”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • カタカナで名前を書くことができます。で nêu hệ chữ, を nêu nội dung viết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Nói hôm qua đã không thể đi học.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日は学校に行くことができませんでした。Chia đuôi できる ở quá khứ phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Hỏi có thể đặt chỗ qua mạng không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • インターネットで予約することができますか。で nêu phương tiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Hỏi xin phép dùng máy tính của bạn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • パソコンを使ってもいいですか。Đây là hỏi sự đồng ý, khác với hỏi kỹ năng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Nói sở thích là chụp ảnh hoa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 趣味は花の写真を撮ることです。Chuyển cả cụm thành danh từ với こと.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Sửa 趣味は泳ぎます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 趣味は泳ぐことです。Sau は cần cụm nêu hoạt động như một sở thích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Hỏi bạn thích làm gì cuối tuần.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 週末は何をするのが好きですか。の danh từ hóa cụm hỏi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Chọn giữa 授業前に và 授業の前に theo mẫu danh từ bài này.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 授業の前に là mẫu đầy đủ. Dạng ghép 授業前（じゅぎょうまえ）cũng gặp trong thông báo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Dịch “ba năm trước”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 三年前に（さんねんまえに）. Không cần の sau khoảng thời gian.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Dịch “trước khi đến Nhật tôi đã học một năm”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 日本に来る前に一年間勉強しました。Mốc 来る ở dạng từ điển dù câu kết quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Đổi 寝る前に本を読みます sang てから.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 本を読んでから寝ます。Đọc sách vẫn diễn ra trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Người gọi đọc được gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ひらがな. Người ấy nói 漢字はまだです nên chưa đọc được chữ Hán.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Có bắt buộc biết chữ Hán để học lớp này không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Nhân viên trả lời 分からなくても大丈夫.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Aki thích gì và đang thấy khó việc gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Thích làm video du lịch, còn thấy khó khi thuyết minh bằng tiếng Nhật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Hai bạn dự định luyện khi nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 次の授業の前に. Trước buổi học tới, chưa có giờ cụ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Mỗi tuần học mấy buổi, tổng bao lâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hai buổi, mỗi buổi 90 phút nên tổng ba giờ. 一週間に二回、全部で三時間です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Muốn dự thính thứ Năm phải gọi chậm nhất khi nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 水曜日の午後五時までに. Hạn là năm giờ chiều ngày trước đó.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Ba tháng học mất bao nhiêu, chỉ tính học phí?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 六千円（ろくせんえん）. Hai nghìn nhân ba. Miễn phí chỉ áp dụng một lần dự thính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Thông báo có bắt buộc mua sách không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không nêu yêu cầu mua. Có thể mượn tại lớp. Không đủ căn cứ để nói được giữ luôn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l18_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết lời xin dự thính có nêu khả năng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ひらがなを読むことができます。木曜日に見学してもいいですか。Câu đầu nêu khả năng, câu sau xin phép.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "毎週水曜日の夜、電話で三十分ぐらい話しませんか。最初の十五分は日本語で、次の十五分はベトナム語で話しましょう。ベトナム語の発音のお手伝いもできます。",
+          "reading": "まいしゅうすいようびのよる、でんわでさんじゅっぷんぐらいはなしませんか。さいしょのじゅうごふんはにほんごで、つぎのじゅうごふんはベトナムごではなしましょう。ベトナムごのはつおんのおてつだいもできます。",
+          "translations": {
+            "vi": "Tối thứ Tư hằng tuần, mình nói chuyện qua điện thoại khoảng nửa tiếng nhé? Mười lăm phút đầu nói tiếng Nhật, mười lăm phút sau nói tiếng Việt. Mình cũng có thể giúp bạn luyện phát âm tiếng Việt.",
+            "en": "Shall we talk on the phone for half an hour every Wednesday evening? Let’s speak Japanese for the first fifteen minutes and Vietnamese for the next fifteen. I can help with Vietnamese pronunciation too."
+          }
         },
         {
           "id": "l18_84",

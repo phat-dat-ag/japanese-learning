@@ -497,6 +497,198 @@
           ]
         },
         {
+          "id": "condition",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Gốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nếu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Dù",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待ったら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待っても",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "泳ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳いだら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳いでも",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来たら（きたら）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ても（きても）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "したら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しても",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "降らない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "降らなかったら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "降らなくても",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "安い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "安かったら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "安くても",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "静か",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "静かだったら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "静かでも",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "日曜日",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日曜日だったら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日曜日でも",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l25_24",
           "type": "heading",
           "level": 2,
@@ -695,12 +887,48 @@
           ]
         },
         {
+          "id": "extra_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "花火は七時に始まる予定です (Theo lịch, bảy giờ bắt đầu bắn pháo hoa). 屋台では食べ物を買わないつもりです (Tôi định không mua đồ ăn ở quầy). Dùng 予定 cho lịch sự kiện, つもり cho ý định cá nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "七月二十日・三百二十円",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Đọc しちがつはつか và さんびゃくにじゅうえん. Khi kể chuyến đi, 行きます・行きません・行きました・行きませんでした tương ứng 行く・行かない・行った・行かなかった. 行った là ngoại lệ.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l25_34",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Chốt kế hoạch",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai bạn bàn chuyện đi hội. Người mở lời sẽ ra cửa đón bạn.",
               "marks": []
             }
           ]
@@ -756,6 +984,36 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "大雨だったら、ホールの入口でいい？",
+          "reading": "おおあめだったら、ホールのいりぐちでいい？",
+          "translations": {
+            "vi": "Nếu mưa to thì gặp ở cửa hội trường được không?",
+            "en": "If it pours, can we meet at the hall entrance?"
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "うん。五時にネットで確認しよう。",
+          "reading": "うん。ごじにネットでかくにんしよう。",
+          "translations": {
+            "vi": "Ừ. Năm giờ mình kiểm tra trên mạng nhé.",
+            "en": "Yes. Let’s check online at five."
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "分かった。じゃあ、また明日。",
+          "reading": "わかった。じゃあ、またあした。",
+          "translations": {
+            "vi": "Được rồi. Hẹn mai nhé.",
+            "en": "Okay. See you tomorrow."
+          }
+        },
+        {
           "id": "l25_40",
           "type": "paragraph",
           "inlines": [
@@ -772,6 +1030,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Hỏi ban tổ chức",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khách hỏi trước, nhân viên ban tổ chức trả lời. いらっしゃいますか ở đây là cách hỏi lịch sự “anh có đến không?”.",
               "marks": []
             }
           ]
@@ -824,6 +1092,36 @@
           "translations": {
             "vi": "Cảm ơn anh. Vậy tôi sẽ xem trước khi ra khỏi nhà.",
             "en": "Thank you. I’ll check before leaving home."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "音楽会にもいらっしゃいますか。",
+          "reading": "おんがくかいにもいらっしゃいますか。",
+          "translations": {
+            "vi": "Anh có đến nghe hòa nhạc nữa không ạ?",
+            "en": "Will you attend the concert too?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。大雨だったら、どこですか。",
+          "reading": "はい。おおあめだったら、どこですか。",
+          "translations": {
+            "vi": "Có ạ. Nếu mưa to thì tổ chức ở đâu?",
+            "en": "Yes. Where will it be if it rains heavily?"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "市民ホールです。六時からです。",
+          "reading": "しみんホールです。ろくじからです。",
+          "translations": {
+            "vi": "Ở hội trường thành phố, bắt đầu lúc sáu giờ ạ.",
+            "en": "At the civic hall starting at six."
           }
         },
         {
@@ -1055,607 +1353,53 @@
             {
               "text": "Bảng chỉ dùng cho bài tập. Cả ba người mua vé cùng giá. Giả sử thời gian đi bộ hai chiều bằng nhau, không tính thời gian xếp hàng. Chú ý giờ xuất phát khác thời lượng di chuyển.",
               "marks": []
+            },
+            {
+              "text": " A tới ga 17:35, đi bộ thêm 15 phút là 17:50. B chạy nhanh nhất (30 phút), đi lúc 17:10, tới hội trường 17:55, hợp với người bận tới 17 giờ. Ba vé khứ hồi giá 320 yên mỗi lượt hết 1.920 yên. Đổi lượt đi sang B tăng 540 yên. Rời lúc 20 giờ thì tới ga 20:15, phải chọn chuyến 20:40.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l25_60",
+          "id": "reading_three",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Ôn tích lũy • Viết, nói, đọc và tính",
+              "text": "Bài đọc 3 • Thư kể lại tối hội",
               "marks": []
             }
           ]
         },
         {
-          "id": "l25_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Viết cách đọc 七月二十日 và 三百二十円.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "アキさんへ。リンです。昨日は道を教えてくれてありがとう。駅に着いたら、出口に人が大勢いました。いつもの道は通ることができませんでしたが、アキさんの地図がとても役に立ちました。",
+          "reading": "アキさんへ。リンです。きのうはみちをおしえてくれてありがとう。えきについたら、でぐちにひとがおおぜいいました。いつものみちはとおることができませんでしたが、アキさんのちずがとてもやくにたちました。",
+          "translations": {
+            "vi": "Aki ơi, mình là Linh. Cảm ơn cậu hôm qua đã chỉ đường cho mình. Tới ga mình thấy rất đông người ở cửa ra. Không đi đường quen được nhưng bản đồ của cậu giúp mình nhiều lắm.",
+            "en": "Aki, this is Linh. Thanks for giving me directions yesterday. When I reached the station there was a crowd at the exit. My usual route was blocked but your map really helped."
+          }
         },
         {
-          "id": "l25_62",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "しちがつはつか、さんびゃくにじゅうえん。Ngày 20 có cách đọc riêng, 百 đổi âm sau 三.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "初めは屋台で何も買わないつもりでした。でも、広場に入ったら、いい匂いがしました。弟と二人で焼きそばを一つ買って、半分ずつ食べました。",
+          "reading": "はじめはやたいでなにもかわないつもりでした。でも、ひろばにはいったら、いいにおいがしました。おとうととふたりでやきそばをひとつかって、はんぶんずつたべました。",
+          "translations": {
+            "vi": "Lúc đầu mình định không mua gì ở các quầy. Nhưng vừa vào quảng trường đã thấy thơm quá. Hai chị em mua một phần mì xào, mỗi người ăn một nửa.",
+            "en": "At first I wasn’t planning to buy anything from the stalls. But when I entered the square something smelled wonderful. My brother and I bought one serving of fried noodles and shared it equally."
+          }
         },
         {
-          "id": "l25_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Viết katakana cho “hội trường” trong bài và giải thích dấu dài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_64",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "ホール。ー kéo dài âm オ thêm một nhịp. ル là nhịp cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đổi 待つ、泳ぐ、来る、する sang たら.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_66",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "待ったら、泳いだら、来たら（きたら）、したら。Đi qua dạng た rồi thêm ら.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Nói “nếu ngày mai không mưa”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_68",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "明日雨が降らなかったら。降らない đổi ない thành なかった rồi thêm ら.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Sửa 静かならったら theo mẫu bài này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_70",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "静かだったら。Tính từ な có dạng quá khứ thường là 静かだった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Dịch “nếu rẻ thì mua, dù đắt cũng muốn xem”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_72",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "安かったら買います。高くても見たいです。い thành かったら cho điều kiện, thành くても cho nhượng bộ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Dịch “dù là Chủ nhật vẫn làm việc”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_74",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "日曜日でも働きます。Danh từ dùng でも.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. So sánh 雨だったら行かない và 雨でも行く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_76",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Câu đầu hủy đi khi mưa. Câu thứ hai vẫn đi bất chấp mưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Kể “đến nơi thì bạn đã đợi sẵn”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_78",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "着いたら、友達はもう待っていました。Vế sau là trạng thái phát hiện lúc tới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nói “đến nơi nhắn cho mình nhé” với bạn và với khách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_80",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "着いたら連絡してね。着いたら連絡してください。Đổi phần cuối theo quan hệ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Chọn つもり hoặc 予定 cho lịch bắn pháo hoa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_82",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "花火は七時に始まる予定です。Đây là lịch sự kiện, không phải ý định của pháo hoa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Nêu dự định không mua đồ ăn tại quầy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_84",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "屋台では食べ物を買わないつもりです。Phủ định động từ trước つもり.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Chia 行く đủ bốn dạng lịch sự và thể thường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_86",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "行きます、行きません、行きました、行きませんでした tương ứng 行く、行かない、行った、行かなかった. Chú ý 行った là ngoại lệ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Kể đã từng mặc yukata và liệt kê hai hoạt động ở hội.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_88",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "浴衣を着たことがあります。祭りでは踊ったり、写真を撮ったりしました。Câu đầu nói trải nghiệm. Câu sau kể vài ví dụ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Nói “người đã cho tôi mượn ô là Aki”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_90",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "傘を貸してくれた人はアキさんです。Dùng くれた trong cụm bổ nghĩa 人.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_91",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Thuật lại thông tin nếu gió mạnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_92",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "係の人は風が強かったら花火だけ中止だと言いました。Giữ だけ và だ trước と vì 中止 là danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_93",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Nếu mưa nhẹ, người bạn đổi gì và giữ gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_94",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Đổi yukata sang đồ thường, vẫn đi lễ hội. Mưa nhỏ không đổi địa điểm trong thông báo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_95",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Khi nào và ở đâu có thông tin mới về pháo hoa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_96",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "午後五時、入口とネット。Nếu còn ở nhà thì kiểm tra trên mạng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_97",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Mưa to còn hoạt động nào, ở đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_98",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "六時から市民ホールで音楽会だけ。Không suy ra quầy ăn hay pháo hoa cũng chuyển vào hội trường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_99",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Từ ga đi qua quảng trường tới hội trường mất bao lâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_100",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "五分と十分で十五分です。Cộng hai chặng đi bộ nối tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_101",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Tàu nào chạy nhanh nhất và tàu nào tới ga sớm nhất?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_102",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "B chạy 30 phút, ngắn nhất. A đến lúc 17 giờ 35, sớm hơn B năm phút vì khởi hành trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_103",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Đi chuyến nào rẻ nhất mà vẫn đến hội trường trước 18 giờ khi mưa to?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_104",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "A. Đến ga 17 giờ 35, đi bộ 15 phút thành 17 giờ 50. C cùng giá nhưng đến hội trường 18 giờ 15.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Nếu chỉ có thể rời ga nhà sau 17 giờ và phải tới hội trường trước 18 giờ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_106",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Chọn B. Xuất phát 17 giờ 10, đến ga 17 giờ 40 rồi đến hội trường lúc 17 giờ 55. C quá muộn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Ba người đi chuyến A và về tàu thường hết bao nhiêu tiền tàu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_108",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "320 × 2 × 3 = 1.920 yên. Một người 640 yên khứ hồi. Vào cổng miễn phí.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. Đổi lượt đi sang B cho cả ba tốn thêm bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_110",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Mỗi người thêm 500 − 320 = 180 yên. Ba người thêm 540 yên, thành 2.460 yên cả đi và về.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. Nếu rời hội trường lúc 20 giờ, kịp chuyến nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_112",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Đi bộ 15 phút tới ga lúc 20 giờ 15. Đã lỡ chuyến 20 giờ 10, chọn 20 giờ 40.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. Viết lời rủ có điều kiện và nơi gặp dự phòng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_114",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "よかったら、一緒に行きませんか。大雨だったら、ホールの入口で会いましょう。Mở lời nhẹ và cho địa điểm cụ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. Nhắn cảm ơn người đã hướng dẫn và nói dự định về.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l25_116",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "道を教えてくれてありがとう。帰りは普通電車にするつもりだよ。Dùng くれて nhìn từ bên được giúp và つもり cho quyết định của mình.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "七時になっても花火は始まりませんでした。入口のお知らせを見たら、強い風で中止でした。残念でしたが、初めて弟と一緒に踊りました。来年も二人で行くつもりです。",
+          "reading": "しちじになってもはなびははじまりませんでした。いりぐちのおしらせをみたら、つよいかぜでちゅうしでした。ざんねんでしたが、はじめておとうとといっしょにおどりました。らいねんもふたりでいくつもりです。",
+          "translations": {
+            "vi": "Đã bảy giờ mà pháo hoa vẫn chưa bắt đầu. Đọc thông báo ở cửa vào mới biết màn pháo hoa bị hủy vì gió mạnh. Tiếc thật, nhưng lần đầu tiên mình được nhảy cùng em trai. Năm sau hai chị em định đi tiếp.",
+            "en": "Even at seven the fireworks hadn’t started. The entrance notice said they were cancelled because of strong winds. I was disappointed but danced with my brother for the first time. We plan to go together again next year."
+          }
         },
         {
           "id": "l25_117",
@@ -1673,7 +1417,7 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Không nhìn đáp án, đọc lại hai văn bản, chọn chuyến cho một người bận đến 17 giờ và nói lại số tiền bằng tiếng Nhật. Đổi sang kịch bản mưa to rồi kiểm tra giờ đến.",
+              "text": "Dựa vào hai văn bản đầu, chọn chuyến cho một người bận đến 17 giờ và nói lại số tiền bằng tiếng Nhật. Đổi sang kịch bản mưa to rồi kiểm tra giờ đến.",
               "marks": []
             }
           ]

@@ -588,6 +588,202 @@
           }
         },
         {
+          "id": "plain",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Khẳng định",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Phủ định",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Quá khứ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Quá khứ phủ định",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "来る（くる）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ない（こない）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来た（きた）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来なかった（こなかった）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "ある",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "なかった",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "いい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よくない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よかった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よくなかった",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "忙しい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忙しくない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忙しかった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忙しくなかった",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "暇だ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "暇じゃない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "暇だった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "暇じゃなかった",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "休みだ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みじゃない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みだった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みじゃなかった",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l20_20",
           "type": "heading",
           "level": 2,
@@ -674,6 +870,22 @@
           "inlines": [
             {
               "text": "の cuối câu ở đây hỏi lại hoàn cảnh, có thể gợi ngạc nhiên. Đừng hiểu mọi câu ない？ là hỏi phủ định. 一緒に食べない？ thường là lời mời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "まだ食べてないの？ — うん、まだ食べてない。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Vẫn chưa ăn à? — Ừ, chưa ăn. Nhắc lại vị ngữ giúp tránh hiểu ngược. 一緒にお茶を飲まない？ lại là lời mời đi uống trà.",
               "marks": []
             }
           ]
@@ -801,12 +1013,32 @@
           ]
         },
         {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "日曜日は休みだけど、予定がある (Chủ nhật được nghỉ nhưng mình có hẹn). Giữ だ sau danh từ trước けど. 今日は無理だけど、明日はどう？ (Nay mình không được, mai thì sao?) gợi một phương án khác.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l20_41",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Đổi nơi gặp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người ở cửa tây gọi trước. Người trên tàu rủ bạn vào tiệm bánh tránh mưa.",
               "marks": []
             }
           ]
@@ -872,11 +1104,31 @@
           }
         },
         {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "分かった。じゃあ、中で待ってるね。",
+          "reading": "わかった。じゃあ、なかでまってるね。",
+          "translations": {
+            "vi": "Ừ, mình đợi bên trong nhé.",
+            "en": "Okay, I’ll wait inside."
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "うん、あと五分で着くよ。",
+          "reading": "うん、あとごふんでつくよ。",
+          "translations": {
+            "vi": "Ừ, năm phút nữa mình tới.",
+            "en": "Okay, I’ll be there in five minutes."
+          }
+        },
+        {
           "id": "l20_48",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "待ってて rút từ 待っていて, yêu cầu tiếp tục đợi. 大丈夫 ở câu cuối là từ chối khéo vì người nói đã ăn, không phải đồng ý mua bánh.",
+              "text": "待ってて rút từ 待っていて, yêu cầu tiếp tục đợi. 大丈夫 trong lời từ chối bánh là từ chối khéo vì người nói đã ăn, không phải đồng ý mua bánh.",
               "marks": []
             }
           ]
@@ -888,6 +1140,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Xin lùi cuộc họp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nhân viên gọi trưởng phòng, báo trễ và nhận việc thông báo giờ mới cho cả nhóm.",
               "marks": []
             }
           ]
@@ -940,6 +1202,36 @@
           "translations": {
             "vi": "Vâng ạ. Em sẽ báo ngay.",
             "en": "Understood. I’ll let them know right away."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "会議室は大丈夫ですか。",
+          "reading": "かいぎしつはだいじょうぶですか。",
+          "translations": {
+            "vi": "Phòng họp vẫn dùng được chứ?",
+            "en": "Is the meeting room still available?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい、十二時まで予約しています。",
+          "reading": "はい、じゅうにじまでよやくしています。",
+          "translations": {
+            "vi": "Vâng, em đã đặt đến mười hai giờ.",
+            "en": "Yes, I’ve booked it until noon."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "では、部屋はそのままでお願いします。",
+          "reading": "では、へやはそのままでおねがいします。",
+          "translations": {
+            "vi": "Vậy giữ nguyên phòng nhé.",
+            "en": "Then please keep the same room."
           }
         },
         {
@@ -1020,520 +1312,60 @@
             {
               "text": "だった ở đây gợi vừa nhớ ra vị trí quán. Không có dấu hiệu quán đã chuyển đi. Khi đọc tin đổi lịch, theo dõi riêng giờ, nơi và việc chưa xong.",
               "marks": []
+            },
+            {
+              "text": " Từ đề xuất 18 giờ ở cửa đông, hai bạn chốt 19 giờ ở cửa tây vì Aki còn làm và quán gần cửa tây. Chưa có xác nhận đặt chỗ. Với khách, có thể nói 金曜日の午後七時に駅の西口でお待ちします (Tôi xin đợi quý khách ở cửa tây nhà ga lúc bảy giờ tối thứ Sáu). お待ちします là cách nói khiêm nhường.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l20_63",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Thực hành và giải đáp",
+              "text": "Bài đọc 2 • Nhật ký của người phụ trách buổi họp lớp",
               "marks": []
             }
           ]
         },
         {
-          "id": "l20_64",
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "昨日は久しぶりに高校の友達と会った。私は店の予約をした。集合は六時だったけど、五時半に店から電話があった。予約は六人だったのに、テーブルには椅子が四つしかなかった。",
+          "reading": "きのうはひさしぶりにこうこうのともだちとあった。わたしはみせのよやくをした。しゅうごうはろくじだったけど、ごじはんにみせからでんわがあった。よやくはろくにんだったのに、テーブルにはいすがよっつしかなかった。",
+          "translations": {
+            "vi": "Hôm qua lâu lắm rồi mình mới gặp lại bạn cấp ba. Mình phụ trách đặt bàn. Hẹn sáu giờ nhưng năm rưỡi quán gọi tới. Mình đặt cho sáu người mà bàn chỉ có bốn ghế.",
+            "en": "Yesterday I saw my high school friends after a long time. I booked the restaurant. We were meeting at six but the restaurant called at five thirty. I’d booked for six but there were only four chairs at the table."
+          }
+        },
+        {
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "店の人には「六人で一緒に座りたいです。ほかの席はありますか」と聞いた。二階の広い席は六時半から使うことができた。",
+          "reading": "みせのひとには「ろくにんでいっしょにすわりたいです。ほかのせきはありますか」ときいた。にかいのひろいせきはろくじはんからつかうことができた。",
+          "translations": {
+            "vi": "Mình hỏi nhân viên “Chúng tôi muốn ngồi cả sáu người cùng nhau. Quán còn chỗ khác không ạ?” Từ sáu rưỡi có thể dùng bàn rộng trên tầng hai.",
+            "en": "I asked the staff, “We’d like to sit together, all six of us. Do you have another table?” A larger table upstairs was available from six thirty."
+          }
+        },
+        {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "すぐに友達に「ごめん、店は六時半からだって。先に駅でお茶しない？」と送った。五人からすぐ返事が来た。みんな、もう駅の喫茶店にいた。私だけまだ会社だった。",
+          "reading": "すぐにともだちに「ごめん、みせはろくじはんからだって。さきにえきでおちゃしない？」とおくった。ごにんからすぐへんじがきた。みんな、もうえきのきっさてんにいた。わたしだけまだかいしゃだった。",
+          "translations": {
+            "vi": "Mình nhắn ngay cho nhóm “Xin lỗi nhé, quán bảo sáu rưỡi mới có bàn. Đi uống trà ở ga trước không?” Cả năm người trả lời ngay. Ai cũng đã ở quán cà phê trong ga rồi. Chỉ mình còn ở công ty.",
+            "en": "I texted the group, “Sorry, the restaurant says six thirty. Shall we have tea at the station first?” All five replied immediately. Everyone was already at the station café. Only I was still at work."
+          }
+        },
+        {
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "1. Đổi 行きませんでした sang thể thường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_65",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "行かなかった。Đổi 行かない sang quá khứ, không thêm だった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Viết đủ bốn thể thường của 来る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_67",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "来る（くる）、来ない（こない）、来た（きた）、来なかった（こなかった）. Âm gốc thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đổi 昨日は時間がありませんでした.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_69",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日は時間がなかった。Phủ định của ある là ない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Sửa 忙しいだよ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_71",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "忙しいよ。Tính từ い tự kết thúc vị ngữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Kể thân mật rằng phim hôm qua không hay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_73",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日の映画はよくなかった。いい đổi sang gốc よ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Đổi 昨日は暇ではありませんでした.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_75",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日は暇じゃなかった。暇 là tính từ な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Nói lịch sự “Hôm qua không phải ngày nghỉ”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_77",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日は休みではありませんでした。休み là danh từ nên dùng phủ định của です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Hỏi bạn có rảnh ngày mai không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_79",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "明日、暇？ Lên giọng, bỏ だ trong câu hỏi thân mật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Bạn hỏi まだ食べてないの？ Hãy xác nhận mình chưa ăn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_81",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "うん、まだ食べてない。Lặp vị ngữ để tránh hiểu sai câu phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Rủ bạn uống trà bằng câu phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_83",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "一緒にお茶を飲まない？ Đây là lời mời, không mặc định bạn không uống trà.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Viết đầy đủ 今、何してる？ theo lối lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_85",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "今、何をしていますか。Khôi phục を, い và đuôi hỏi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Sửa 日曜日は休みけど、予定がある.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_87",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "日曜日は休みだけど、予定がある。Danh từ khẳng định cần だ trước けど.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Từ chối hôm nay, đề nghị mai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_89",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "今日は無理だけど、明日はどう？ Nêu lựa chọn khác để người nghe trả lời.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Đổi もう資料を送りましたか sang lời bạn thân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_91",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "もう資料送った？ Có thể bỏ を vì 送る làm quan hệ rõ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Nơi gặp cuối cùng ở hội thoại đầu là đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_93",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "駅の中のパン屋. Cửa tây là chỗ người bạn đang đứng trước khi mưa lớn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_94",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Vì sao người trên tàu không cần bánh?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_95",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "朝ご飯をもう食べたから。Lý do đứng trước から.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Cuộc họp lùi bao nhiêu phút và ai sẽ báo?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_97",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Ba mươi phút, từ 10 giờ sang 10 giờ 30. Người gọi nhận việc qua すぐに連絡します.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_98",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Tóm tắt giờ và chỗ hẹn ban đầu trong chuỗi tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_99",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "金曜日の六時、東口。Đó là đề nghị đầu tiên, chưa được chốt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Giờ và nơi cuối cùng là gì? Vì sao đổi từng chi tiết?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_101",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "金曜の夜七時、西口。Aki còn làm lúc sáu giờ, còn quán gần cửa tây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Có thể khẳng định đã đặt bàn thành công không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_103",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Chưa. まだ cho biết chưa đặt, 電話する mới là dự định gọi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Viết lại lời xác nhận giờ và nơi với cấp trên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_105",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "金曜日の午後七時に駅の西口でお待ちします。お待ちします là cách nói khiêm nhường của 待ちます, bổ sung dùng trong công việc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Ôn 16–19. Nói với bạn rằng sau khi họp xong không cần quay lại công ty.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_107",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "会議が終わってから、会社に戻らなくてもいいよ。てから nêu thứ tự, なくてもいい bỏ nghĩa vụ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Hỏi thân mật bạn từng đặt chỗ trên mạng chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_109",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "ネットで予約したことがある？ Giữ した trước こと, đổi ありますか sang ある với giọng hỏi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Nói lịch sự là có thể đổi giờ qua điện thoại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l20_111",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "電話で時間を変えることができます。Giữ dạng từ điển 変える trong cụm chỉ khả năng.",
+              "text": "だったのに diễn tả điều trái dự tính. Cùng một người dùng です・ます với nhân viên, dùng お茶しない？ để rủ bạn và viết nhật ký bằng thể thường.",
               "marks": []
             }
           ]

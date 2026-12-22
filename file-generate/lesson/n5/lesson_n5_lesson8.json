@@ -438,6 +438,118 @@
                   "marks": []
                 }
               ]
+            ],
+            [
+              [
+                {
+                  "text": "軽いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "軽くないです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "かるくないです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không nhẹ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "薄いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "薄くないです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "うすくないです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không mỏng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "暖かいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "暖かくないです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "あたたかくないです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không ấm",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "明るいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "明るくないです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "あかるくないです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không sáng",
+                  "marks": []
+                }
+              ]
             ]
           ]
         },
@@ -640,6 +752,32 @@
           ]
         },
         {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "高くないです và 高くありません đều dùng 高く. Với きれい, dùng きれいじゃないです hoặc きれいではありません. Trước danh từ có thể dùng 丈夫じゃない靴 (giày không bền).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "丈夫です・丈夫な靴・大きい靴",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • な nối 丈夫 với 靴, không đứng trước です. 大きい giữ い. Với かわいい chỉ đổi い cuối thành くない để có かわいくない.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l8_26",
           "type": "heading",
           "level": 2,
@@ -706,6 +844,16 @@
           "inlines": [
             {
               "text": "Mở rộng. 軽くて nối đặc điểm nhẹ với đặc điểm thứ hai. 動きやすい là dễ cử động. Nếu mới bắt đầu, chỉ cần trả lời 軽い服が好きです. Bài 16 sẽ hướng dẫn nối các đặc điểm thành câu dài hơn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "このシャツはどうですか (Áo này thế nào?) hỏi nhận xét. どんなシャツが好きですか (Bạn thích kiểu áo nào?) hỏi đặc điểm. どのシャツがミンさんのですか (Áo nào là của Minh?) yêu cầu chọn một chiếc cụ thể.",
               "marks": []
             }
           ]
@@ -1047,6 +1195,36 @@
           }
         },
         {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "試着してもいいですか。",
+          "reading": "しちゃくしてもいいですか。",
+          "translations": {
+            "vi": "Tôi thử được không ạ?",
+            "en": "May I try it on?"
+          }
+        },
+        {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "はい。試着室はあちらです。",
+          "reading": "はい。しちゃくしつはあちらです。",
+          "translations": {
+            "vi": "Vâng, phòng thử ở đằng kia ạ.",
+            "en": "Yes, the fitting room is over there."
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "translations": {
+            "vi": "Cảm ơn chị.",
+            "en": "Thank you."
+          }
+        },
+        {
           "id": "l8_51",
           "type": "paragraph",
           "inlines": [
@@ -1125,6 +1303,36 @@
           "translations": {
             "vi": "À, đôi này vừa rồi. Tôi lấy đôi này.",
             "en": "Oh, these fit just right. I’ll take them."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "今、履いて帰りますか。",
+          "reading": "いま、はいてかえりますか。",
+          "translations": {
+            "vi": "Chị muốn đi đôi này về luôn không ạ?",
+            "en": "Would you like to wear them home?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "いいえ、箱に入れてください。",
+          "reading": "いいえ、はこにいれてください。",
+          "translations": {
+            "vi": "Không, cho vào hộp giúp tôi nhé.",
+            "en": "No, please put them in the box."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "かしこまりました。",
+          "reading": "かしこまりました。",
+          "translations": {
+            "vi": "Dạ vâng ạ.",
+            "en": "Certainly."
           }
         },
         {
@@ -1295,400 +1503,60 @@
             {
               "text": "枚 là cách đếm đồ mỏng, phẳng như sơ mi. Đọc 一枚 là いちまい và 二枚 là にまい. Trong bảng, các tính từ đứng một mình như nhãn nên 丈夫 không cần な cho tới khi ghép với danh từ.",
               "marks": []
+            },
+            {
+              "text": " Mẫu C màu xanh nên không phù hợp. Mua A và B hết 3.000 yên, còn lại 2.000 trong ngân sách 5.000 yên. Hai chiếc A chỉ hết 2.400 yên nếu còn đủ hàng.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l8_66",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập • Che phần lời giải",
+              "text": "Bài đọc 2 • Nhận xét sau một tháng mặc áo khoác",
               "marks": []
             }
           ]
         },
         {
-          "id": "l8_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Ghép 新しい và 服, sau đó dịch.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 新しい服 là quần áo mới. Đặt tính từ trước danh từ và giữ い.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "先月、駅の近くの小さい店でコートを買いました。店はあまり明るくないです。店では黒に見えましたが、外では濃い青です。",
+          "reading": "せんげつ、えきのちかくのちいさいみせでコートをかいました。みせはあまりあかるくないです。みせではくろにみえましたが、そとではこいあおです。",
+          "translations": {
+            "vi": "Tháng trước mình mua áo khoác ở một cửa hàng nhỏ gần ga. Trong tiệm không sáng lắm. Ở đó áo trông như màu đen, nhưng ra ngoài thì là màu xanh đậm.",
+            "en": "Last month I bought a coat at a small shop near the station. The shop isn’t very bright. The coat looked black inside but it’s dark blue outdoors."
+          }
         },
         {
-          "id": "l8_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Ghép 静か và 店.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 静かな店. Trước danh từ, 静か thuộc nhóm な.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "このコートは厚くないです。でも、とても暖かいです。毎朝、駅まで二十分歩きます。軽いですから、歩くときも楽です。",
+          "reading": "このコートはあつくないです。でも、とてもあたたかいです。まいあさ、えきまでにじゅっぷんあるきます。かるいですから、あるくときもらくです。",
+          "translations": {
+            "vi": "Áo không dày nhưng rất ấm. Sáng nào mình cũng đi bộ hai mươi phút ra ga. Áo nhẹ nên đi bộ cũng thoải mái.",
+            "en": "The coat isn’t thick but it’s very warm. I walk twenty minutes to the station every morning. It’s light, so it’s comfortable to walk in."
+          }
         },
         {
-          "id": "l8_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Vì sao きれい không biến thành きれくない?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • きれい thuộc nhóm な. Phủ định là きれいじゃないです hoặc きれいではありません.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "一つだけ残念です。ポケットが小さいです。財布は入りますが、手帳は入りません。",
+          "reading": "ひとつだけざんねんです。ポケットがちいさいです。さいふははいりますが、てちょうははいりません。",
+          "translations": {
+            "vi": "Chỉ tiếc một điều là túi áo nhỏ. Ví thì vừa nhưng sổ tay thì không.",
+            "en": "My only disappointment is the small pockets. My wallet fits but my planner doesn’t."
+          }
         },
         {
-          "id": "l8_70",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Sửa このかばんは丈夫なです。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このかばんは丈夫です。Không đặt な trước です ở câu khẳng định này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Sửa 大きいな靴.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 大きい靴. 大きい đã có đuôi い, không thêm な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Đổi かわいいです sang phủ định.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • かわいくないです。Chỉ thay い cuối, giữ lại い trước đó.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Nói “Chất lượng không tốt” với 質 (しつ).",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 質はよくないです。Đổi いい theo thân よ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Phủ định 高い theo hai cách lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 高くないです và 高くありません. Cả hai đều dùng thân 高く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Dịch “đôi giày không bền”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 丈夫じゃない靴. Đặt cả dạng phủ định trước 靴.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nói “Màu này không sáng lắm”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • この色はあまり明るくないです。あまり đi với phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Bạn muốn biết bạn mình nghĩ gì về chiếc áo đang cầm. Hỏi thế nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このシャツはどうですか。どう hỏi nhận xét.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Bạn chưa chọn áo nào và muốn biết bạn mình thích loại nào.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どんなシャツが好きですか。どんな hỏi đặc điểm của loại áo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Có ba chiếc áo ngay trước mặt. Hỏi chiếc nào là của Minh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どのシャツがミンさんのですか。どの chỉ lựa chọn cụ thể trong nhóm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Chọn động từ cho シャツ, 靴, 帽子 và 眼鏡.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • シャツを着る, 靴を履く, 帽子をかぶる, 眼鏡をかける. Ghi nhớ theo vị trí trên cơ thể.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Đọc 着ます và 切ります. Mẫu nào dùng khi mặc áo?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • きます và きります. 着ます dùng khi mặc, 切ります dùng khi cắt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Xin phép thử đồ ở cửa hàng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 試着してもいいですか。Đây là cách hỏi trước khi thử.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Tại sao Linh quan tâm đến độ bền?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 毎日洗いますから cho biết cô giặt áo hằng ngày. から sau mệnh đề nêu lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Giải thích tại sao nói 丈夫なの mà không nói 丈夫の.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • の thay cho chiếc áo, còn 丈夫 cần な để nối với thành phần thay danh từ ấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Yui cần cỡ nhỏ hơn hay lớn hơn? Trích từ chứng minh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Lớn hơn. きつい là chật, もう一つ大きいサイズ là cỡ lớn hơn một số.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Từ nào xác nhận đôi thứ hai vừa chân?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ちょうどいいです。Câu sau これにします cho biết Yui quyết định mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Vì sao mẫu C không hợp để đi làm dù có hai ưu điểm?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • C có màu xanh lam. Nơi làm việc yêu cầu áo trắng. Giá và độ bền chưa đủ để chọn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Tính số tiền còn lại nếu đưa 5.000 yên mua A và B.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 5.000 − 1.200 − 1.800 = 2.000 yên, 二千円 (にせんえん).",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Nếu chỉ có 2.500 yên và cần hai áo trắng, có cách nào mua đủ không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Nếu cửa hàng còn hai chiếc A, có thể mua hai chiếc với 2.400 yên. Còn 100 yên nhưng không có mẫu bền B.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l8_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Từ chối mua ngay sau khi thử mà không chê sản phẩm.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ありがとうございます。少し考えます。Cảm ơn rồi xin thêm thời gian suy nghĩ.",
+              "text": "黒に見えました（くろにみえました）nghĩa là trông có vẻ đen. 濃い青（こいあお）là xanh đậm. 入ります（はいります）ở đây là để vừa.",
               "marks": []
             }
           ]

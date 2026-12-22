@@ -388,6 +388,116 @@
                   "marks": []
                 }
               ]
+            ],
+            [
+              [
+                {
+                  "text": "Gần",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "近いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "近かったです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Xa",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遠いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遠かったです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Mạnh",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "強いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "強かったです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Yếu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "弱いです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "弱かったです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Mát",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "涼しいです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "涼しかったです",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ]
             ]
           ]
         },
@@ -620,6 +730,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "暑かった・熱かった・厚かった",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Cùng đọc あつかった nhưng lần lượt chỉ trời nóng, vật nóng và vật dày. Nước lạnh khi chạm vào là 冷たい. ホテルは静かではありませんでした nghĩa là khách sạn đã không yên tĩnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l12_27",
           "type": "heading",
           "level": 2,
@@ -803,12 +929,38 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "どちら・どちらも・一番",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • 夏と冬と、どちらが好きですか (Bạn thích hè hay đông hơn?) — どちらも好きです (Cả hai). 四季の中でどの季節が一番好きですか (Trong bốn mùa, bạn thích mùa nào nhất?) 四季 đọc しき, で chỉ phạm vi.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l12_45",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Sau chuyến đi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một người bạn hỏi về chuyến đi cuối tuần. Người vừa đi biển về cho bạn xem ảnh.",
               "marks": []
             }
           ]
@@ -874,6 +1026,26 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "どの写真が一番好きですか。",
+          "reading": "どのしゃしんがいちばんすきですか。",
+          "translations": {
+            "vi": "Bạn thích nhất tấm nào?",
+            "en": "Which photo do you like best?"
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "この白い雲の写真です。",
+          "reading": "このしろいくものしゃしんです。",
+          "translations": {
+            "vi": "Tấm có mây trắng này.",
+            "en": "This one with white clouds."
+          }
+        },
+        {
           "id": "l12_52",
           "type": "paragraph",
           "inlines": [
@@ -890,6 +1062,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Chọn lịch",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai bạn thân cùng xem dự báo. Người hỏi mở đầu cũng là người đọc dự báo thứ Bảy. 雨だって nghĩa là “nghe nói có mưa”.",
               "marks": []
             }
           ]
@@ -942,6 +1124,46 @@
           "translations": {
             "vi": "Ừ. Cùng xem dự báo thời tiết nào.",
             "en": "Sure. Let’s check the forecast."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "あ、土曜は一日中雨だって。",
+          "reading": "あ、どようはいちにちじゅうあめだって。",
+          "translations": {
+            "vi": "Ồ, dự báo thứ Bảy mưa cả ngày đấy.",
+            "en": "Oh, it says rain all day Saturday."
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "日曜は？",
+          "reading": "にちようは？",
+          "translations": {
+            "vi": "Còn Chủ nhật?",
+            "en": "What about Sunday?"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "晴れだよ。日曜にしない？",
+          "reading": "はれだよ。にちようにしない？",
+          "translations": {
+            "vi": "Trời nắng. Đi Chủ nhật nhé?",
+            "en": "Sunny. How about Sunday?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "うん、そうしよう。",
+          "reading": "うん、そうしよう。",
+          "translations": {
+            "vi": "Ừ, quyết vậy nhé.",
+            "en": "Yes, let’s do that."
           }
         },
         {
@@ -1088,400 +1310,60 @@
             {
               "text": "Đọc 二十八度 là にじゅうはちど. Khi nghe dự báo, tách nơi và ngày trước rồi mới ghi nhiệt độ. 曇り là nhiều mây, chưa khẳng định có mưa.",
               "marks": []
+            },
+            {
+              "text": " Thứ Bảy, thị trấn ven biển nóng hơn 10 độ. Thị trấn miền núi chỉ 18 độ, thấp nhất bảng. Chủ nhật ở vùng núi có nắng, gió nhẹ. Từ ga lúc 11:40, đi bộ 15 phút thì đến hồ khoảng 11:55.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l12_68",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập có lời giải",
+              "text": "Bài đọc 2 • Hai lần đến cùng một hồ",
               "marks": []
             }
           ]
         },
         {
-          "id": "l12_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đổi 晴れです thành quá khứ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 晴れでした。晴れ là danh từ nên thay です bằng でした.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "去年の夏、家族と山の湖に行きました。町はとても暑かったです。でも、湖の近くは涼しかったです。水は冷たくて、あまり長く泳ぎませんでした。",
+          "reading": "きょねんのなつ、かぞくとやまのみずうみにいきました。まちはとてもあつかったです。でも、みずうみのちかくはすずしかったです。みずはつめたくて、あまりながくおよぎませんでした。",
+          "translations": {
+            "vi": "Hè năm ngoái mình cùng gia đình đến một hồ trên núi. Trong thị trấn nóng lắm, nhưng bên hồ lại mát. Nước lạnh nên mình chỉ bơi một lát.",
+            "en": "Last summer I went to a mountain lake with my family. The town was very hot but it was cool by the lake. The water was cold so I didn’t swim for long."
+          }
         },
         {
-          "id": "l12_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Phủ định quá khứ của 休みです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 休みじゃありませんでした。Dùng では thay じゃ nếu muốn trang trọng hơn.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "今年は秋に行きました。夏より人が少なかったです。ホテルも静かでした。朝、窓から赤い山と青い空が見えました。",
+          "reading": "ことしはあきにいきました。なつよりひとがすくなかったです。ホテルもしずかでした。あさ、まどからあかいやまとあおいそらがみえました。",
+          "translations": {
+            "vi": "Năm nay mình đi vào mùa thu. Khách ít hơn mùa hè. Khách sạn cũng yên tĩnh. Buổi sáng, từ cửa sổ mình thấy núi đỏ rực và trời xanh.",
+            "en": "This year I went in autumn. There were fewer people than in summer. The hotel was quiet too. In the morning I could see red mountains and blue sky from the window."
+          }
         },
         {
-          "id": "l12_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Sửa きれいかったです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • きれいでした。きれい thuộc nhóm な dù kết thúc bằng い.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "弟は泳ぐのが好きですから、夏のほうがいいそうです。私は秋の朝の散歩が一番楽しかったです。",
+          "reading": "おとうとはおよぐのがすきですから、なつのほうがいいそうです。わたしはあきのあさのさんぽがいちばんたのしかったです。",
+          "translations": {
+            "vi": "Em trai mình thích bơi nên em bảo đi mùa hè thích hơn. Với mình, vui nhất là đi dạo vào buổi sáng mùa thu.",
+            "en": "My brother likes swimming so he says he prefers summer. I enjoyed walking on autumn mornings most."
+          }
         },
         {
-          "id": "l12_72",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Dịch “Khách sạn không yên tĩnh” về chuyến đã qua.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ホテルは静かではありませんでした。Bỏ な trước vị ngữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Chia 涼しい sang quá khứ khẳng định và phủ định.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 涼しかったです／涼しくなかったです. Bỏ い rồi gắn đuôi phù hợp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Sửa いいかったです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • よかったです。いい dùng gốc よ khi chia.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Hôm qua trời nóng, trà nóng, sách dày. Chọn ba chữ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 暑かった、熱かった、厚かった. Cùng đọc あつかった nhưng chỉ ba thuộc tính khác nhau.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Chọn 寒い hoặc 冷たい cho nước hồ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 湖の水は冷たいです。Nói về nhiệt độ nước khi chạm vào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Dịch “Hôm nay lạnh hơn hôm qua”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 今日は昨日より寒いです。昨日 đặt trước より làm mốc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Đảo cách nói 山は海より近いです để giữ nghĩa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 海は山より遠いです。Đổi mốc đồng thời đổi gần thành xa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Hỏi thích mùa hè hay mùa đông.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 夏と冬と、どちらが好きですか。Dùng どちら cho hai phương án.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Trả lời thích cả hai.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どちらも好きです。も gom cả hai lựa chọn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Hỏi mùa thích nhất.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 四季の中でどの季節が一番好きですか。四季（しき）là bốn mùa. で đánh dấu phạm vi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Sửa câu hỏi về ba món trước mặt dùng どちら.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どれが一番おいしいですか。どれ hợp với từ ba lựa chọn trở lên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Khi nào người trong hội thoại đầu đi biển?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 日曜日です。Thứ Bảy mưa suốt, đến Chủ nhật mới đi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Người ấy có bơi không? Nêu bằng chứng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. 風が強かったですから、写真だけ撮りました giới hạn hoạt động ở chụp ảnh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Trong hội thoại hai, đến núi mất bao lâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 電車で一時間です。Một tiếng đi tàu, khác với giờ tàu khởi hành 一時.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Đổi どっちがいい？ thành lời hỏi lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どちらがいいですか。Đổi từ hỏi và khôi phục ですか.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Theo bảng, thứ Bảy nơi nào nóng hơn bao nhiêu độ?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 海の町のほうが十度暑いです。Hai mươi tám trừ mười tám bằng mười.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Tại thị trấn ven biển, ngày nào mát hơn?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 日曜日のほうが涼しいです。Hai mươi bốn độ thấp hơn hai mươi tám độ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Trong bốn ô, ô nào có nhiệt độ thấp nhất?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 土曜日の山の町です。十八度 là mức thấp nhất trong bốn nhiệt độ cao nhất ngày.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Chọn ngày và nơi để nắng mà gió yếu.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 日曜日の山の町です。晴れ và 風が弱い cùng xuất hiện ở ô này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_91",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Xuống tàu lúc 11 giờ 40 rồi đi bộ ngay thì tới hồ lúc mấy giờ?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 十一時五十五分ごろです。Cộng mười lăm phút đi bộ với giờ đến ga.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l12_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết hai câu đánh giá chuyến đi có mưa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 雨でした。でも、旅行は楽しかったです。Danh từ và tính từ い có hai cách đánh dấu quá khứ.",
+              "text": "いいそうです ở đây thuật lại lời người khác, nghĩa là “nghe nói thích hơn”.",
               "marks": []
             }
           ]

@@ -295,6 +295,298 @@
           ]
         },
         {
+          "id": "past",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ điển",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể て",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể た",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "乗る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "乗って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "乗った",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待った",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "買う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "買った",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "飲む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲んで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲んだ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "遊ぶ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遊んで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遊んだ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "死ぬ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "死んで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "死んだ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "歩く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "歩いて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "歩いた",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "泳ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳いで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳いだ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "行く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行った",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "話す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話して",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話した",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "食べる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食べた",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来て（きて）",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来た（きた）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "して",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "した",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l19_12",
           "type": "heading",
           "level": 2,
@@ -443,6 +735,22 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "登ることがあります ↔ 登ったことがあります",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • 山に登ることがあります là thỉnh thoảng leo núi. 山に登ったことがあります là đã từng leo núi. まだ魚を釣ったことがありません (Tôi chưa từng câu cá) phủ định ở cuối.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l19_19",
           "type": "heading",
           "level": 2,
@@ -499,6 +807,22 @@
           "inlines": [
             {
               "text": "Câu có たり không cho biết chắc việc nào trước. Câu có てから đặt thứ tự rõ ràng. Tránh ghép 泳いだり、魚を釣りました khi định liệt kê hai ví dụ ngang nhau. Hãy nói 泳いだり、魚を釣ったりしました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "写真を撮ったり、散歩したりしました。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi đã làm những việc như chụp ảnh, đi dạo. しました cho biết quá khứ. 写真を撮ってから帰りました (Tôi chụp ảnh rồi về) mới xác định thứ tự.",
               "marks": []
             }
           ]
@@ -672,6 +996,16 @@
           ]
         },
         {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "暖かくなりました (đã ấm lên) • 静かになった (đã yên tĩnh hơn) • 体の調子がよくなりました (sức khỏe đã khá hơn, いい → よく) • 教師になりたいです (muốn trở thành giáo viên).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l19_32",
           "type": "heading",
           "level": 2,
@@ -723,12 +1057,32 @@
           ]
         },
         {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "登った後で (sau khi leo xong) vẫn dùng た dù kế hoạch ở tương lai. Với danh từ sự kiện, dùng 授業の後で và 授業の前に.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l19_37",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Chọn hoạt động ở trang trại",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người hướng dẫn hỏi Linh trước. Linh chọn chụp ảnh cùng ngựa và để dịp khác mới cưỡi.",
               "marks": []
             }
           ]
@@ -794,6 +1148,26 @@
           }
         },
         {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "分かりました。じゃ、ここに立ってください。",
+          "reading": "わかりました。じゃ、ここにたってください。",
+          "translations": {
+            "vi": "Được rồi. Linh đứng đây nhé.",
+            "en": "All right. Please stand here."
+          }
+        },
+        {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "はい。馬の顔も入りますか。",
+          "reading": "はい。うまのかおもはいりますか。",
+          "translations": {
+            "vi": "Vâng. Có thấy cả mặt ngựa trong ảnh không ạ?",
+            "en": "Sure. Will the horse’s face be in the picture too?"
+          }
+        },
+        {
           "id": "l19_44",
           "type": "paragraph",
           "inlines": [
@@ -810,6 +1184,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Gặp lại bạn ở bến xe",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người vừa về quê nhận xét trước. Bạn ở làng kể những thay đổi quanh bến xe.",
               "marks": []
             }
           ]
@@ -872,6 +1256,26 @@
           "translations": {
             "vi": "Còn chứ. Để đồ xong mình tới xem nhé.",
             "en": "Yes. Let’s go have a look after we drop off our bags."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "今もあそこで魚を釣ることがある？",
+          "reading": "いまもあそこでさかなをつることがある？",
+          "translations": {
+            "vi": "Giờ thỉnh thoảng cậu còn câu cá ở đó không?",
+            "en": "Do you still fish there sometimes?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "うん。先週も父と行ったよ。",
+          "reading": "うん。せんしゅうもちちといったよ。",
+          "translations": {
+            "vi": "Có. Tuần trước mình còn đi với bố đấy.",
+            "en": "Yes, I went with Dad just last week."
           }
         },
         {
@@ -962,520 +1366,60 @@
             {
               "text": "Bổ sung • 三年ぶりに nhấn mạnh khoảng cách giữa hai lần ghé thăm. 三年前に chỉ một mốc cách đây ba năm. きれいだった là dạng thân mật của きれいでした.",
               "marks": []
+            },
+            {
+              "text": " Ngày 10 tháng 8, người viết trở về sau ba năm. Chi tiết ảnh cũ gợi lý do hai bà cháu ra sông. Cây lớn lên nhưng nước sông vẫn như xưa. Không thể dựa vào たり để xác định việc nhặt đá có trước việc nghe chim.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l19_61",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập có lời giải",
+              "text": "Bài đọc 2 • Vườn rau trên mái trường",
               "marks": []
             }
           ]
         },
         {
-          "id": "l19_62",
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "町の中にある私たちの学校には、広い庭がありません。去年の春、先生と一緒に屋上に小さい畑を作りました。それまで、野菜を育てたことがある人はクラスに二人だけでした。",
+          "reading": "まちのなかにあるわたしたちのがっこうには、ひろいにわがありません。きょねんのはる、せんせいといっしょにおくじょうにちいさいはたけをつくりました。それまで、やさいをそだてたことがあるひとはクラスにふたりだけでした。",
+          "translations": {
+            "vi": "Trường mình ở trong phố, không có sân rộng. Mùa xuân năm ngoái, cả lớp cùng thầy làm một vườn rau nhỏ trên sân thượng. Trước đó trong lớp chỉ có hai bạn từng trồng rau.",
+            "en": "Our school in town has no large yard. Last spring we made a small garden on the roof with our teacher. Until then only two classmates had grown vegetables."
+          }
+        },
+        {
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "毎朝、授業の前に水をやったり、葉の裏の虫を取ったりしました。六月に小さい黄色い花が咲きました。しばらくして、緑のトマトが三つできました。",
+          "reading": "まいあさ、じゅぎょうのまえにみずをやったり、はのうらのむしをとったりしました。ろくがつにちいさいきいろいはながさきました。しばらくして、みどりのトマトがみっつできました。",
+          "translations": {
+            "vi": "Mỗi sáng trước giờ học, chúng mình làm những việc như tưới cây, bắt sâu dưới lá. Tháng sáu, những bông hoa vàng nhỏ xíu nở. Một thời gian sau cây ra ba quả cà chua xanh.",
+            "en": "Every morning before class we watered the plants and picked bugs off the undersides of leaves. Small yellow flowers appeared in June. A while later three green tomatoes grew."
+          }
+        },
+        {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "夏休みの前にやっと赤くなりました。収穫した後で、みんなで一つずつ重さを量りました。一番大きいトマトの写真は今も教室の壁にあります。",
+          "reading": "なつやすみのまえにやっとあかくなりました。しゅうかくしたあとで、みんなでひとつずつおもさをはかりました。いちばんおおきいトマトのしゃしんはいまもきょうしつのかべにあります。",
+          "translations": {
+            "vi": "Ngay trước kỳ nghỉ hè, cuối cùng cà chua cũng chín đỏ. Sau khi hái, cả lớp cùng cân từng quả. Ảnh quả lớn nhất giờ vẫn còn trên tường lớp học.",
+            "en": "They finally turned red before summer break. After harvesting them we weighed them one at a time. A photo of the largest still hangs on our classroom wall."
+          }
+        },
+        {
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "1. Đổi 買う、待つ、帰る sang thể た.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_63",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "買った、待った、帰った. Cả ba đuôi nhóm I đều chuyển thành った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Đổi 飲む、遊ぶ、死ぬ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_65",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "飲んだ、遊んだ、死んだ. Dùng んだ, không dùng んた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. So sánh 歩く、泳ぐ、行く.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_67",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "歩いた、泳いだ、行った. Âm hữu thanh ぐ cho いだ. 行く là ngoại lệ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Đổi 話す、食べる、来る、する.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_69",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "話した、食べた、来た（きた）、した. 来る đổi cả cách đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Sửa 馬に乗るたことがあります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_71",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "馬に乗ったことがあります。乗る thuộc nhóm I nên thay る bằng った.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Hỏi người mới quen đã từng tới làng này chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_73",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "この村に来たことがありますか。Dùng 来た khi đang ở làng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Trả lời chưa từng đi câu cá.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_75",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "まだ魚を釣ったことがありません。Giữ 釣った và phủ định あります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Dịch “Hôm qua tôi không xuống núi”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_77",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "昨日は山を下りませんでした。Đây là một ngày cụ thể nên dùng quá khứ phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Phân biệt 山に登ることがあります và 山に登ったことがあります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_79",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Câu đầu nói đôi lúc leo núi. Câu sau xác nhận đã từng leo núi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Sửa 泳いたり、走ったりします.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_81",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "泳いだり、走ったりします。泳ぐ đổi thành 泳いだ trước khi thêm り.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Kể hai việc ví dụ đã làm là chụp ảnh và đi dạo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_83",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "写真を撮ったり、散歩したりしました。しました ở cuối xác định quá khứ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Nói rõ đã chụp ảnh xong mới về.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_85",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "写真を撮ってから帰りました。てから cho biết trật tự, khác phép liệt kê.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Dịch “Trời đã ấm lên”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_87",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "暖かくなりました。Bỏ い của 暖かい rồi thêm くなりました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Sửa 村は静かくなった.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_89",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "村は静かになった。静か thuộc nhóm な nên dùng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Dịch “Sức khỏe của bà đã khá hơn”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_91",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "祖母は体の調子がよくなりました。いい dùng gốc よ. 調子 là tình trạng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Nói muốn trở thành giáo viên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_93",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "教師になりたいです。Danh từ đi với に, rồi đổi なる thành なりたい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_94",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Chọn 登る hay 登った trước 後で trong kế hoạch ngày mai.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_95",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "登った後で. Dù kế hoạch ở tương lai, việc leo đã xong tại mốc xét.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Viết “sau giờ học” và “trước giờ học”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_97",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "授業の後で、授業の前に. Danh từ sự kiện cần の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_98",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Linh đã quyết định cưỡi ngựa ngay chưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_99",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Chưa. また今度にします là để dịp khác, còn chụp ảnh thì đồng ý.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Hai người bạn sẽ làm gì trước khi đi xem cầu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_101",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "荷物を置きます。置いた後で đặt việc để hành lý làm mốc trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Nhân vật nhật ký trở lại sau bao lâu, vào ngày nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_103",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Sau ba năm, ngày 10 tháng 8. 三年ぶり không phải thời gian ở lại.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Vì sao hai bà cháu đến chỗ cũ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_105",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Bức ảnh cũ gợi lại nơi bên sông. Đây là suy luận từ việc xem ảnh và 同じ場所, không có lời giải thích trực tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Trong cảnh vật, điều gì đổi và điều gì vẫn như xưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_107",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "木は大きくなりました。川の水は昔と同じです。Cây lớn lên, nước sông vẫn lạnh và trong.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Có chắc họ nhặt đá trước khi nghe chim không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l19_109",
-          "type": "callout",
-          "variant": "tip",
-          "inlines": [
-            {
-              "text": "Không. たり chỉ nêu ví dụ. Chỉ có thể khẳng định lời nhờ chụp ảnh xảy ra trước khi về nhờ 帰る前に.",
+              "text": "屋上（おくじょう）là sân thượng. 収穫（しゅうかく）là thu hoạch. 重さを量る（おもさをはかる）là cân.",
               "marks": []
             }
           ]

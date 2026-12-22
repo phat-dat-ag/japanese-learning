@@ -219,6 +219,22 @@
           }
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "パソコンをつけて、メールを読みました。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi bật máy tính rồi đọc email. Đổi 読みました thành 読みます để nói thói quen hoặc kế hoạch, giữ nguyên つけて.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l16_12",
           "type": "heading",
           "level": 2,
@@ -458,6 +474,16 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "このプリンターはどうやって使いますか (Máy in này dùng thế nào?) hỏi cách làm. どうして印刷しますか (Vì sao cần in?) hỏi lý do. 開く trong ファイルを開く đọc là ひらく.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l16_26",
           "type": "heading",
           "level": 2,
@@ -691,6 +717,198 @@
           }
         },
         {
+          "id": "linking",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Loại",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Từ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Dạng nối",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "高い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "高くて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "大きい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "大きくて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "明るい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "明るくて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よくて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "静か",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "静かで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "便利",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "便利で",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "N",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日本人",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "日本人で",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "N",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "社員",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "社員で",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l16_34",
           "type": "heading",
           "level": 2,
@@ -752,12 +970,32 @@
           ]
         },
         {
+          "id": "extra_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "姉は髪が短いです (Chị tôi tóc ngắn) nêu tổng thể bằng は, bộ phận bằng が. このプリンターは古いですが、速いです (Máy in này cũ nhưng in nhanh) dùng が để nối hai ý trái ngược.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l16_40",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Mượn máy in",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nhân viên mới cần in tài liệu và hỏi một đồng nghiệp có kinh nghiệm.",
               "marks": []
             }
           ]
@@ -823,11 +1061,35 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "ありがとうございます。もう一度ボタンを押しますか。",
+          "reading": "ありがとうございます。もういちどボタンをおしますか。",
+          "translations": {
+            "vi": "Cảm ơn chị. Em bấm nút lần nữa à?",
+            "en": "Thanks. Should I press the button again?"
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "いいえ、もう印刷が始まりましたよ。",
+          "reading": "いいえ、もういんさつがはじまりましたよ。",
+          "translations": {
+            "vi": "Không, máy bắt đầu in rồi đấy.",
+            "en": "No, it’s already printing."
+          }
+        },
+        {
           "id": "l16_47",
           "type": "paragraph",
           "inlines": [
             {
               "text": "部（ぶ）đếm số bản trọn bộ. 一部（いちぶ）của tài liệu ba trang có thể cần ba tờ khi in một mặt. 部数（ぶすう）là số bộ, khác với số trang.",
+              "marks": []
+            },
+            {
+              "text": " 十部（じゅうぶ）in một mặt, ba trang mỗi bộ, cần 三十枚（さんじゅうまい）.",
               "marks": []
             }
           ]
@@ -839,6 +1101,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Tìm người nhận",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nhân viên mới hỏi người hướng dẫn. Sau khi nhận ra anh Hayashi, người hướng dẫn lưu ý anh ấy đang bận điện thoại. 直接（ちょくせつ）là trực tiếp.",
               "marks": []
             }
           ]
@@ -891,6 +1163,36 @@
           "translations": {
             "vi": "Tôi biết rồi. Cảm ơn ạ.",
             "en": "Got it. Thank you."
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "あ、林さんは今、電話中ですね。",
+          "reading": "あ、はやしさんはいま、でんわちゅうですね。",
+          "translations": {
+            "vi": "À, anh Hayashi đang nghe điện thoại nhỉ.",
+            "en": "Oh, Hayashi is on the phone."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "机に置いてもいいですか。",
+          "reading": "つくえにおいてもいいですか。",
+          "translations": {
+            "vi": "Em để trên bàn anh ấy được không ạ?",
+            "en": "May I leave it on his desk?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "いいえ、電話が終わってから直接渡してください。",
+          "reading": "いいえ、でんわがおわってからちょくせつわたしてください。",
+          "translations": {
+            "vi": "Không, em đợi anh ấy gọi xong rồi đưa tận tay nhé.",
+            "en": "No, please hand it to him directly after the call."
           }
         },
         {
@@ -961,403 +1263,63 @@
             {
               "text": "Hãy vạch hai cột việc cần có trước buổi họp và việc có thể làm sau. も cho biết tệp điện tử là phần bổ sung, còn từ から trong câu ba giờ chỉ lúc bắt đầu.",
               "marks": []
+            },
+            {
+              "text": " Họp lúc 15 giờ ở tầng hai vì phòng tầng một nhỏ và thiếu ghế. Phải in rồi đặt từng bộ lên bàn trước buổi họp. Riêng tệp có thể gửi sau.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l16_61",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Bài tập thực hành",
+              "text": "Bài đọc 2 • Bàn giao ca ở quầy tiếp đón",
               "marks": []
             }
           ]
         },
         {
-          "id": "l16_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Nối パソコンをつけます và メールを読みます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • パソコンをつけて、メールを読みます。Chỉ động từ cuối giữ ます.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "明日の午前中は私が受付をします。午後は田中さん、お願いします。昼休みは十二時から一時までです。一時に一階の受付に来てください。",
+          "reading": "あしたのごぜんちゅうはわたしがうけつけをします。ごごはたなかさん、おねがいします。ひるやすみはじゅうにじからいちじまでです。いちじにいっかいのうけつけにきてください。",
+          "translations": {
+            "vi": "Sáng mai tôi trực quầy tiếp đón. Buổi chiều nhờ chị Tanaka nhé. Giờ nghỉ trưa từ mười hai giờ đến một giờ. Chị đến quầy tầng một lúc một giờ giúp tôi.",
+            "en": "I’ll cover reception tomorrow morning. Tanaka, please take the afternoon. Lunch is from noon to one. Please come to the ground-floor desk at one."
+          }
         },
         {
-          "id": "l16_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Chuyển câu vừa nối thành quá khứ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • パソコンをつけて、メールを読みました。Chia cuối câu.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "まず、パソコンで予約のファイルを開いてください。お客様の名前と会社名を確認してから、営業の人に電話してください。",
+          "reading": "まず、パソコンでよやくのファイルをひらいてください。おきゃくさまのなまえとかいしゃめいをかくにんしてから、えいぎょうのひとにでんわしてください。",
+          "translations": {
+            "vi": "Trước tiên, chị mở tệp lịch hẹn trên máy tính. Sau khi xác nhận tên khách và tên công ty, chị gọi cho bên kinh doanh nhé.",
+            "en": "First open the appointment file on the computer. Check the visitor’s name and company before calling sales."
+          }
         },
         {
-          "id": "l16_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Dịch “Kiểm tra tên rồi mới gửi”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 名前を確認してから送ります。てから nhấn điều kiện về thứ tự.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "二時に林さんのお客様が三人来ます。いつもの部屋は狭くて、テーブルも小さいです。今日は二階の広い部屋を予約しました。",
+          "reading": "にじにはやしさんのおきゃくさまがさんにんきます。いつものへやはせまくて、テーブルもちいさいです。きょうはにかいのひろいへやをよやくしました。",
+          "translations": {
+            "vi": "Hai giờ có ba vị khách của anh Hayashi đến. Phòng thường dùng chật, bàn cũng nhỏ. Hôm nay tôi đã đặt phòng rộng trên tầng hai.",
+            "en": "Three visitors are coming to see Hayashi at two. The usual room is cramped and the table is small. Today I booked the larger room upstairs."
+          }
         },
         {
-          "id": "l16_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Sửa 読んてから.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 読んでから. 読む thuộc nhóm có đuôi む→んで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Phân tích 九時から働きます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • から đi sau thời điểm, nghĩa là bắt đầu làm lúc chín giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Hỏi cách dùng máy in.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このプリンターはどうやって使いますか。どうやって hỏi phương pháp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Muốn hỏi lý do thay cho cách làm thì dùng gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どうして. Ví dụ どうして印刷しますか hỏi lý do in.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Chọn cách đọc 開く trong ファイルを開く.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ひらく. Với tệp được mở chủ động, dùng ファイルをひらく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Nối 高い và 大きい để tả tòa nhà.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このビルは高くて、大きいです。高い bỏ い thêm くて.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Sửa 静かくて便利です.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 静かで便利です。静か thuộc nhóm な.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Đổi いい sang dạng nối.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • よくて. いい dùng gốc よ với nhiều dạng chia.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Nói đồng nghiệp là người Nhật và là giáo viên tiếng Anh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 同僚は日本人で、英語の先生です。で nối hai danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Mô tả chị có mái tóc ngắn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 姉は髪が短いです。は cho tổng thể và が cho tóc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Tả căn phòng có cửa sổ lớn, sáng sủa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • この部屋は窓が大きくて、明るいです。Nối đặc điểm bằng くて.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Muốn nói máy in cũ nhưng nhanh thì dùng gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このプリンターは古いですが、速いです。が làm rõ sự đối lập.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Hội thoại đầu cần in bao nhiêu bộ?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 十部（じゅうぶ）. Số bộ không phải số tờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Nếu mỗi bộ ba trang in một mặt, mười bộ cần bao nhiêu tờ?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 三十枚（さんじゅうまい）. Ba nhân mười, dùng 枚 cho tờ giấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Vì sao thao tác phải dừng lại?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 紙がありません。Hết giấy, cần lấy thêm ở kệ dưới.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Người nhận tài liệu thuộc bộ phận nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 営業の林さん. Anh Hayashi thuộc bộ phận kinh doanh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Dấu hiệu nào xác định người ấy?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Ngồi gần cửa sổ, áo trắng, cà vạt đỏ. Dùng cả vị trí lẫn trang phục.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Cuộc họp cuối cùng diễn ra ở đâu, lúc nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 二階の会議室で三時からです。Tầng một được nhắc đến để giải thích thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Vì sao không dùng phòng tầng một?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 小さくて、椅子が足りません。Phòng nhỏ, thiếu ghế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Có phải gửi tệp xong mới in không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. In rồi đặt từng bộ lên bàn. Tệp gửi sau họp cũng được.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l16_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết câu báo đã in, đặt lên bàn rồi gửi email.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 資料を印刷して、机に置いて、メールを送りました。Hai động từ đầu nối bằng て, cuối câu ở quá khứ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "最後に、五時にファイルを保存して、パソコンの電源を切ってください。鍵は私の机の上にお願いします。",
+          "reading": "さいごに、ごじにファイルをほぞんして、パソコンのでんげんをきってください。かぎはわたしのつくえのうえにおねがいします。",
+          "translations": {
+            "vi": "Cuối cùng, lúc năm giờ chị lưu tệp rồi tắt máy tính. Chị để chìa khóa trên bàn tôi nhé.",
+            "en": "Finally, at five save the file and turn off the computer. Please leave the key on my desk."
+          }
         },
         {
           "id": "l16_86",

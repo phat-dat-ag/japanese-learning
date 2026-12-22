@@ -1370,6 +1370,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "直すのに千円かかりました。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Sửa mất 1.000 yên. Dùng thể từ điển trước のに chỉ chi phí. 十分 trong 色を選ぶのに十分かかりました là じゅっぷん (mười phút), không phải じゅうぶん (đủ).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_17_63",
           "type": "heading",
           "level": 2,
@@ -1573,6 +1589,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "運ぶために買う・運べるように軽くする・運ぶのに便利",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Mua để mang đồ (ý định) • Làm nhẹ để có thể mang được (kết quả mong muốn) • Tiện cho việc vận chuyển (công dụng).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_17_70",
           "type": "heading",
           "level": 2,
@@ -1655,6 +1687,46 @@
           }
         },
         {
+          "id": "ex_77_0",
+          "type": "example",
+          "japanese": "何時に出られますか。",
+          "reading": "なんじにでられますか。",
+          "translations": {
+            "vi": "Mấy giờ anh đi được?",
+            "en": "When can you leave?"
+          }
+        },
+        {
+          "id": "ex_77_1",
+          "type": "example",
+          "japanese": "六時なら大丈夫です。",
+          "reading": "ろくじならだいじょうぶです。",
+          "translations": {
+            "vi": "Sáu giờ thì được.",
+            "en": "Six is fine."
+          }
+        },
+        {
+          "id": "ex_77_2",
+          "type": "example",
+          "japanese": "大きさを確かめるのに、パソコンが要りますね。",
+          "reading": "おおきさをたしかめるのに、パソコンがいりますね。",
+          "translations": {
+            "vi": "Phải có máy tính để thử kích thước nhỉ.",
+            "en": "We’ll need the laptop to check the fit."
+          }
+        },
+        {
+          "id": "ex_77_3",
+          "type": "example",
+          "japanese": "ええ、持っていきます。",
+          "reading": "ええ、もっていきます。",
+          "translations": {
+            "vi": "Ừ, tôi sẽ mang theo.",
+            "en": "Yes, I’ll bring it."
+          }
+        },
+        {
           "id": "n4_17_78",
           "type": "heading",
           "level": 3,
@@ -1726,6 +1798,46 @@
           }
         },
         {
+          "id": "ex_84_0",
+          "type": "example",
+          "japanese": "一度背負ってみてください。",
+          "reading": "いちどせおってみてください。",
+          "translations": {
+            "vi": "Anh thử đeo lên lưng xem.",
+            "en": "Try it on your back."
+          }
+        },
+        {
+          "id": "ex_84_1",
+          "type": "example",
+          "japanese": "肩のひもは短くできますか。",
+          "reading": "かたのひもはみじかくできますか。",
+          "translations": {
+            "vi": "Quai vai chỉnh ngắn lại được không?",
+            "en": "Can I shorten the straps?"
+          }
+        },
+        {
+          "id": "ex_84_2",
+          "type": "example",
+          "japanese": "はい、ここを引いてください。",
+          "reading": "はい、ここをひいてください。",
+          "translations": {
+            "vi": "Được, anh kéo chỗ này nhé.",
+            "en": "Yes, pull here."
+          }
+        },
+        {
+          "id": "ex_84_3",
+          "type": "example",
+          "japanese": "これなら階段も楽ですね。",
+          "reading": "これならかいだんもらくですね。",
+          "translations": {
+            "vi": "Thế này đi cầu thang cũng nhẹ nhàng.",
+            "en": "Stairs will be easy with this."
+          }
+        },
+        {
           "id": "n4_17_85",
           "type": "heading",
           "level": 3,
@@ -1794,6 +1906,46 @@
           "translations": {
             "vi": "Vậy có vẻ chị khỏi cần mua hộp rồi.",
             "en": "Then it looks like you won't need the case."
+          }
+        },
+        {
+          "id": "ex_91_0",
+          "type": "example",
+          "japanese": "切符もここに入れますか。",
+          "reading": "きっぷもここにいれますか。",
+          "translations": {
+            "vi": "Vé cũng để ở đây à?",
+            "en": "Tickets here too?"
+          }
+        },
+        {
+          "id": "ex_91_1",
+          "type": "example",
+          "japanese": "いえ、左のほうに入れます。",
+          "reading": "いえ、ひだりのほうにいれます。",
+          "translations": {
+            "vi": "Không, tôi để bên trái.",
+            "en": "No, on the left."
+          }
+        },
+        {
+          "id": "ex_91_2",
+          "type": "example",
+          "japanese": "どうしてですか。",
+          "reading": "どうしてですか。",
+          "translations": {
+            "vi": "Vì sao vậy?",
+            "en": "Why?"
+          }
+        },
+        {
+          "id": "ex_91_3",
+          "type": "example",
+          "japanese": "名刺と間違えないように、別々に入れておくんです。",
+          "reading": "めいしとまちがえないように、べつべつにいれておくんです。",
+          "translations": {
+            "vi": "Tôi để riêng để khỏi nhầm với danh thiếp.",
+            "en": "I keep them separate to avoid mixing them up with my cards."
           }
         },
         {
@@ -1959,6 +2111,26 @@
           }
         },
         {
+          "id": "ex_98_0",
+          "type": "example",
+          "japanese": "二つのポケットは深さが違います。右は名刺を入れるのにちょうどいい大きさです。左は少し深くて、長い切符を折らないで入れることができます。中の物が見えるように、裏には明るい色の布を使いました。",
+          "reading": "ふたつのポケットはふかさがちがいます。みぎはめいしをいれるのにちょうどいいおおきさです。ひだりはすこしふかくて、ながいきっぷをおらないでいれることができます。なかのものがみえるように、うらにはあかるいいろのぬのをつかいました。",
+          "translations": {
+            "vi": "Hai túi nhỏ có độ sâu khác nhau. Túi phải vừa để danh thiếp. Túi trái sâu hơn một chút, đủ đựng vé dài mà không phải gấp. Chúng tôi dùng vải lót sáng màu để dễ nhìn thấy đồ bên trong.",
+            "en": "The pockets differ in depth. The right fits business cards and the deeper left one holds long tickets unfolded. A bright lining makes the contents easy to see."
+          }
+        },
+        {
+          "id": "ex_98_1",
+          "type": "example",
+          "japanese": "大きさを比べるときは、外側の数字だけで決めないでください。毎日使う物が入るかどうか確かめるために、店では実際に荷物を入れて試すことができます。",
+          "reading": "おおきさをくらべるときは、そとがわのすうじだけできめないでください。まいにちつかうものがはいるかどうかたしかめるために、みせではじっさいにもつをいれてためすことができます。",
+          "translations": {
+            "vi": "Khi so kích thước, đừng chỉ dựa vào số đo bên ngoài. Tại cửa hàng, bạn có thể thử cho đồ vào để kiểm tra xem các vật dụng hằng ngày có vừa không.",
+            "en": "When comparing sizes don’t rely solely on external dimensions. You can try your belongings in the bags in store to check the fit."
+          }
+        },
+        {
           "id": "n4_17_99",
           "type": "heading",
           "level": 3,
@@ -1990,1501 +2162,28 @@
           }
         },
         {
+          "id": "ex_101_0",
+          "type": "example",
+          "japanese": "今回は駅から先方の事務所まで、途中で電車を二回乗り換えます。階段も多いので、切符を出すために毎回荷物を下ろさなくてもいいように、切符は手の届く所に入れておいてください。",
+          "reading": "こんかいはえきからせんぽうのじむしょまで、とちゅうででんしゃをにかいのりかえます。かいだんもおおいので、きっぷをだすためにまいかいにもつをおろさなくてもいいように、きっぷはてのとどくところにいれておいてください。",
+          "translations": {
+            "vi": "Lần này từ ga đến văn phòng đối tác phải đổi tàu hai lần. Đường có nhiều cầu thang, xin để vé trong tầm tay để khỏi phải đặt hành lý xuống mỗi lần lấy vé.",
+            "en": "We change trains twice between the station and our client’s office. There are many stairs, so keep your ticket within reach to avoid setting down your luggage each time."
+          }
+        },
+        {
+          "id": "ex_101_1",
+          "type": "example",
+          "japanese": "会議では最初に新しい商品を紹介します。写真はパソコンに保存してありますが、説明に使う見本は私が持っていきます。皆さんは印刷した資料と名刺を忘れないようにお願いします。",
+          "reading": "かいぎではさいしょにあたらしいしょうひんをしょうかいします。しゃしんはパソコンにほぞんしてありますが、せつめいにつかうみほんはわたしがもっていきます。みなさんはいんさつしたしりょうとめいしをわすれないようにおねがいします。",
+          "translations": {
+            "vi": "Đầu buổi họp chúng ta sẽ giới thiệu sản phẩm mới. Ảnh đã được lưu trong máy, còn hàng mẫu dùng để thuyết minh tôi sẽ mang theo. Mọi người nhớ mang tài liệu đã in và danh thiếp.",
+            "en": "We’ll open the meeting with the new product. The photos are saved on the computer and I’ll bring the sample. Remember the printed material and your business cards."
+          }
+        },
+        {
           "id": "n4_17_102",
           "type": "divider"
-        },
-        {
-          "id": "n4_17_103",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • mua đúng thứ cần dùng",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ghép 出張 và 軽い靴を買った bằng ",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "出張の",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "軽い靴を買った。Danh từ chỉ sự kiện cần の.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ghép 資料を運ぶ và 車を借りた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "資料を運ぶ",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "車を借りた。Dùng động từ từ điển vì cùng một người thuê để chở.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 買います",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "お金を貯めます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買う",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "お金を貯めます。Lịch sự đặt ở động từ cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch 母の",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "作りました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tôi làm cho mẹ. 母 là người hưởng lợi, bản thân câu không nói ai yêu cầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ため trong 台風のため、飛行機が飛びません có nghĩa gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì bão. Máy bay không cất cánh là hệ quả, không phải việc có chủ ý để tạo bão.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 取る và 入れる sang khả năng trước ",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "取れる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、入れられる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ". Nhóm I đổi sang hàng え, nhóm II thêm られる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 来る và する sang mẫu khả năng tương tự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "来られる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "（こられる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "）、できる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ". Đây là hai động từ bất quy tắc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nối 子どもにも分かる và やさしく説明した.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "子どもにも分かる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "、やさしく説明した。Trẻ hiểu là kết quả, người giải thích thực hiện biện pháp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi ghi chú để không quên”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "忘れない",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "メモしました。Trước ",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": " dùng phủ định thông thường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 遅れない",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "早く出る và 早く出る",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "している.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu nói đi sớm để khỏi muộn. Câu sau nói nỗ lực tạo thói quen đi sớm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn trợ từ trong 資料＿入る",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": "大きい袋を選ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "が vì 入る là tự động từ, giấy tờ là thứ bỏ vừa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lại với chủ thể tự mình cho tài liệu vào.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "資料を入れる",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "大きい袋を選ぶ。Dùng を với 入れる và nêu mục đích chủ động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Xếp 必要です・行く・",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "・海外へ・パスポートが.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "海外へ行く",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "パスポートが必要です。Đi nước ngoài là việc làm mốc đánh giá nhu cầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 準備",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " hay 準備に trước 時間がかかる.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "準備に. Nếu chuyển thành động từ thì 準備する",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": ".",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Tôi mất mười phút chọn màu”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "色を選ぶ",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "十分かかりました。十分 đọc じゅっぷん, quá khứ nằm ở かかりました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 直した",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "千円かかりました để chỉ riêng chi phí sửa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "直す",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "千円かかりました。Giữ dạng từ điển để nêu công việc tốn tiền.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hoàn thành これは何に使うんですか bằng 重さを量る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "重さを量る",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "使います。Người hỏi muốn biết công dụng của vật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 買う",
-              "marks": []
-            },
-            {
-              "text": "ために",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "貯める và 買う",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "必要だ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vế đầu nói hành động tiết kiệm nhằm mua. Vế sau đánh giá thứ cần cho việc mua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch この箱は軽い",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "丈夫だ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hộp này tuy nhẹ nhưng bền. Ở đây ",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": " nối tương phản vì theo sau tính từ và có hai đặc tính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói túi này hợp đi làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "このバッグは通勤に向いています。通勤 là danh từ, 向いている diễn tả phù hợp mục đích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 私は荷物が詰めます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私は荷物を詰めます。Người đóng đồ dùng を. Nếu hành lý chật kín thì 荷物が詰まっています.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 財布を持ち歩く và 机を持ち運ぶ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ví thường mang bên người khi đi lại. Bàn được di chuyển từ chỗ này sang chỗ khác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn chữ cho かわ trong かわの財布.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "革の財布. Da thuộc làm ví, khác 皮 của quả hoặc động vật, 川 là sông.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đọc 一泊二日 và giải thích số đêm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "いっぱくふつか. Một đêm lưu trú trong hai ngày, không phải hai đêm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chữ 税込 có yêu cầu cộng thuế nữa không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Giá trên nhãn bài này đã gồm thuế, dùng trực tiếp để tính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Vì sao không thể chỉ nhìn chiều ngang ngoài túi xanh?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ngoài rộng 34 cm nhưng ngăn trong chỉ 30 cm. Máy tính rộng 32 cm nên thiếu 2 cm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ngăn xanh còn thiếu ở chiều nào?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Cao theo chiều dọc 22 cm so với 23 cm cần thiết, thiếu 1 cm. Độ dày 3 cm đủ cho máy 2 cm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ngăn đen còn dư mỗi chiều bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ngang 34 trừ 32 còn 2 cm, dọc 24 trừ 23 còn 1 cm, dày 4 trừ 2 còn 2 cm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi từ túi xanh sang đen thêm bao nhiêu tiền và khối lượng?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thêm 1.500 yên và 200 gam. Cần so phần đánh đổi với lợi ích lấy máy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mua túi đen xong còn bao nhiêu trong ngân sách túi?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Còn 500 yên vì 8.000 trừ 7.500. Công tác phí là khoản riêng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tác dụng khóa kéo phía sau là gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "服を出さなくてもパソコンが取れる",
-              "marks": []
-            },
-            {
-              "text": "ように",
-              "marks": [
-                "underline"
-              ]
-            },
-            {
-              "text": ". Người dùng lấy máy được mà không dỡ đồ, đúng vấn đề của đồng nghiệp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chậm nhất mấy giờ phải bắt đầu in nếu không muốn trễ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "7 giờ 30. Mười phút in cộng năm phút xếp và mười lăm phút đi bộ là ba mươi phút. Email yêu cầu in rồi mới xếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Muốn có thêm mười phút dự phòng thì bắt đầu khi nào? Trả lời bằng tiếng Nhật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "七時二十分に印刷を始めます。Lùi thêm mười phút từ 7 giờ 30.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đề nghị thử đeo túi bằng mẫu bài 15.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "背負ってみてもいいですか。背負う đổi thành 背負って rồi thêm mẫu xin thử.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "35. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Giới thiệu túi đen bằng hai lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "黒いバッグならパソコンが入ります。それに、背負えるので乗り換えに便利です。Có thể đổi lý do thứ hai thành khóa phía sau, miễn dựa trên nhãn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "36. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đưa ra tình huống hợp túi xanh hơn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_17_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "書類だけを届ける",
-              "marks": []
-            },
-            {
-              "text": "のに",
-              "marks": [
-                "italic"
-              ]
-            },
-            {
-              "text": "、軽い青いバッグが便利です。Khi không phải mang máy, ưu thế nhẹ và rẻ có thể quan trọng hơn.",
-              "marks": []
-            }
-          ]
         },
         {
           "id": "n4_17_176",

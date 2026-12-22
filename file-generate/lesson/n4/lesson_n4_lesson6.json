@@ -1284,6 +1284,22 @@
           }
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "行く予定・面接の予定",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Sau động từ không thêm の. Sau danh từ dùng の. ことにしています nêu nguyên tắc cá nhân, ことになっています nêu quy định hoặc sắp xếp đã có.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_6_65",
           "type": "heading",
           "level": 3,
@@ -1447,6 +1463,198 @@
           "type": "divider"
         },
         {
+          "id": "volition",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Từ điển",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể ý chí",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "通う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "通おう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "働く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "働こう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "探す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "探そう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "選ぶ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "選ぼう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "戻る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "戻ろう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "決める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "決めよう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来よう（こよう）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "相談する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "相談しよう",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "n4_6_75",
           "type": "heading",
           "level": 2,
@@ -1525,6 +1733,46 @@
           "translations": {
             "vi": "Chưa. Tớ sẽ để đến khi xác nhận giờ làm đã.",
             "en": "Not yet. I'll wait until I've checked my work hours."
+          }
+        },
+        {
+          "id": "ex_82_0",
+          "type": "example",
+          "japanese": "夜の授業は何時から？",
+          "reading": "よるのじゅぎょうはなんじから？",
+          "translations": {
+            "vi": "Lớp tối bắt đầu lúc mấy giờ?",
+            "en": "When does the evening class start?"
+          }
+        },
+        {
+          "id": "ex_82_1",
+          "type": "example",
+          "japanese": "七時。残業があると間に合わないんだ。",
+          "reading": "しちじ。ざんぎょうがあるとまにあわないんだ。",
+          "translations": {
+            "vi": "Bảy giờ. Hôm nào tăng ca thì không kịp.",
+            "en": "Seven. I can’t get there if I work late."
+          }
+        },
+        {
+          "id": "ex_82_2",
+          "type": "example",
+          "japanese": "土曜のクラスはないの？",
+          "reading": "どようのクラスはないの？",
+          "translations": {
+            "vi": "Không có lớp thứ Bảy à?",
+            "en": "Is there a Saturday class?"
+          }
+        },
+        {
+          "id": "ex_82_3",
+          "type": "example",
+          "japanese": "あ、それも調べてみよう。",
+          "reading": "あ、それもしらべてみよう。",
+          "translations": {
+            "vi": "À, để mình tìm hiểu thêm xem.",
+            "en": "Oh, I’ll check that too."
           }
         },
         {
@@ -1609,6 +1857,46 @@
           }
         },
         {
+          "id": "ex_90_0",
+          "type": "example",
+          "japanese": "冷蔵庫も付いていますか。",
+          "reading": "れいぞうこもついていますか。",
+          "translations": {
+            "vi": "Có sẵn cả tủ lạnh không ạ?",
+            "en": "Is a fridge included too?"
+          }
+        },
+        {
+          "id": "ex_90_1",
+          "type": "example",
+          "japanese": "はい。洗濯機はありません。",
+          "reading": "はい。せんたくきはありません。",
+          "translations": {
+            "vi": "Có ạ. Còn máy giặt thì không.",
+            "en": "Yes, but there’s no washer."
+          }
+        },
+        {
+          "id": "ex_90_2",
+          "type": "example",
+          "japanese": "置く場所の広さを測りたいんですが。",
+          "reading": "おくばしょのひろさをはかりたいんですが。",
+          "translations": {
+            "vi": "Tôi muốn đo chỗ đặt máy giặt.",
+            "en": "I’d like to measure the space for one."
+          }
+        },
+        {
+          "id": "ex_90_3",
+          "type": "example",
+          "japanese": "では、メジャーを持って行きますね。",
+          "reading": "では、メジャーをもっていきますね。",
+          "translations": {
+            "vi": "Vậy tôi sẽ mang theo thước dây.",
+            "en": "I’ll bring a tape measure then."
+          }
+        },
+        {
           "id": "n4_6_91",
           "type": "heading",
           "level": 2,
@@ -1690,6 +1978,46 @@
           }
         },
         {
+          "id": "ex_98_0",
+          "type": "example",
+          "japanese": "定期代は会社が出してくれる？",
+          "reading": "ていきだいはかいしゃがだしてくれる？",
+          "translations": {
+            "vi": "Công ty có trả tiền vé tháng không?",
+            "en": "Does work cover your commuter pass?"
+          }
+        },
+        {
+          "id": "ex_98_1",
+          "type": "example",
+          "japanese": "それ、まだ聞いてない。",
+          "reading": "それ、まだきいてない。",
+          "translations": {
+            "vi": "Cái đó mình chưa hỏi.",
+            "en": "I haven’t asked yet."
+          }
+        },
+        {
+          "id": "ex_98_2",
+          "type": "example",
+          "japanese": "先に確認したほうがいいよ。",
+          "reading": "さきにかくにんしたほうがいいよ。",
+          "translations": {
+            "vi": "Cậu nên hỏi trước đi.",
+            "en": "Better check first."
+          }
+        },
+        {
+          "id": "ex_98_3",
+          "type": "example",
+          "japanese": "そうだね。明日電話しよう。",
+          "reading": "そうだね。あしたでんわしよう。",
+          "translations": {
+            "vi": "Ừ nhỉ. Mai mình gọi hỏi.",
+            "en": "Right. I’ll call tomorrow."
+          }
+        },
+        {
           "id": "n4_6_99",
           "type": "heading",
           "level": 2,
@@ -1708,6 +2036,26 @@
           "translations": {
             "vi": "Công ty đã thu xếp để anh chị làm việc ở chi nhánh Osaka từ ngày 1 tháng 4. Tuần đầu dự kiến đào tạo ở Kyoto. Chúng tôi đã đặt sẵn khách sạn trong thời gian đào tạo. Xin báo địa chỉ mới chậm nhất ngày 15 tháng 3. Nếu chưa chốt địa chỉ, hãy liên hệ trao đổi trước hoặc đúng hạn đó.",
             "en": "It has been arranged for you to work at the Osaka branch from April 1. Training is scheduled in Kyoto for the first week. We have booked your hotel for the training period. Please tell us your new address by March 15. If it isn't settled yet, contact us by that date."
+          }
+        },
+        {
+          "id": "ex_100_0",
+          "type": "example",
+          "japanese": "研修の初日は午前十時に京都駅に集合する予定です。駅からホテルまでは会社のバスで移動します。前の日に京都に着く方は、直接ホテルに来ていただいてもかまいません。",
+          "reading": "けんしゅうのしょにちはごぜんじゅうじにきょうとえきにしゅうごうするよていです。えきからホテルまではかいしゃのバスでいどうします。まえのひにきょうとにつくかたは、ちょくせつホテルにきていただいてもかまいません。",
+          "translations": {
+            "vi": "Ngày tập huấn đầu tiên, dự kiến chúng ta tập trung lúc mười giờ sáng tại ga Kyoto. Xe công ty sẽ đưa mọi người từ ga đến khách sạn. Ai đến Kyoto từ hôm trước có thể đến thẳng khách sạn.",
+            "en": "We plan to meet at Kyoto Station at ten on the first training day. A company bus will take us to the hotel. Anyone arriving the previous day may go straight to the hotel."
+          }
+        },
+        {
+          "id": "ex_100_1",
+          "type": "example",
+          "japanese": "バスの台数を決めるため、利用するかどうかも住所と一緒にお知らせください。大阪支店での勤務時間については、研修の最終日に説明することになっています。",
+          "reading": "バスのだいすうをきめるため、りようするかどうかもじゅうしょといっしょにおしらせください。おおさかしてんでのきんむじかんについては、けんしゅうのさいしゅうびにせつめいすることになっています。",
+          "translations": {
+            "vi": "Để công ty sắp xếp số xe, khi báo địa chỉ xin cho biết quý vị có đi xe công ty không. Theo kế hoạch, giờ làm tại chi nhánh Osaka sẽ được thông báo vào ngày tập huấn cuối cùng.",
+            "en": "When sending your address please say whether you need the bus so we can arrange enough vehicles. Working hours at the Osaka branch will be explained on the last day of training."
           }
         },
         {
@@ -1839,1111 +2187,32 @@
           }
         },
         {
+          "id": "ex_105_0",
+          "type": "example",
+          "japanese": "今朝は実際に二つの駅から会社まで行ってみた。Ｂの近くの駅は急行が止まらない。途中で一度乗り換えることになる。雨の日はホームで待つ時間が長く感じられそうだ。",
+          "reading": "けさはじっさいにふたつのえきからかいしゃまでいってみた。ビーのちかくのえきはきゅうこうがとまらない。とちゅうでいちどのりかえることになる。あめのひはホームでまつじかんがながくかんじられそうだ。",
+          "translations": {
+            "vi": "Sáng nay mình thử đi từ cả hai ga đến công ty. Tàu tốc hành không dừng ở ga gần B. Như vậy phải đổi tàu một lần. Ngày mưa chắc sẽ thấy thời gian chờ trên sân ga dài hơn.",
+            "en": "This morning I tried both routes to work. Express trains skip the station near B so I’d have to change once. Waiting on the platform will probably feel long on rainy days."
+          }
+        },
+        {
+          "id": "ex_105_1",
+          "type": "example",
+          "japanese": "ただ、Ａの隣には大きな店がある。夜、部屋で勉強できるかどうかも大事だ。明日は店が閉まる前にもう一度Ａを見に行くことにした。契約はその後にしよう。",
+          "reading": "ただ、エーのとなりにはおおきなみせがある。よる、へやでべんきょうできるかどうかもだいじだ。あしたはみせがしまるまえにもういちどエーをみにいくことにした。けいやくはそのあとにしよう。",
+          "translations": {
+            "vi": "Nhưng cạnh A có cửa hàng lớn. Buổi tối có học được trong phòng không cũng quan trọng. Mình quyết định mai sẽ đến xem A lần nữa trước giờ cửa hàng đóng cửa. Chuyện ký hợp đồng để sau vậy.",
+            "en": "But there is a large shop next to A. Being able to study at night matters too. I decided to visit A again tomorrow before the shop closes. I’ll leave the contract until afterwards."
+          }
+        },
+        {
           "id": "n4_6_106",
           "type": "callout",
           "variant": "tip",
           "inlines": [
             {
               "text": "つもりだった tả dự định trước đây, chưa chắc còn giữ. 以内 bao gồm cả mốc nêu ra. Hãy tính tổng rồi kiểm tra người viết đã nói rõ ký hợp đồng chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_107",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Luyện tập • Chọn mức cam kết đúng với dữ kiện",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 行く và 急ぐ sang ý chí.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "行こう, 急ごう. Đổi く thành こう, ぐ thành ごう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 買う, 待つ và 話す.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買おう, 待とう, 話そう. Mỗi âm cuối đều chuyển sang hàng お rồi thêm う.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 遊ぶ, 飲む và 帰る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "遊ぼう, 飲もう, 帰ろう. Giữ phụ âm hàng tương ứng, không dùng 遊びよう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 借りる và 決める sang ý chí.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "借りよう, 決めよう. Cả hai thuộc nhóm II nên bỏ る rồi thêm よう.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 勉強する và 来る, ghi cả cách đọc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "勉強しよう（べんきょうしよう）, 来よう（こよう）. Đừng lẫn với きます.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Rủ bạn thân đi xem nhà vào chủ nhật.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "日曜日に一緒に部屋を見に行こう。見に là mục đích, 行こう mang lời rủ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi câu trên để mời người chưa thân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "日曜日に一緒に部屋を見に行きませんか。Người nghe có chỗ trả lời. 行きましょう cũng hợp khi hai người đã thống nhất đi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Để tớ gọi cho bên môi giới nhé?”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "私が不動産屋に電話しようか。私が làm rõ người nhận việc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 引っ越すようと思います.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "引っ越そうと思います。引っ越す nhóm I, thay す bằng そう. Không nối nguyên dạng từ điển với よう ở đây.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết ý định dành dụm tiền đã nghĩ từ trước.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "前から、お金を貯めようと思っています。思っています diễn tả ý định đang được duy trì.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 行くと思う và 行こうと思う.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "行くと思う là nhận định ai đó sẽ đi. 行こうと思う thường là ý định đi của người nói.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói em gái bảo sẽ đi du học, nêu rõ nguồn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "妹は留学するつもりだと言っています。だ kết thúc cụm danh từ つもり trước と.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 働こうつもりです bằng hai cách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "働くつもりです hoặc 働こうと思っています。Không trộn hai cấu trúc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn định không thuê ô tô, dùng つもり.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "車を借りないつもりです。借りる nhóm II, bỏ る và thêm ない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bác bỏ lời đồn bạn muốn nghỉ việc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "会社を辞めるつもりはありません。Phủ định ý định giúp đính chính trực tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dùng 予定 để nói chiều mai có phỏng vấn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日の午後は面接の予定です。Danh từ 面接 cần の. Có thể dùng 面接を受ける予定です.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền vào 来週、大阪に行く（　）です nếu đã có lịch công tác.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "予定. Không thêm の sau 行く. つもり có thể nói về dự định riêng nhưng không nhấn lịch đã xếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bạn tự chọn sống một mình. Dùng ことにする.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "一人暮らしをすることにしました。した cho biết đã quyết, không khẳng định đã dọn nhà.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Công ty đã sắp xếp bạn sang chi nhánh Kyoto. Hãy báo cho bạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "京都支店に転勤することになったよ。ことになった hướng người nghe tới kết quả thu xếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Tôi tự đặt lệ không mua quần áo vào ngày lĩnh lương”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "給料日には服を買わないことにしています。Phủ định nằm trước こと. Đây là nguyên tắc cá nhân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ký túc xá quy định trả chìa khóa trước khi đi. Điền đuôi sau 出かける前に鍵を返す.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "ことになっています。Câu báo quy định chung, khác với quyết định riêng của một người.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi “Bạn đã chọn phòng chưa?” rồi đáp chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "もう部屋を決めましたか。いいえ、まだ決めていません。Dùng ていません cho việc chưa hoàn tất.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chọn 転職 hay 転勤 khi chỉ đổi chi nhánh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "転勤. Nếu nghỉ ở công ty cũ rồi vào công ty khác thì dùng 転職.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền 会社（　）就職する và 会社（　）辞める.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "に, を. Vào làm ở nơi nào dùng に, rời nơi làm dùng を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 1, việc gì chắc chắn hơn giữa đi làm và học lớp tối?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đi làm đã được thu xếp, thể hiện qua ことになった. Học lớp tối mới là ý định, còn phải xem giờ làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 2, đồ điện có phải yêu cầu tuyệt đối không? Giới hạn tiền thuê là bao nhiêu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_159",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "できれば cho thấy có đồ điện là điều mong muốn nếu được. Sáu mươi nghìn yên là trần tiền thuê.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_160",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 3, người con đã quyết định chọn căn trước ga chưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_161",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chưa. つもりだった và 今は迷ってる cho thấy dự định cũ đang được cân nhắc lại sau khi biết phí bổ sung.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_162",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thư công ty, người nhận làm ở đâu và đào tạo ở đâu?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_163",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Làm tại chi nhánh Osaka, tuần đầu đào tạo tại Kyoto. Đọc kỹ hai tên nơi gắn với hai hoạt động.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_164",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chưa biết địa chỉ vào 14 tháng 3 thì nên làm gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_165",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Liên hệ trao đổi với công ty chậm nhất ngày 15 tháng 3. その日 chỉ đúng mốc vừa nêu, không phải ngày 1 tháng 4.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_166",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người nhận có cần tự đặt khách sạn cho đợt đào tạo không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_167",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. こちらで予約してあります xác nhận phía công ty đã đặt sẵn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_168",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bảng chi phí, tính tổng hai căn cho một tháng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_169",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "A là 58.000 + 3.000 + 2.000 = 63.000 yên. B là 49.000 + 2.000 + 9.000 = 60.000 yên.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_170",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nếu đi và về cùng tuyến, chọn A tiết kiệm bao nhiêu thời gian một ngày?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_171",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chênh lệch một chiều là 50 − 15 = 35 phút. Hai lượt tiết kiệm 70 phút. Không suy ra thời gian từ công ty đến trường.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_172",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Theo tiêu chí đã ghi, người viết có thể chọn căn nào? Có bằng chứng đã ký chưa?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_173",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "A đắt hơn 3.000 yên, nằm trong giới hạn 4.000 yên nên có thể được chọn để tiết kiệm thời gian. Chưa thấy câu xác nhận ký.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_174",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "34. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết ba câu nói việc đã xếp, dự định riêng và việc chưa xong.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_6_175",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "四月から大阪で働くことになりました。夜は学校に通うつもりです。でも、まだ部屋を決めていません。Có thể thay địa điểm nhưng giữ rõ ba mức độ cam kết.",
               "marks": []
             }
           ]

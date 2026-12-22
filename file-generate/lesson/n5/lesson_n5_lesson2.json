@@ -759,6 +759,16 @@
           ]
         },
         {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ハ → パ (dấu tròn) / バ (hai nét). Thường viết ji là ジ hoặc じ. Phân biệt リン (ン là một nhịp mũi) với ソ (so). カ・メ・ラ, カ・ー・ド, ファ・イ・ル và ノ・ー・ト đều có ba nhịp. Trong ノート (vở), kéo dài o thêm một nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l2_15",
           "type": "heading",
           "level": 2,
@@ -971,7 +981,13 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "これ đứng độc lập ở vị trí danh từ. この cần có danh từ theo sau. So sánh これは傘です và この傘は私のです. Câu đầu nhận diện vật, câu sau xác nhận chủ nhân của một chiếc ô cụ thể.",
+              "text": "これ / この + N",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • これ đứng một mình. この đứng trước danh từ (N). これは傘です xác định vật. この傘は私のです xác định chủ chiếc ô.",
               "marks": []
             }
           ]
@@ -1225,6 +1241,32 @@
           ]
         },
         {
+          "id": "extra_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "その鍵は誰のですか。 (Chìa khóa đó của ai?) — 田中先生のです。 (Của thầy Tanaka.) Khi cần chọn giữa nhiều quyển vở, hỏi どのノートがミンさんのですか。 (Quyển nào của Minh?)",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "このかばんは誰のですか → これは誰のですか",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Bỏ cả cụm このかばん và thay bằng これ. Nếu vật ở xa cả hai và đứng trước trợ từ, dùng あれ.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l2_36",
           "type": "heading",
           "level": 2,
@@ -1240,7 +1282,7 @@
           "type": "paragraph",
           "inlines": [
             {
-              "text": "Linh đang cầm một chiếc ô. Minh đứng bên kệ. Đọc từng lượt, chỉ tay vào đồ vật phù hợp rồi đổi vai.",
+              "text": "Linh cầm một chiếc ô, Minh đứng bên kệ. Linh hỏi trước, hai người nói xen kẽ.",
               "marks": []
             }
           ]
@@ -1296,6 +1338,36 @@
           }
         },
         {
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "じゃあ、そっちの傘は？",
+          "reading": "じゃあ、そっちのかさは？",
+          "translations": {
+            "vi": "Thế còn chiếc ô bên cậu?",
+            "en": "What about the umbrella on your side?"
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "あ、ミンさんの名前がありますよ。",
+          "reading": "あ、ミンさんのなまえがありますよ。",
+          "translations": {
+            "vi": "À, có tên Minh đây này.",
+            "en": "Oh, it has your name on it, Minh."
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "それです。どうもありがとう。",
+          "reading": "それです。どうもありがとう。",
+          "translations": {
+            "vi": "Đúng chiếc đó rồi. Cảm ơn Linh nhé.",
+            "en": "That’s it. Thanks, Linh."
+          }
+        },
+        {
           "id": "l2_43",
           "type": "paragraph",
           "inlines": [
@@ -1322,6 +1394,10 @@
           "inlines": [
             {
               "text": "Một nhân viên đang giúp Yui tìm đồ. 届け物 là đồ được mang đến gửi. Trong đoạn này, 落とし物 chỉ đồ đánh rơi. 確認 là kiểm tra và 中 là bên trong.",
+              "marks": []
+            },
+            {
+              "text": " Yui mở lời, nhân viên đáp.",
               "marks": []
             }
           ]
@@ -1454,355 +1530,43 @@
             {
               "text": "本 trong 一本 và 二本 là loại từ đếm vật dài. いっぽん là một chiếc, にほん là hai chiếc. Phân biệt với 日本 cũng đọc にほん nhờ ngữ cảnh. もう一本 chỉ chiếc còn lại. Bài 11 sẽ luyện các biến âm khi đếm.",
               "marks": []
+            },
+            {
+              "text": " 教室に chỉ nơi có ô. Trong 猫のシールの傘は誰のですか, hai の đầu nối các danh từ (chiếc ô có hình dán mèo), の cuối thay cho 傘 sau 誰.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l2_59",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Tự luyện • Làm trước khi đọc lời giải",
+              "text": "Bài đọc 2 • Thông báo tìm chủ đồ thất lạc",
               "marks": []
             }
           ]
         },
         {
-          "id": "l2_60",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Đổi かめら sang katakana.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • カメラ. Ba âm tương ứng lần lượt với カ, メ, ラ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "落とし物のお知らせです。教室の机の上に白い箱があります。箱の中には時計と鍵と学生証があります。",
+          "reading": "おとしもののおしらせです。きょうしつのつくえのうえにしろいはこがあります。はこのなかにはとけいとかぎとがくせいしょうがあります。",
+          "translations": {
+            "vi": "Thông báo về đồ thất lạc. Trên bàn trong lớp có một chiếc hộp trắng. Trong hộp có đồng hồ, chìa khóa và thẻ sinh viên.",
+            "en": "Lost property notice. There is a white box on the classroom desk. Inside are a watch, a key and a student ID."
+          }
         },
         {
-          "id": "l2_61",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Chữ cuối của リン là ソ hay ン? Vì sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ン. Tên kết thúc bằng âm mũi một nhịp. ソ đọc so.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_62",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Ghép パ với hàng âm gốc. Dấu nào làm thay đổi âm?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ハ cộng dấu tròn handakuten thành パ. Hai nét nhỏ sẽ cho バ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. Viết âm ji thông dụng bằng katakana và hiragana.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ジ và じ. Dạng ヂ và ぢ chỉ dùng trong một số từ nhất định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Đếm nhịp trong カード và ファイル.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • カ・ー・ド và ファ・イ・ル đều có ba nhịp. ァ nhỏ ghép với フ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Đổi ノート sang cách ghi có vạch chia nhịp rồi nêu nghĩa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ノ・ー・ト là quyển vở. Giữ âm o thêm một nhịp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Bạn đang cầm thẻ. Chọn これ hay それ để hỏi đây là gì.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • これは何ですか。Thẻ ở sát người nói.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Thẻ vẫn nằm trong tay bạn. Người đối diện trả lời thế nào nếu đó là thẻ sinh viên?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • それは学生証です。Thẻ ở gần người nghe của lượt trả lời.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Cả hai đứng xa chiếc đồng hồ. Điền ＿は時計です。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • あれ. Sau chỗ trống là trợ từ nên cần từ đứng độc lập.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Sửa これ傘は私のです。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • この傘は私のです。Trước 傘 cần この.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Chuyển このかばんは誰のですか thành câu không nhắc lại loại vật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • これは誰のですか。Thay cả このかばん bằng これ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Dịch “Đó là sách tiếng Nhật” khi quyển sách ở gần bạn nghe.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • それは日本語の本です。の nối ngôn ngữ với danh từ chính 本.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Hỏi chiếc chìa khóa gần bạn nghe thuộc về ai.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • その鍵は誰のですか。Dùng その trước 鍵 và 誰の hỏi chủ nhân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Trả lời “Của thầy Tanaka” mà không nhắc lại 鍵.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 田中先生のです。の cho phép lược danh từ đã rõ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Chọn どれ hay どの trong リンさんの本は＿ですか。",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どれ, vì không có danh từ theo sau từ nghi vấn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Hỏi trong ba quyển vở, quyển nào là của Minh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どのノートがミンさんのですか。Cụm nghi vấn là chủ thể cần xác định nên đi với が.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Vì sao Minh đổi ý về chiếc ô xanh?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Tên trên ô khác tên Minh. Cụm 名前が違います cho thấy màu giống nhau chưa đủ để nhận đồ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Nhân viên dùng cách nào để kiểm tra túi của Yui?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hỏi bên trong có gì. Yui nêu từ điển tiếng Nhật và vở đỏ, hai vật được nối bằng と.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Ai nhắn cho nhóm và đã thấy bao nhiêu ô ở đâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Linh thấy hai chiếc ô trong lớp. 教室に chỉ vị trí, 二本 cho biết có hai chiếc.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Vì sao không thể kết luận chiếc ô thứ hai là của Minh?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Ô không ghi tên. Hình dán con mèo chỉ là dấu hiệu nhận biết, chưa xác nhận chủ nhân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l2_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Viết một câu hỏi về chiếc ô có hình dán con mèo.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 猫のシールの傘は誰のですか。Hai chữ の đầu lần lượt nối mèo với hình dán và hình dán với ô.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "学生証はミンさんのです。時計と鍵は誰のですか。時計は黒です。鍵には赤いシールがあります。",
+          "reading": "がくせいしょうはミンさんのです。とけいとかぎはだれのですか。とけいはくろです。かぎにはあかいシールがあります。",
+          "translations": {
+            "vi": "Thẻ sinh viên là của Minh. Đồng hồ và chìa khóa của ai vậy? Đồng hồ màu đen. Trên chìa khóa có một miếng dán đỏ.",
+            "en": "The ID belongs to Minh. Whose watch and key are these? The watch is black. The key has a red sticker."
+          }
         },
         {
           "id": "l2_81",

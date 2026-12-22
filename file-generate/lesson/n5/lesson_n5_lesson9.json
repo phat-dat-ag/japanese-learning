@@ -463,6 +463,32 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ここでサッカーができますか。 (Ở đây có chơi bóng đá được không?) で chỉ nơi hoạt động. 昨日は説明が分かりませんでした。 (Hôm qua tôi không hiểu lời giải thích.) Đây là phủ định quá khứ của 分かります.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "絵が好きです。でも、あまり上手じゃありません。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi thích hội họa nhưng vẽ không giỏi lắm. 好きな映画 dùng な trước danh từ. 嫌い cũng thuộc nhóm な nên giữ い trong 嫌いではありません.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l9_27",
           "type": "heading",
           "level": 2,
@@ -681,6 +707,22 @@
           ]
         },
         {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "時々 → よく → いつも",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tần suất tăng dần, không có tỷ lệ cố định. よく分かります là hiểu rõ. 全然聞きません là hoàn toàn không nghe.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l9_37",
           "type": "heading",
           "level": 2,
@@ -760,6 +802,10 @@
             {
               "text": "Linh thích âm nhạc nhưng ngại biểu diễn. Hãy tìm việc bạn ấy có thể làm.",
               "marks": []
+            },
+            {
+              "text": " Người phụ trách hỏi trước. 楽器はちょっと… thể hiện sự ngần ngại, chưa đủ để kết luận Linh không biết chơi nhạc cụ.",
+              "marks": []
             }
           ]
         },
@@ -814,6 +860,36 @@
           }
         },
         {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "はい。何時に行きましょうか。",
+          "reading": "はい。なんじにいきましょうか。",
+          "translations": {
+            "vi": "Vâng. Mấy giờ mình đến nhỉ?",
+            "en": "Sure. What time should I come?"
+          }
+        },
+        {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "一時に学校の入口にお願いします。",
+          "reading": "いちじにがっこうのいりぐちにおねがいします。",
+          "translations": {
+            "vi": "Một giờ ở cổng trường nhé.",
+            "en": "At the school entrance at one, please."
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "分かりました。カメラは私のを使いますね。",
+          "reading": "わかりました。カメラはわたしのをつかいますね。",
+          "translations": {
+            "vi": "Được rồi. Mình sẽ dùng máy ảnh của mình nhé.",
+            "en": "All right. I’ll use my own camera."
+          }
+        },
+        {
           "id": "l9_50",
           "type": "paragraph",
           "inlines": [
@@ -830,6 +906,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Ghép đôi đánh quần vợt",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai người bạn cùng lớp hẹn chơi quần vợt. Người rủ mở lời và cho bạn mượn vợt.",
               "marks": []
             }
           ]
@@ -882,6 +968,36 @@
           "translations": {
             "vi": "Không sao. Mình cho bạn mượn vợt của mình.",
             "en": "No problem. I’ll lend you mine."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "ありがとう。どこで会いますか。",
+          "reading": "ありがとう。どこであいますか。",
+          "translations": {
+            "vi": "Cảm ơn nhé. Gặp nhau ở đâu?",
+            "en": "Thanks. Where shall we meet?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "テニスコートの入口でどうですか。",
+          "reading": "テニスコートのいりぐちでどうですか。",
+          "translations": {
+            "vi": "Ngay lối vào sân quần vợt nhé?",
+            "en": "How about at the entrance to the tennis courts?"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "はい。じゃあ、三時に。",
+          "reading": "はい。じゃあ、さんじに。",
+          "translations": {
+            "vi": "Ừ, hẹn ba giờ nhé.",
+            "en": "Sure. See you at three."
           }
         },
         {
@@ -962,400 +1078,60 @@
             {
               "text": "受付 là nơi tiếp đón hoặc nhiệm vụ trực bàn. Trong tin phân công, は nối tên với vai trò. Người viết không phải là một cái bàn. 遅れます nghĩa là đến muộn.",
               "marks": []
+            },
+            {
+              "text": " 一時 là giờ gặp, 二時から là giờ bắt đầu. Ken đến muộn vì có trận đấu buổi sáng. 私の車 là xe người viết, còn đàn là của Ken.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l9_65",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập • Làm trước khi xem lời giải",
+              "text": "Bài đọc 2 • Chân dung thành viên ban nhạc",
               "marks": []
             }
           ]
         },
         {
-          "id": "l9_66",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Điền 私は歌＿好きです.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • が nêu điều mình thích. 私は đã nêu người.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "弟は音楽が大好きです。毎晩、部屋でギターを弾きます。歌も上手です。でも、人の前で歌うのは苦手です。",
+          "reading": "おとうとはおんがくがだいすきです。まいばん、へやでギターをひきます。うたもじょうずです。でも、ひとのまえでうたうのはにがてです。",
+          "translations": {
+            "vi": "Em trai mình mê nhạc. Tối nào em cũng chơi ghi-ta trong phòng. Em hát cũng hay nhưng lại ngại hát trước mọi người.",
+            "en": "My younger brother loves music. He plays guitar in his room every evening. He sings well too but finds singing in public difficult."
+          }
         },
         {
-          "id": "l9_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Sửa 好きの映画.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 好きな映画. 好き nối với danh từ bằng な.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "先週、学校で小さいコンサートがありました。弟は友達と一緒に出ました。友達が歌いました。弟はギターを弾きました。",
+          "reading": "せんしゅう、がっこうでちいさいコンサートがありました。おとうとはともだちといっしょにでました。ともだちがうたいました。おとうとはギターをひきました。",
+          "translations": {
+            "vi": "Tuần trước trường có một buổi hòa nhạc nhỏ. Em lên biểu diễn cùng bạn. Bạn em hát, còn em đệm ghi-ta.",
+            "en": "Last week there was a small concert at school. My brother performed with a friend. His friend sang and he played guitar."
+          }
         },
         {
-          "id": "l9_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Chuyển 嫌いです sang phủ định lịch sự.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 嫌いではありません. Giữ nguyên い vì đây là tính từ な.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "最後の曲は母の好きな歌でした。母はとても喜びました。帰りの車の中では、弟も一緒に歌いました。",
+          "reading": "さいごのきょくはははのすきなうたでした。はははとてもよろこびました。かえりのくるまのなかでは、おとうともいっしょにうたいました。",
+          "translations": {
+            "vi": "Bài cuối là bài mẹ mình thích. Mẹ vui lắm. Trên xe về nhà, em cũng hát cùng cả nhà.",
+            "en": "The last song was one my mother likes. She was delighted. On the drive home my brother sang along too."
+          }
         },
         {
-          "id": "l9_69",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Hỏi bạn thích loại nhạc nào.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どんな音楽が好きですか。どんな đi kèm danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Dịch “Tôi mê bóng chày”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 野球が大好きです。大好き mạnh hơn 好き.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Phân biệt 歌が好き và 歌が上手.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Vế đầu nói thích hát, vế sau đánh giá khả năng hát. Có thể thích dù chưa hát hay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Nói giảm “Tôi chơi quần vợt dở”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • テニスはあまり得意じゃありません。Phủ định sở trường và thêm あまり.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Điền 英語＿勉強します／英語＿分かります.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • を rồi が. Học là hành động, hiểu là trạng thái nhận thức.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Hỏi có thể chơi bóng đá ở đây không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ここでサッカーができますか。で chỉ nơi hoạt động có thể diễn ra.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Trả lời hôm qua chưa hiểu lời giải thích.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日は説明が分かりませんでした。Phủ định quá khứ của 分かります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Sắp theo tần suất tăng dần với 見ます. よく／いつも／時々.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 時々 rồi よく rồi いつも. Đây là mức tương đối, không quy thành phần trăm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Sửa 全然聞きます để nói hoàn toàn không nghe.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 全然聞きません。Đổi đuôi sang phủ định.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. よく trong よく分かります có nghĩa gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Hiểu rõ. Trọng tâm là mức độ hiểu chứ không phải số lần.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Ghép 忙しいです và 行きません thành lý do và kết quả.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 忙しいですから、行きません。Đặt から sau lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Hỏi vì sao người kia học tiếng Nhật.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • どうして日本語を勉強しますか。どうして hỏi nguyên nhân.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Nêu hai nghĩa của から trong 三時からですから.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Sau 三時 là từ lúc ba giờ. Sau です là vì, dẫn sang kết quả.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Linh chắc chắn biết chơi nhạc cụ không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Chưa đủ căn cứ. 楽器はちょっと… thể hiện ngần ngại, không khẳng định hoàn toàn không biết chơi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Vì sao có thể nhờ Linh chụp ảnh?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 写真なら、よく撮ります cho biết bạn ấy thường chụp ảnh. よく nói về tần suất.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Hai người chốt giờ chơi quần vợt nào và vì sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 午後三時. Buổi sáng người được mời bận làm việc nên chọn ba giờ chiều.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. 私の trong 私のを貸します thay cho gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 私のラケット. Cả cụm làm đối tượng của 貸します nên vẫn cần を.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Theo tin nhắn, một giờ hay hai giờ là giờ tập trung?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 一時 là giờ gặp. 二時から là giờ bắt đầu biểu diễn, muộn hơn một giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Ai đến trễ và vì sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ケンさんです。午前中に試合がありますから。Trước から là lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Cần lấy đàn của Ken ở đâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Trong xe người viết. 私の車 nêu chủ xe, ケンさんのギター nêu chủ đàn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l9_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết hai câu đối chiếu khả năng và sở thích.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 絵が好きです。でも、あまり上手じゃありません。Dùng でも để chuyển từ thích vẽ sang chưa giỏi.",
+              "text": "人の前で歌うの（ひとのまえでうたうの）là việc hát trước mọi người. 最後の曲（さいごのきょく）là tiết mục nhạc cuối cùng.",
               "marks": []
             }
           ]

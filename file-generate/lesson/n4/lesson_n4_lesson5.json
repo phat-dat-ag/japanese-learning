@@ -898,6 +898,22 @@
           "type": "divider"
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "置いてありました・置いてありません",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Chia phần ある, giữ nguyên 置いて. 買っちゃった rút từ 買ってしまった, khác 買っといた từ 買っておいた (đã mua trước).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_5_40",
           "type": "heading",
           "level": 2,
@@ -1398,6 +1414,22 @@
           "type": "divider"
         },
         {
+          "id": "extra_1",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "窓が閉まっています → 窓が閉めてあります → 窓を閉めておきます",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Cửa đang đóng → Có người đã đóng sẵn → Tôi sẽ đóng trước. Hai câu đầu nhìn trạng thái hiện tại, câu cuối nêu việc sẽ làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "n4_5_62",
           "type": "heading",
           "level": 2,
@@ -1476,6 +1508,46 @@
           "translations": {
             "vi": "Việc đó cứ giao cho tôi ạ.",
             "en": "Please leave that to me."
+          }
+        },
+        {
+          "id": "ex_69_0",
+          "type": "example",
+          "japanese": "名簿はどこにありますか。",
+          "reading": "めいぼはどこにありますか。",
+          "translations": {
+            "vi": "Danh sách ở đâu ạ?",
+            "en": "Where is the list?"
+          }
+        },
+        {
+          "id": "ex_69_1",
+          "type": "example",
+          "japanese": "青いファイルに入れてあります。",
+          "reading": "あおいファイルにいれてあります。",
+          "translations": {
+            "vi": "Tôi để sẵn trong bìa hồ sơ xanh rồi.",
+            "en": "I put it in the blue folder."
+          }
+        },
+        {
+          "id": "ex_69_2",
+          "type": "example",
+          "japanese": "予備の資料もそこに入れておきますね。",
+          "reading": "よびのしりょうもそこにいれておきますね。",
+          "translations": {
+            "vi": "Tôi sẽ để cả tài liệu dự phòng vào đó nhé.",
+            "en": "I’ll put the spare copies there too."
+          }
+        },
+        {
+          "id": "ex_69_3",
+          "type": "example",
+          "japanese": "ありがとうございます。受付で使います。",
+          "reading": "ありがとうございます。うけつけでつかいます。",
+          "translations": {
+            "vi": "Cảm ơn anh. Tôi sẽ dùng ở quầy.",
+            "en": "Thanks. I’ll use them at reception."
           }
         },
         {
@@ -1560,6 +1632,46 @@
           }
         },
         {
+          "id": "ex_77_0",
+          "type": "example",
+          "japanese": "最後の列からも読める？",
+          "reading": "さいごのれつからもよめる？",
+          "translations": {
+            "vi": "Hàng cuối đọc được luôn à?",
+            "en": "Can you read it from the last row?"
+          }
+        },
+        {
+          "id": "ex_77_1",
+          "type": "example",
+          "japanese": "うん。でも、右端の字が少し切れてる。",
+          "reading": "うん。でも、みぎはしのじがすこしきれてる。",
+          "translations": {
+            "vi": "Ừ, nhưng chữ ngoài cùng bên phải hơi bị cắt.",
+            "en": "Yes, but the far right is a little cut off."
+          }
+        },
+        {
+          "id": "ex_77_2",
+          "type": "example",
+          "japanese": "少し小さくするね。",
+          "reading": "すこしちいさくするね。",
+          "translations": {
+            "vi": "Để mình thu nhỏ lại chút.",
+            "en": "I’ll make it a little smaller."
+          }
+        },
+        {
+          "id": "ex_77_3",
+          "type": "example",
+          "japanese": "それなら全部見える。そのままにしといて。",
+          "reading": "それならぜんぶみえる。そのままにしといて。",
+          "translations": {
+            "vi": "Thế thì thấy hết rồi. Cứ để vậy nhé.",
+            "en": "Now I see everything. Leave it like that."
+          }
+        },
+        {
           "id": "n4_5_78",
           "type": "heading",
           "level": 2,
@@ -1641,6 +1753,46 @@
           }
         },
         {
+          "id": "ex_85_0",
+          "type": "example",
+          "japanese": "この箱もここに置いておきますか。",
+          "reading": "このはこもここにおいておきますか。",
+          "translations": {
+            "vi": "Hộp này cũng để đây ạ?",
+            "en": "Should I leave this box here too?"
+          }
+        },
+        {
+          "id": "ex_85_1",
+          "type": "example",
+          "japanese": "中には何が入っていますか。",
+          "reading": "なかにはなにがはいっていますか。",
+          "translations": {
+            "vi": "Trong đó có gì vậy?",
+            "en": "What’s inside?"
+          }
+        },
+        {
+          "id": "ex_85_2",
+          "type": "example",
+          "japanese": "使った名札です。",
+          "reading": "つかったなふだです。",
+          "translations": {
+            "vi": "Thẻ tên đã dùng ạ.",
+            "en": "Used name tags."
+          }
+        },
+        {
+          "id": "ex_85_3",
+          "type": "example",
+          "japanese": "では、受付に返しておいてください。",
+          "reading": "では、うけつけにかえしておいてください。",
+          "translations": {
+            "vi": "Vậy nhờ anh trả lại quầy nhé.",
+            "en": "Please return them to reception then."
+          }
+        },
+        {
           "id": "n4_5_86",
           "type": "heading",
           "level": 2,
@@ -1659,6 +1811,26 @@
           "translations": {
             "vi": "Trên bàn đặt sẵn tám phong bì xanh. Bên trong có thẻ tên và bản đồ. Có thêm hai người sẽ tới. Trong ngăn kéo có phong bì trống nhưng đã hết bản đồ. Nhờ bạn chuẩn bị phần cho hai người trước chín giờ.",
             "en": "Eight blue envelopes have been laid out on the desk. Each contains a name tag and a map. Two more people will be coming. There are empty envelopes in the drawer but no maps left. Please prepare materials for two more people by nine."
+          }
+        },
+        {
+          "id": "ex_87_0",
+          "type": "example",
+          "japanese": "地図のファイルは受付のパソコンに保存してあります。先月の地図と名前がよく似ています。入口の位置が変わりましたから、必ず日付を確かめてから印刷してください。",
+          "reading": "ちずのファイルはうけつけのパソコンにほぞんしてあります。せんげつのちずとなまえがよくにています。いりぐちのいちがかわりましたから、かならずひづけをたしかめてからいんさつしてください。",
+          "translations": {
+            "vi": "Tệp sơ đồ đã lưu trên máy tính ở quầy. Tên tệp rất giống sơ đồ tháng trước. Vì lối vào đã đổi vị trí, nhớ kiểm tra ngày rồi mới in.",
+            "en": "The map file is saved on the reception computer. Its name resembles last month’s file. The entrance has moved so check the date before printing."
+          }
+        },
+        {
+          "id": "ex_87_1",
+          "type": "example",
+          "japanese": "新しい参加者の名前は名簿の一番下に赤い字で書いてあります。二人は少し遅れるそうです。封筒をほかの八つと一緒に配らないで、受付に残しておいてください。",
+          "reading": "あたらしいさんかしゃのなまえはめいぼのいちばんしたにあかいじでかいてあります。ふたりはすこしおくれるそうです。ふうとうをほかのやっつといっしょにくばらないで、うけつけにのこしておいてください。",
+          "translations": {
+            "vi": "Tên hai người mới được viết bằng mực đỏ cuối danh sách. Họ báo sẽ đến hơi muộn. Đừng phát hai phong bì này cùng tám phong bì kia, hãy để lại ở quầy.",
+            "en": "The new participants’ names are written in red at the bottom of the list. They’ll be a little late. Keep their envelopes at reception instead of distributing them with the other eight."
           }
         },
         {
@@ -1760,1071 +1932,24 @@
           }
         },
         {
-          "id": "n4_5_92",
-          "type": "heading",
-          "level": 2,
-          "inlines": [
-            {
-              "text": "Thực hành • Phân biệt hiện trạng, kết quả và nhiệm vụ",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_93",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chia 書く, 貼る và 並べる với てある.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_94",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "書いてある, 貼ってある, 並べてある. 貼る nhóm I có âm ngắt trước て.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_95",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chuyển 置く sang dạng lịch sự đã đặt sẵn khi đến kiểm tra hôm qua.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "置いてありました。Chia cuối ある ở quá khứ, không đổi 置いて.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_97",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Điền trợ từ vào 机の上（　）名札（　）置いてあります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_98",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "に và が. Vị trí đi với に, vật nhìn thấy đi với が trong cách tả này.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_99",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "4. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi 誰かが地図を貼りました thành lời tả trên bảng tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_100",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "掲示板に地図が貼ってあります。Bỏ người thực hiện và nêu kết quả còn thấy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_101",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi xem trên đó có ghi số điện thoại không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_102",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "電話番号が書いてありますか。Nếu nêu rõ nơi, thêm そこに ở đầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_103",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trả lời rằng chỉ có địa chỉ, không ghi số.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_104",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "住所だけで、電話番号は書いてありません。は nêu sự tương phản giữa hai mục thông tin.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_105",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Sửa 窓が開いてあります khi người nói chỉ biết cửa đang mở.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_106",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "窓が開いています。Dùng tự động từ với ています, không khẳng định có người đã thu xếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_107",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi câu trên nếu biết đã có người mở sẵn để thông gió.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_108",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "換気のために窓が開けてあります。Dùng tha động từ 開ける ghép てある.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_109",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong 会議室を予約してあります có cần thay を không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_110",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Đây là lời xác nhận đã hoàn tất việc đặt phòng để dùng sau. を giữ vai trò tân ngữ của 予約する.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_111",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Phân biệt 部屋に椅子があります và 部屋に椅子が並べてあります.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_112",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Câu đầu chỉ có ghế. Câu sau cho biết người nào đó đã xếp ghế và hiện chúng còn xếp như vậy.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_113",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Ghép ておく với 買う, 読む và 試す.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_114",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買っておく, 読んでおく, 試しておく. Dạng で của 読む phải được giữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_115",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đổi しておく thành lời nhờ lịch sự và lời rủ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_116",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "しておいてください và しておきましょう。Chia おく như 書く ở phần cuối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_117",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Sáng mai bận nên tối nay tôi sẽ in trước”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_118",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "明日の朝は忙しいので、今晩印刷しておきます。Cũng có thể dùng から để nối lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_119",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nói “Tôi đã kiểm tra trước số người”.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_120",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "人数を確かめておきました。Đây là báo cáo hành động đã làm, không phải miêu tả một vật trước mắt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_121",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhờ người dùng xong trả bút vào hộp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_122",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "使ったら、ペンを箱に戻しておいてください。たら xác định mốc xong việc, ておく để người sau có thể dùng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_123",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hỏi xem có cần để nguyên bàn không.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_124",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "机はそのままにしておきましょうか。Đuôi ましょうか đề nghị nhận việc và hỏi ý kiến.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_125",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Người nghe có nên tắt đèn khi được dặn 電気をつけたままにしておいてください không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_126",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. つけたまま là duy trì trạng thái bật. Muốn tắt dùng 消しておく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_127",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Khôi phục dạng đầy đủ của 読んどいて và 買っといた.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_128",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "読んでおいて và 買っておいた. Phục hồi đúng で hoặc て tùy động từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_129",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "So sánh 買っちゃった và 買っといた khi nói về vé.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_130",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "買っちゃった báo đã mua mất rồi, có thể tiếc hoặc hào hứng. 買っといた nhấn mạnh đã mua sẵn để dùng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_131",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Dịch “Cất tài liệu vào ngăn kéo trước nhé” dùng cả しまう và おく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_132",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "資料を引き出しにしまっておいてください。しまう là cất đồ, tự nó đứng trước ておく.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_133",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Từ chối nhận phần đã có người phụ trách bằng lời lịch sự, nêu người làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_134",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "受付は田中さんが担当することになっています。Cũng có thể nói 受付は田中さんの担当です。Câu sau ngắn và rõ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_135",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 1, ai in tài liệu, ai lo quầy và in bao nhiêu bộ?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_136",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trưởng nhóm nhận in, Linh nhận quầy. 十部 và 予備も二部 cho tổng 12 bộ. Bộ tài liệu đếm bằng 部.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_137",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 2, cáp đã nối có chứng minh cả hình và tiếng hoạt động không?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_138",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Không. Khi thử lần đầu chỉ nghe tiếng. Sau khi chuyển màn hình người ở cuối phòng mới thấy cả chữ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_139",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết lại 今のうちに試しとこう bằng dạng lịch sự.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_140",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "今のうちに試しておきましょう。Thay dạng rút gọn bằng ておく rồi chuyển sang lời rủ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_141",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "25. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hội thoại 3, sau khi dọn sẽ còn gì trên bảng?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_142",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Chỉ còn số điện thoại bên phải. だけ đặt ngay sau 電話番号 nên không cần giữ cả lịch.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_143",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "26. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trong hội thoại 3, làm gì với cửa sổ và vì sao?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_144",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Đóng sẵn vì có dấu hiệu mưa. 閉めておきましょう là đề nghị, chưa xác nhận cửa đã đóng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_145",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "27. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1, tổng cộng cần chuẩn bị cho mấy người?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_146",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Tám bộ sẵn cộng hai người mới là mười. あと二人 có nghĩa thêm hai người.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_147",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "28. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 1, thiếu chắc chắn thứ gì? Cần hỏi gì trước khi làm?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_148",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Thiếu hai bản đồ cho hai người mới. Có phong bì trống nhưng chưa rõ số lượng và chưa biết có thẻ tên dư không. Hỏi 名札は二人分ありますか。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_149",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "29. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Trả lời tin nhắn ca sáng bằng một cam kết có hạn chót.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_150",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "九時までに二人分の資料を用意しておきます。までに đặt hạn hoàn thành. Có thể thay 資料 bằng 地図と名札 nếu muốn nói rõ từng món.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_151",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "30. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Bài đọc 2, ai mang tài liệu và cần chuyển thiết bị gì?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_152",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Mỗi người tự mang tài liệu. Chỉ máy chiếu cần chuyển từ 201. Bàn ghế ở 203 đã xếp sẵn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_153",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "31. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Hạn chót kiểm tra kết nối là khi nào? Có bao nhiêu phút từ lúc tan họp sáng?",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_154",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "13 giờ trừ 15 phút là 12 giờ 45. Từ 12 giờ có 45 phút để chuyển và kiểm tra xong.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_155",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "32. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Viết hai câu để phân biệt một việc đã xong và một việc sắp làm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_156",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "机は並べてあります。これからマイクを試しておきます。Câu đầu mô tả kết quả, câu sau nêu hành động tiếp theo.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_157",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "33. ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "Nhắn đồng nghiệp giữ nguyên ghế và cất bút sau khi dùng, kèm lý do.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "n4_5_158",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "Gợi ý • ",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "午後も会議がありますから、椅子はそのままにしておいてください。マーカーは使ったら箱にしまっておいてください。Có thể dùng ので để lời giải thích nhẹ hơn.",
-              "marks": []
-            }
-          ]
+          "id": "ex_91_0",
+          "type": "example",
+          "japanese": "二〇三号室の鍵は受付に預けてあります。受け取るときに、お名前と時間を書いてください。前の会議の資料が残っていたら、入口の箱にまとめておいてください。",
+          "reading": "にまるさんごうしつのかぎはうけつけにあずけてあります。うけとるときに、おなまえとじかんをかいてください。まえのかいぎのしりょうがのこっていたら、いりぐちのはこにまとめておいてください。",
+          "translations": {
+            "vi": "Chìa khóa phòng 203 đã gửi ở quầy tiếp đón. Khi nhận, xin ghi tên và giờ nhận. Nếu còn tài liệu của cuộc họp trước, xin gom vào hộp ở cửa vào.",
+            "en": "The key to room 203 is at reception. Record your name and time when collecting it. Put any remaining documents from the previous meeting together in the box by the door."
+          }
+        },
+        {
+          "id": "ex_91_1",
+          "type": "example",
+          "japanese": "なお、午後はオンラインで参加する人もいます。画面だけでなく、声も相手に届いているかどうか、最初の発表の前に一度試しておきましょう。",
+          "reading": "なお、ごごはオンラインでさんかするひともいます。がめんだけでなく、こえもあいてにとどいているかどうか、さいしょのはっぴょうのまえにいちどためしておきましょう。",
+          "translations": {
+            "vi": "Buổi chiều còn có người dự trực tuyến. Trước phần trình bày đầu tiên, chúng ta hãy thử xem phía bên kia có nhận được cả hình lẫn tiếng không.",
+            "en": "Some people will attend online this afternoon. Before the first presentation let’s test whether they receive both video and sound."
+          }
         },
         {
           "id": "n4_5_159",

@@ -279,6 +279,22 @@
           }
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "熱があります・せきが出ます",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Bị sốt dùng あります, bị ho dùng 出ます. 昨日から頭が痛いです là đau đầu từ hôm qua. 今朝からおなかが痛いです là đau bụng từ sáng nay.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l17_14",
           "type": "heading",
           "level": 2,
@@ -774,6 +790,278 @@
           ]
         },
         {
+          "id": "negative",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Từ điển",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Thể ない",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "会う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "会わない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行かない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "泳がない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話さない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待つ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待たない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "帰る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "帰らない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲まない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ある",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忘れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忘れない",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ない（こない）",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "III",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しない",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l17_24",
           "type": "heading",
           "level": 2,
@@ -1033,6 +1321,16 @@
           ]
         },
         {
+          "id": "extra_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "入ってはいけません (Cấm vào) khác 入らなくてもいいです (Không cần vào). 予約しなければなりませんか (Có bắt buộc đặt trước không?) — 予約しなくてもいいです (Không bắt buộc, vẫn có thể đặt).",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l17_37",
           "type": "heading",
           "level": 2,
@@ -1095,6 +1393,16 @@
           ]
         },
         {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nhân viên hỏi trước. Người đến khám cần biết phải điền những mục nào.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l17_43",
           "type": "example",
           "japanese": "初めてですか。",
@@ -1145,6 +1453,36 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "住所もここに書きますか。",
+          "reading": "じゅうしょもここにかきますか。",
+          "translations": {
+            "vi": "Tôi ghi cả địa chỉ vào đây ạ?",
+            "en": "Should I write my address here too?"
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "住所は裏にお願いします。",
+          "reading": "じゅうしょはうらにおねがいします。",
+          "translations": {
+            "vi": "Địa chỉ xin ghi ở mặt sau.",
+            "en": "Please write the address on the back."
+          }
+        },
+        {
+          "id": "ex_11",
+          "type": "example",
+          "japanese": "あ、こちらですね。分かりました。",
+          "reading": "あ、こちらですね。わかりました。",
+          "translations": {
+            "vi": "À, ở đây ạ. Tôi hiểu rồi.",
+            "en": "Oh, here. I see."
+          }
+        },
+        {
           "id": "l17_48",
           "type": "paragraph",
           "inlines": [
@@ -1161,6 +1499,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Hỏi dược sĩ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khách hỏi cách đọc nhãn, dược sĩ giải thích. Đoạn này chỉ luyện đọc chữ.",
               "marks": []
             }
           ]
@@ -1203,6 +1551,46 @@
           "translations": {
             "vi": "Vâng. Mình cùng xem túi thuốc này nhé.",
             "en": "Of course. Let’s look at this packet together."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "この字は「朝」ですか。",
+          "reading": "このじは「あさ」ですか。",
+          "translations": {
+            "vi": "Chữ này là chữ “sáng” ạ?",
+            "en": "Does this character mean morning?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。朝食後の「朝」です。",
+          "reading": "はい。ちょうしょくごの「あさ」です。",
+          "translations": {
+            "vi": "Vâng, đó là chữ “sáng” trong cụm “sau bữa sáng”.",
+            "en": "Yes, it’s the character for morning in “after breakfast.”"
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "すみません。もう一度ゆっくり読んでください。",
+          "reading": "すみません。もういちどゆっくりよんでください。",
+          "translations": {
+            "vi": "Phiền chị đọc chậm lại một lần nữa ạ.",
+            "en": "Could you read that slowly again, please?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "ちょうしょくご、です。ここにひらがなで書きましょうか。",
+          "reading": "ちょうしょくご、です。ここにひらがなでかきましょうか。",
+          "translations": {
+            "vi": "Đọc là chōshokugo. Tôi viết hiragana vào đây nhé?",
+            "en": "It’s chōshokugo. Shall I write it here in hiragana?"
           }
         },
         {
@@ -1379,400 +1767,60 @@
             {
               "text": "Chỉ phần đầu mô tả nhãn giả định. Phần sau là thông tin hẹn khám. Khi đọc, gạch chân mỗi thời điểm và ghi nó thuộc hành động nào. Không tự suy ra liều lượng, vì văn bản không nêu.",
               "marks": []
+            },
+            {
+              "text": " Phiếu chỉ ghi hai mốc sau bữa sáng và tối, không ghi liều lượng. Hạn đăng ký sớm hơn giờ hẹn 10 phút. Đến 9:55 là muộn 5 phút so với hạn này.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l17_62",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập có đáp án",
+              "text": "Bài đọc 2 • Thư xác nhận lịch phiên dịch",
               "marks": []
             }
           ]
         },
         {
-          "id": "l17_63",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Nói bạn đau đầu từ hôm qua.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日から頭が痛いです。から đặt sau mốc bắt đầu.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "リー様。金曜日の通訳の予約を受け付けました。当日は九時半までに病院の正面玄関に来てください。通訳の田村さんが入口で待っています。",
+          "reading": "リーさま。きんようびのつうやくのよやくをうけつけました。とうじつはくじはんまでにびょういんのしょうめんげんかんにきてください。つうやくのたむらさんがいりぐちでまっています。",
+          "translations": {
+            "vi": "Kính gửi anh Lee, chúng tôi đã nhận đăng ký phiên dịch cho thứ Sáu. Hôm đó, xin anh có mặt tại cửa chính bệnh viện muộn nhất lúc 9 giờ 30. Phiên dịch viên Tamura sẽ đợi ở cửa.",
+            "en": "Dear Mr Lee, we have received your booking for an interpreter on Friday. Please arrive at the main hospital entrance by 9:30. Your interpreter Tamura will be waiting there."
+          }
         },
         {
-          "id": "l17_64",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Chọn động từ đi với 熱 và せき.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 熱があります、せきが出ます。Tránh dùng một động từ cho cả hai theo tiếng Việt.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "初めての方は受付で住所と電話番号を書かなければなりません。日本語で書かなくてもいいです。通訳の人と一緒に確認しましょう。",
+          "reading": "はじめてのかたはうけつけでじゅうしょとでんわばんごうをかかなければなりません。にほんごでかかなくてもいいです。つうやくのひとといっしょにかくにんしましょう。",
+          "translations": {
+            "vi": "Người đến lần đầu phải ghi địa chỉ và số điện thoại tại quầy tiếp đón. Anh không bắt buộc phải viết bằng tiếng Nhật. Hãy cùng phiên dịch viên kiểm tra lại thông tin.",
+            "en": "First-time visitors must write their address and phone number at reception. You need not write in Japanese. Please check the information with the interpreter."
+          }
         },
         {
-          "id": "l17_65",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Đổi 買う và 会う sang thể ない.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 買わない、会わない. Đuôi う chuyển sang わ.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "予定が変わりましたか。木曜日の午後四時までにメールでお知らせください。病院には私たちから連絡します。病院に直接電話しなくてもいいです。",
+          "reading": "よていがかわりましたか。もくようびのごごよじまでにメールでおしらせください。びょういんにはわたしたちかられんらくします。びょういんにちょくせつでんわしなくてもいいです。",
+          "translations": {
+            "vi": "Lịch của anh có thay đổi không? Nếu có, xin báo qua email chậm nhất lúc bốn giờ chiều thứ Năm. Chúng tôi sẽ liên hệ với bệnh viện. Anh không cần gọi trực tiếp cho bệnh viện.",
+            "en": "Have your plans changed? If so, email us by four on Thursday afternoon. We’ll contact the hospital. You don’t need to call them directly."
+          }
         },
         {
-          "id": "l17_66",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Đổi 待つ, 帰る, 飲む.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 待たない、帰らない、飲まない. Lấy hàng あ rồi thêm ない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Đổi 話す và 泳ぐ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 話さない、泳がない. Giữ âm đục của ぐ khi chuyển sang が.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Viết phủ định thường của ある và いる.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ない và いない. ある là ngoại lệ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Viết 来る và する ở phủ định thường, kèm cách đọc.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 来ない（こない）、しない. Âm của 来 thay đổi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_70",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Sửa 行かわない.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 行かない. く chuyển thành か. Chỉ đuôi う mới cần わ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Nhờ đừng chạm vào tay.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 手に触らないでください。触る nhóm I, đối tượng chạm đi với に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Nhờ đừng quên thẻ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • カードを忘れないでください。忘れる nhóm II bỏ る.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Hỏi có phải đặt trước không.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 予約しなければなりませんか。予約する chuyển thành 予約しない trước khi ghép.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Đáp rằng không cần đặt.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 予約しなくてもいいです。Người nghe vẫn có thể đặt nếu muốn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Viết “không được vào” và “không cần vào”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 入ってはいけません／入らなくてもいいです. Một bên cấm, một bên miễn yêu cầu.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Sửa 書かないなければなりません.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 書かなければなりません。Thay ない, không nối thêm sau ない.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Điền まで hoặc までに với 三時＿待ちます.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • まで. Chờ kéo dài tới ba giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Điền với 三時＿メールを送ります.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • までに. Gửi xong chậm nhất lúc ba giờ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Người ở quầy bị đau gì từ lúc nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 今朝からおなかが痛いです。Đau bụng từ sáng nay.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Phải ghi số nào theo hội thoại?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 携帯の番号だけ. Đã xác nhận không cần ghi số công ty.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. 食後 và 食間 khác nhau ra sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 食後 sau bữa ăn, 食間 giữa hai bữa. Khi chưa rõ cần hỏi dược sĩ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Theo nhãn giả định có mốc sau bữa trưa không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Nhãn chỉ có 朝食後 và 夕食後, sau ăn sáng và tối.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Có biết mỗi lần mấy viên không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Không có con số về lượng mỗi lần. Câu hỏi phù hợp là 一回に何錠ですか（いっかいになんじょうですか）.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Giờ hẹn và hạn đến quầy cách nhau bao lâu?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 十分（じゅっぷん）. Mười giờ trừ chín giờ năm mươi.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Đến quầy 9 giờ 55 có đúng hạn không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Đã muộn năm phút so với 9 giờ 50 dù chưa tới giờ hẹn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l17_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Viết lời nhờ giải thích lại.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • すみません。もう一度ゆっくり説明してください。Dùng もう一度 để xin lặp lại và ゆっくり để xin nói chậm.",
+              "text": "通訳（つうやく）là phiên dịch. 当日（とうじつ）chỉ chính ngày đã hẹn. 連絡します（れんらくします）là liên hệ.",
               "marks": []
             }
           ]

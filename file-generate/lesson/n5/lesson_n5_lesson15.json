@@ -488,6 +488,198 @@
           ]
         },
         {
+          "id": "permission",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Hành động",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Xin phép",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cấm",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Mượn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りてもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "借りてはいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đọc",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読んでもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読んではいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vào",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入ってもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入ってはいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Uống",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲んでもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲んではいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chụp",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "撮ってもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "撮ってはいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Dùng",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使ってもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使ってはいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sao chụp",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "コピーしてもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "コピーしてはいけません",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ngồi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "座ってもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "座ってはいけません",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
           "id": "l15_25",
           "type": "heading",
           "level": 2,
@@ -822,6 +1014,22 @@
           ]
         },
         {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ドアが閉まっています ↔ ドアを閉めます",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Cửa đang đóng (trạng thái) ↔ Tôi đóng cửa (hành động). 病院で働いています có thể chỉ nghề nghiệp lâu dài. いいえ、知りません là cách trả lời thông thường khi chưa biết thông tin.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l15_39",
           "type": "heading",
           "level": 2,
@@ -893,12 +1101,32 @@
           ]
         },
         {
+          "id": "extra_14",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "この言葉は知っていますが、意味はまだ分かりません。 (Tôi biết từ này nhưng vẫn chưa hiểu nghĩa.) は đối chiếu, が nối hai vế.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l15_46",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
               "text": "Hội thoại 1 • Chụp gì, ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn đọc xin phép trước. Nhân viên hỏi rõ đối tượng muốn chụp.",
               "marks": []
             }
           ]
@@ -954,6 +1182,36 @@
           }
         },
         {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "あ、今、人がいますね。",
+          "reading": "あ、いま、ひとがいますね。",
+          "translations": {
+            "vi": "À, giờ đang có người ở đó nhỉ.",
+            "en": "Oh, someone’s there now."
+          }
+        },
+        {
+          "id": "ex_10",
+          "type": "example",
+          "japanese": "じゃあ、少し待ちます。",
+          "reading": "じゃあ、すこしまちます。",
+          "translations": {
+            "vi": "Vậy tôi đợi một lát.",
+            "en": "Then I’ll wait a moment."
+          }
+        },
+        {
+          "id": "ex_11",
+          "type": "example",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "translations": {
+            "vi": "Cảm ơn anh ạ.",
+            "en": "Thank you."
+          }
+        },
+        {
           "id": "l15_52",
           "type": "paragraph",
           "inlines": [
@@ -970,6 +1228,16 @@
           "inlines": [
             {
               "text": "Hội thoại 2 • Tìm người hỗ trợ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một bạn đọc nam hỏi người bên cạnh. Từ lượt thứ năm, anh nói chuyện với nhân viên áo xanh.",
               "marks": []
             }
           ]
@@ -1012,6 +1280,46 @@
           "translations": {
             "vi": "Đúng rồi. Anh ấy mặc sơ mi xanh.",
             "en": "Yes. He’s wearing a blue shirt."
+          }
+        },
+        {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "すみません。このカードを使ってもいいですか。",
+          "reading": "すみません。このカードをつかってもいいですか。",
+          "translations": {
+            "vi": "Xin lỗi, tôi dùng thẻ này được không ạ?",
+            "en": "Excuse me, may I use this card?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "ちょっと見せてください。あ、これは図書館のカードですね。",
+          "reading": "ちょっとみせてください。あ、これはとしょかんのカードですね。",
+          "translations": {
+            "vi": "Cho tôi xem một chút nhé. À, đây là thẻ thư viện.",
+            "en": "Let me see. Oh, that’s a library card."
+          }
+        },
+        {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "コピーには別のカードが必要ですか。",
+          "reading": "コピーにはべつのカードがひつようですか。",
+          "translations": {
+            "vi": "Muốn photocopy thì phải có thẻ khác ạ?",
+            "en": "Do I need a different card for copies?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "はい。受付で買うことができます。",
+          "reading": "はい。うけつけでかうことができます。",
+          "translations": {
+            "vi": "Vâng. Anh có thể mua ở quầy tiếp đón.",
+            "en": "Yes. You can buy one at reception."
           }
         },
         {
@@ -1092,400 +1400,60 @@
             {
               "text": "以外（いがい）nghĩa là ngoài, trừ. まで sau số lượng quy định mức tối đa, còn 二週間 chỉ thời lượng mượn. Giờ đóng cửa khác với giờ nghỉ cả ngày.",
               "marks": []
+            },
+            {
+              "text": " Thứ Hai thư viện nghỉ. Hai người mượn tối đa 十冊（じゅっさつ）, mỗi người năm cuốn, dù chỉ mượn một tuần. Phòng tự học cho dùng máy tính nhưng cấm gọi điện.",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l15_66",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập và ôn bài 11–14",
+              "text": "Bài đọc 2 • Hướng dẫn khách tham quan phòng thu",
               "marks": []
             }
           ]
         },
         {
-          "id": "l15_67",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Xin phép mượn bút của bạn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • このペンを借りてもいいですか。借りる nhóm II nên dùng 借りて.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "この部屋では学生がラジオ番組を作っています。入口の上に赤いランプがあります。ランプがついているときは、中に入ってはいけません。",
+          "reading": "このへやではがくせいがラジオばんぐみをつくっています。いりぐちのうえにあかいランプがあります。ランプがついているときは、なかにはいってはいけません。",
+          "translations": {
+            "vi": "Sinh viên sản xuất chương trình phát thanh trong phòng này. Phía trên cửa có một đèn đỏ. Khi đèn sáng, khách không được vào.",
+            "en": "Students produce radio programmes in this room. There is a red light above the entrance. Do not enter when it’s on."
+          }
         },
         {
-          "id": "l15_68",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Xin phép đọc báo ở đây.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ここで新聞を読んでもいいですか。読む chuyển thành 読んで, giữ で trước も.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "外の窓から中を見てもいいです。窓の横にヘッドホンがあります。ここで今の番組を聞くこともできます。",
+          "reading": "そとのまどからなかをみてもいいです。まどのよこにヘッドホンがあります。ここでいまのばんぐみをきくこともできます。",
+          "translations": {
+            "vi": "Khách có thể nhìn vào qua cửa sổ từ bên ngoài. Cạnh cửa sổ có tai nghe. Tại đây khách cũng có thể nghe chương trình đang phát.",
+            "en": "You may look in through the window. There are headphones beside it. You can also listen to the current programme here."
+          }
         },
         {
-          "id": "l15_69",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Nói không được vào phòng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • この部屋に入ってはいけません。入る nhóm I thành 入って.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "ランプが消えました。では、中へどうぞ。マイクには触ってはいけません。写真はここで撮ってもいいですよ。",
+          "reading": "ランプがきえました。では、なかへどうぞ。マイクにはさわってはいけません。しゃしんはここでとってもいいですよ。",
+          "translations": {
+            "vi": "Đèn tắt rồi. Xin mời mọi người vào trong. Vui lòng không chạm vào micrô. Ở đây mọi người được phép chụp ảnh.",
+            "en": "The light has gone out. Please come in. Do not touch the microphones. You may take photos here."
+          }
         },
         {
-          "id": "l15_70",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Sửa 飲んてはいけません.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 飲んではいけません。む đổi thành んで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_71",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Người kia nói ここではちょっと… Bạn nên làm gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Dừng việc định làm và hỏi どこならいいですか。Đừng hiểu ちょっと là giới hạn số phút.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_72",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Nhờ xem thẻ và xin phép dùng thẻ khác nhau ra sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • カードを見せてください do người nghe thực hiện. カードを使ってもいいですか do người hỏi muốn thực hiện.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_73",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Cấm ăn uống viết gọn trên biển ra sao?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 飲食禁止（いんしょくきんし）. 禁止 đứng sau hành vi bị cấm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Dịch “Tôi làm việc tại bệnh viện”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 病院で働いています。Câu này có thể chỉ nghề nghiệp lâu dài.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Chọn を hay が trong 窓＿開いています.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • が. Đây là trạng thái cửa đang mở, không nêu người mở.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Đổi ドアを閉めます sang mô tả trạng thái.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ドアが閉まっています。Đổi cả động từ và trợ từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_77",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Đáp phủ định cho あの人を知っていますか.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いいえ、知りません。Cách đáp chuẩn cho thông tin không biết.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Nói biết từ này nhưng chưa hiểu nghĩa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • この言葉は知っていますが、意味はまだ分かりません。は đối chiếu, が nối hai vế.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Người hỏi định chụp gì để làm gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Áp phích để gửi bạn. Dấu hiệu là ポスター và 送りたい.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Ai trong hội thoại hai đề nghị gọi nhân viên?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Người trả lời nói 呼びましょうか. Người cần giúp nhận lời bằng お願いします.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Dựa vào đâu nhận ra nhân viên?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 青いシャツを着ています。Người đó đang mặc sơ mi xanh.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Thứ Hai lúc mười giờ có vào được không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. 月曜日は休みです ưu tiên hơn khung giờ mở cửa chung.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Một người mượn sáu quyển trong một tuần có được không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Một tuần vẫn trong hạn nhưng vượt giới hạn 五冊まで.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Có thể gọi điện bằng máy tính trong phòng tự học tầng hai không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Ở phòng tự học máy tính được phép nhưng 通話 bị cấm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Uống trà ở đâu theo bảng?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 一階の休憩室です。Đây là nơi được chỉ dẫn để dùng đồ uống.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Có thể chụp trang sách theo quy định này không?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Không. Ngoại lệ duy nhất là 入口のポスター, không bao gồm trang sách.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Ôn bài 11. Hai người mượn tối đa bao nhiêu cuốn?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 十冊（じゅっさつ）. Mỗi người năm cuốn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Ôn bài 12. Nói hôm qua phòng tự học không yên tĩnh.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 昨日、自習室は静かじゃありませんでした。Tính từ な chia như danh từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Ôn bài 13. Nói đến thư viện để trả sách.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 図書館へ本を返しに来ました。Gốc 返し trước に nêu mục đích.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l15_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Ôn bài 14. Đề nghị mở cửa sổ giúp.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 窓を開けましょうか。Khác 開けてもいいですか ở chỗ người nói chủ động đề nghị giúp.",
+              "text": "番組（ばんぐみ）là chương trình. ついているとき là khi đèn đang sáng. 触る（さわる）là chạm vào.",
               "marks": []
             }
           ]

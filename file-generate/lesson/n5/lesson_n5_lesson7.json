@@ -860,6 +860,48 @@
           ]
         },
         {
+          "id": "extra_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ユイさんがお茶をくれました。↔ 私はユイさんからお茶をもらいました。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " Cùng một việc Yui tặng tôi trà. Câu đầu lược 私に. Câu sau nêu người nhận trước. Với tổ chức, dùng 学校から学生証をもらいました (Tôi nhận thẻ sinh viên từ trường).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "誰にプレゼントをあげましたか。 (Bạn tặng quà cho ai?) • 誰がその帽子をくれましたか。 (Ai tặng bạn chiếc mũ đó?) 帽子 đọc là ぼうし. に chỉ người nhận ở câu đầu, が đánh dấu người tặng chưa rõ ở câu sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "usage_note",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "兄にあげました ↔ 兄にもらいました",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " • Tôi tặng anh ↔ Tôi nhận từ anh. に có cùng vị trí nhưng hướng trao đổi tùy động từ. Dùng 学校から khi nói trường cấp thẻ.",
+              "marks": []
+            }
+          ]
+        },
+        {
           "id": "l7_39",
           "type": "heading",
           "level": 2,
@@ -1043,6 +1085,46 @@
           }
         },
         {
+          "id": "ex_6",
+          "type": "example",
+          "japanese": "カードも送りますか。",
+          "reading": "カードもおくりますか。",
+          "translations": {
+            "vi": "Cậu có gửi kèm thiệp không?",
+            "en": "Will you send a card too?"
+          }
+        },
+        {
+          "id": "ex_7",
+          "type": "example",
+          "japanese": "はい。でも、まだ買っていません。",
+          "reading": "はい。でも、まだかっていません。",
+          "translations": {
+            "vi": "Có, nhưng mình chưa mua.",
+            "en": "Yes, but I haven’t bought one yet."
+          }
+        },
+        {
+          "id": "ex_8",
+          "type": "example",
+          "japanese": "じゃあ、これはどうですか。同じ花ですよ。",
+          "reading": "じゃあ、これはどうですか。おなじはなですよ。",
+          "translations": {
+            "vi": "Vậy tấm này thế nào? Cùng loại hoa đấy.",
+            "en": "How about this one? It has the same flowers."
+          }
+        },
+        {
+          "id": "ex_9",
+          "type": "example",
+          "japanese": "本当ですね。これにします。",
+          "reading": "ほんとうですね。これにします。",
+          "translations": {
+            "vi": "Đúng rồi. Mình lấy tấm này.",
+            "en": "So it does. I’ll take it."
+          }
+        },
+        {
           "id": "l7_57",
           "type": "paragraph",
           "inlines": [
@@ -1134,6 +1216,26 @@
           }
         },
         {
+          "id": "ex_4",
+          "type": "example",
+          "japanese": "あ、去年のお菓子のお礼ですか。",
+          "reading": "あ、きょねんのおかしのおれいですか。",
+          "translations": {
+            "vi": "À, để cảm ơn về bánh kẹo năm ngoái à?",
+            "en": "Oh, to thank her for last year’s sweets?"
+          }
+        },
+        {
+          "id": "ex_5",
+          "type": "example",
+          "japanese": "はい。今度は私が日本のお菓子を送ります。",
+          "reading": "はい。こんどはわたしがにほんのおかしをおくります。",
+          "translations": {
+            "vi": "Ừ, lần này đến lượt mình gửi bánh kẹo Nhật.",
+            "en": "Yes. This time I’ll send Japanese sweets."
+          }
+        },
+        {
           "id": "l7_66",
           "type": "paragraph",
           "inlines": [
@@ -1201,400 +1303,60 @@
             {
               "text": "Mở rộng. 書いてくれました cho biết bạn ấy đã viết giúp, một hành động có lợi cho phía người kể. Bài 24 sẽ luyện kỹ cách dùng くれる với động từ. Trong bài này hãy phân biệt カードをくれました (cho thiệp) với カードを書いてくれました (viết thiệp giúp).",
               "marks": []
+            },
+            {
+              "text": " 弟には tách riêng phần quà của em trai. 箱を一つ là một hộp. Người bạn có thể kể lại lý do viết thiệp bằng câu 去年、リンさんのお母さんからベトナムのお菓子をもらいました (Năm ngoái mình được mẹ Linh tặng bánh kẹo Việt Nam).",
+              "marks": []
             }
           ]
         },
         {
-          "id": "l7_73",
+          "id": "reading_two",
           "type": "heading",
           "level": 2,
           "inlines": [
             {
-              "text": "Luyện tập • Đổi góc nhìn trước khi dịch",
+              "text": "Bài đọc 2 • Thư cảm ơn ông bà",
               "marks": []
             }
           ]
         },
         {
-          "id": "l7_74",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "1. Nói với thầy rằng bố mình làm việc ở trường.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 父は学校で働いています。Dùng 父 vì đang kể với người ngoài về bố mình.",
-              "marks": []
-            }
-          ]
+          "id": "ex_1",
+          "type": "example",
+          "japanese": "おじいちゃん、おばあちゃんへ。昨日、二人からの荷物が届きました。誕生日のプレゼント、ありがとう。箱の中には赤い箸と青い箸がありました。",
+          "reading": "おじいちゃん、おばあちゃんへ。きのう、ふたりからのにもつがとどきました。たんじょうびのプレゼント、ありがとう。はこのなかにはあかいはしとあおいはしがありました。",
+          "translations": {
+            "vi": "Ông bà ơi, hôm qua gói đồ ông bà gửi đã đến rồi ạ. Cháu cảm ơn ông bà về quà sinh nhật. Trong hộp có đũa đỏ và đũa xanh.",
+            "en": "Dear Grandma and Grandpa, your parcel arrived yesterday. Thank you for the birthday present. There were red and blue chopsticks in the box."
+          }
         },
         {
-          "id": "l7_75",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "2. Hỏi bạn “Mẹ bạn có khỏe không?”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • お母さんはお元気ですか。Dùng cách gọi lịch sự cho mẹ của người nghe. お元気 đọc おげんき.",
-              "marks": []
-            }
-          ]
+          "id": "ex_2",
+          "type": "example",
+          "japanese": "青い箸は弟にあげました。私は今朝、赤い箸でご飯を食べました。母が写真を撮ってくれました。もう見ましたか。",
+          "reading": "あおいはしはおとうとにあげました。わたしはけさ、あかいはしでごはんをたべました。ははがしゃしんをとってくれました。もうみましたか。",
+          "translations": {
+            "vi": "Cháu tặng đôi đũa xanh cho em trai. Sáng nay cháu dùng đôi đỏ ăn cơm. Mẹ chụp ảnh cho cháu. Ông bà xem chưa ạ?",
+            "en": "I gave the blue pair to my little brother. This morning I ate with the red ones. Mum took a photo for me. Have you seen it yet?"
+          }
         },
         {
-          "id": "l7_76",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "3. Phân biệt おばさん và おばあさん.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • おばさん thường là cô hoặc dì. おばあさん là bà. Âm あ dài thêm một nhịp.",
-              "marks": []
-            }
-          ]
+          "id": "ex_3",
+          "type": "example",
+          "japanese": "来月、弟と一緒に遊びに行きます。今度は私がおいしいお菓子を持って行きますね。ナナより。",
+          "reading": "らいげつ、おとうとといっしょにあそびにいきます。こんどはわたしがおいしいおかしをもっていきますね。ナナより。",
+          "translations": {
+            "vi": "Tháng sau cháu và em sẽ đến chơi. Lần tới đến lượt cháu mang bánh ngon sang nhé. Cháu Nana.",
+            "en": "Next month my brother and I will visit. This time I’ll bring some delicious treats. Love, Nana."
+          }
         },
         {
-          "id": "l7_77",
+          "id": "extra_12",
           "type": "paragraph",
           "inlines": [
             {
-              "text": "4. Ghép 兄, 姉, 弟, 妹 với quan hệ tương ứng.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 兄 là anh trai, 姉 là chị gái, 弟 là em trai, 妹 là em gái. Cần xác định cả tuổi tương đối và giới tính.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_78",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "5. Bạn tặng em trai một quyển vở. Nói thế nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 弟にノートをあげました。Người cho là người nói, đồ vật đi đến người nhận được đánh dấu bằng に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_79",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "6. Yui tặng bạn trà. Hãy để Yui làm chủ thể.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • ユイさんがお茶をくれました。Vì trà đến phía mình, dùng くれました. Có thể bỏ 私に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_80",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "7. Vẫn tình huống đó, bắt đầu bằng 私は.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 私はユイさんからお茶をもらいました。Người nhận trở thành chủ thể, nguồn đi với から.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_81",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "8. Sửa 私は先生に辞書をくれました nếu bạn muốn nói mình nhận từ điển từ thầy.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 私は先生に辞書をもらいました。Giữ 私は làm phía nhận và đổi động từ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_82",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "9. Bạn nhận thẻ từ trường. Chọn 学校に hay 学校から để nhấn mạnh nguồn.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 学校から学生証をもらいました。から làm rõ cơ quan cấp thẻ.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_83",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "10. Trong 兄に本をあげました, ai nhận?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Anh trai tôi. Với あげる, người đi cùng に là người nhận.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_84",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "11. Trong 兄に本をもらいました, ai nhận nếu người kể không nêu chủ đề khác?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Người nói. Anh trai là người cho. Cùng に nhưng động từ đã đổi hướng.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_85",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "12. Hỏi bạn tặng quà cho ai.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 誰にプレゼントをあげましたか。Giữ プレゼントを, thay người nhận bằng 誰に.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_86",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "13. Hỏi người đã tặng bạn mình chiếc mũ.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 誰がその帽子をくれましたか。が đánh dấu người cho chưa biết. 帽子 đọc ぼうし.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_87",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "14. Hỏi bạn đã gửi thư chưa.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • もう手紙を送りましたか。Dùng もう với quá khứ để hỏi việc đã hoàn thành chưa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_88",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "15. Trả lời “Chưa, chiều nay tôi gửi”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • いいえ、まだです。今日の午後、送ります。Chưa làm tính tới hiện tại dùng まだです.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_89",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "16. Dịch “Tôi cắt giấy bằng kéo”.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • はさみで紙を切ります。で theo sau dụng cụ, を theo sau vật bị cắt.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_90",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "17. Bạn muốn biết “tem” trong tiếng Nhật gọi thế nào khi đang cầm một con tem.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • これは日本語で何と言いますか。で nêu ngôn ngữ, と đánh dấu cách gọi cần tìm.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_91",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "18. Trong hội thoại đầu, vì sao Yui nói お母さん nhưng Linh dùng 母?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Yui nói về mẹ của người đối diện còn Linh nói về mẹ của chính mình với bạn.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_92",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "19. Mẹ Linh thích gì và vì sao chi tiết đó quan trọng?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Mẹ thích hoa. Linh dùng sở thích ấy để chọn chiếc khăn tay có hoa.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_93",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "20. Bạn Nhật trong hội thoại thứ hai đã mua thiệp chưa?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Bạn ấy không mua. Yui đã tặng thiệp, thể hiện ở ユイさんがくれました.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_94",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "21. Mục đích viết thiệp bằng tiếng Việt có thể là gì?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Có thể là để cảm ơn mẹ Linh về bánh kẹo năm ngoái. Đây là suy luận từ câu hỏi về “cảm ơn” và nhật ký, không phải một lời xác nhận trực tiếp.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_95",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "22. Trong nhật ký, quyển sách tranh dành cho ai?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 弟, em trai. Cụm 弟には nêu riêng người được mua sách cho.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_96",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "23. Linh gửi mấy hộp và vào ngày nào?",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • Một hộp vào thứ hai. 箱を一つ chỉ một hộp, không phải một món quà.",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "l7_97",
-          "type": "paragraph",
-          "inlines": [
-            {
-              "text": "24. Kể lại việc nhận bánh kẹo từ góc nhìn một bạn trong nhóm.",
-              "marks": [
-                "bold"
-              ]
-            },
-            {
-              "text": "\nLời giải • 去年、リンさんのお母さんからベトナムのお菓子をもらいました。Người kể thuộc nhóm nhận, nên dùng もらいました.",
+              "text": "届きました（とどきました）là đã đến nơi. 遊びに行きます（あそびにいきます）là đến chơi. Trong thư thân mật này, Nana gọi trực tiếp ông bà là おじいちゃん và おばあちゃん.",
               "marks": []
             }
           ]
