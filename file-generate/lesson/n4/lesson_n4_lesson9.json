@@ -1,0 +1,3233 @@
+[
+  {
+    "level": "N4",
+    "lessonNumber": 9,
+    "title": "Làm bánh theo công thức của bà",
+    "description": "Tờ công thức cũ chỉ ghi vài dòng về cách trộn bột và thứ tự cho nguyên liệu. Bạn cần đọc kỹ để biết lúc nào bật lò, việc nào làm sau khi bột nguội và bước nào có thể bỏ qua. Dùng とおりに để làm theo mẫu, あとで để sắp thứ tự và ないで để diễn tả việc làm mà bỏ qua một thao tác. Bạn cũng ôn cách nối động tác bằng て.",
+    "displayOrder": 9,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n4_9_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Một công thức thiếu dấu câu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tờ giấy trong hộp bánh của bà có ba dòng viết vội. Bạn được giao làm bánh cho buổi trà chiều. Dòng cuối là 冷めたあとでジャムを挟む. Thứ cần nguội là mứt, bột hay bánh? Muốn làm được, hãy theo dõi cả chủ thể bị lược lẫn các từ nối.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_3",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Làm đúng theo lời vừa nghe hoặc theo một hình mẫu.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Phân biệt việc nối các bước, chờ một bước hoàn tất và làm việc khác sau đó.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nói rõ bỏ qua thao tác nào, giữ nguyên trạng thái nào và dùng gì để thay thế.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_4",
+          "type": "example",
+          "japanese": "祖母が教えてくれたとおりに作ってみます。",
+          "reading": "そぼがおしえてくれたとおりにつくってみます。",
+          "translations": {
+            "vi": "Tôi sẽ thử làm đúng như bà đã chỉ.",
+            "en": "I'll try making it just as Grandma taught me."
+          }
+        },
+        {
+          "id": "n4_9_5",
+          "type": "example",
+          "japanese": "粉を一度に入れないで、少しずつ加えてください。",
+          "reading": "こなをいちどにいれないで、すこしずつくわえてください。",
+          "translations": {
+            "vi": "Đừng cho bột hết một lần, hãy thêm từng chút.",
+            "en": "Instead of adding all the flour at once, add it a little at a time."
+          }
+        },
+        {
+          "id": "n4_9_6",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Đọc lần đầu để xác định sản phẩm. Lần hai đánh số các động tác, khoanh bước chờ, gạch dưới thao tác không làm. Nếu một động tác mang ないで, đừng tính nó thành bước đã thực hiện.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_7",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_8",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Gọi đúng tên và đọc đúng lượng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_9",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dùng khi nào",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "材料",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "小麦粉・卵・砂糖",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "những thứ cần cho món",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "道具",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ボウル・まな板・包丁",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "dụng cụ dùng để làm",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "分量",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "大さじ二杯・少々",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "cần bao nhiêu",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "作り方",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "混ぜる・焼く・挟む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thực hiện thế nào",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "小麦粉 là bột mì khô. Khi đã trộn thành bột làm bánh, ta thường gọi là 生地（きじ）. Sau khi nướng thành từng miếng trong công thức hôm nay, bà gọi chúng là クッキー. Phân biệt ba tên gọi giúp xác định thứ đang được để nguội.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_11",
+          "type": "example",
+          "japanese": "小麦粉を量って、ボウルに入れます。",
+          "reading": "こむぎこをはかって、ボウルにいれます。",
+          "translations": {
+            "vi": "Cân bột mì rồi cho vào tô.",
+            "en": "Weigh the flour and put it in the bowl."
+          }
+        },
+        {
+          "id": "n4_9_12",
+          "type": "example",
+          "japanese": "生地を薄く伸ばして、丸い形にします。",
+          "reading": "きじをうすくのばして、まるいかたちにします。",
+          "translations": {
+            "vi": "Cán mỏng bột rồi tạo hình tròn.",
+            "en": "Roll out the dough thinly and shape it into circles."
+          }
+        },
+        {
+          "id": "n4_9_13",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Khi gặp một con số sau thìa",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_14",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ghi gọn",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đọc thành lời",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "大さじ1",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おおさじいっぱい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một thìa canh",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "大さじ2",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おおさじにはい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "hai thìa canh",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "小さじ3",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こさじさんばい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ba thìa cà phê",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "小さじ1/2",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こさじにぶんのいち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nửa thìa cà phê",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "塩少々",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しおしょうしょう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "một chút muối",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "杯 biến âm theo số. Hãy đọc liền いっぱい, にはい, さんばい. Với phân số, đọc mẫu số trước rồi ぶんの và tử số. Trong công thức, いっぱい đi sau 大さじ là một thìa, khác たっぷり là nhiều.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_16",
+          "type": "example",
+          "japanese": "砂糖は大さじ二杯でいいですか。",
+          "reading": "さとうはおおさじにはいでいいですか。",
+          "translations": {
+            "vi": "Đường dùng hai thìa canh là được ạ?",
+            "en": "Will two tablespoons of sugar do?"
+          }
+        },
+        {
+          "id": "n4_9_17",
+          "type": "example",
+          "japanese": "半分だけ使って、残りは取っておいて。",
+          "reading": "はんぶんだけつかって、のこりはとっておいて。",
+          "translations": {
+            "vi": "Chỉ dùng một nửa, chừa lại phần còn lại nhé.",
+            "en": "Use just half and save the rest."
+          }
+        },
+        {
+          "id": "n4_9_18",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "残り là phần còn lại. 取っておく ở đây nghĩa là để dành. Nhớ bài 5, ておく cũng giữ một thứ ở trạng thái cần cho lần sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_19",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Ai làm và thứ gì thay đổi?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_20",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Thao tác với を",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Kết quả với が",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ghi nhớ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "粉を混ぜる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "粉が混ざる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "trộn và hòa đều",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "チョコを溶かす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "チョコが溶ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "làm tan và tan",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "パンを焦がす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "パンが焦げる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "làm cháy và bị cháy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "生地を冷ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "生地が冷める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "để nguội và nguội",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_21",
+          "type": "example",
+          "japanese": "まだ砂糖が溶けていません。もう少し混ぜましょう。",
+          "reading": "まださとうがとけていません。もうすこしまぜましょう。",
+          "translations": {
+            "vi": "Đường vẫn chưa tan. Khuấy thêm chút nữa nhé.",
+            "en": "The sugar hasn't dissolved yet. Let's stir a bit more."
+          }
+        },
+        {
+          "id": "n4_9_22",
+          "type": "example",
+          "japanese": "火が強すぎて、両面が焦げてしまいました。",
+          "reading": "ひがつよすぎて、りょうめんがこげてしまいました。",
+          "translations": {
+            "vi": "Lửa quá to nên cả hai mặt đều bị cháy mất rồi.",
+            "en": "The heat was too high and both sides got burnt."
+          }
+        },
+        {
+          "id": "n4_9_23",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "冷める là nguội bớt sau khi nóng. 冷える ở bài 7 nhấn vào trạng thái trở lạnh. 冷めたあとで không tự động có nghĩa là phải cho vào tủ lạnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_24",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Kỹ thuật",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Môi trường",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "焼く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nhiệt từ lò, chảo, vỉ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "パンを焼く",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "炒める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "đảo nhanh trên chảo",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "野菜を炒める",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "煮る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nấu trong chất lỏng",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "大根を煮る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "揚げる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "chiên trong dầu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "えびを揚げる",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_25",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_26",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Theo đúng mẫu • とおりに và どおりに",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_27",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi kết quả cần khớp với mẫu, lấy mẫu làm mốc trước とおりに. Sau に là hành động được thực hiện theo mốc đó. Mẫu có thể là động tác đang làm, lời dặn đã nghe hoặc một tài liệu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_28",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Loại mốc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cấu trúc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Động tác làm mẫu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "V từ điển＋とおりに",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "私がする通りに",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Lời đã nghe",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vた＋とおりに",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "聞いた通りに",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ có の",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nの＋とおりに",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "写真の通りに",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ ghép",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "N＋どおりに",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "レシピ通りに",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_29",
+          "type": "example",
+          "japanese": "今から私がやるとおりに、手を動かしてください。",
+          "reading": "いまからわたしがやるとおりに、てをうごかしてください。",
+          "translations": {
+            "vi": "Bây giờ hãy cử động tay đúng như tôi sắp làm.",
+            "en": "Move your hands just as I'm about to do."
+          }
+        },
+        {
+          "id": "n4_9_30",
+          "type": "example",
+          "japanese": "昨日、先生が見せたとおりに切りました。",
+          "reading": "きのう、せんせいがみせたとおりにきりました。",
+          "translations": {
+            "vi": "Tôi đã cắt đúng như hôm qua cô làm mẫu.",
+            "en": "I cut it the way the teacher showed us yesterday."
+          }
+        },
+        {
+          "id": "n4_9_31",
+          "type": "example",
+          "japanese": "写真のとおりに果物を並べてください。",
+          "reading": "しゃしんのとおりにくだものをならべてください。",
+          "translations": {
+            "vi": "Hãy xếp trái cây đúng như trong ảnh.",
+            "en": "Arrange the fruit as shown in the picture."
+          }
+        },
+        {
+          "id": "n4_9_32",
+          "type": "example",
+          "japanese": "レシピどおりに作ったのに、形が違います。",
+          "reading": "レシピどおりにつくったのに、かたちがちがいます。",
+          "translations": {
+            "vi": "Tôi làm đúng công thức mà hình dáng lại khác.",
+            "en": "I followed the recipe, but the shape is different."
+          }
+        },
+        {
+          "id": "n4_9_33",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "Trong bốn cấu trúc đang luyện, đọc 写真のとおり và レシピどおり. Đừng ghép thành レシピのどおり. Khi chưa quen danh từ ghép, Nのとおりに là lựa chọn dễ dùng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_34",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Mốc thời gian nằm ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_35",
+          "type": "example",
+          "japanese": "母が書いたとおりに、明日作ります。",
+          "reading": "ははがかいたとおりに、あしたつくります。",
+          "translations": {
+            "vi": "Ngày mai tôi sẽ làm theo đúng những gì mẹ đã viết.",
+            "en": "Tomorrow I'll make it exactly as Mom wrote it down."
+          }
+        },
+        {
+          "id": "n4_9_36",
+          "type": "example",
+          "japanese": "いつも祖母が作るとおりに、今日は私が作りました。",
+          "reading": "いつもそぼがつくるとおりに、きょうはわたしがつくりました。",
+          "translations": {
+            "vi": "Hôm nay tôi làm như cách bà vẫn thường làm.",
+            "en": "Today I made it the way Grandma usually does."
+          }
+        },
+        {
+          "id": "n4_9_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "た trước とおりに có thể chỉ một mẫu đã hoàn thành, dù hành động chính sẽ diễn ra mai. Dạng từ điển cũng diễn tả thói quen. Động từ cuối quyết định thời của cả câu. が trong mệnh đề ngắn giúp nhận ra người làm mẫu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_38",
+          "type": "example",
+          "japanese": "そのとおりです。",
+          "reading": "そのとおりです。",
+          "translations": {
+            "vi": "Đúng như vậy.",
+            "en": "That's exactly right."
+          }
+        },
+        {
+          "id": "n4_9_39",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "そのとおりです là câu đồng tình trọn vẹn. Khi kết thúc bằng です, không cần に. So sánh そのとおりにしてください là yêu cầu làm đúng như vậy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_40",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_41",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Làm A rồi B • て, てから và あとで",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_42",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Chọn quan hệ trước khi chia",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_43",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Điều muốn nhấn",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách ghép",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Chuỗi động tác",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Aて、B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "洗って、切る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Xong A mới B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Aてから、B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "洗ってから切る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "B diễn ra sau A",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Aたあとで、B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "洗ったあとで切る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Sau sự kiện",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nのあとで、B",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "食事のあとで洗う",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_44",
+          "type": "example",
+          "japanese": "卵を割って、砂糖を入れて、よく混ぜます。",
+          "reading": "たまごをわって、さとうをいれて、よくまぜます。",
+          "translations": {
+            "vi": "Đập trứng, thêm đường rồi khuấy đều.",
+            "en": "Crack the egg, add sugar and mix well."
+          }
+        },
+        {
+          "id": "n4_9_45",
+          "type": "example",
+          "japanese": "手を洗ってから、生地に触ってください。",
+          "reading": "てをあらってから、きじにさわってください。",
+          "translations": {
+            "vi": "Hãy rửa tay xong rồi mới chạm vào bột.",
+            "en": "Wash your hands before touching the dough."
+          }
+        },
+        {
+          "id": "n4_9_46",
+          "type": "example",
+          "japanese": "焼いたあとで、友達に写真を送りました。",
+          "reading": "やいたあとで、ともだちにしゃしんをおくりました。",
+          "translations": {
+            "vi": "Nướng xong tôi gửi ảnh cho bạn.",
+            "en": "After baking, I sent a photo to my friend."
+          }
+        },
+        {
+          "id": "n4_9_47",
+          "type": "example",
+          "japanese": "食事のあとで、一緒に片づけよう。",
+          "reading": "しょくじのあとで、いっしょにかたづけよう。",
+          "translations": {
+            "vi": "Ăn xong cùng dọn nhé.",
+            "en": "Let's clean up together after the meal."
+          }
+        },
+        {
+          "id": "n4_9_48",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "て kể liền mạch. てから đặt A như một bước cần xong trước B. あとで đặt mốc A để kể việc xảy ra sau đó, kể cả khi hai việc ít liên quan. Không thể chỉ từ あとで mà suy ra người nói đã chờ lâu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_49",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Lấy thể て làm cầu sang thể た",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_50",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ điển",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dạng nối",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Mốc đã hoàn thành",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "量る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "量って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "量ったあとで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "注ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "注いで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "注いだあとで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "焼く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "焼いて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "焼いたあとで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "混ぜる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "混ぜて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "混ぜたあとで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "して",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "したあとで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来て",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来たあとで",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_51",
+          "type": "example",
+          "japanese": "明日は生地を作ったあとで、型を買いに行きます。",
+          "reading": "あしたはきじをつくったあとで、かたをかいにいきます。",
+          "translations": {
+            "vi": "Ngày mai làm bột xong tôi sẽ đi mua khuôn.",
+            "en": "Tomorrow I'll go buy a mold after making the dough."
+          }
+        },
+        {
+          "id": "n4_9_52",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "Tránh 作るあとで dù có 明日. Hãy đặt mình ở bước mua khuôn. Đến lúc ấy làm bột đã xong. So với 作る前に, trước khi làm, động từ dùng dạng từ điển.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_53",
+          "type": "example",
+          "japanese": "焼く前に、オーブンを温めておきます。",
+          "reading": "やくまえに、オーブンをあたためておきます。",
+          "translations": {
+            "vi": "Trước khi nướng tôi làm nóng lò sẵn.",
+            "en": "I preheat the oven before baking."
+          }
+        },
+        {
+          "id": "n4_9_54",
+          "type": "example",
+          "japanese": "焼いたあとで、オーブンの電源を切ります。",
+          "reading": "やいたあとで、オーブンのでんげんをきります。",
+          "translations": {
+            "vi": "Sau khi nướng tôi tắt nguồn lò.",
+            "en": "I switch off the oven after baking."
+          }
+        },
+        {
+          "id": "n4_9_55",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "あとで đứng riêng nghĩa là lát nữa. あとで洗うよ không nói rõ sau việc gì. Muốn nhấn ngay sau khi xong, thêm すぐ như 焼いたあとですぐ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_56",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_57",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Không làm A mà làm B • ないで",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_58",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Chia động từ đầu sang ない rồi thêm で. B là việc có làm. Khi chung chủ thể, A có thể là một bước bị bỏ qua, vật dụng không dùng hoặc phương án được thay bằng B.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_59",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Từ điển",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Không làm A",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使う・切る・飲む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "使わないで・切らないで・飲まないで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入れる・見る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "入れないで・見ないで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đặc biệt",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "する・来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しないで・来ないで",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_60",
+          "type": "example",
+          "japanese": "今日は卵を使わないで、クッキーを作ります。",
+          "reading": "きょうはたまごをつかわないで、クッキーをつくります。",
+          "translations": {
+            "vi": "Hôm nay tôi làm bánh quy không dùng trứng.",
+            "en": "Today I'm making cookies without using eggs."
+          }
+        },
+        {
+          "id": "n4_9_61",
+          "type": "example",
+          "japanese": "皮をむかないで、りんごを食べました。",
+          "reading": "かわをむかないで、りんごをたべました。",
+          "translations": {
+            "vi": "Tôi ăn táo không gọt vỏ.",
+            "en": "I ate the apple without peeling it."
+          }
+        },
+        {
+          "id": "n4_9_62",
+          "type": "example",
+          "japanese": "バターを買わないで、家にある油を使いました。",
+          "reading": "バターをかわないで、いえにあるあぶらをつかいました。",
+          "translations": {
+            "vi": "Tôi không mua bơ mà dùng dầu có sẵn ở nhà.",
+            "en": "Instead of buying butter I used the oil we had at home."
+          }
+        },
+        {
+          "id": "n4_9_63",
+          "type": "example",
+          "japanese": "味見しないで出したんですか。",
+          "reading": "あじみしないでだしたんですか。",
+          "translations": {
+            "vi": "Bạn dọn ra mà chưa nếm thử à?",
+            "en": "Did you serve it without tasting it?"
+          }
+        },
+        {
+          "id": "n4_9_64",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Nếu dừng ở 味見しないで hoặc thêm ください, người nghe sẽ hiểu là lời yêu cầu đừng nếm. Đọc đến cuối để biết người nói kể cách làm hay đang nhờ ai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_65",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "ないで hay なくて?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_66",
+          "type": "example",
+          "japanese": "砂糖を入れないで、コーヒーを飲みました。",
+          "reading": "さとうをいれないで、コーヒーをのみました。",
+          "translations": {
+            "vi": "Tôi uống cà phê không thêm đường.",
+            "en": "I drank coffee without adding sugar."
+          }
+        },
+        {
+          "id": "n4_9_67",
+          "type": "example",
+          "japanese": "砂糖がなくて、困りました。",
+          "reading": "さとうがなくて、こまりました。",
+          "translations": {
+            "vi": "Không có đường nên tôi lúng túng.",
+            "en": "I was stuck because there was no sugar."
+          }
+        },
+        {
+          "id": "n4_9_68",
+          "type": "example",
+          "japanese": "作り方が分からなくて、母に電話しました。",
+          "reading": "つくりかたがわからなくて、ははにでんわしました。",
+          "translations": {
+            "vi": "Vì không biết cách làm nên tôi gọi cho mẹ.",
+            "en": "I called Mom because I didn't know how to make it."
+          }
+        },
+        {
+          "id": "n4_9_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong cặp đầu, を cho thấy hành động thêm đường bị bỏ qua. がなくて tả tình trạng thiếu dẫn đến khó khăn. Với lý do khiến người nói lúng túng hoặc phải tìm cách giải quyết, なくて thường hợp hơn. Đừng thay mọi “không” trong tiếng Việt bằng một đuôi duy nhất.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_70",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Cùng làm, giữ nguyên hay bỏ qua?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_71",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ý muốn",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Mẫu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Hai việc đồng thời",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ながら",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話しながら作る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Thiếu một thao tác",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ないで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話さないで作る",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Giữ nguyên trạng thái",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "たまま",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "エプロンをつけたまま座る",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_72",
+          "type": "example",
+          "japanese": "エプロンを外さないで、写真を撮りました。",
+          "reading": "エプロンをはずさないで、しゃしんをとりました。",
+          "translations": {
+            "vi": "Tôi chụp ảnh mà không tháo tạp dề.",
+            "en": "I took a photo without taking off my apron."
+          }
+        },
+        {
+          "id": "n4_9_73",
+          "type": "example",
+          "japanese": "エプロンをつけたまま、写真を撮りました。",
+          "reading": "エプロンをつけたまま、しゃしんをとりました。",
+          "translations": {
+            "vi": "Tôi chụp ảnh khi vẫn đeo tạp dề.",
+            "en": "I took a photo with my apron still on."
+          }
+        },
+        {
+          "id": "n4_9_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Cảnh giống nhau. Câu đầu nhìn vào thao tác tháo mà mình không làm, câu sau nhìn vào trạng thái đeo từ trước. まま còn dùng sau danh từ với の như 靴のまま, vẫn mang giày.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_75",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_76",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Ba cuộc trò chuyện trong bếp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_77",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đọc tờ giấy cũ • Cháu hỏi bà",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_78",
+          "type": "example",
+          "japanese": "孫：おばあちゃん、ここ、何て書いてあるの？",
+          "reading": "まご：おばあちゃん、ここ、なんてかいてあるの？",
+          "translations": {
+            "vi": "Cháu hỏi “Bà ơi, chỗ này ghi gì thế?”",
+            "en": "Grandchild asks, “Grandma, what does this part say?”"
+          }
+        },
+        {
+          "id": "n4_9_79",
+          "type": "example",
+          "japanese": "祖母：小麦粉を二回に分けて入れるんだよ。",
+          "reading": "そぼ：こむぎこをにかいにわけていれるんだよ。",
+          "translations": {
+            "vi": "Bà đáp “Chia bột mì ra cho vào làm hai lần cháu ạ.”",
+            "en": "Grandma says, “Add the flour in two batches.”"
+          }
+        },
+        {
+          "id": "n4_9_80",
+          "type": "example",
+          "japanese": "孫：一度に入れちゃだめ？",
+          "reading": "まご：いちどにいれちゃだめ？",
+          "translations": {
+            "vi": "Cháu hỏi “Không cho hết một lượt được ạ?”",
+            "en": "Grandchild asks, “Can't I put it all in at once?”"
+          }
+        },
+        {
+          "id": "n4_9_81",
+          "type": "example",
+          "japanese": "祖母：それだと混ぜにくいからね。まず私がやるよ。",
+          "reading": "そぼ：それだとまぜにくいからね。まずわたしがやるよ。",
+          "translations": {
+            "vi": "Bà nói “Thế thì khó trộn. Bà làm trước nhé.”",
+            "en": "Grandma says, “That makes it hard to mix. I'll go first.”"
+          }
+        },
+        {
+          "id": "n4_9_82",
+          "type": "example",
+          "japanese": "孫：じゃ、残りは私が入れるね。",
+          "reading": "まご：じゃ、のこりはわたしがいれるね。",
+          "translations": {
+            "vi": "Cháu nói “Vậy phần còn lại để cháu cho vào.”",
+            "en": "Grandchild says, “Then I'll add the rest.”"
+          }
+        },
+        {
+          "id": "n4_9_83",
+          "type": "example",
+          "japanese": "祖母：うん。今、私がしたとおりにやってみて。",
+          "reading": "そぼ：うん。いま、わたしがしたとおりにやってみて。",
+          "translations": {
+            "vi": "Bà đáp “Ừ. Thử làm y như bà vừa làm đi.”",
+            "en": "Grandma replies, “Yes. Try doing exactly what I just did.”"
+          }
+        },
+        {
+          "id": "n4_9_84",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "入れちゃだめ？ là cách rút gọn thân mật của 入れてはだめですか. したとおり cho biết mẫu đã được làm xong trước khi cháu bắt đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_85",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Hai chị em • Còn thiếu dụng cụ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_86",
+          "type": "example",
+          "japanese": "妹：丸い型が見つからないよ。",
+          "reading": "いもうと：まるいかたがみつからないよ。",
+          "translations": {
+            "vi": "Em gái nói “Em không tìm thấy khuôn tròn.”",
+            "en": "Younger sister says, “I can't find the round cutter.”"
+          }
+        },
+        {
+          "id": "n4_9_87",
+          "type": "example",
+          "japanese": "姉：型を使わないで作ってみようか。",
+          "reading": "あね：かたをつかわないでつくってみようか。",
+          "translations": {
+            "vi": "Chị hỏi “Hay thử làm không cần khuôn nhé?”",
+            "en": "Older sister asks, “Shall we try making them without a cutter?”"
+          }
+        },
+        {
+          "id": "n4_9_88",
+          "type": "example",
+          "japanese": "妹：どうやって丸くするの？",
+          "reading": "いもうと：どうやってまるくするの？",
+          "translations": {
+            "vi": "Em hỏi “Làm tròn thế nào?”",
+            "en": "Younger sister asks, “How do we make them round?”"
+          }
+        },
+        {
+          "id": "n4_9_89",
+          "type": "example",
+          "japanese": "姉：手で小さい玉を作って、上から押すの。",
+          "reading": "あね：てでちいさいたまをつくって、うえからおすの。",
+          "translations": {
+            "vi": "Chị đáp “Vo viên nhỏ bằng tay rồi ấn từ trên xuống.”",
+            "en": "Older sister replies, “Make little balls by hand and press down on them.”"
+          }
+        },
+        {
+          "id": "n4_9_90",
+          "type": "example",
+          "japanese": "妹：このくらいでいい？",
+          "reading": "いもうと：このくらいでいい？",
+          "translations": {
+            "vi": "Em hỏi “Cỡ này được chưa?”",
+            "en": "Younger sister asks, “Is this size okay?”"
+          }
+        },
+        {
+          "id": "n4_9_91",
+          "type": "example",
+          "japanese": "姉：うん。あとは見本のとおりに並べてね。",
+          "reading": "あね：うん。あとはみほんのとおりにならべてね。",
+          "translations": {
+            "vi": "Chị nói “Ừ. Giờ cứ xếp theo mẫu nhé.”",
+            "en": "Older sister says, “Yes. Now arrange them like the sample.”"
+          }
+        },
+        {
+          "id": "n4_9_92",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đợi bánh nguội • Chuẩn bị đón bạn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_93",
+          "type": "example",
+          "japanese": "弟：もうジャムを塗ってもいい？",
+          "reading": "おとうと：もうジャムをぬってもいい？",
+          "translations": {
+            "vi": "Em trai hỏi “Phết mứt được chưa?”",
+            "en": "Younger brother asks, “Can I spread the jam now?”"
+          }
+        },
+        {
+          "id": "n4_9_94",
+          "type": "example",
+          "japanese": "姉：まだ熱いよ。冷めたあとで塗ろう。",
+          "reading": "あね：まだあついよ。さめたあとでぬろう。",
+          "translations": {
+            "vi": "Chị nói “Vẫn nóng đấy. Đợi nguội rồi phết nhé.”",
+            "en": "Older sister says, “They're still hot. Let's spread it after they cool.”"
+          }
+        },
+        {
+          "id": "n4_9_95",
+          "type": "example",
+          "japanese": "弟：じゃ、その間に何をすればいい？",
+          "reading": "おとうと：じゃ、そのあいだになにをすればいい？",
+          "translations": {
+            "vi": "Em hỏi “Thế trong lúc ấy em làm gì?”",
+            "en": "Younger brother asks, “What should I do in the meantime?”"
+          }
+        },
+        {
+          "id": "n4_9_96",
+          "type": "example",
+          "japanese": "姉：お皿を三枚出してくれる？",
+          "reading": "あね：おさらをさんまいだしてくれる？",
+          "translations": {
+            "vi": "Chị nhờ “Lấy giúp chị ba cái đĩa nhé?”",
+            "en": "Older sister asks, “Could you get out three plates?”"
+          }
+        },
+        {
+          "id": "n4_9_97",
+          "type": "example",
+          "japanese": "弟：あれ、四人じゃなかった？",
+          "reading": "おとうと：あれ、よにんじゃなかった？",
+          "translations": {
+            "vi": "Em hỏi “Ủa, chẳng phải bốn người sao?”",
+            "en": "Younger brother asks, “Wait, weren't there four of us?”"
+          }
+        },
+        {
+          "id": "n4_9_98",
+          "type": "example",
+          "japanese": "姉：一人はあとで来るから、その分は箱に入れておくよ。",
+          "reading": "あね：ひとりはあとでくるから、そのぶんははこにいれておくよ。",
+          "translations": {
+            "vi": "Chị nói “Một người đến sau nên chị sẽ để sẵn phần đó trong hộp.”",
+            "en": "Older sister says, “One person is coming later, so I'll set their share aside in a box.”"
+          }
+        },
+        {
+          "id": "n4_9_99",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "その間に mở ra khoảng thời gian chờ để làm việc khác. あとで来る chỉ đến sau, không cho biết chính xác mấy giờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_100",
+          "type": "divider"
+        },
+        {
+          "id": "n4_9_101",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc công thức và kế hoạch phục vụ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_102",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Mẩu giấy của bà • Bánh quy kẹp mứt",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_103",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nguyên liệu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Lượng cho tám miếng bánh rời",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "小麦粉",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "80グラム",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "バター",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "40グラム",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "砂糖",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "20グラム",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "いちごジャム",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "小さじ四杯",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_104",
+          "type": "example",
+          "japanese": "柔らかくしたバターに砂糖を入れて、よく混ぜる。小麦粉を二回に分けて加える。生地を八つに分け、丸くしてから平らにする。オーブンを百七十度に温めておく。温まったら、十五分ほど焼く。クッキーが冷めたあとで、四枚にジャムを塗る。残りの四枚を一枚ずつ重ねる。",
+          "reading": "やわらかくしたバターにさとうをいれて、よくまぜる。こむぎこをにかいにわけてくわえる。きじをやっつにわけ、まるくしてからたいらにする。オーブンをひゃくななじゅうどにあたためておく。あたたまったら、じゅうごふんほどやく。クッキーがさめたあとで、よんまいにジャムをぬる。のこりのよんまいをいちまいずつかさねる。",
+          "translations": {
+            "vi": "Cho đường vào bơ đã làm mềm rồi trộn đều. Thêm bột mì làm hai lần. Chia bột thành tám phần, vo tròn rồi ép dẹt. Làm nóng lò trước ở 170 độ. Khi lò đủ nóng, nướng khoảng mười lăm phút. Bánh nguội rồi phết mứt lên bốn miếng. Lấy bốn miếng còn lại đặt lên trên, mỗi chiếc một miếng.",
+            "en": "Mix sugar thoroughly into softened butter. Add flour in two batches. Divide the dough into eight portions, roll them into balls and flatten them. Preheat the oven to 170 degrees. Once hot, bake for about fifteen minutes. After the cookies cool, spread jam on four. Top each with one of the remaining four cookies."
+          }
+        },
+        {
+          "id": "n4_9_105",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "八つ đếm phần bột chưa định hình, 枚 đếm miếng bánh dẹt. ほど cho biết thời gian gần đúng. Không suy từ tám phần bột thành tám chiếc bánh kẹp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_106",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Lời nhắn mới • Khách thay đổi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_107",
+          "type": "example",
+          "japanese": "三時に来る二人のうち、一人はジャムが苦手です。その人には、ジャムを塗らないで、二枚をそのまま出してください。私は三時半に着きます。私の分は箱に入れておいてください。お茶は私が着いたあとで、もう一度入れましょう。",
+          "reading": "さんじにくるふたりのうち、ひとりはジャムがにがてです。そのひとには、ジャムをぬらないで、にまいをそのままだしてください。わたしはさんじはんにつきます。わたしのぶんははこにいれておいてください。おちゃはわたしがついたあとで、もういちどいれましょう。",
+          "translations": {
+            "vi": "Trong hai người đến lúc ba giờ, một người không thích mứt. Với người đó, đừng phết mứt mà hãy dọn nguyên hai miếng. Tôi đến lúc ba rưỡi. Xin để sẵn phần của tôi trong hộp. Sau khi tôi đến, mình pha trà thêm lần nữa nhé.",
+            "en": "One of the two people arriving at three doesn't like jam. Serve that person two plain cookies without spreading any jam on them. I'll arrive at three thirty. Please set my share aside in a box. Let's make tea again after I arrive."
+          }
+        },
+        {
+          "id": "n4_9_108",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Khoanh 二人のうち、一人 và 私. Đếm riêng người viết, hai khách, và người đang chuẩn bị. もう一度 cho thấy có thêm một lượt pha trà.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_109",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Luyện tập • Đọc rồi làm lại bằng lời của bạn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_110",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền âm đầu と hay ど vào 写真の＿おりに và レシピ＿おりに.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_111",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "写真のとおりに dùng の. レシピどおりに ghép trực tiếp nên có âm đục ど.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 先生が見せたのとおりにします theo mẫu vừa học.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "先生が見せたとおりにします。Động từ bổ nghĩa trực tiếp cho とおり nên bỏ の.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_114",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn sắp làm mẫu. Dịch “Hãy làm như tôi làm bây giờ”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_115",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "今から私がする通りにしてください。Dạng する chỉ mẫu sắp diễn ra. Nếu vừa làm xong có thể dùng した.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_116",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Mẹ viết từ hôm qua, bạn sẽ làm ngày mai. Ghép 昨日母が書く và 明日作る bằng とおりに.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_117",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "昨日母が書いたとおりに、明日作ります。書いた chỉ mẫu đã tồn tại. 作ります hướng về mai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_118",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đồng tình với câu “Nếu vậy thì không cần khuôn nhỉ”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_119",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "そのとおりです。Dùng です để khẳng định ý kiến. そのとおりに yêu cầu có hành động tiếp theo.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_120",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xếp に／箱／絵の／入れてください／とおりに.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_121",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "絵のとおりに箱に入れてください。Theo hình chỉ cách làm, 箱に là nơi đặt vật. Có thể đưa 箱に lên đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_122",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chia 注ぐ, 量る, 焼く trước あとで.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_123",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "注いだあとで、量ったあとで、焼いたあとで。ぐ đổi thành いだ, る nhóm I thành った, く thành いた.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_124",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền する hay した trong 明日は買い物を＿あとで作ります。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_125",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "した。買い物をしたあとで là sau khi hoàn thành mua sắm dù cả hai việc đều diễn ra mai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_126",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết “sau bữa sáng” và “sau khi ăn sáng”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_127",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "朝ご飯のあとで dùng danh từ với の. 朝ご飯を食べたあとで dùng động từ đã chia た.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_128",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 食事したのあとで洗います theo hai cách.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_129",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "食事したあとで洗います hoặc 食事のあとで洗います。Không dùng đồng thời した và の ở đây.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_130",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chuyển 焼いたあとで切る sang “cắt trước khi nướng”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_131",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "焼く前に切る。Động tác làm mốc sau 前に chưa xảy ra lúc cắt, nên dùng dạng từ điển.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_132",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn dạng nối để nhấn phải rửa tay xong mới làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_133",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "手を洗ってから作ります。てから nêu rõ điều kiện về thứ tự, còn 洗って、作ります chỉ kể các bước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_134",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Kể ba việc đập trứng, khuấy, nướng ở quá khứ bằng て.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_135",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "卵を割って、混ぜて、焼きました。Thời quá khứ nằm ở động từ cuối. 割る nhóm I chuyển thành 割って.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_136",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dùng あとで để nói lát nữa tôi sẽ rửa tô.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_137",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "あとでボウルを洗います。Không có mốc phía trước nên chỉ hiểu là lát nữa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_138",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 使う・むく・切る・する sang “mà không làm”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_139",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "使わないで・むかないで・切らないで・しないで。切る thuộc nhóm I nên có ら, 使う đổi う thành わ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_140",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Tôi làm món này không dùng thịt lợn”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_141",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "豚肉を使わないで、この料理を作りました。Bỏ qua nguyên liệu nhưng hành động làm món vẫn diễn ra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_142",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nêu hai cách hiểu của 砂糖を入れないで tùy phần đi sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_143",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đứng cuối có thể là “Đừng cho đường”. Trong 砂糖を入れないで飲んだ, người nói đã uống mà không thêm đường.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_144",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn ないで hay なくて khi thiếu trứng nên không làm được.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_145",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "卵がなくて、作れませんでした。Đây là thiếu một thứ dẫn đến kết quả. 卵を使わないで作った lại là làm được mà không cần trứng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_146",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 作り方が分からないで、困りました để diễn đạt nguyên nhân tự nhiên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_147",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "作り方が分からなくて、困りました。Không hiểu cách làm là nguyên nhân của tâm trạng 困りました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_148",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết “Tôi vẫn đeo tạp dề ra mở cửa” bằng まま rồi bằng ないで.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_149",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "エプロンをつけたままドアを開けました。エプロンを外さないでドアを開けました。Một câu giữ trạng thái, một câu bỏ thao tác tháo.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_150",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi “vừa hát vừa làm” thành “làm mà không hát”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_151",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "歌いながら作る → 歌わないで作る。ながら đi với gốc ます, ないで đòi dạng phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_152",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền を hay が trong 砂糖＿溶かす và 砂糖＿溶ける.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_153",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "砂糖を溶かす có người làm tan đường. 砂糖が溶ける tả đường tự tan.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_154",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Tự sửa 粉がよく混ぜました theo hai góc nhìn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_155",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "粉をよく混ぜました。Tôi trộn bột kỹ. 粉がよく混ざりました。Bột đã hòa đều. Đổi trợ từ hoặc động từ để khớp vai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_156",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đọc 大さじ二杯・小さじ三杯・小さじ1/2.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_157",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "おおさじにはい・こさじさんばい・こさじにぶんのいち。杯 sau 三 có âm đục. Phân số bắt đầu bằng mẫu số.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_158",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "25. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Trong đối thoại đầu, tại sao bà chia bột thành hai lần? Ai thêm phần sau?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_159",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "一度に入れると混ぜにくいからです。Cho hết sẽ khó trộn. Cháu nhận thêm phần sau bằng 残りは私が入れる.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_160",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "26. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không có khuôn thì hai chị em tạo hình ra sao? Viết bằng てから.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_161",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "手で小さい玉を作ってから、上から押します。Vo tròn trước rồi ấn dẹt. Không cần đi mua khuôn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_162",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "27. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Trong cuộc nói chuyện thứ ba, lấy ba đĩa cho bốn người có phải nhầm không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_163",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. Một người đến sau nên phần đó để trong hộp. その分 chỉ phần của người đến muộn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_164",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "28. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đọc công thức. Thứ gì được làm mềm từ đầu, thứ gì được để nguội trước khi phết mứt?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_165",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "柔らかくしたバター là bơ đã làm mềm. クッキーが冷めたあとで yêu cầu bánh nguội, không phải đợi mứt nguội.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_166",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "29. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Khi nào đưa bánh vào lò? Có phải bắt đầu tính mười lăm phút ngay khi bật lò không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_167",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "オーブンが温まったら焼きます。Lò đạt nhiệt rồi mới nướng. 十五分ほど chỉ thời gian nướng ước chừng, không cộng thời gian làm nóng trước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_168",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "30. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Theo tờ giấy ban đầu, tám miếng rời cho mấy bánh kẹp? Mỗi bánh dùng mấy thìa cà phê mứt nếu chia đều?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_169",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "四つです。Mỗi bánh gồm hai miếng. Bốn thìa cà phê chia bốn bánh là 小さじ一杯 mỗi bánh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_170",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "31. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đọc lời nhắn. Nếu vẫn chia bốn phần bằng nhau, cần phết mứt lên bao nhiêu miếng và để trơn bao nhiêu miếng cho khách đặc biệt?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_171",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Ba miếng được phết rồi ghép với ba miếng khác. Hai miếng còn lại để nguyên cho người không thích mứt. Vẫn dùng đủ tám miếng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_172",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "32. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Người viết đến lúc nào? Khi nào pha trà lần nữa?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_173",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "三時半に着きます。着いたあとでもう一度お茶を入れます。Mốc là khi người viết đã đến, không nhất thiết đúng phút ba mươi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_174",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "33. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết lời nhờ “Đừng cho hết cùng lúc, hãy rót từ từ” dùng ないで và 少しずつ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_175",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "一度に全部入れないで、少しずつ注いでください。注ぐ thành 注いで. Dùng cho chất lỏng, với bột có thể thay bằng 加えてください.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_176",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "34. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn cần làm theo hình nhưng bỏ một bước trang trí. Viết hai câu có cả とおりに và ないで.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_177",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "写真のとおりに並べました。飾りをつけないで、そのまま出しました。Chỉ khẳng định xếp như hình, còn bỏ phần trang trí. Có thể thay 飾り bằng một loại quả cụ thể.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_178",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "35. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Ghi âm ba bước cho một đồ uống bạn thích. Có một câu chỉ thứ tự và một lựa chọn thay thế.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_179",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "お茶を入れます。少し冷めたあとで、レモンを加えます。砂糖を入れないで、蜂蜜を使います。Câu hai lấy trà nguội bớt làm mốc. Câu ba thay đường bằng mật ong. Chấp nhận cách khác nếu các bước khớp đồ uống.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_180",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nhìn lại tờ giấy của bà",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_9_181",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tôi giải thích được vì sao có が ở クッキーが冷める và を ở 生地を冷ます chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi chọn được とおり hay どおり theo từ phía trước chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi có tách đúng việc bị bỏ qua khỏi việc vẫn làm không?",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_9_182",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Viết lại công thức thành bốn câu ngắn, dùng ít nhất một câu chỉ mốc hoàn thành. Sau đó nêu một thay đổi nếu không có khuôn. Giữ câu hỏi “nếu không có thì sao” để bước sang bài về điều kiện.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

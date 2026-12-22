@@ -1,0 +1,3676 @@
+[
+  {
+    "level": "N4",
+    "lessonNumber": 14,
+    "title": "Lời xin lỗi khi giao hàng trễ",
+    "description": "Đơn hàng quà sinh nhật đến sau ngày hẹn. Đọc trao đổi giữa cửa hàng, người giao và người nhận để tìm xem điều gì đã xảy ra ở từng khâu. Bạn học nối nguyên nhân với cảm xúc bằng て hoặc で, so sánh ので với から và xin lỗi bằng てすみません. Khi trả lời khách, hãy tách phần giải thích khỏi lời nhận trách nhiệm và đưa ra một phương án xử lý cụ thể.",
+    "displayOrder": 14,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n4_14_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Chiếc khăn đến sau sinh nhật",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn đặt khăn cho mẹ và chọn giao sáng thứ Sáu. Chiều thứ Sáu, cửa hàng báo “đã gửi”. Đến thứ Bảy mẹ vẫn chưa có quà. Trước khi gọi điện, hãy tách ngày cửa hàng giao cho bên vận chuyển khỏi ngày người nhận cầm được món quà.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_3",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Đọc phiếu giao hàng và dựng lại thứ tự sự việc.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nối nguyên nhân với cảm xúc hoặc kết quả ngoài ý muốn.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Xin lỗi cụ thể, giải thích vừa đủ và đề nghị cách khắc phục.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_4",
+          "type": "example",
+          "japanese": "発送したのは木曜日です。",
+          "reading": "はっそうしたのはもくようびです。",
+          "translations": {
+            "vi": "Ngày gửi đi là thứ Năm.",
+            "en": "It was Thursday when we shipped it."
+          }
+        },
+        {
+          "id": "n4_14_5",
+          "type": "example",
+          "japanese": "届いたのは土曜日です。",
+          "reading": "とどいたのはどようびです。",
+          "translations": {
+            "vi": "Đến thứ Bảy mới nhận được.",
+            "en": "It arrived on Saturday."
+          }
+        },
+        {
+          "id": "n4_14_6",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Ôn bài 13. Giữ nguyên のは và đổi động từ để hỏi đúng mốc. 発送したのはいつですか khác 届いたのはいつですか.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_7",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Theo dấu bưu kiện",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_8",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Chặng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cụm từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điều xác nhận",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Đặt",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "注文を受ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "cửa hàng đã nhận đơn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Gửi đi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "商品を発送する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "hàng rời bên gửi",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Trên đường",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "配送中",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "đang vận chuyển",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Giao đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "配達に来る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "đã có người đến giao",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Nhận",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "荷物を受け取る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "người nhận cầm hàng",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_9",
+          "type": "example",
+          "japanese": "配達に来たとき、私は不在でした。",
+          "reading": "はいたつにきたとき、わたしはふざいでした。",
+          "translations": {
+            "vi": "Lúc người giao đến tôi vắng nhà.",
+            "en": "I was out when the delivery came."
+          }
+        },
+        {
+          "id": "n4_14_10",
+          "type": "example",
+          "japanese": "受取人の名前が違います。",
+          "reading": "うけとりにんのなまえがちがいます。",
+          "translations": {
+            "vi": "Tên người nhận không đúng.",
+            "en": "The recipient's name is wrong."
+          }
+        },
+        {
+          "id": "n4_14_11",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "宛先 là nơi nhận, 差出人 là người gửi. 住所 có thể là địa chỉ của một trong hai người. Hãy chỉ rõ ô nào trên 伝票 khi nhờ kiểm tra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_12",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Vấn đề",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hành động",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điểm cần hỏi",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Không còn cần hàng",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "キャンセルする",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "đã gửi chưa",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Muốn gửi trả",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "返品する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ai chịu 送料",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Muốn lấy lại tiền",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "返金してもらう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bao giờ nhận lại",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Muốn nhận hàng muộn hơn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "配達を遅らせる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "còn đổi giờ được không",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_13",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Quy định đổi trả tùy cửa hàng. Hỏi 返品できますか trước khi tháo bao bì. Trả hàng và hoàn tiền có thể diễn ra ở hai thời điểm khác nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_14",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_15",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nối sự việc với phản ứng bằng て",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_16",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi tin nhắn đến khiến bạn yên tâm hay món quà chưa đến làm bạn lo, tiếng Nhật thường đặt sự việc trước, phản ứng ngay sau. Người nghe suy ra quan hệ nguyên nhân từ hai nội dung ấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_17",
+          "type": "example",
+          "japanese": "連絡が来て、安心しました。",
+          "reading": "れんらくがきて、あんしんしました。",
+          "translations": {
+            "vi": "Tôi yên tâm vì nhận được tin.",
+            "en": "I was relieved to hear from them."
+          }
+        },
+        {
+          "id": "n4_14_18",
+          "type": "example",
+          "japanese": "箱が壊れていて、びっくりしました。",
+          "reading": "はこがこわれていて、びっくりしました。",
+          "translations": {
+            "vi": "Tôi giật mình vì hộp đang trong tình trạng bị vỡ.",
+            "en": "I was shocked to see that the box was broken."
+          }
+        },
+        {
+          "id": "n4_14_19",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tạo dạng nối",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_20",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Đuôi",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đổi",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "う・つ・る nhóm I",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "って",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待つ → 待って",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "む・ぶ・ぬ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "んで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読む → 読んで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "く・ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いて・いで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "届く → 届いて／急ぐ → 急いで",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "して",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "なくす → なくして",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Nhóm II",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bỏ る thêm て",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遅れる → 遅れて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Bất quy tắc",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "học riêng",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "する → して／来る → 来て／行く → 行って",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_21",
+          "type": "example",
+          "japanese": "手紙を読んで、うれしくなりました。",
+          "reading": "てがみをよんで、うれしくなりました。",
+          "translations": {
+            "vi": "Đọc thư xong tôi thấy vui.",
+            "en": "Reading the letter made me happy."
+          }
+        },
+        {
+          "id": "n4_14_22",
+          "type": "example",
+          "japanese": "電話番号をなくして、困っています。",
+          "reading": "でんわばんごうをなくして、こまっています。",
+          "translations": {
+            "vi": "Tôi mất số điện thoại nên đang rất khó xử.",
+            "en": "I'm stuck because I lost the phone number."
+          }
+        },
+        {
+          "id": "n4_14_23",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Loại",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dạng nối",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tính từ đuôi い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bỏ い thêm くて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "高い → 高くて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ngoại lệ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "いい → よくて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "天気がよくて",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ đuôi な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "gốc thêm で",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "不便で",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thêm で",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "大雪で",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phủ định",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ない → ",
+                  "marks": []
+                },
+                {
+                  "text": "なくて",
+                  "marks": [
+                    "underline"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "届か",
+                  "marks": []
+                },
+                {
+                  "text": "なくて",
+                  "marks": [
+                    "underline"
+                  ]
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_24",
+          "type": "example",
+          "japanese": "送料が高くて、注文できませんでした。",
+          "reading": "そうりょうがたかくて、ちゅうもんできませんでした。",
+          "translations": {
+            "vi": "Phí vận chuyển cao nên tôi không đặt được.",
+            "en": "Shipping was too expensive for me to order."
+          }
+        },
+        {
+          "id": "n4_14_25",
+          "type": "example",
+          "japanese": "交通が不便で、取りに行けません。",
+          "reading": "こうつうがふべんで、とりにいけません。",
+          "translations": {
+            "vi": "Đi lại bất tiện nên tôi không thể đến lấy.",
+            "en": "Poor transport connections prevent me from picking it up."
+          }
+        },
+        {
+          "id": "n4_14_26",
+          "type": "example",
+          "japanese": "返事がなくて、心配しました。",
+          "reading": "へんじがなくて、しんぱいしました。",
+          "translations": {
+            "vi": "Không thấy trả lời nên tôi đã lo.",
+            "en": "I was worried because there was no reply."
+          }
+        },
+        {
+          "id": "n4_14_27",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "届かないて là sai. Với phủ định làm nguyên nhân đổi ない thành ",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": ". Với nghĩa làm việc sau mà không làm việc trước, xem lại ないで ở bài 9.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_28",
+          "type": "example",
+          "japanese": "確認しないで送りました。",
+          "reading": "かくにんしないでおくりました。",
+          "translations": {
+            "vi": "Tôi gửi mà không kiểm tra.",
+            "en": "I sent it without checking."
+          }
+        },
+        {
+          "id": "n4_14_29",
+          "type": "example",
+          "japanese": "確認できなくて、困りました。",
+          "reading": "かくにんできなくて、こまりました。",
+          "translations": {
+            "vi": "Tôi gặp khó vì không kiểm tra được.",
+            "en": "I was stuck because I couldn't check."
+          }
+        },
+        {
+          "id": "n4_14_30",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Kết quả hay hành động tiếp theo?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_31",
+          "type": "example",
+          "japanese": "箱を開けて、手紙を読みました。",
+          "reading": "はこをあけて、てがみをよみました。",
+          "translations": {
+            "vi": "Tôi mở hộp rồi đọc thư.",
+            "en": "I opened the box and read the letter."
+          }
+        },
+        {
+          "id": "n4_14_32",
+          "type": "example",
+          "japanese": "箱を開けて、驚きました。",
+          "reading": "はこをあけて、おどろきました。",
+          "translations": {
+            "vi": "Mở hộp ra tôi giật mình.",
+            "en": "I was startled when I opened the box."
+          }
+        },
+        {
+          "id": "n4_14_33",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Cùng một vế đầu. Đọc thư là hành động tiếp theo, còn giật mình là phản ứng. Đừng tự động dịch mọi て thành “vì”. Nếu vế sau là đề nghị, ý định hay mệnh lệnh và bạn muốn nói rõ lý do, ưu tiên ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " hoặc ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_34",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_35",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Danh từ chỉ nguyên nhân cộng で",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Các sự kiện như bão, tai nạn, bệnh đột ngột, sơ suất thường đứng trước で khi dẫn đến chậm trễ hoặc thiệt hại. Không cần thêm động từ “xảy ra” trong từng câu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_37",
+          "type": "example",
+          "japanese": "悪天候で船が出ませんでした。",
+          "reading": "あくてんこうでふねがでませんでした。",
+          "translations": {
+            "vi": "Tàu không chạy vì thời tiết xấu.",
+            "en": "The boat didn't sail due to bad weather."
+          }
+        },
+        {
+          "id": "n4_14_38",
+          "type": "example",
+          "japanese": "私の不注意で、住所を間違えました。",
+          "reading": "わたしのふちゅういで、じゅうしょをまちがえました。",
+          "translations": {
+            "vi": "Vì sơ suất tôi đã ghi sai địa chỉ.",
+            "en": "I got the address wrong through carelessness."
+          }
+        },
+        {
+          "id": "n4_14_39",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Câu hỏi gợi nghĩa",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Vai trò của で",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "店で買った",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "mua ở đâu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nơi diễn ra",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "カードで払った",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "trả bằng gì",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phương tiện",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "大雪で遅れた",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "vì sao trễ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nguyên nhân",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "二日で届いた",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "mất bao lâu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "khoảng thời gian cần thiết",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_40",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Nếu có thể hỏi どうして遅れたんですか thì 事故で là nguyên nhân. Khi hỏi 何で送ったんですか, 宅配便で thường là phương thức gửi. Tình huống giúp phân biệt なんで “tại sao” với câu hỏi về phương tiện.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_41",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_42",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " và ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": " khi cần giải thích rõ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_43",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Cả hai đều có thể dẫn vào một quyết định hay yêu cầu. ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " thường trình bày hoàn cảnh làm cơ sở để người nghe thông cảm. ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": " hay nêu thẳng căn cứ người nói coi là quan trọng. Quan hệ, giọng điệu và phần cuối cùng quyết định mức lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_44",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Vị ngữ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Với ",
+                "marks": []
+              },
+              {
+                "text": "ので",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Với ",
+                "marks": []
+              },
+              {
+                "text": "から",
+                "marks": [
+                  "italic"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Động từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "届く",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "届く",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Quá khứ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遅れた",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "遅れた",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phủ định",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "届かない",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "届かない",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "重い",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "重い",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "必要な",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "必要だ",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みな",
+                  "marks": []
+                },
+                {
+                  "text": "ので",
+                  "marks": [
+                    "bold"
+                  ]
+                }
+              ],
+              [
+                {
+                  "text": "休みだ",
+                  "marks": []
+                },
+                {
+                  "text": "から",
+                  "marks": [
+                    "italic"
+                  ]
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_45",
+          "type": "example",
+          "japanese": "午後は不在なので、午前中にお願いします。",
+          "reading": "ごごはふざいなので、ごぜんちゅうにおねがいします。",
+          "translations": {
+            "vi": "Chiều tôi vắng nhà, xin giao trong buổi sáng.",
+            "en": "I'll be out in the afternoon, so please deliver in the morning."
+          }
+        },
+        {
+          "id": "n4_14_46",
+          "type": "example",
+          "japanese": "午後は出かけるから、今のうちに受け取ろう。",
+          "reading": "ごごはでかけるから、いまのうちにうけとろう。",
+          "translations": {
+            "vi": "Chiều mình ra ngoài nên tranh thủ nhận bây giờ đi.",
+            "en": "We're going out this afternoon, so let's collect it now."
+          }
+        },
+        {
+          "id": "n4_14_47",
+          "type": "example",
+          "japanese": "今確認しますので、少々お待ちください。",
+          "reading": "いまかくにんしますので、しょうしょうおまちください。",
+          "translations": {
+            "vi": "Tôi sẽ kiểm tra ngay, xin quý khách chờ một chút.",
+            "en": "I'll check now, so please wait a moment."
+          }
+        },
+        {
+          "id": "n4_14_48",
+          "type": "example",
+          "japanese": "私が受け取りますから、安心してください。",
+          "reading": "わたしがうけとりますから、あんしんしてください。",
+          "translations": {
+            "vi": "Tôi sẽ nhận cho nên bạn cứ yên tâm.",
+            "en": "I'll accept it for you, so don't worry."
+          }
+        },
+        {
+          "id": "n4_14_49",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "ます",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " và です",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " tự nhiên trong phục vụ khách hàng. ます",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": " cũng lịch sự và có thể trấn an. Tránh 休みだ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " và 休みな",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": ". Ở quá khứ dùng 休みだった",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " hoặc 休みだった",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_50",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Cùng một lý do, thay đổi cách người nghe đón nhận",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_51",
+          "type": "example",
+          "japanese": "忙しかったから、連絡しませんでした。",
+          "reading": "いそがしかったから、れんらくしませんでした。",
+          "translations": {
+            "vi": "Vì bận nên tôi đã không liên hệ.",
+            "en": "I was busy, so I didn't contact you."
+          }
+        },
+        {
+          "id": "n4_14_52",
+          "type": "example",
+          "japanese": "連絡が遅れて、申し訳ありません。今後はすぐにお知らせします。",
+          "reading": "れんらくがおくれて、もうしわけありません。こんごはすぐにおしらせします。",
+          "translations": {
+            "vi": "Xin lỗi vì báo muộn. Từ nay chúng tôi sẽ thông báo ngay.",
+            "en": "I apologize for the late notice. We'll inform you promptly from now on."
+          }
+        },
+        {
+          "id": "n4_14_53",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đổi ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": " thành ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " không tự làm câu đầu thành lời xin lỗi. Khách muốn biết bên bán nhận trách nhiệm gì và sẽ làm gì. Nếu lý do chỉ nói về sự bận rộn của bạn, hãy cân nhắc bỏ đi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_54",
+          "type": "divider"
+        },
+        {
+          "id": "extra_14_1",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Nhờ đâu và tại sao lại thế?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_14_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Muốn bày tỏ biết ơn, dùng おかげで sau mệnh đề thường, danh từ cộng の hoặc tính từ đuôi な giữ な. Cùng cách nối ấy, せいで thường quy nguyên nhân cho kết quả xấu và dễ mang giọng trách móc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "extra_14_3",
+          "type": "example",
+          "japanese": "連絡してくださったおかげで、住所を直せました。",
+          "reading": "れんらくしてくださったおかげで、じゅうしょをなおせました。",
+          "translations": {
+            "vi": "Nhờ anh chị liên hệ mà tôi đã sửa được địa chỉ.",
+            "en": "Thanks to your message, I was able to correct the address."
+          }
+        },
+        {
+          "id": "extra_14_4",
+          "type": "example",
+          "japanese": "私のせいで、荷物が一日遅れました。",
+          "reading": "わたしのせいで、にもつがいちにちおくれました。",
+          "translations": {
+            "vi": "Do lỗi của tôi mà gói hàng chậm một ngày.",
+            "en": "The package was a day late because of me."
+          }
+        },
+        {
+          "id": "extra_14_5",
+          "type": "example",
+          "japanese": "おかげさまで、無事に届きました。",
+          "reading": "おかげさまで、ぶじにとどきました。",
+          "translations": {
+            "vi": "Nhờ mọi người giúp, hàng đã đến nơi an toàn.",
+            "en": "Thanks to everyone's help, it arrived safely."
+          }
+        },
+        {
+          "id": "extra_14_6",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "お客様のせいで đổ lỗi cho khách. Muốn thông báo trung tính, hãy nêu dữ kiện như 部屋番号が書いてなかったので rồi cho biết cách khắc phục. おかげで trước kết quả xấu có thể bị hiểu là mỉa mai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_55",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Xin lỗi đúng chỗ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_56",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Hoàn cảnh",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Mẫu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Sắc thái",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Bạn thân",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "待たせてごめん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thân mật",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đồng nghiệp",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遅れてすみません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "xin lỗi thông thường",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Khách hàng",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遅れて申し訳ありません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "nhận lỗi trang trọng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Khi phục vụ trở lại",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "お待たせしました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ghi nhận khách đã chờ",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_57",
+          "type": "example",
+          "japanese": "連絡しなくてすみません。",
+          "reading": "れんらくしなくてすみません。",
+          "translations": {
+            "vi": "Xin lỗi vì đã không liên lạc.",
+            "en": "Sorry I didn't contact you."
+          }
+        },
+        {
+          "id": "n4_14_58",
+          "type": "example",
+          "japanese": "連絡できなくてすみません。",
+          "reading": "れんらくできなくてすみません。",
+          "translations": {
+            "vi": "Xin lỗi vì đã không thể liên lạc.",
+            "en": "Sorry I couldn't get in touch."
+          }
+        },
+        {
+          "id": "n4_14_59",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "し",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": " nhận việc mình không làm. でき",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": " nhấn có trở ngại. Chỉ chọn でき",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": " khi thực sự không thể. Với khách đã bị thiệt, お待たせしました một mình thường chưa đủ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_60",
+          "type": "example",
+          "japanese": "お届けが遅くなって、誠に申し訳ありません。",
+          "reading": "おとどけがおそくなって、まことにもうしわけありません。",
+          "translations": {
+            "vi": "Chúng tôi thành thật xin lỗi vì giao hàng muộn.",
+            "en": "We sincerely apologize for the late delivery."
+          }
+        },
+        {
+          "id": "n4_14_61",
+          "type": "example",
+          "japanese": "送料は当店で負担します。",
+          "reading": "そうりょうはとうてんでふたんします。",
+          "translations": {
+            "vi": "Cửa hàng chúng tôi sẽ chịu phí vận chuyển.",
+            "en": "Our store will cover the shipping charge."
+          }
+        },
+        {
+          "id": "n4_14_62",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Chỉ hứa việc trong thẩm quyền. Nếu cần xin ý kiến, hãy hẹn giờ phản hồi thay cho lời bảo đảm chưa chắc thực hiện được.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_63",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Nối hai câu hoàn chỉnh",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_64",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Liên từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Sau đó là gì?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Gợi dịch",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "それで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "kết quả trong lời kể",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thế là",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "そのため",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "hệ quả trong thông báo",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "vì vậy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "そこで",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "cách ứng phó đã chọn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bèn",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_65",
+          "type": "example",
+          "japanese": "雪で道が混みました。そのため、車が遅れました。",
+          "reading": "ゆきでみちがこみました。そのため、くるまがおくれました。",
+          "translations": {
+            "vi": "Tuyết làm đường tắc. Vì vậy xe đến trễ.",
+            "en": "Snow caused congestion. As a result the vehicle was late."
+          }
+        },
+        {
+          "id": "n4_14_66",
+          "type": "example",
+          "japanese": "電話が通じませんでした。そこで、メールを送りました。",
+          "reading": "でんわがつうじませんでした。そこで、メールをおくりました。",
+          "translations": {
+            "vi": "Không gọi được nên tôi bèn gửi email.",
+            "en": "I couldn't get through, so I sent an email."
+          }
+        },
+        {
+          "id": "n4_14_67",
+          "type": "example",
+          "japanese": "昨日は急病で休んだんです。それで、返事が遅くなりました。",
+          "reading": "きのうはきゅうびょうでやすんだんです。それで、へんじがおそくなりました。",
+          "translations": {
+            "vi": "Hôm qua tôi nghỉ do đột ngột bị ốm. Vì thế tôi trả lời trễ.",
+            "en": "I was off sick unexpectedly yesterday. That's why my reply was late."
+          }
+        },
+        {
+          "id": "n4_14_68",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "そこで trong そこで待ってください còn có nghĩa địa điểm “ở đó”. Nếu câu trước nêu vấn đề, kiểm tra xem câu sau có trình bày giải pháp hay không.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_69",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_70",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Ba cuộc gọi trong ngày thứ Sáu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_71",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Chín giờ • con gái hỏi mẹ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_72",
+          "type": "example",
+          "japanese": "お母さん、もう荷物は届いた？",
+          "reading": "おかあさん、もうにもつはとどいた？",
+          "translations": {
+            "vi": "Mẹ ơi, có hàng tới chưa?",
+            "en": "Mom, has the package arrived?"
+          }
+        },
+        {
+          "id": "n4_14_73",
+          "type": "example",
+          "japanese": "まだよ。何か送ったの？",
+          "reading": "まだよ。なにかおくったの？",
+          "translations": {
+            "vi": "Chưa. Con gửi gì à?",
+            "en": "Not yet. Did you send something?"
+          }
+        },
+        {
+          "id": "n4_14_74",
+          "type": "example",
+          "japanese": "うん。午前中に届くはずなんだけど。",
+          "reading": "うん。ごぜんちゅうにとどくはずなんだけど。",
+          "translations": {
+            "vi": "Vâng, đáng lẽ trong sáng nay sẽ tới.",
+            "en": "Yes. It's supposed to arrive this morning."
+          }
+        },
+        {
+          "id": "n4_14_75",
+          "type": "example",
+          "japanese": "午後は病院に行くから、家にいないよ。",
+          "reading": "ごごはびょういんにいくから、いえにいないよ。",
+          "translations": {
+            "vi": "Chiều mẹ đi bệnh viện nên không ở nhà đâu.",
+            "en": "I'm going to the hospital this afternoon, so I'll be out."
+          }
+        },
+        {
+          "id": "n4_14_76",
+          "type": "example",
+          "japanese": "分かった。お店に聞いてみるね。",
+          "reading": "わかった。おみせにきいてみるね。",
+          "translations": {
+            "vi": "Vâng. Để con hỏi cửa hàng nhé.",
+            "en": "Okay. I'll check with the store."
+          }
+        },
+        {
+          "id": "n4_14_77",
+          "type": "example",
+          "japanese": "急がなくていいよ。ありがとう。",
+          "reading": "いそがなくていいよ。ありがとう。",
+          "translations": {
+            "vi": "Không phải vội đâu. Cảm ơn con.",
+            "en": "No rush. Thank you."
+          }
+        },
+        {
+          "id": "n4_14_78",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Mười một giờ • khách và cửa hàng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_79",
+          "type": "example",
+          "japanese": "今日届く予定のマフラーですが、もう発送しましたか。",
+          "reading": "きょうとどくよていのマフラーですが、もうはっそうしましたか。",
+          "translations": {
+            "vi": "Chiếc khăn dự kiến đến hôm nay đã gửi đi chưa ạ?",
+            "en": "Have you shipped the scarf due today?"
+          }
+        },
+        {
+          "id": "n4_14_80",
+          "type": "example",
+          "japanese": "確認しますので、注文番号をお願いします。",
+          "reading": "かくにんしますので、ちゅうもんばんごうをおねがいします。",
+          "translations": {
+            "vi": "Để tôi kiểm tra, xin cho biết mã đơn.",
+            "en": "I'll check. May I have your order number?"
+          }
+        },
+        {
+          "id": "n4_14_81",
+          "type": "example",
+          "japanese": "三番です。母の誕生日のプレゼントなんです。",
+          "reading": "さんばんです。ははのたんじょうびのプレゼントなんです。",
+          "translations": {
+            "vi": "Số ba ạ. Đây là quà sinh nhật mẹ tôi.",
+            "en": "Number three. It's my mother's birthday present."
+          }
+        },
+        {
+          "id": "n4_14_82",
+          "type": "example",
+          "japanese": "お待たせしました。今朝、店を出たところです。",
+          "reading": "おまたせしました。けさ、みせをでたところです。",
+          "translations": {
+            "vi": "Xin lỗi đã để chị đợi. Hàng vừa rời cửa hàng sáng nay.",
+            "en": "Thank you for waiting. It only left the store this morning."
+          }
+        },
+        {
+          "id": "n4_14_83",
+          "type": "example",
+          "japanese": "では、今日の午前中には届かないんですか。",
+          "reading": "では、きょうのごぜんちゅうにはとどかないんですか。",
+          "translations": {
+            "vi": "Vậy sáng nay không tới được sao?",
+            "en": "So it won't arrive this morning?"
+          }
+        },
+        {
+          "id": "n4_14_84",
+          "type": "example",
+          "japanese": "はい。発送が一日遅れて、申し訳ありません。",
+          "reading": "はい。はっそうがいちにちおくれて、もうしわけありません。",
+          "translations": {
+            "vi": "Vâng. Chúng tôi xin lỗi đã gửi chậm một ngày.",
+            "en": "That's right. I'm sorry we shipped it a day late."
+          }
+        },
+        {
+          "id": "n4_14_85",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Mười một giờ rưỡi • cửa hàng trao đổi với tài xế",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_86",
+          "type": "example",
+          "japanese": "先ほどの荷物、今日中に届けられますか。",
+          "reading": "さきほどのにもつ、きょうじゅうにとどけられますか。",
+          "translations": {
+            "vi": "Kiện vừa rồi giao trong hôm nay được không?",
+            "en": "Can you deliver that parcel by the end of today?"
+          }
+        },
+        {
+          "id": "n4_14_87",
+          "type": "example",
+          "japanese": "夕方なら行けますが、道が混んでいます。",
+          "reading": "ゆうがたならいけますが、みちがこんでいます。",
+          "translations": {
+            "vi": "Chiều muộn thì đi được, nhưng đường đang tắc.",
+            "en": "I can go in the early evening, but traffic is heavy."
+          }
+        },
+        {
+          "id": "n4_14_88",
+          "type": "example",
+          "japanese": "午後はご不在だそうです。明日の朝はどうですか。",
+          "reading": "ごごはごふざいだそうです。あしたのあさはどうですか。",
+          "translations": {
+            "vi": "Nghe nói chiều người nhận vắng nhà. Sáng mai thì sao?",
+            "en": "I hear they'll be out this afternoon. How about tomorrow morning?"
+          }
+        },
+        {
+          "id": "n4_14_89",
+          "type": "example",
+          "japanese": "九時から十時の間なら大丈夫です。",
+          "reading": "くじからじゅうじのあいだならだいじょうぶです。",
+          "translations": {
+            "vi": "Từ chín đến mười giờ thì được.",
+            "en": "Between nine and ten would work."
+          }
+        },
+        {
+          "id": "n4_14_90",
+          "type": "example",
+          "japanese": "では、お客様に確認してから、また電話します。",
+          "reading": "では、おきゃくさまにかくにんしてから、またでんわします。",
+          "translations": {
+            "vi": "Vậy để tôi hỏi khách rồi gọi lại.",
+            "en": "I'll check with the customer and call back."
+          }
+        },
+        {
+          "id": "n4_14_91",
+          "type": "example",
+          "japanese": "お願いします。正午までに分かると助かります。",
+          "reading": "おねがいします。しょうごまでにわかるとたすかります。",
+          "translations": {
+            "vi": "Vâng, biết được trước hoặc đúng trưa thì tốt quá.",
+            "en": "Thanks. It would help to know by noon."
+          }
+        },
+        {
+          "id": "n4_14_92",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_93",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc đối chiếu • trách nhiệm ở khâu nào?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_94",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Thư của cửa hàng lúc 11 giờ 40",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_95",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tìm riêng nguyên nhân gửi trễ và nguyên nhân khách không biết sớm. Phân biệt việc đã xác nhận với phương án đang chờ đồng ý.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_96",
+          "type": "example",
+          "japanese": "この度は、お母様のお誕生日に間に合わなくて、誠に申し訳ありません。木曜日に発送する予定でしたが、包装に使う紙が足りなくて、金曜日の朝になりました。",
+          "reading": "このたびは、おかあさまのおたんじょうびにまにあわなくて、まことにもうしわけありません。もくようびにはっそうするよていでしたが、ほうそうにつかうかみがたりなくて、きんようびのあさになりました。",
+          "translations": {
+            "vi": "Chúng tôi thành thật xin lỗi vì không kịp sinh nhật mẹ chị. Chúng tôi định gửi thứ Năm nhưng thiếu giấy gói nên đến sáng thứ Sáu mới gửi được.",
+            "en": "We sincerely apologize for missing your mother's birthday. We planned to ship on Thursday, but a shortage of wrapping paper delayed dispatch until Friday morning."
+          }
+        },
+        {
+          "id": "n4_14_97",
+          "type": "example",
+          "japanese": "担当者が連絡したと思って、私は確認しませんでした。お知らせも遅れてしまいました。明日の午前九時から十時の間にお届けしてもよろしいでしょうか。送料はお返しします。",
+          "reading": "たんとうしゃがれんらくしたとおもって、わたしはかくにんしませんでした。おしらせもおくれてしまいました。あしたのごぜんくじからじゅうじのあいだにおとどけしてもよろしいでしょうか。そうりょうはおかえしします。",
+          "translations": {
+            "vi": "Tôi tưởng người phụ trách đã liên hệ nên không kiểm tra. Vì thế chúng tôi cũng báo trễ. Chúng tôi giao từ chín đến mười giờ sáng mai được không ạ? Chúng tôi sẽ hoàn phí vận chuyển.",
+            "en": "I thought the person in charge had contacted you and didn't check. Our notice was late too. May we deliver between nine and ten tomorrow morning? We'll refund the shipping charge."
+          }
+        },
+        {
+          "id": "n4_14_98",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tin nhắn của con gái tối thứ Bảy",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_99",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc từ góc nhìn người nhận quà. Đâu là lời mẹ nói và đâu là đánh giá của người mua?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_100",
+          "type": "example",
+          "japanese": "昨日、店からメールが来て、すぐに母に電話した。母が今朝なら家にいると言ったので、十一時五十分に店に返事をした。今朝九時半にマフラーが届いた。",
+          "reading": "きのう、みせからメールがきて、すぐにははにでんわした。ははがけさならいえにいるといったので、じゅういちじごじゅっぷんにみせにへんじをした。けさくじはんにマフラーがとどいた。",
+          "translations": {
+            "vi": "Hôm qua vừa nhận email cửa hàng mình liền gọi mẹ. Mẹ bảo sáng nay có ở nhà nên lúc 11 giờ 50 mình trả lời cửa hàng. Sáng nay khăn đến lúc chín rưỡi.",
+            "en": "Yesterday I called Mom as soon as the store emailed. She said she'd be home this morning, so I replied at 11:50. The scarf arrived at 9:30 this morning."
+          }
+        },
+        {
+          "id": "n4_14_101",
+          "type": "example",
+          "japanese": "母は「とても暖かいよ」と言って、写真を送ってくれた。喜んでいる顔を見て、安心した。でも、木曜日に分かっていたら、誕生日には花も送れたと思う。",
+          "reading": "ははは「とてもあたたかいよ」といって、しゃしんをおくってくれた。よろこんでいるかおをみて、あんしんした。でも、もくようびにわかっていたら、たんじょうびにははなもおくれたとおもう。",
+          "translations": {
+            "vi": "Mẹ bảo “Ấm lắm con ạ” rồi gửi ảnh. Thấy mẹ vui mình nhẹ lòng. Nhưng mình nghĩ nếu biết từ thứ Năm thì còn có thể gửi thêm hoa đúng ngày sinh nhật.",
+            "en": "Mom said it was very warm and sent a photo. I felt relieved to see her happy face. Still, had I known on Thursday, I think I could have sent flowers for her birthday too."
+          }
+        },
+        {
+          "id": "n4_14_102",
+          "type": "divider"
+        },
+        {
+          "id": "n4_14_103",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Luyện tập • từ nguyên nhân đến cách xử lý",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_104",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chia 届く và 急ぐ sang dạng て.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_105",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "届いて và 急いで. Phân biệt く thành いて và ぐ thành いで.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_106",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chia 待つ, 読む, 話す.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "待って, 読んで, 話して. Ba nhóm đuôi tạo âm nối khác nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_108",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 行いて、来って.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_109",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "行って、来て（きて）. 行く là ngoại lệ của nhóm く, 来る bất quy tắc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_110",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nối 返事が来る và 安心した.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_111",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "返事が来て、安心した。Phản ứng nhẹ nhõm theo sau tin đến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nối 高い và 買えません.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "高くて買えません。Bỏ い rồi thêm くて trước kết quả không thể mua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_114",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dùng いい với 天気 và 気持ちがいい.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_115",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "天気がよくて、気持ちがいいです。Dùng gốc よ, tránh いくて.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_116",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 不便なで困ります.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_117",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "不便で困ります。Tính từ đuôi な nối bằng で.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_118",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chuyển 届かない sang nguyên nhân khiến lo.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_119",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "届か",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": "、心配です。Đổi ない thành ",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_120",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền 雪＿電車が止まりました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_121",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "で đánh dấu nguyên nhân là tuyết.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_122",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Giải thích hai で trong 店でカードで払いました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_123",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "店で là nơi trả tiền, カードで là phương tiện. Cả hai đều không nêu nguyên nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_124",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Tôi gửi mà không ghi tên”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_125",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "名前を書かないで送りました。ないで nêu việc bị bỏ qua khi gửi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_126",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Vì không đọc được tên nên tôi lúng túng”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_127",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "名前が読め",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": "困りました。読めない là phủ định khả năng, nối bằng ",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_128",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền 今日は休み＿",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "、明日行きます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_129",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "な. Danh từ hiện tại khẳng định đứng trước ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " cần な.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_130",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi câu trên sang ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": " ở thể thường trong vế đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_131",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "今日は休みだ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": "、明日行きます。Giữ だ khi nối danh từ với ",
+              "marks": []
+            },
+            {
+              "text": "から",
+              "marks": [
+                "italic"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_132",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dùng ",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " với 昨日は休みだった.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_133",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "昨日は休みだった",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "、電話に出ませんでした。Đã có だった nên không thêm な.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_134",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 重くて、手伝ってください nếu muốn nêu lý do nhờ giúp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_135",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "重い",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "、手伝ってください。",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " cho thấy yêu cầu xuất phát từ trọng lượng món đồ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_136",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xếp お待ちください・確認します・少々・",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_137",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "確認します",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "、少々お待ちください。Dùng ます",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " trong phục vụ khách.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_138",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xin lỗi bạn thân vì để bạn chờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_139",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "待たせてごめん。待つ chỉ bản thân đợi, 待たせる làm người khác đợi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_140",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xin lỗi khách vì giao hàng muộn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_141",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "配達が遅れて、申し訳ありません。Nêu đúng sự việc trước lời nhận lỗi trang trọng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_142",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Phân biệt 連絡し",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": " và 連絡でき",
+              "marks": []
+            },
+            {
+              "text": "なくて",
+              "marks": [
+                "underline"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_143",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Cụm đầu nhận việc đã không liên hệ. Cụm sau nói không thể liên hệ. Không dùng lý do bất khả năng khi chỉ quên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_144",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn đã nghe máy trở lại sau khi khách chờ. Mở lời thế nào?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_145",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "お待たせしました。担当の田中です。Ghi nhận thời gian chờ rồi giới thiệu người phụ trách. Có thể thay họ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_146",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền 雪が降りました。＿、道が混みました trong báo cáo.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_147",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "そのため. Đường tắc là hệ quả. それで tự nhiên khi kể miệng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_148",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền 電話が通じませんでした。＿、メールを送りました để nhấn cách xử lý.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_149",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "そこで. Gửi email là hành động chủ động giải quyết vấn đề.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_150",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nêu khác biệt giữa 発送しました và 届きました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_151",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Câu đầu cho biết bên gửi đã chuyển hàng đi. Câu sau xác nhận hàng tới nơi. Không suy ra câu sau chỉ từ câu đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_152",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "25. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn muốn lấy lại tiền chứ chưa hỏi cách gửi trả. Chọn 返品 hay 返金.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_153",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "返金してもらえますか。金 chỉ tiền. 返品 dùng khi trả món hàng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_154",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "26. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn 済む hoặc 済ませる trong 支払いが＿ và 支払いを＿.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_155",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "支払いが済む là thanh toán xong. 支払いを済ませる nhấn người thực hiện cho xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_156",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "27. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đơn dự kiến rời cửa hàng khi nào và thực tế khi nào?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_157",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dự kiến thứ Năm, thực tế sáng thứ Sáu. Đối chiếu 予定でした với 金曜日の朝になりました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_158",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "28. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đường tắc có giải thích được việc không gửi thứ Năm không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_159",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. Thư nói thiếu giấy gói. Tắc đường là tình hình tài xế báo sau khi hàng rời đi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_160",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "29. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Vì sao khách không biết sớm?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_161",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Người viết tưởng đồng nghiệp đã liên hệ nên không kiểm tra. Chú ý と思って chỉ suy nghĩ của người viết.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_162",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "30. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Vì sao chiều thứ Sáu không phù hợp dù tài xế có thể đến?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_163",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Mẹ đi bệnh viện nên vắng nhà. Cần khớp cả lịch người nhận và tài xế.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_164",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "31. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Khách có trả lời kịp yêu cầu của tài xế không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_165",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Có. 11 giờ 50 trước mốc 正午 đúng mười phút.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_166",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "32. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Khăn có đến trong khung giờ mới không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_167",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Có. Chín rưỡi sáng thứ Bảy nằm giữa chín và mười giờ. Hẹn ban đầu vẫn bị lỡ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_168",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "33. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Có thể kết luận mẹ đã nhận hoa không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_169",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. 分かっていたら và 送れたと思う nói về khả năng đã bỏ lỡ nếu được báo sớm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_170",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "34. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Cửa hàng đã hứa hoàn gì? Có bằng chứng đã hoàn chưa?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_171",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "送料 là phí vận chuyển. お返しします nêu cam kết, văn bản không có xác nhận giao dịch hoàn tiền.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_172",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "35. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết hai câu xin lỗi và hẹn báo lại lúc ba giờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_173",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "連絡が遅れて申し訳ありません。午後三時にもう一度お電話します。Dùng に cho giờ gọi cụ thể. Có thể dùng までに nếu cam kết muộn nhất lúc đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_174",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "36. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đáp lại đề nghị giao sáng mai, xin đổi sang chiều và giải thích.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_175",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "明日の午前中は不在な",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "、午後にお願いできますか。Nêu hoàn cảnh bằng な",
+              "marks": []
+            },
+            {
+              "text": "ので",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " rồi hỏi khả năng đổi, tránh tự coi giờ mới đã được xác nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_176",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Trước khi gác máy",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_14_177",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tôi phân biệt được ngày gửi, ngày giao và ngày nhận chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi nêu được nguyên nhân bằng ",
+                "marks": []
+              },
+              {
+                "text": "なくて",
+                "marks": [
+                  "underline"
+                ]
+              },
+              {
+                "text": " và yêu cầu bằng ",
+                "marks": []
+              },
+              {
+                "text": "ので",
+                "marks": [
+                  "bold"
+                ]
+              },
+              {
+                "text": " chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Lời xin lỗi của tôi có nói ai làm gì tiếp theo, vào lúc nào chưa?",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_14_178",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Tự ghi âm một cuộc gọi ngắn. Nhắc lại mã đơn, xin lỗi và hẹn phản hồi. Sau đó đổi vai khách, hỏi xem hàng đã gửi hay chưa. Bài sau sẽ giúp bạn đưa câu hỏi ấy vào giữa câu.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
