@@ -1,0 +1,4802 @@
+[
+  {
+    "word": "天気",
+    "normalizedWord": "天気",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 1
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てんき",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "thời tiết",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "weather",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "天気がいいですから、外で遊びましょう。",
+        "japaneseReading": "てんきがいいですから、そとであそびましょう。",
+        "meaningVi": "Thời tiết đẹp nên mình ra ngoài chơi nhé.",
+        "meaningEn": "The weather’s nice. Let’s play outside.",
+        "targetText": "天気",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "今日は晴れです。いい天気ですね。",
+        "japaneseReading": "きょうははれです。いいてんきですね。",
+        "meaningVi": "Hôm nay trời nắng. Thời tiết đẹp nhỉ.",
+        "meaningEn": "It’s sunny today. What nice weather!",
+        "targetText": "天気",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "山の天気はすぐ変わります。",
+        "japaneseReading": "やまのてんきはすぐかわります。",
+        "meaningVi": "Thời tiết trên núi thay đổi rất nhanh.",
+        "meaningEn": "The weather in the mountains changes quickly.",
+        "targetText": "天気",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "天気がよくなかったので、ずっと家にいました。",
+        "japaneseReading": "てんきがよくなかったので、ずっといえにいました。",
+        "meaningVi": "Vì thời tiết xấu nên tôi ở nhà suốt.",
+        "meaningEn": "The weather was bad, so I stayed home the whole time.",
+        "targetText": "天気",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "春の旅行は楽しかったですか。天気はどうでしたか。",
+        "japaneseReading": "はるのりょこうはたのしかったですか。てんきはどうでしたか。",
+        "meaningVi": "Chuyến đi mùa xuân có vui không? Thời tiết thế nào?",
+        "meaningEn": "Did you enjoy your spring trip? How was the weather?",
+        "targetText": "天気",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "天気のいい日に屋上から空を見ます。",
+        "japaneseReading": "てんきのいいひにおくじょうからそらをみます。",
+        "meaningVi": "Hôm đẹp trời tôi ngắm bầu trời từ sân thượng.",
+        "meaningEn": "On nice days I look at the sky from the rooftop.",
+        "targetText": "天気",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ホテルで明日の天気を聞きました。",
+        "japaneseReading": "ホテルであしたのてんきをききました。",
+        "meaningVi": "Tôi hỏi thời tiết ngày mai ở khách sạn.",
+        "meaningEn": "I asked about tomorrow’s weather at the hotel.",
+        "targetText": "天気",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "今日は天気が悪いから、散歩はやめましょう。",
+        "japaneseReading": "きょうはてんきがわるいから、さんぽはやめましょう。",
+        "meaningVi": "Hôm nay thời tiết xấu, mình thôi đi dạo nhé.",
+        "meaningEn": "The weather’s bad today, so let’s skip our walk.",
+        "targetText": "天気",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "天気が心配です。明日も降りますか。",
+        "japaneseReading": "てんきがしんぱいです。あしたもふりますか。",
+        "meaningVi": "Tôi lo về thời tiết. Ngày mai cũng mưa à?",
+        "meaningEn": "I’m worried about the weather. Will it rain tomorrow too?",
+        "targetText": "天気",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "天気はどうでしたか。三日間、ずっと晴れでした。",
+        "japaneseReading": "てんきはどうでしたか。みっかかん、ずっとはれでした。",
+        "meaningVi": "Thời tiết thế nào? Ba ngày đều nắng.",
+        "meaningEn": "How was the weather? It was sunny for all three days.",
+        "targetText": "天気",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "天気予報",
+    "normalizedWord": "天気予報",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 2
+      }
+    ],
+    "readings": [
+      {
+        "reading": "てんきよほう",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "dự báo thời tiết",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "weather forecast",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "天気予報では、明日は晴れです。",
+        "japaneseReading": "てんきよほうでは、あしたははれです。",
+        "meaningVi": "Theo dự báo, ngày mai trời nắng.",
+        "meaningEn": "The forecast says it’ll be sunny tomorrow.",
+        "targetText": "天気予報",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "天気予報を見てから散歩に行きます。",
+        "japaneseReading": "てんきよほうをみてからさんぽにいきます。",
+        "meaningVi": "Xem dự báo thời tiết rồi tôi mới đi dạo.",
+        "meaningEn": "I check the weather forecast before going for a walk.",
+        "targetText": "天気予報",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "天気予報では、夜から雪が降ります。",
+        "japaneseReading": "てんきよほうでは、よるからゆきがふります。",
+        "meaningVi": "Dự báo cho biết từ tối sẽ có tuyết rơi.",
+        "meaningEn": "The forecast says it’ll start snowing tonight.",
+        "targetText": "天気予報",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "天気予報は晴れでしたが、昼に雨が降りました。",
+        "japaneseReading": "てんきよほうははれでしたが、ひるにあめがふりました。",
+        "meaningVi": "Dự báo trời nắng nhưng trưa lại mưa.",
+        "meaningEn": "The forecast said sunny, but it rained at noon.",
+        "targetText": "天気予報",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "天気予報を聞きましたか。今夜はずっと雪ですよ。",
+        "japaneseReading": "てんきよほうをききましたか。こんやはずっとゆきですよ。",
+        "meaningVi": "Bạn nghe dự báo chưa? Đêm nay có tuyết suốt đấy.",
+        "meaningEn": "Did you hear the forecast? It’ll snow all night.",
+        "targetText": "天気予報",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "午前中は晴れ、午後は雨の天気予報です。",
+        "japaneseReading": "ごぜんちゅうははれ、ごごはあめのてんきよほうです。",
+        "meaningVi": "Dự báo buổi sáng trời nắng, chiều có mưa.",
+        "meaningEn": "The forecast is for sunshine in the morning and rain in the afternoon.",
+        "targetText": "天気予報",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "今日の天気予報は見ませんでした。傘を貸してください。",
+        "japaneseReading": "きょうのてんきよほうはみませんでした。かさをかしてください。",
+        "meaningVi": "Tôi chưa xem dự báo hôm nay. Cho tôi mượn ô nhé.",
+        "meaningEn": "I missed today’s forecast. Could I borrow an umbrella?",
+        "targetText": "天気予報",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "この町の天気予報はスマホで見ます。",
+        "japaneseReading": "このまちのてんきよほうはスマホでみます。",
+        "meaningVi": "Tôi xem dự báo thời tiết thị trấn này trên điện thoại.",
+        "meaningEn": "I check the forecast for this town on my phone.",
+        "targetText": "天気予報",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "天気予報が変わりました。明日は曇りです。",
+        "japaneseReading": "てんきよほうがかわりました。あしたはくもりです。",
+        "meaningVi": "Dự báo thay đổi rồi. Mai trời nhiều mây.",
+        "meaningEn": "The forecast has changed. Tomorrow will be cloudy.",
+        "targetText": "天気予報",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "天気予報は毎朝七時に聞きます。",
+        "japaneseReading": "てんきよほうはまいあさしちじにききます。",
+        "meaningVi": "Sáng nào tôi cũng nghe dự báo thời tiết lúc bảy giờ.",
+        "meaningEn": "I listen to the weather forecast at seven every morning.",
+        "targetText": "天気予報",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "雨",
+    "normalizedWord": "雨",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 3
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あめ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mưa",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "rain",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "昨日は曇りで、夕方から雨が降りました。",
+        "japaneseReading": "きのうはくもりで、ゆうがたからあめがふりました。",
+        "meaningVi": "Hôm qua trời nhiều mây, từ chiều tối thì mưa.",
+        "meaningEn": "It was cloudy yesterday, and it started raining in the evening.",
+        "targetText": "雨",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "雨の日は部屋で友達と遊びます。",
+        "japaneseReading": "あめのひはへやでともだちとあそびます。",
+        "meaningVi": "Ngày mưa tôi chơi với bạn trong phòng.",
+        "meaningEn": "On rainy days I hang out with friends indoors.",
+        "targetText": "雨",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "昨日は雨が強くて、外に出ませんでした。",
+        "japaneseReading": "きのうはあめがつよくて、そとにでませんでした。",
+        "meaningVi": "Hôm qua mưa to nên tôi không ra ngoài.",
+        "meaningEn": "It rained heavily yesterday, so I stayed in.",
+        "targetText": "雨",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "朝の雨は弱かったですが、今は強いです。",
+        "japaneseReading": "あさのあめはよわかったですが、いまはつよいです。",
+        "meaningVi": "Sáng mưa nhỏ nhưng giờ mưa to.",
+        "meaningEn": "The rain was light this morning, but it’s heavy now.",
+        "targetText": "雨",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "天気予報は晴れでしたが、昼に雨が降りました。",
+        "japaneseReading": "てんきよほうははれでしたが、ひるにあめがふりました。",
+        "meaningVi": "Dự báo trời nắng nhưng trưa lại mưa.",
+        "meaningEn": "The forecast said sunny, but it rained at noon.",
+        "targetText": "雨",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "雨が降る前に買い物に行きましょう。",
+        "japaneseReading": "あめがふるまえにかいものにいきましょう。",
+        "meaningVi": "Mình đi mua đồ trước khi mưa nhé.",
+        "meaningEn": "Let’s go shopping before it rains.",
+        "targetText": "雨",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "午前中は晴れ、午後は雨の天気予報です。",
+        "japaneseReading": "ごぜんちゅうははれ、ごごはあめのてんきよほうです。",
+        "meaningVi": "Dự báo buổi sáng trời nắng, chiều có mưa.",
+        "meaningEn": "The forecast is for sunshine in the morning and rain in the afternoon.",
+        "targetText": "雨",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "夜は雨が強くなりました。",
+        "japaneseReading": "よるはあめがつよくなりました。",
+        "meaningVi": "Đêm xuống mưa nặng hạt hơn.",
+        "meaningEn": "The rain got heavier at night.",
+        "targetText": "雨",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "雨が降りませんから、庭の花に水をあげます。",
+        "japaneseReading": "あめがふりませんから、にわのはなにみずをあげます。",
+        "meaningVi": "Vì trời không mưa nên tôi tưới hoa trong vườn.",
+        "meaningEn": "It isn’t raining, so I’ll water the flowers in the garden.",
+        "targetText": "雨",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "晴れの日と雨の日と、どちらが好きですか。",
+        "japaneseReading": "はれのひとあめのひと、どちらがすきですか。",
+        "meaningVi": "Bạn thích ngày nắng hay ngày mưa hơn?",
+        "meaningEn": "Do you prefer sunny days or rainy days?",
+        "targetText": "雨",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "雪",
+    "normalizedWord": "雪",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 4
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ゆき",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tuyết",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "snow",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "雪が降る日は温かいスープがいいですね。",
+        "japaneseReading": "ゆきがふるひはあたたかいスープがいいですね。",
+        "meaningVi": "Ngày tuyết rơi mà có súp ấm thì thích nhỉ.",
+        "meaningEn": "Warm soup is nice on snowy days.",
+        "targetText": "雪",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この山には冬だけ雪があります。",
+        "japaneseReading": "このやまにはふゆだけゆきがあります。",
+        "meaningVi": "Núi này chỉ mùa đông mới có tuyết.",
+        "meaningEn": "There’s snow on this mountain only in winter.",
+        "targetText": "雪",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "天気予報では、夜から雪が降ります。",
+        "japaneseReading": "てんきよほうでは、よるからゆきがふります。",
+        "meaningVi": "Dự báo cho biết từ tối sẽ có tuyết rơi.",
+        "meaningEn": "The forecast says it’ll start snowing tonight.",
+        "targetText": "雪",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "雪の中で犬が遊んでいます。",
+        "japaneseReading": "ゆきのなかでいぬがあそんでいます。",
+        "meaningVi": "Chó đang chơi trong tuyết.",
+        "meaningEn": "The dog is playing in the snow.",
+        "targetText": "雪",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "雪は朝まで降っていました。",
+        "japaneseReading": "ゆきはあさまでふっていました。",
+        "meaningVi": "Tuyết rơi mãi đến sáng.",
+        "meaningEn": "It snowed until morning.",
+        "targetText": "雪",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "天気予報を聞きましたか。今夜はずっと雪ですよ。",
+        "japaneseReading": "てんきよほうをききましたか。こんやはずっとゆきですよ。",
+        "meaningVi": "Bạn nghe dự báo chưa? Đêm nay có tuyết suốt đấy.",
+        "meaningEn": "Did you hear the forecast? It’ll snow all night.",
+        "targetText": "雪",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "山で雪が降ってきました。",
+        "japaneseReading": "やまでゆきがふってきました。",
+        "meaningVi": "Trên núi bắt đầu có tuyết rơi.",
+        "meaningEn": "It’s started snowing in the mountains.",
+        "targetText": "雪",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "雪の日はいつもより早く家を出ます。",
+        "japaneseReading": "ゆきのひはいつもよりはやくいえをでます。",
+        "meaningVi": "Ngày có tuyết tôi ra khỏi nhà sớm hơn thường lệ.",
+        "meaningEn": "I leave home earlier than usual on snowy days.",
+        "targetText": "雪",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "高い山には夏でも雪が残っています。",
+        "japaneseReading": "たかいやまにはなつでもゆきがのこっています。",
+        "meaningVi": "Trên núi cao mùa hè vẫn còn tuyết.",
+        "meaningEn": "Snow remains on high mountains even in summer.",
+        "targetText": "雪",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "雪が降ると、駅まで歩いて行きます。",
+        "japaneseReading": "ゆきがふると、えきまであるいていきます。",
+        "meaningVi": "Khi tuyết rơi tôi đi bộ ra ga.",
+        "meaningEn": "When it snows I walk to the station.",
+        "targetText": "雪",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "風",
+    "normalizedWord": "風",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 5
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かぜ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "gió",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "wind",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "湖の近くでは強い風が吹いています。",
+        "japaneseReading": "みずうみのちかくではつよいかぜがふいています。",
+        "meaningVi": "Gần hồ gió đang thổi mạnh.",
+        "meaningEn": "A strong wind is blowing near the lake.",
+        "targetText": "風",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "風が弱い朝は湖で写真を撮ります。",
+        "japaneseReading": "かぜがよわいあさはみずうみでしゃしんをとります。",
+        "meaningVi": "Sáng gió nhẹ tôi chụp ảnh ở hồ.",
+        "meaningEn": "I take photos by the lake on mornings with little wind.",
+        "targetText": "風",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "涼しい風が窓から吹いてきました。",
+        "japaneseReading": "すずしいかぜがまどからふいてきました。",
+        "meaningVi": "Một làn gió mát từ cửa sổ thổi vào.",
+        "meaningEn": "A cool breeze blew in through the window.",
+        "targetText": "風",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この町は風が強いですか。",
+        "japaneseReading": "このまちはかぜがつよいですか。",
+        "meaningVi": "Thị trấn này có hay có gió mạnh không?",
+        "meaningEn": "Is this town windy?",
+        "targetText": "風",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "風が吹くと、木から桜の花が落ちます。",
+        "japaneseReading": "かぜがふくと、きからさくらのはながおちます。",
+        "meaningVi": "Gió thổi là hoa anh đào rơi khỏi cây.",
+        "meaningEn": "When the wind blows, cherry blossoms fall from the trees.",
+        "targetText": "風",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "昨日は寒かったです。北から風が吹きました。",
+        "japaneseReading": "きのうはさむかったです。きたからかぜがふきました。",
+        "meaningVi": "Hôm qua trời lạnh. Gió từ phương bắc thổi về.",
+        "meaningEn": "It was cold yesterday. The wind blew from the north.",
+        "targetText": "風",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "風が弱くて、たこが上がりません。",
+        "japaneseReading": "かぜがよわくて、たこがあがりません。",
+        "meaningVi": "Gió yếu nên diều không lên.",
+        "meaningEn": "The wind is too weak for the kite to fly.",
+        "targetText": "風",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "夏の夕方、川から涼しい風が吹きます。",
+        "japaneseReading": "なつのゆうがた、かわからすずしいかぜがふきます。",
+        "meaningVi": "Chiều hè có làn gió mát từ sông thổi vào.",
+        "meaningEn": "A cool breeze blows in from the river on summer evenings.",
+        "targetText": "風",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "風が強く吹いて、帽子が飛びました。",
+        "japaneseReading": "かぜがつよくふいて、ぼうしがとびました。",
+        "meaningVi": "Gió thổi mạnh làm mũ tôi bay mất.",
+        "meaningEn": "A strong gust blew my hat away.",
+        "targetText": "風",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "春は南から風が吹く日が多いです。",
+        "japaneseReading": "はるはみなみからかぜがふくひがおおいです。",
+        "meaningVi": "Mùa xuân có nhiều ngày gió thổi từ phía nam.",
+        "meaningEn": "In spring the wind often blows from the south.",
+        "targetText": "風",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "晴れ",
+    "normalizedWord": "晴れ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 6
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はれ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "trời nắng, trời quang",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "clear weather",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "天気予報では、明日は晴れです。",
+        "japaneseReading": "てんきよほうでは、あしたははれです。",
+        "meaningVi": "Theo dự báo, ngày mai trời nắng.",
+        "meaningEn": "The forecast says it’ll be sunny tomorrow.",
+        "targetText": "晴れ",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "朝は晴れでしたが、午後はずっと曇りでした。",
+        "japaneseReading": "あさははれでしたが、ごごはずっとくもりでした。",
+        "meaningVi": "Sáng trời nắng nhưng cả buổi chiều nhiều mây.",
+        "meaningEn": "It was sunny in the morning but cloudy all afternoon.",
+        "targetText": "晴れ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "今日は晴れです。いい天気ですね。",
+        "japaneseReading": "きょうははれです。いいてんきですね。",
+        "meaningVi": "Hôm nay trời nắng. Thời tiết đẹp nhỉ.",
+        "meaningEn": "It’s sunny today. What nice weather!",
+        "targetText": "晴れ",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "天気予報は晴れでしたが、昼に雨が降りました。",
+        "japaneseReading": "てんきよほうははれでしたが、ひるにあめがふりました。",
+        "meaningVi": "Dự báo trời nắng nhưng trưa lại mưa.",
+        "meaningEn": "The forecast said sunny, but it rained at noon.",
+        "targetText": "晴れ",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "今日は晴れですか、曇りですか。",
+        "japaneseReading": "きょうははれですか、くもりですか。",
+        "meaningVi": "Hôm nay trời nắng hay nhiều mây?",
+        "meaningEn": "Is it sunny or cloudy today?",
+        "targetText": "晴れ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "午前中は晴れ、午後は雨の天気予報です。",
+        "japaneseReading": "ごぜんちゅうははれ、ごごはあめのてんきよほうです。",
+        "meaningVi": "Dự báo buổi sáng trời nắng, chiều có mưa.",
+        "meaningEn": "The forecast is for sunshine in the morning and rain in the afternoon.",
+        "targetText": "晴れ",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "晴れの日は自転車で遠い店まで行きます。",
+        "japaneseReading": "はれのひはじてんしゃでとおいみせまでいきます。",
+        "meaningVi": "Ngày nắng tôi đạp xe đến tận cửa hàng ở xa.",
+        "meaningEn": "On sunny days I cycle all the way to the distant shop.",
+        "targetText": "晴れ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "晴れの日と雨の日と、どちらが好きですか。",
+        "japaneseReading": "はれのひとあめのひと、どちらがすきですか。",
+        "meaningVi": "Bạn thích ngày nắng hay ngày mưa hơn?",
+        "meaningEn": "Do you prefer sunny days or rainy days?",
+        "targetText": "晴れ",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "次の日は晴れでした。",
+        "japaneseReading": "つぎのひははれでした。",
+        "meaningVi": "Hôm sau trời nắng.",
+        "meaningEn": "The next day was sunny.",
+        "targetText": "晴れ",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "天気はどうでしたか。三日間、ずっと晴れでした。",
+        "japaneseReading": "てんきはどうでしたか。みっかかん、ずっとはれでした。",
+        "meaningVi": "Thời tiết thế nào? Ba ngày đều nắng.",
+        "meaningEn": "How was the weather? It was sunny for all three days.",
+        "targetText": "晴れ",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "曇り",
+    "normalizedWord": "曇り",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 7
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くもり",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "trời nhiều mây",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cloudy weather",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "昨日は曇りで、夕方から雨が降りました。",
+        "japaneseReading": "きのうはくもりで、ゆうがたからあめがふりました。",
+        "meaningVi": "Hôm qua trời nhiều mây, từ chiều tối thì mưa.",
+        "meaningEn": "It was cloudy yesterday, and it started raining in the evening.",
+        "targetText": "曇り",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "朝は晴れでしたが、午後はずっと曇りでした。",
+        "japaneseReading": "あさははれでしたが、ごごはずっとくもりでした。",
+        "meaningVi": "Sáng trời nắng nhưng cả buổi chiều nhiều mây.",
+        "meaningEn": "It was sunny in the morning but cloudy all afternoon.",
+        "targetText": "曇り",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "曇りの日も日差しが強いことがあります。",
+        "japaneseReading": "くもりのひもひざしがつよいことがあります。",
+        "meaningVi": "Ngay cả ngày nhiều mây đôi khi nắng vẫn gắt.",
+        "meaningEn": "Sunlight can be strong even on cloudy days.",
+        "targetText": "曇り",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "明日は曇りですから、今日より涼しいですよ。",
+        "japaneseReading": "あしたはくもりですから、きょうよりすずしいですよ。",
+        "meaningVi": "Mai trời nhiều mây nên sẽ mát hơn hôm nay đấy.",
+        "meaningEn": "It’ll be cloudy tomorrow, so it’ll be cooler than today.",
+        "targetText": "曇り",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "曇りの朝、川で魚を撮りました。",
+        "japaneseReading": "くもりのあさ、かわでさかなをとりました。",
+        "meaningVi": "Một buổi sáng nhiều mây, tôi chụp ảnh cá ở sông.",
+        "meaningEn": "I photographed fish in the river on a cloudy morning.",
+        "targetText": "曇り",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "今日は晴れですか、曇りですか。",
+        "japaneseReading": "きょうははれですか、くもりですか。",
+        "meaningVi": "Hôm nay trời nắng hay nhiều mây?",
+        "meaningEn": "Is it sunny or cloudy today?",
+        "targetText": "曇り",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "曇りのときも、この部屋はずっと明るいです。",
+        "japaneseReading": "くもりのときも、このへやはずっとあかるいです。",
+        "meaningVi": "Ngay cả lúc nhiều mây phòng này vẫn luôn sáng.",
+        "meaningEn": "This room stays bright even when it’s cloudy.",
+        "targetText": "曇り",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "昨日は一日中曇りでした。",
+        "japaneseReading": "きのうはいちにちじゅうくもりでした。",
+        "meaningVi": "Hôm qua trời nhiều mây cả ngày.",
+        "meaningEn": "It was cloudy all day yesterday.",
+        "targetText": "曇り",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "天気予報が変わりました。明日は曇りです。",
+        "japaneseReading": "てんきよほうがかわりました。あしたはくもりです。",
+        "meaningVi": "Dự báo thay đổi rồi. Mai trời nhiều mây.",
+        "meaningEn": "The forecast has changed. Tomorrow will be cloudy.",
+        "targetText": "曇り",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "曇りでも今日は暑いですね。",
+        "japaneseReading": "くもりでもきょうはあついですね。",
+        "meaningVi": "Trời nhiều mây mà hôm nay nóng nhỉ.",
+        "meaningEn": "It’s hot today even though it’s cloudy.",
+        "targetText": "曇り",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "降る",
+    "normalizedWord": "降る",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 8
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "rơi (mưa, tuyết)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "fall (rain or snow)",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "昨日は曇りで、夕方から雨が降りました。",
+        "japaneseReading": "きのうはくもりで、ゆうがたからあめがふりました。",
+        "meaningVi": "Hôm qua trời nhiều mây, từ chiều tối thì mưa.",
+        "meaningEn": "It was cloudy yesterday, and it started raining in the evening.",
+        "targetText": "降りました",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "雪が降る日は温かいスープがいいですね。",
+        "japaneseReading": "ゆきがふるひはあたたかいスープがいいですね。",
+        "meaningVi": "Ngày tuyết rơi mà có súp ấm thì thích nhỉ.",
+        "meaningEn": "Warm soup is nice on snowy days.",
+        "targetText": "降る",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "天気予報では、夜から雪が降ります。",
+        "japaneseReading": "てんきよほうでは、よるからゆきがふります。",
+        "meaningVi": "Dự báo cho biết từ tối sẽ có tuyết rơi.",
+        "meaningEn": "The forecast says it’ll start snowing tonight.",
+        "targetText": "降ります",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "天気予報は晴れでしたが、昼に雨が降りました。",
+        "japaneseReading": "てんきよほうははれでしたが、ひるにあめがふりました。",
+        "meaningVi": "Dự báo trời nắng nhưng trưa lại mưa.",
+        "meaningEn": "The forecast said sunny, but it rained at noon.",
+        "targetText": "降りました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "雪は朝まで降っていました。",
+        "japaneseReading": "ゆきはあさまでふっていました。",
+        "meaningVi": "Tuyết rơi mãi đến sáng.",
+        "meaningEn": "It snowed until morning.",
+        "targetText": "降って",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "雨が降る前に買い物に行きましょう。",
+        "japaneseReading": "あめがふるまえにかいものにいきましょう。",
+        "meaningVi": "Mình đi mua đồ trước khi mưa nhé.",
+        "meaningEn": "Let’s go shopping before it rains.",
+        "targetText": "降る",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "山で雪が降ってきました。",
+        "japaneseReading": "やまでゆきがふってきました。",
+        "meaningVi": "Trên núi bắt đầu có tuyết rơi.",
+        "meaningEn": "It’s started snowing in the mountains.",
+        "targetText": "降って",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "雨が降りませんから、庭の花に水をあげます。",
+        "japaneseReading": "あめがふりませんから、にわのはなにみずをあげます。",
+        "meaningVi": "Vì trời không mưa nên tôi tưới hoa trong vườn.",
+        "meaningEn": "It isn’t raining, so I’ll water the flowers in the garden.",
+        "targetText": "降りません",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "天気が心配です。明日も降りますか。",
+        "japaneseReading": "てんきがしんぱいです。あしたもふりますか。",
+        "meaningVi": "Tôi lo về thời tiết. Ngày mai cũng mưa à?",
+        "meaningEn": "I’m worried about the weather. Will it rain tomorrow too?",
+        "targetText": "降ります",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "雪が降ると、駅まで歩いて行きます。",
+        "japaneseReading": "ゆきがふると、えきまであるいていきます。",
+        "meaningVi": "Khi tuyết rơi tôi đi bộ ra ga.",
+        "meaningEn": "When it snows I walk to the station.",
+        "targetText": "降る",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "吹く",
+    "normalizedWord": "吹く",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 9
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふく",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "thổi",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "blow",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "湖の近くでは強い風が吹いています。",
+        "japaneseReading": "みずうみのちかくではつよいかぜがふいています。",
+        "meaningVi": "Gần hồ gió đang thổi mạnh.",
+        "meaningEn": "A strong wind is blowing near the lake.",
+        "targetText": "吹いて",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "涼しい風が窓から吹いてきました。",
+        "japaneseReading": "すずしいかぜがまどからふいてきました。",
+        "meaningVi": "Một làn gió mát từ cửa sổ thổi vào.",
+        "meaningEn": "A cool breeze blew in through the window.",
+        "targetText": "吹いて",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "風が吹くと、木から桜の花が落ちます。",
+        "japaneseReading": "かぜがふくと、きからさくらのはながおちます。",
+        "meaningVi": "Gió thổi là hoa anh đào rơi khỏi cây.",
+        "meaningEn": "When the wind blows, cherry blossoms fall from the trees.",
+        "targetText": "吹く",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "昨日は寒かったです。北から風が吹きました。",
+        "japaneseReading": "きのうはさむかったです。きたからかぜがふきました。",
+        "meaningVi": "Hôm qua trời lạnh. Gió từ phương bắc thổi về.",
+        "meaningEn": "It was cold yesterday. The wind blew from the north.",
+        "targetText": "吹きました",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "夏の夕方、川から涼しい風が吹きます。",
+        "japaneseReading": "なつのゆうがた、かわからすずしいかぜがふきます。",
+        "meaningVi": "Chiều hè có làn gió mát từ sông thổi vào.",
+        "meaningEn": "A cool breeze blows in from the river on summer evenings.",
+        "targetText": "吹きます",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "風が強く吹いて、帽子が飛びました。",
+        "japaneseReading": "かぜがつよくふいて、ぼうしがとびました。",
+        "meaningVi": "Gió thổi mạnh làm mũ tôi bay mất.",
+        "meaningEn": "A strong gust blew my hat away.",
+        "targetText": "吹いて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "春は南から風が吹く日が多いです。",
+        "japaneseReading": "はるはみなみからかぜがふくひがおおいです。",
+        "meaningVi": "Mùa xuân có nhiều ngày gió thổi từ phía nam.",
+        "meaningEn": "In spring the wind often blows from the south.",
+        "targetText": "吹く",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "冬は空気が乾いて、北から冷たい風が吹きます。",
+        "japaneseReading": "ふゆはくうきがかわいて、きたからつめたいかぜがふきます。",
+        "meaningVi": "Mùa đông không khí khô và gió bắc thổi.",
+        "meaningEn": "The air is dry in winter, and the north wind blows.",
+        "targetText": "吹きます",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "風が吹いて、カーテンが動きました。",
+        "japaneseReading": "かぜがふいて、カーテンがうごきました。",
+        "meaningVi": "Gió thổi làm rèm lay động.",
+        "meaningEn": "The curtains moved as the wind blew.",
+        "targetText": "吹いて",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "夜になると冷たい風が吹きます。",
+        "japaneseReading": "よるになるとつめたいかぜがふきます。",
+        "meaningVi": "Đến tối gió lạnh thổi.",
+        "meaningEn": "A cold wind blows at night.",
+        "targetText": "吹きます",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "暑い",
+    "normalizedWord": "暑い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 10
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あつい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nóng (thời tiết)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "hot (weather)",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "暑い日は子どもたちが庭で水遊びをします。",
+        "japaneseReading": "あついひはこどもたちがにわでみずあそびをします。",
+        "meaningVi": "Trời nóng bọn trẻ chơi nước ngoài sân.",
+        "meaningEn": "On hot days the children play with water in the yard.",
+        "targetText": "暑い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "夏の京都はとても暑かったです。",
+        "japaneseReading": "なつのきょうとはとてもあつかったです。",
+        "meaningVi": "Kyoto mùa hè nóng lắm.",
+        "meaningEn": "Kyoto was very hot in summer.",
+        "targetText": "暑かった",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "一番暑い季節はいつですか。",
+        "japaneseReading": "いちばんあついきせつはいつですか。",
+        "meaningVi": "Mùa nóng nhất là lúc nào?",
+        "meaningEn": "When is the hottest time of year?",
+        "targetText": "暑い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "暑くて、散歩は十分でやめました。",
+        "japaneseReading": "あつくて、さんぽはじゅっぷんでやめました。",
+        "meaningVi": "Nóng quá nên tôi đi dạo mười phút rồi thôi.",
+        "meaningEn": "It was so hot I stopped my walk after ten minutes.",
+        "targetText": "暑くて",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "今日は暑くないです。外で遊びませんか。",
+        "japaneseReading": "きょうはあつくないです。そとであそびませんか。",
+        "meaningVi": "Hôm nay không nóng. Mình ra ngoài chơi nhé?",
+        "meaningEn": "It isn’t hot today. Want to play outside?",
+        "targetText": "暑くない",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "今日は昨日より暑いです。水を持って行きます。",
+        "japaneseReading": "きょうはきのうよりあついです。みずをもっていきます。",
+        "meaningVi": "Hôm nay nóng hơn hôm qua. Tôi sẽ mang nước đi.",
+        "meaningEn": "It’s hotter than yesterday. I’ll take water with me.",
+        "targetText": "暑い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "夏は暑くて、夜もよく眠れません。",
+        "japaneseReading": "なつはあつくて、よるもよくねむれません。",
+        "meaningVi": "Mùa hè nóng nên ban đêm tôi cũng khó ngủ.",
+        "meaningEn": "It’s so hot in summer that I can’t sleep well even at night.",
+        "targetText": "暑くて",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "暑い日は帽子をかぶって散歩します。",
+        "japaneseReading": "あついひはぼうしをかぶってさんぽします。",
+        "meaningVi": "Ngày nóng tôi đội mũ khi đi dạo.",
+        "meaningEn": "On hot days I wear a hat for my walk.",
+        "targetText": "暑い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "曇りでも今日は暑いですね。",
+        "japaneseReading": "くもりでもきょうはあついですね。",
+        "meaningVi": "Trời nhiều mây mà hôm nay nóng nhỉ.",
+        "meaningEn": "It’s hot today even though it’s cloudy.",
+        "targetText": "暑い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "夏の体育館は外より暑いです。",
+        "japaneseReading": "なつのたいいくかんはそとよりあついです。",
+        "meaningVi": "Mùa hè trong nhà thể thao nóng hơn bên ngoài.",
+        "meaningEn": "In summer the gym is hotter than outside.",
+        "targetText": "暑い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "寒い",
+    "normalizedWord": "寒い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 11
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さむい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "lạnh (thời tiết)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cold (weather)",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この町の冬は東京よりずっと寒いです。",
+        "japaneseReading": "このまちのふゆはとうきょうよりずっとさむいです。",
+        "meaningVi": "Mùa đông ở thị trấn này lạnh hơn Tokyo nhiều.",
+        "meaningEn": "Winters in this town are much colder than in Tokyo.",
+        "targetText": "寒い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "寒いですね。温かいお茶をどうぞ。",
+        "japaneseReading": "さむいですね。あたたかいおちゃをどうぞ。",
+        "meaningVi": "Lạnh nhỉ. Mời bạn dùng trà ấm.",
+        "meaningEn": "It’s cold, isn’t it? Have some warm tea.",
+        "targetText": "寒い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "ここは冬もあまり寒くないです。",
+        "japaneseReading": "ここはふゆもあまりさむくないです。",
+        "meaningVi": "Ở đây mùa đông cũng không lạnh lắm.",
+        "meaningEn": "Even in winter it isn’t very cold here.",
+        "targetText": "寒くない",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "昨日は寒かったです。北から風が吹きました。",
+        "japaneseReading": "きのうはさむかったです。きたからかぜがふきました。",
+        "meaningVi": "Hôm qua trời lạnh. Gió từ phương bắc thổi về.",
+        "meaningEn": "It was cold yesterday. The wind blew from the north.",
+        "targetText": "寒かった",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "秋の夜は少し寒いので、温かい物を飲みます。",
+        "japaneseReading": "あきのよるはすこしさむいので、あたたかいものをのみます。",
+        "meaningVi": "Đêm thu hơi lạnh nên tôi uống đồ ấm.",
+        "meaningEn": "Autumn nights are a bit chilly, so I have something warm to drink.",
+        "targetText": "寒い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "去年の春は寒くて、桜がなかなか咲きませんでした。",
+        "japaneseReading": "きょねんのはるはさむくて、さくらがなかなかさきませんでした。",
+        "meaningVi": "Mùa xuân năm ngoái lạnh nên mãi anh đào mới nở.",
+        "meaningEn": "Last spring was cold, and the cherry blossoms took a long time to bloom.",
+        "targetText": "寒くて",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "秋の夕方は寒いですか。上着が必要ですか。",
+        "japaneseReading": "あきのゆうがたはさむいですか。うわぎがひつようですか。",
+        "meaningVi": "Chiều thu có lạnh không? Có cần áo khoác không?",
+        "meaningEn": "Are autumn evenings cold? Do I need a jacket?",
+        "targetText": "寒い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "寒い季節には温かい料理を作ります。",
+        "japaneseReading": "さむいきせつにはあたたかいりょうりをつくります。",
+        "meaningVi": "Mùa lạnh tôi làm các món ấm nóng.",
+        "meaningEn": "I make warm dishes in the cold season.",
+        "targetText": "寒い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "寒いから、窓を閉めてもいいですか。",
+        "japaneseReading": "さむいから、まどをしめてもいいですか。",
+        "meaningVi": "Trời lạnh nên tôi đóng cửa sổ được chứ?",
+        "meaningEn": "It’s cold. May I close the window?",
+        "targetText": "寒い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "冬の朝、寒い日は温かいおかゆを食べます。",
+        "japaneseReading": "ふゆのあさ、さむいひはあたたかいおかゆをたべます。",
+        "meaningVi": "Sáng mùa đông trời lạnh tôi ăn cháo ấm.",
+        "meaningEn": "I have warm rice porridge on cold winter mornings.",
+        "targetText": "寒い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "涼しい",
+    "normalizedWord": "涼しい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 12
+      }
+    ],
+    "readings": [
+      {
+        "reading": "すずしい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mát mẻ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cool, refreshing",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夏は山と海と、どちらが涼しいですか。",
+        "japaneseReading": "なつはやまとうみと、どちらがすずしいですか。",
+        "meaningVi": "Mùa hè trên núi hay ngoài biển mát hơn?",
+        "meaningEn": "Which is cooler in summer, the mountains or the seaside?",
+        "targetText": "涼しい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "涼しい風が窓から吹いてきました。",
+        "japaneseReading": "すずしいかぜがまどからふいてきました。",
+        "meaningVi": "Một làn gió mát từ cửa sổ thổi vào.",
+        "meaningEn": "A cool breeze blew in through the window.",
+        "targetText": "涼しい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "この部屋は外よりずっと涼しいです。",
+        "japaneseReading": "このへやはそとよりずっとすずしいです。",
+        "meaningVi": "Phòng này mát hơn ngoài trời nhiều.",
+        "meaningEn": "This room is much cooler than it is outside.",
+        "targetText": "涼しい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "明日は曇りですから、今日より涼しいですよ。",
+        "japaneseReading": "あしたはくもりですから、きょうよりすずしいですよ。",
+        "meaningVi": "Mai trời nhiều mây nên sẽ mát hơn hôm nay đấy.",
+        "meaningEn": "It’ll be cloudy tomorrow, so it’ll be cooler than today.",
+        "targetText": "涼しい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "夏の夕方、川から涼しい風が吹きます。",
+        "japaneseReading": "なつのゆうがた、かわからすずしいかぜがふきます。",
+        "meaningVi": "Chiều hè có làn gió mát từ sông thổi vào.",
+        "meaningEn": "A cool breeze blows in from the river on summer evenings.",
+        "targetText": "涼しい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "夏は朝が一番涼しいです。",
+        "japaneseReading": "なつはあさがいちばんすずしいです。",
+        "meaningVi": "Mùa hè buổi sáng là mát nhất.",
+        "meaningEn": "Mornings are the coolest time in summer.",
+        "targetText": "涼しい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "涼しいところで少し休みましょう。",
+        "japaneseReading": "すずしいところですこしやすみましょう。",
+        "meaningVi": "Mình nghỉ một chút ở chỗ mát nhé.",
+        "meaningEn": "Let’s rest somewhere cool for a while.",
+        "targetText": "涼しい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "涼しい夜は窓を開けて寝ます。",
+        "japaneseReading": "すずしいよるはまどをあけてねます。",
+        "meaningVi": "Đêm mát tôi mở cửa sổ khi ngủ.",
+        "meaningEn": "On cool nights I sleep with the window open.",
+        "targetText": "涼しい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "山のホテルは静かで涼しいです。",
+        "japaneseReading": "やまのホテルはしずかですずしいです。",
+        "meaningVi": "Khách sạn trên núi yên tĩnh và mát.",
+        "meaningEn": "The mountain hotel is quiet and cool.",
+        "targetText": "涼しい",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "涼しい季節に自転車で旅行したいです。",
+        "japaneseReading": "すずしいきせつにじてんしゃでりょこうしたいです。",
+        "meaningVi": "Tôi muốn du lịch bằng xe đạp vào mùa mát.",
+        "meaningEn": "I want to go on a cycling trip in the cool season.",
+        "targetText": "涼しい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "温かい",
+    "normalizedWord": "温かい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 13
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あたたかい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "ấm (đồ ăn, đồ uống, cảm giác)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "warm to the touch, warmhearted",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "雪が降る日は温かいスープがいいですね。",
+        "japaneseReading": "ゆきがふるひはあたたかいスープがいいですね。",
+        "meaningVi": "Ngày tuyết rơi mà có súp ấm thì thích nhỉ.",
+        "meaningEn": "Warm soup is nice on snowy days.",
+        "targetText": "温かい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "寒いですね。温かいお茶をどうぞ。",
+        "japaneseReading": "さむいですね。あたたかいおちゃをどうぞ。",
+        "meaningVi": "Lạnh nhỉ. Mời bạn dùng trà ấm.",
+        "meaningEn": "It’s cold, isn’t it? Have some warm tea.",
+        "targetText": "温かい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "温かいご飯と冷たいお茶、どちらもおいしかったです。",
+        "japaneseReading": "あたたかいごはんとつめたいおちゃ、どちらもおいしかったです。",
+        "meaningVi": "Cơm ấm và trà lạnh đều ngon.",
+        "meaningEn": "Both the warm rice and the cold tea were delicious.",
+        "targetText": "温かい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "駅に近い店で温かいうどんを食べました。",
+        "japaneseReading": "えきにちかいみせであたたかいうどんをたべました。",
+        "meaningVi": "Tôi ăn mì udon nóng ấm ở quán gần ga.",
+        "meaningEn": "I had warm udon at a shop near the station.",
+        "targetText": "温かい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "秋の夜は少し寒いので、温かい物を飲みます。",
+        "japaneseReading": "あきのよるはすこしさむいので、あたたかいものをのみます。",
+        "meaningVi": "Đêm thu hơi lạnh nên tôi uống đồ ấm.",
+        "meaningEn": "Autumn nights are a bit chilly, so I have something warm to drink.",
+        "targetText": "温かい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "朝の散歩の後で温かい牛乳を飲みます。",
+        "japaneseReading": "あさのさんぽのあとであたたかいぎゅうにゅうをのみます。",
+        "meaningVi": "Sau khi đi dạo buổi sáng tôi uống sữa ấm.",
+        "meaningEn": "I drink warm milk after my morning walk.",
+        "targetText": "温かい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "温かいタオルで顔をふきました。",
+        "japaneseReading": "あたたかいタオルでかおをふきました。",
+        "meaningVi": "Tôi lau mặt bằng khăn ấm.",
+        "meaningEn": "I wiped my face with a warm towel.",
+        "targetText": "温かい",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "寒い季節には温かい料理を作ります。",
+        "japaneseReading": "さむいきせつにはあたたかいりょうりをつくります。",
+        "meaningVi": "Mùa lạnh tôi làm các món ấm nóng.",
+        "meaningEn": "I make warm dishes in the cold season.",
+        "targetText": "温かい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "耳に温かい手を当てました。",
+        "japaneseReading": "みみにあたたかいてをあてました。",
+        "meaningVi": "Tôi áp bàn tay ấm lên tai.",
+        "meaningEn": "I pressed my warm hand against my ear.",
+        "targetText": "温かい",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "冬の朝、寒い日は温かいおかゆを食べます。",
+        "japaneseReading": "ふゆのあさ、さむいひはあたたかいおかゆをたべます。",
+        "meaningVi": "Sáng mùa đông trời lạnh tôi ăn cháo ấm.",
+        "meaningEn": "I have warm rice porridge on cold winter mornings.",
+        "targetText": "温かい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "強い",
+    "normalizedWord": "強い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 14
+      }
+    ],
+    "readings": [
+      {
+        "reading": "つよい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mạnh, giỏi",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "strong",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "湖の近くでは強い風が吹いています。",
+        "japaneseReading": "みずうみのちかくではつよいかぜがふいています。",
+        "meaningVi": "Gần hồ gió đang thổi mạnh.",
+        "meaningEn": "A strong wind is blowing near the lake.",
+        "targetText": "強い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "昨日は雨が強くて、外に出ませんでした。",
+        "japaneseReading": "きのうはあめがつよくて、そとにでませんでした。",
+        "meaningVi": "Hôm qua mưa to nên tôi không ra ngoài.",
+        "meaningEn": "It rained heavily yesterday, so I stayed in.",
+        "targetText": "強くて",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "この町は風が強いですか。",
+        "japaneseReading": "このまちはかぜがつよいですか。",
+        "meaningVi": "Thị trấn này có hay có gió mạnh không?",
+        "meaningEn": "Is this town windy?",
+        "targetText": "強い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "曇りの日も日差しが強いことがあります。",
+        "japaneseReading": "くもりのひもひざしがつよいことがあります。",
+        "meaningVi": "Ngay cả ngày nhiều mây đôi khi nắng vẫn gắt.",
+        "meaningEn": "Sunlight can be strong even on cloudy days.",
+        "targetText": "強い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "朝の雨は弱かったですが、今は強いです。",
+        "japaneseReading": "あさのあめはよわかったですが、いまはつよいです。",
+        "meaningVi": "Sáng mưa nhỏ nhưng giờ mưa to.",
+        "meaningEn": "The rain was light this morning, but it’s heavy now.",
+        "targetText": "強い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "父はお酒に強いですが、母は弱いです。",
+        "japaneseReading": "ちちはおさけにつよいですが、はははよわいです。",
+        "meaningVi": "Bố tôi tửu lượng khá nhưng mẹ uống kém.",
+        "meaningEn": "My dad can hold his liquor, but my mom can’t.",
+        "targetText": "強い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "今日は川の水の流れが強いです。",
+        "japaneseReading": "きょうはかわのみずのながれがつよいです。",
+        "meaningVi": "Hôm nay nước sông chảy mạnh.",
+        "meaningEn": "The river current is strong today.",
+        "targetText": "強い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "兄はテニスが強いです。",
+        "japaneseReading": "あにはテニスがつよいです。",
+        "meaningVi": "Anh tôi đánh quần vợt rất cừ.",
+        "meaningEn": "My brother is a strong tennis player.",
+        "targetText": "強い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この花は寒さに強いです。",
+        "japaneseReading": "このはなはさむさにつよいです。",
+        "meaningVi": "Hoa này chịu lạnh tốt.",
+        "meaningEn": "This flower can withstand the cold.",
+        "targetText": "強い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "今日は日差しが強いので、日傘を使います。",
+        "japaneseReading": "きょうはひざしがつよいので、ひがさをつかいます。",
+        "meaningVi": "Hôm nay nắng gắt nên tôi dùng ô che nắng.",
+        "meaningEn": "I’ll use a parasol because the sun is strong today.",
+        "targetText": "強い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "弱い",
+    "normalizedWord": "弱い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 15
+      }
+    ],
+    "readings": [
+      {
+        "reading": "よわい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "yếu",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "weak",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "風が弱い朝は湖で写真を撮ります。",
+        "japaneseReading": "かぜがよわいあさはみずうみでしゃしんをとります。",
+        "meaningVi": "Sáng gió nhẹ tôi chụp ảnh ở hồ.",
+        "meaningEn": "I take photos by the lake on mornings with little wind.",
+        "targetText": "弱い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "弟は泳ぐのが好きですが、まだ体が弱いです。",
+        "japaneseReading": "おとうとはおよぐのがすきですが、まだからだがよわいです。",
+        "meaningVi": "Em trai tôi thích bơi nhưng sức khỏe còn yếu.",
+        "meaningEn": "My brother likes swimming, but he’s still physically weak.",
+        "targetText": "弱い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "朝の雨は弱かったですが、今は強いです。",
+        "japaneseReading": "あさのあめはよわかったですが、いまはつよいです。",
+        "meaningVi": "Sáng mưa nhỏ nhưng giờ mưa to.",
+        "meaningEn": "The rain was light this morning, but it’s heavy now.",
+        "targetText": "弱かった",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "このホテルはシャワーの水が弱いです。",
+        "japaneseReading": "このホテルはシャワーのみずがよわいです。",
+        "meaningVi": "Nước vòi sen ở khách sạn này chảy yếu.",
+        "meaningEn": "The shower pressure is weak at this hotel.",
+        "targetText": "弱い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "風が弱くて、たこが上がりません。",
+        "japaneseReading": "かぜがよわくて、たこがあがりません。",
+        "meaningVi": "Gió yếu nên diều không lên.",
+        "meaningEn": "The wind is too weak for the kite to fly.",
+        "targetText": "弱くて",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "弟は寒さに弱いですから、冬はよく家で遊びます。",
+        "japaneseReading": "おとうとはさむさによわいですから、ふゆはよくいえであそびます。",
+        "meaningVi": "Em trai chịu lạnh kém nên mùa đông hay chơi trong nhà.",
+        "meaningEn": "My brother feels the cold, so he often plays indoors in winter.",
+        "targetText": "弱い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "このお茶は味が少し弱いですね。",
+        "japaneseReading": "このおちゃはあじがすこしよわいですね。",
+        "meaningVi": "Vị trà này hơi nhẹ nhỉ.",
+        "meaningEn": "The flavor of this tea is a little weak.",
+        "targetText": "弱い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "父はお酒に強いですが、母は弱いです。",
+        "japaneseReading": "ちちはおさけにつよいですが、はははよわいです。",
+        "meaningVi": "Bố tôi tửu lượng khá nhưng mẹ uống kém.",
+        "meaningEn": "My dad can hold his liquor, but my mom can’t.",
+        "targetText": "弱い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この部屋は電波が弱いです。",
+        "japaneseReading": "このへやはでんぱがよわいです。",
+        "meaningVi": "Phòng này sóng yếu.",
+        "meaningEn": "The signal is weak in this room.",
+        "targetText": "弱い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "弟は朝に弱いです。",
+        "japaneseReading": "おとうとはあさによわいです。",
+        "meaningVi": "Em trai tôi khó dậy sớm.",
+        "meaningEn": "My brother has trouble getting up early.",
+        "targetText": "弱い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "いい",
+    "normalizedWord": "いい",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 16
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "tốt, được",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "good, fine",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "雪が降る日は温かいスープがいいですね。",
+        "japaneseReading": "ゆきがふるひはあたたかいスープがいいですね。",
+        "meaningVi": "Ngày tuyết rơi mà có súp ấm thì thích nhỉ.",
+        "meaningEn": "Warm soup is nice on snowy days.",
+        "targetText": "いい",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "天気がいいですから、外で遊びましょう。",
+        "japaneseReading": "てんきがいいですから、そとであそびましょう。",
+        "meaningVi": "Thời tiết đẹp nên mình ra ngoài chơi nhé.",
+        "meaningEn": "The weather’s nice. Let’s play outside.",
+        "targetText": "いい",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "春と秋と、どちらが旅行にいいですか。",
+        "japaneseReading": "はるとあきと、どちらがりょこうにいいですか。",
+        "meaningVi": "Xuân hay thu thích hợp đi du lịch hơn?",
+        "meaningEn": "Which is better for traveling, spring or autumn?",
+        "targetText": "いい",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "今日は晴れです。いい天気ですね。",
+        "japaneseReading": "きょうははれです。いいてんきですね。",
+        "meaningVi": "Hôm nay trời nắng. Thời tiết đẹp nhỉ.",
+        "meaningEn": "It’s sunny today. What nice weather!",
+        "targetText": "いい",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "この湖では泳いでもいいですか。",
+        "japaneseReading": "このみずうみではおよいでもいいですか。",
+        "meaningVi": "Hồ này có được phép bơi không?",
+        "meaningEn": "Is swimming allowed in this lake?",
+        "targetText": "いい",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "一番いい写真はどれですか。",
+        "japaneseReading": "いちばんいいしゃしんはどれですか。",
+        "meaningVi": "Tấm ảnh nào đẹp nhất?",
+        "meaningEn": "Which photo is the best?",
+        "targetText": "いい",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "天気がよくなかったので、ずっと家にいました。",
+        "japaneseReading": "てんきがよくなかったので、ずっといえにいました。",
+        "meaningVi": "Vì thời tiết xấu nên tôi ở nhà suốt.",
+        "meaningEn": "The weather was bad, so I stayed home the whole time.",
+        "targetText": "よくなかった",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "天気のいい日に屋上から空を見ます。",
+        "japaneseReading": "てんきのいいひにおくじょうからそらをみます。",
+        "meaningVi": "Hôm đẹp trời tôi ngắm bầu trời từ sân thượng.",
+        "meaningEn": "On nice days I look at the sky from the rooftop.",
+        "targetText": "いい",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "このホテルの朝ご飯はどうでしたか。とてもよかったです。",
+        "japaneseReading": "このホテルのあさごはんはどうでしたか。とてもよかったです。",
+        "meaningVi": "Bữa sáng ở khách sạn này thế nào? Rất tuyệt.",
+        "meaningEn": "How was breakfast at this hotel? Very good.",
+        "targetText": "よかった",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "川の近くを散歩すると、気持ちがいいです。",
+        "japaneseReading": "かわのちかくをさんぽすると、きもちがいいです。",
+        "meaningVi": "Đi dạo gần sông thật dễ chịu.",
+        "meaningEn": "It feels good to walk near the river.",
+        "targetText": "いい",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "近い",
+    "normalizedWord": "近い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 17
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ちかい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "gần",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "near, close",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "ホテルから川までは近いですか。",
+        "japaneseReading": "ホテルからかわまではちかいですか。",
+        "meaningVi": "Từ khách sạn ra sông có gần không?",
+        "meaningEn": "Is the river close to the hotel?",
+        "targetText": "近い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "町の中で駅に一番近いホテルはどこですか。",
+        "japaneseReading": "まちのなかでえきにいちばんちかいホテルはどこですか。",
+        "meaningVi": "Khách sạn nào trong thị trấn gần ga nhất?",
+        "meaningEn": "Which hotel in town is closest to the station?",
+        "targetText": "近い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "湖と駅と、ホテルからどちらが近いですか。",
+        "japaneseReading": "みずうみとえきと、ホテルからどちらがちかいですか。",
+        "meaningVi": "Từ khách sạn thì hồ hay ga gần hơn?",
+        "meaningEn": "Which is closer to the hotel, the lake or the station?",
+        "targetText": "近い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "駅に近い店で温かいうどんを食べました。",
+        "japaneseReading": "えきにちかいみせであたたかいうどんをたべました。",
+        "meaningVi": "Tôi ăn mì udon nóng ấm ở quán gần ga.",
+        "meaningEn": "I had warm udon at a shop near the station.",
+        "targetText": "近い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "遊ぶ場所は学校に近いですか。",
+        "japaneseReading": "あそぶばしょはがっこうにちかいですか。",
+        "meaningVi": "Chỗ chơi có gần trường không?",
+        "meaningEn": "Is the play area close to school?",
+        "targetText": "近い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "海に近い町で生まれました。",
+        "japaneseReading": "うみにちかいまちでうまれました。",
+        "meaningVi": "Tôi sinh ra ở một thị trấn gần biển.",
+        "meaningEn": "I was born in a town near the sea.",
+        "targetText": "近い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "このホテルとあのホテルと、どちらが湖に近いですか。",
+        "japaneseReading": "このホテルとあのホテルと、どちらがみずうみにちかいですか。",
+        "meaningVi": "Khách sạn này và khách sạn kia, bên nào gần hồ hơn?",
+        "meaningEn": "Which hotel is closer to the lake, this one or that one?",
+        "targetText": "近い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "どちらの道が駅に近いですか。",
+        "japaneseReading": "どちらのみちがえきにちかいですか。",
+        "meaningVi": "Đường nào trong hai đường gần ga hơn?",
+        "meaningEn": "Which of these two roads is closer to the station?",
+        "targetText": "近い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "家から一番近い公園で遊びました。",
+        "japaneseReading": "いえからいちばんちかいこうえんであそびました。",
+        "meaningVi": "Chúng tôi chơi ở công viên gần nhà nhất.",
+        "meaningEn": "We played in the park closest to home.",
+        "targetText": "近い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "誕生日が近いですね。何がほしいですか。",
+        "japaneseReading": "たんじょうびがちかいですね。なにがほしいですか。",
+        "meaningVi": "Sắp đến sinh nhật bạn rồi nhỉ. Bạn muốn gì?",
+        "meaningEn": "Your birthday is coming up. What would you like?",
+        "targetText": "近い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "遠い",
+    "normalizedWord": "遠い",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 18
+      }
+    ],
+    "readings": [
+      {
+        "reading": "とおい",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "xa",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "far",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "I_ADJECTIVE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "海は遠いので、今日はプールで泳ぎます。",
+        "japaneseReading": "うみはとおいので、きょうはプールでおよぎます。",
+        "meaningVi": "Biển ở xa nên hôm nay tôi bơi ở bể.",
+        "meaningEn": "The sea is far away, so I’ll swim in the pool today.",
+        "targetText": "遠い",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "あの島はここからずっと遠いです。",
+        "japaneseReading": "あのしまはここからずっととおいです。",
+        "meaningVi": "Hòn đảo kia cách đây xa lắm.",
+        "meaningEn": "That island is a long way from here.",
+        "targetText": "遠い",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "遠い公園まで歩いて、夕方まで遊びました。",
+        "japaneseReading": "とおいこうえんまであるいて、ゆうがたまであそびました。",
+        "meaningVi": "Chúng tôi đi bộ đến công viên ở xa rồi chơi đến chiều tối.",
+        "meaningEn": "We walked to a park far away and played until evening.",
+        "targetText": "遠い",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "遠いですね。バスと電車とどちらが早いですか。",
+        "japaneseReading": "とおいですね。バスとでんしゃとどちらがはやいですか。",
+        "meaningVi": "Xa nhỉ. Xe buýt hay tàu nhanh hơn?",
+        "meaningEn": "It’s a long way. Which is faster, the bus or the train?",
+        "targetText": "遠い",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "遠い山の上に白い雲が一つあります。",
+        "japaneseReading": "とおいやまのうえにしろいくもがひとつあります。",
+        "meaningVi": "Có một đám mây trắng trên ngọn núi xa.",
+        "meaningEn": "There’s a single white cloud over the distant mountain.",
+        "targetText": "遠い",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この湖は町から遠いですが、行くのは簡単です。",
+        "japaneseReading": "このみずうみはまちからとおいですが、いくのはかんたんです。",
+        "meaningVi": "Hồ này xa thị trấn nhưng đi đến đó dễ.",
+        "meaningEn": "This lake is far from town but easy to get to.",
+        "targetText": "遠い",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "晴れの日は自転車で遠い店まで行きます。",
+        "japaneseReading": "はれのひはじてんしゃでとおいみせまでいきます。",
+        "meaningVi": "Ngày nắng tôi đạp xe đến tận cửa hàng ở xa.",
+        "meaningEn": "On sunny days I cycle all the way to the distant shop.",
+        "targetText": "遠い",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "一番遠い席からもよく見えました。",
+        "japaneseReading": "いちばんとおいせきからもよくみえました。",
+        "meaningVi": "Ngay từ chỗ ngồi xa nhất cũng nhìn rõ.",
+        "meaningEn": "I could see well even from the farthest seat.",
+        "targetText": "遠い",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "学校は家から遠いですか。",
+        "japaneseReading": "がっこうはいえからとおいですか。",
+        "meaningVi": "Trường có xa nhà không?",
+        "meaningEn": "Is school far from home?",
+        "targetText": "遠い",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "この店は遠いですが、パンがおいしいです。",
+        "japaneseReading": "このみせはとおいですが、パンがおいしいです。",
+        "meaningVi": "Tiệm này xa nhưng bánh mì ngon.",
+        "meaningEn": "This shop is far away, but the bread is good.",
+        "targetText": "遠い",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "季節",
+    "normalizedWord": "季節",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 19
+      }
+    ],
+    "readings": [
+      {
+        "reading": "きせつ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mùa",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "season",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "一年でどの季節が一番好きですか。",
+        "japaneseReading": "いちねんでどのきせつがいちばんすきですか。",
+        "meaningVi": "Trong năm bạn thích mùa nào nhất?",
+        "meaningEn": "Which season of the year do you like best?",
+        "targetText": "季節",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "桜の咲く季節に母が日本に来ます。",
+        "japaneseReading": "さくらのさくきせつにははがにほんにきます。",
+        "meaningVi": "Mẹ tôi sang Nhật vào mùa hoa anh đào nở.",
+        "meaningEn": "Mom is coming to Japan during cherry blossom season.",
+        "targetText": "季節",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "一番暑い季節はいつですか。",
+        "japaneseReading": "いちばんあついきせつはいつですか。",
+        "meaningVi": "Mùa nóng nhất là lúc nào?",
+        "meaningEn": "When is the hottest time of year?",
+        "targetText": "季節",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "秋は食べ物が一番おいしい季節です。",
+        "japaneseReading": "あきはたべものがいちばんおいしいきせつです。",
+        "meaningVi": "Mùa thu là mùa đồ ăn ngon nhất.",
+        "meaningEn": "Autumn is the season when food tastes best.",
+        "targetText": "季節",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "季節の花を見ながら町を散歩しました。",
+        "japaneseReading": "きせつのはなをみながらまちをさんぽしました。",
+        "meaningVi": "Tôi đi dạo trong thị trấn, ngắm hoa theo mùa.",
+        "meaningEn": "I strolled through town looking at seasonal flowers.",
+        "targetText": "季節",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "花が一番多い季節は春です。",
+        "japaneseReading": "はながいちばんおおいきせつははるです。",
+        "meaningVi": "Mùa nhiều hoa nhất là mùa xuân.",
+        "meaningEn": "Spring is the season with the most flowers.",
+        "targetText": "季節",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この季節に咲く花の名前が分かりますか。",
+        "japaneseReading": "このきせつにさくはなのなまえがわかりますか。",
+        "meaningVi": "Bạn biết tên loài hoa nở mùa này không?",
+        "meaningEn": "Do you know the name of the flower that blooms this season?",
+        "targetText": "季節",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "寒い季節には温かい料理を作ります。",
+        "japaneseReading": "さむいきせつにはあたたかいりょうりをつくります。",
+        "meaningVi": "Mùa lạnh tôi làm các món ấm nóng.",
+        "meaningEn": "I make warm dishes in the cold season.",
+        "targetText": "季節",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この季節は日が短いですね。",
+        "japaneseReading": "このきせつはひがみじかいですね。",
+        "meaningVi": "Mùa này ngày ngắn nhỉ.",
+        "meaningEn": "The days are short this season, aren’t they?",
+        "targetText": "季節",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "涼しい季節に自転車で旅行したいです。",
+        "japaneseReading": "すずしいきせつにじてんしゃでりょこうしたいです。",
+        "meaningVi": "Tôi muốn du lịch bằng xe đạp vào mùa mát.",
+        "meaningEn": "I want to go on a cycling trip in the cool season.",
+        "targetText": "季節",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "春",
+    "normalizedWord": "春",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 20
+      }
+    ],
+    "readings": [
+      {
+        "reading": "はる",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mùa xuân",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "spring",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "春は桜が咲きますから、毎朝散歩します。",
+        "japaneseReading": "はるはさくらがさきますから、まいあささんぽします。",
+        "meaningVi": "Mùa xuân hoa anh đào nở nên sáng nào tôi cũng đi dạo.",
+        "meaningEn": "I go for a walk every morning in spring because the cherry trees bloom.",
+        "targetText": "春",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "春と秋と、どちらが旅行にいいですか。",
+        "japaneseReading": "はるとあきと、どちらがりょこうにいいですか。",
+        "meaningVi": "Xuân hay thu thích hợp đi du lịch hơn?",
+        "meaningEn": "Which is better for traveling, spring or autumn?",
+        "targetText": "春",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "今年の春は去年より桜が早く咲きました。",
+        "japaneseReading": "ことしのはるはきょねんよりさくらがはやくさきました。",
+        "meaningVi": "Mùa xuân năm nay anh đào nở sớm hơn năm ngoái.",
+        "meaningEn": "The cherry blossoms bloomed earlier this spring than last year.",
+        "targetText": "春",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "春になると、川のそばに花が咲きます。",
+        "japaneseReading": "はるになると、かわのそばにはながさきます。",
+        "meaningVi": "Khi xuân về, hoa nở ven sông.",
+        "meaningEn": "Flowers bloom beside the river when spring comes.",
+        "targetText": "春",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "春の旅行は楽しかったですか。天気はどうでしたか。",
+        "japaneseReading": "はるのりょこうはたのしかったですか。てんきはどうでしたか。",
+        "meaningVi": "Chuyến đi mùa xuân có vui không? Thời tiết thế nào?",
+        "meaningEn": "Did you enjoy your spring trip? How was the weather?",
+        "targetText": "春",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "去年の春は寒くて、桜がなかなか咲きませんでした。",
+        "japaneseReading": "きょねんのはるはさむくて、さくらがなかなかさきませんでした。",
+        "meaningVi": "Mùa xuân năm ngoái lạnh nên mãi anh đào mới nở.",
+        "meaningEn": "Last spring was cold, and the cherry blossoms took a long time to bloom.",
+        "targetText": "春",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "花が一番多い季節は春です。",
+        "japaneseReading": "はながいちばんおおいきせつははるです。",
+        "meaningVi": "Mùa nhiều hoa nhất là mùa xuân.",
+        "meaningEn": "Spring is the season with the most flowers.",
+        "targetText": "春",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "春は南から風が吹く日が多いです。",
+        "japaneseReading": "はるはみなみからかぜがふくひがおおいです。",
+        "meaningVi": "Mùa xuân có nhiều ngày gió thổi từ phía nam.",
+        "meaningEn": "In spring the wind often blows from the south.",
+        "targetText": "春",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "春の朝、桜の花が一つ咲きました。",
+        "japaneseReading": "はるのあさ、さくらのはながひとつさきました。",
+        "meaningVi": "Một sáng mùa xuân, một bông anh đào nở.",
+        "meaningEn": "One spring morning a single cherry blossom opened.",
+        "targetText": "春",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "春は湖の周りに桜が咲きます。",
+        "japaneseReading": "はるはみずうみのまわりにさくらがさきます。",
+        "meaningVi": "Mùa xuân anh đào nở quanh hồ.",
+        "meaningEn": "Cherry trees bloom around the lake in spring.",
+        "targetText": "春",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "夏",
+    "normalizedWord": "夏",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 21
+      }
+    ],
+    "readings": [
+      {
+        "reading": "なつ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mùa hè",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "summer",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夏は山と海と、どちらが涼しいですか。",
+        "japaneseReading": "なつはやまとうみと、どちらがすずしいですか。",
+        "meaningVi": "Mùa hè trên núi hay ngoài biển mát hơn?",
+        "meaningEn": "Which is cooler in summer, the mountains or the seaside?",
+        "targetText": "夏",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "夏の京都はとても暑かったです。",
+        "japaneseReading": "なつのきょうとはとてもあつかったです。",
+        "meaningVi": "Kyoto mùa hè nóng lắm.",
+        "meaningEn": "Kyoto was very hot in summer.",
+        "targetText": "夏",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "夏はよく家族で海に行って泳ぎます。",
+        "japaneseReading": "なつはよくかぞくでうみにいっておよぎます。",
+        "meaningVi": "Mùa hè tôi hay đi biển bơi cùng gia đình.",
+        "meaningEn": "In summer I often go swimming in the sea with my family.",
+        "targetText": "夏",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "夏の間、ずっと祖父の町にいました。",
+        "japaneseReading": "なつのあいだ、ずっとそふのまちにいました。",
+        "meaningVi": "Suốt mùa hè tôi ở thị trấn của ông.",
+        "meaningEn": "I spent the whole summer in my grandfather’s town.",
+        "targetText": "夏",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "湖の水は夏も冷たいです。",
+        "japaneseReading": "みずうみのみずはなつもつめたいです。",
+        "meaningVi": "Nước hồ mùa hè vẫn lạnh.",
+        "meaningEn": "The lake water stays cold even in summer.",
+        "targetText": "夏",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "夏の夕方、川から涼しい風が吹きます。",
+        "japaneseReading": "なつのゆうがた、かわからすずしいかぜがふきます。",
+        "meaningVi": "Chiều hè có làn gió mát từ sông thổi vào.",
+        "meaningEn": "A cool breeze blows in from the river on summer evenings.",
+        "targetText": "夏",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "夏は朝が一番涼しいです。",
+        "japaneseReading": "なつはあさがいちばんすずしいです。",
+        "meaningVi": "Mùa hè buổi sáng là mát nhất.",
+        "meaningEn": "Mornings are the coolest time in summer.",
+        "targetText": "夏",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "夏は暑くて、夜もよく眠れません。",
+        "japaneseReading": "なつはあつくて、よるもよくねむれません。",
+        "meaningVi": "Mùa hè nóng nên ban đêm tôi cũng khó ngủ.",
+        "meaningEn": "It’s so hot in summer that I can’t sleep well even at night.",
+        "targetText": "夏",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "高い山には夏でも雪が残っています。",
+        "japaneseReading": "たかいやまにはなつでもゆきがのこっています。",
+        "meaningVi": "Trên núi cao mùa hè vẫn còn tuyết.",
+        "meaningEn": "Snow remains on high mountains even in summer.",
+        "targetText": "夏",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "夏の体育館は外より暑いです。",
+        "japaneseReading": "なつのたいいくかんはそとよりあついです。",
+        "meaningVi": "Mùa hè trong nhà thể thao nóng hơn bên ngoài.",
+        "meaningEn": "In summer the gym is hotter than outside.",
+        "targetText": "夏",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "秋",
+    "normalizedWord": "秋",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 22
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あき",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mùa thu",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "autumn",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "秋の空に白い雲が出ています。",
+        "japaneseReading": "あきのそらにしろいくもがでています。",
+        "meaningVi": "Trên nền trời thu có mây trắng.",
+        "meaningEn": "There are white clouds in the autumn sky.",
+        "targetText": "秋",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "春と秋と、どちらが旅行にいいですか。",
+        "japaneseReading": "はるとあきと、どちらがりょこうにいいですか。",
+        "meaningVi": "Xuân hay thu thích hợp đi du lịch hơn?",
+        "meaningEn": "Which is better for traveling, spring or autumn?",
+        "targetText": "秋",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "秋はこの川に沿って散歩します。",
+        "japaneseReading": "あきはこのかわにそってさんぽします。",
+        "meaningVi": "Mùa thu tôi đi dạo dọc con sông này.",
+        "meaningEn": "In autumn I take walks along this river.",
+        "targetText": "秋",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "秋は食べ物が一番おいしい季節です。",
+        "japaneseReading": "あきはたべものがいちばんおいしいきせつです。",
+        "meaningVi": "Mùa thu là mùa đồ ăn ngon nhất.",
+        "meaningEn": "Autumn is the season when food tastes best.",
+        "targetText": "秋",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "秋の夜は少し寒いので、温かい物を飲みます。",
+        "japaneseReading": "あきのよるはすこしさむいので、あたたかいものをのみます。",
+        "meaningVi": "Đêm thu hơi lạnh nên tôi uống đồ ấm.",
+        "meaningEn": "Autumn nights are a bit chilly, so I have something warm to drink.",
+        "targetText": "秋",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "この町は秋にお祭りがあります。",
+        "japaneseReading": "このまちはあきにおまつりがあります。",
+        "meaningVi": "Thị trấn này có lễ hội vào mùa thu.",
+        "meaningEn": "There’s a festival in this town in autumn.",
+        "targetText": "秋",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "秋になって、やっと涼しくなりました。",
+        "japaneseReading": "あきになって、やっとすずしくなりました。",
+        "meaningVi": "Sang thu cuối cùng trời cũng mát.",
+        "meaningEn": "Autumn came and it finally cooled down.",
+        "targetText": "秋",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "秋の夕方は寒いですか。上着が必要ですか。",
+        "japaneseReading": "あきのゆうがたはさむいですか。うわぎがひつようですか。",
+        "meaningVi": "Chiều thu có lạnh không? Có cần áo khoác không?",
+        "meaningEn": "Are autumn evenings cold? Do I need a jacket?",
+        "targetText": "秋",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "秋は町の公園で音楽会があります。",
+        "japaneseReading": "あきはまちのこうえんでおんがくかいがあります。",
+        "meaningVi": "Mùa thu có hòa nhạc ở công viên thị trấn.",
+        "meaningEn": "There’s a concert in the town park in autumn.",
+        "targetText": "秋",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "秋の雲は高いですね。",
+        "japaneseReading": "あきのくもはたかいですね。",
+        "meaningVi": "Mây mùa thu cao nhỉ.",
+        "meaningEn": "The autumn clouds are high, aren’t they?",
+        "targetText": "秋",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "冬",
+    "normalizedWord": "冬",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 23
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ふゆ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mùa đông",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "winter",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この町の冬は東京よりずっと寒いです。",
+        "japaneseReading": "このまちのふゆはとうきょうよりずっとさむいです。",
+        "meaningVi": "Mùa đông ở thị trấn này lạnh hơn Tokyo nhiều.",
+        "meaningEn": "Winters in this town are much colder than in Tokyo.",
+        "targetText": "冬",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この山には冬だけ雪があります。",
+        "japaneseReading": "このやまにはふゆだけゆきがあります。",
+        "meaningVi": "Núi này chỉ mùa đông mới có tuyết.",
+        "meaningEn": "There’s snow on this mountain only in winter.",
+        "targetText": "冬",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "冬の朝は空がきれいです。",
+        "japaneseReading": "ふゆのあさはそらがきれいです。",
+        "meaningVi": "Bầu trời sáng mùa đông thật đẹp.",
+        "meaningEn": "The sky is beautiful on winter mornings.",
+        "targetText": "冬",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "ここは冬もあまり寒くないです。",
+        "japaneseReading": "ここはふゆもあまりさむくないです。",
+        "meaningVi": "Ở đây mùa đông cũng không lạnh lắm.",
+        "meaningEn": "Even in winter it isn’t very cold here.",
+        "targetText": "冬",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "冬の山は遠くから見ると白いです。",
+        "japaneseReading": "ふゆのやまはとおくからみるとしろいです。",
+        "meaningVi": "Mùa đông nhìn từ xa núi có màu trắng.",
+        "meaningEn": "The mountains look white from a distance in winter.",
+        "targetText": "冬",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "冬はどこで遊びましたか。",
+        "japaneseReading": "ふゆはどこであそびましたか。",
+        "meaningVi": "Mùa đông bạn đã đi chơi ở đâu?",
+        "meaningEn": "Where did you go for fun in winter?",
+        "targetText": "冬",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "弟は寒さに弱いですから、冬はよく家で遊びます。",
+        "japaneseReading": "おとうとはさむさによわいですから、ふゆはよくいえであそびます。",
+        "meaningVi": "Em trai chịu lạnh kém nên mùa đông hay chơi trong nhà.",
+        "meaningEn": "My brother feels the cold, so he often plays indoors in winter.",
+        "targetText": "冬",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "冬の湖はとても静かでした。",
+        "japaneseReading": "ふゆのみずうみはとてもしずかでした。",
+        "meaningVi": "Mặt hồ mùa đông thật yên tĩnh.",
+        "meaningEn": "The lake was very quiet in winter.",
+        "targetText": "冬",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "冬は空気が乾いて、北から冷たい風が吹きます。",
+        "japaneseReading": "ふゆはくうきがかわいて、きたからつめたいかぜがふきます。",
+        "meaningVi": "Mùa đông không khí khô và gió bắc thổi.",
+        "meaningEn": "The air is dry in winter, and the north wind blows.",
+        "targetText": "冬",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "冬の朝、寒い日は温かいおかゆを食べます。",
+        "japaneseReading": "ふゆのあさ、さむいひはあたたかいおかゆをたべます。",
+        "meaningVi": "Sáng mùa đông trời lạnh tôi ăn cháo ấm.",
+        "meaningEn": "I have warm rice porridge on cold winter mornings.",
+        "targetText": "冬",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "海",
+    "normalizedWord": "海",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 24
+      }
+    ],
+    "readings": [
+      {
+        "reading": "うみ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "biển",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "sea",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夏は山と海と、どちらが涼しいですか。",
+        "japaneseReading": "なつはやまとうみと、どちらがすずしいですか。",
+        "meaningVi": "Mùa hè trên núi hay ngoài biển mát hơn?",
+        "meaningEn": "Which is cooler in summer, the mountains or the seaside?",
+        "targetText": "海",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "海は遠いので、今日はプールで泳ぎます。",
+        "japaneseReading": "うみはとおいので、きょうはプールでおよぎます。",
+        "meaningVi": "Biển ở xa nên hôm nay tôi bơi ở bể.",
+        "meaningEn": "The sea is far away, so I’ll swim in the pool today.",
+        "targetText": "海",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "川の水は海の水より冷たかったです。",
+        "japaneseReading": "かわのみずはうみのみずよりつめたかったです。",
+        "meaningVi": "Nước sông lạnh hơn nước biển.",
+        "meaningEn": "The river water was colder than the seawater.",
+        "targetText": "海",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "夏はよく家族で海に行って泳ぎます。",
+        "japaneseReading": "なつはよくかぞくでうみにいっておよぎます。",
+        "meaningVi": "Mùa hè tôi hay đi biển bơi cùng gia đình.",
+        "meaningEn": "In summer I often go swimming in the sea with my family.",
+        "targetText": "海",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "海の近くのホテルに泊まりたいです。",
+        "japaneseReading": "うみのちかくのホテルにとまりたいです。",
+        "meaningVi": "Tôi muốn nghỉ tại khách sạn gần biển.",
+        "meaningEn": "I’d like to stay at a hotel near the sea.",
+        "targetText": "海",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "妹は海よりプールで泳ぐほうが好きです。",
+        "japaneseReading": "いもうとはうみよりプールでおよぐほうがすきです。",
+        "meaningVi": "Em gái thích bơi ở bể hơn ở biển.",
+        "meaningEn": "My sister prefers swimming in a pool to swimming in the sea.",
+        "targetText": "海",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "海に近い町で生まれました。",
+        "japaneseReading": "うみにちかいまちでうまれました。",
+        "meaningVi": "Tôi sinh ra ở một thị trấn gần biển.",
+        "meaningEn": "I was born in a town near the sea.",
+        "targetText": "海",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "海で泳いだ後はとてもおなかがすきます。",
+        "japaneseReading": "うみでおよいだあとはとてもおなかがすきます。",
+        "meaningVi": "Bơi ở biển xong tôi rất đói.",
+        "meaningEn": "I get really hungry after swimming in the sea.",
+        "targetText": "海",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "海の上の空が赤くて、とてもきれいでした。",
+        "japaneseReading": "うみのうえのそらがあかくて、とてもきれいでした。",
+        "meaningVi": "Bầu trời trên biển đỏ rực rất đẹp.",
+        "meaningEn": "The red sky over the sea was beautiful.",
+        "targetText": "海",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "海でずっと泳いでいました。",
+        "japaneseReading": "うみでずっとおよいでいました。",
+        "meaningVi": "Tôi bơi ngoài biển suốt.",
+        "meaningEn": "I was swimming in the sea the whole time.",
+        "targetText": "海",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "山",
+    "normalizedWord": "山",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 25
+      }
+    ],
+    "readings": [
+      {
+        "reading": "やま",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "núi",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "mountain",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夏は山と海と、どちらが涼しいですか。",
+        "japaneseReading": "なつはやまとうみと、どちらがすずしいですか。",
+        "meaningVi": "Mùa hè trên núi hay ngoài biển mát hơn?",
+        "meaningEn": "Which is cooler in summer, the mountains or the seaside?",
+        "targetText": "山",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "この山には冬だけ雪があります。",
+        "japaneseReading": "このやまにはふゆだけゆきがあります。",
+        "meaningVi": "Núi này chỉ mùa đông mới có tuyết.",
+        "meaningEn": "There’s snow on this mountain only in winter.",
+        "targetText": "山",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "山の上に雲がかかっています。",
+        "japaneseReading": "やまのうえにくもがかかっています。",
+        "meaningVi": "Mây phủ trên đỉnh núi.",
+        "meaningEn": "Clouds are hanging over the mountaintop.",
+        "targetText": "山",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "山の天気はすぐ変わります。",
+        "japaneseReading": "やまのてんきはすぐかわります。",
+        "meaningVi": "Thời tiết trên núi thay đổi rất nhanh.",
+        "meaningEn": "The weather in the mountains changes quickly.",
+        "targetText": "山",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "冬の山は遠くから見ると白いです。",
+        "japaneseReading": "ふゆのやまはとおくからみるとしろいです。",
+        "meaningVi": "Mùa đông nhìn từ xa núi có màu trắng.",
+        "meaningEn": "The mountains look white from a distance in winter.",
+        "targetText": "山",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "遠い山の上に白い雲が一つあります。",
+        "japaneseReading": "とおいやまのうえにしろいくもがひとつあります。",
+        "meaningVi": "Có một đám mây trắng trên ngọn núi xa.",
+        "meaningEn": "There’s a single white cloud over the distant mountain.",
+        "targetText": "山",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "山で雪が降ってきました。",
+        "japaneseReading": "やまでゆきがふってきました。",
+        "meaningVi": "Trên núi bắt đầu có tuyết rơi.",
+        "meaningEn": "It’s started snowing in the mountains.",
+        "targetText": "山",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "ここからは雲で山が見えません。",
+        "japaneseReading": "ここからはくもでやまがみえません。",
+        "meaningVi": "Từ đây không thấy núi vì mây che.",
+        "meaningEn": "Clouds hide the mountain from here.",
+        "targetText": "山",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "高い山には夏でも雪が残っています。",
+        "japaneseReading": "たかいやまにはなつでもゆきがのこっています。",
+        "meaningVi": "Trên núi cao mùa hè vẫn còn tuyết.",
+        "meaningEn": "Snow remains on high mountains even in summer.",
+        "targetText": "山",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "山のホテルは静かで涼しいです。",
+        "japaneseReading": "やまのホテルはしずかですずしいです。",
+        "meaningVi": "Khách sạn trên núi yên tĩnh và mát.",
+        "meaningEn": "The mountain hotel is quiet and cool.",
+        "targetText": "山",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "川",
+    "normalizedWord": "川",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 26
+      }
+    ],
+    "readings": [
+      {
+        "reading": "かわ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "sông",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "river",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "ホテルから川までは近いですか。",
+        "japaneseReading": "ホテルからかわまではちかいですか。",
+        "meaningVi": "Từ khách sạn ra sông có gần không?",
+        "meaningEn": "Is the river close to the hotel?",
+        "targetText": "川",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "川の水は海の水より冷たかったです。",
+        "japaneseReading": "かわのみずはうみのみずよりつめたかったです。",
+        "meaningVi": "Nước sông lạnh hơn nước biển.",
+        "meaningEn": "The river water was colder than the seawater.",
+        "targetText": "川",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "秋はこの川に沿って散歩します。",
+        "japaneseReading": "あきはこのかわにそってさんぽします。",
+        "meaningVi": "Mùa thu tôi đi dạo dọc con sông này.",
+        "meaningEn": "In autumn I take walks along this river.",
+        "targetText": "川",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "春になると、川のそばに花が咲きます。",
+        "japaneseReading": "はるになると、かわのそばにはながさきます。",
+        "meaningVi": "Khi xuân về, hoa nở ven sông.",
+        "meaningEn": "Flowers bloom beside the river when spring comes.",
+        "targetText": "川",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "曇りの朝、川で魚を撮りました。",
+        "japaneseReading": "くもりのあさ、かわでさかなをとりました。",
+        "meaningVi": "Một buổi sáng nhiều mây, tôi chụp ảnh cá ở sông.",
+        "meaningEn": "I photographed fish in the river on a cloudy morning.",
+        "targetText": "川",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "夏の夕方、川から涼しい風が吹きます。",
+        "japaneseReading": "なつのゆうがた、かわからすずしいかぜがふきます。",
+        "meaningVi": "Chiều hè có làn gió mát từ sông thổi vào.",
+        "meaningEn": "A cool breeze blows in from the river on summer evenings.",
+        "targetText": "川",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この川で泳ぐ人は少ないです。",
+        "japaneseReading": "このかわでおよぐひとはすくないです。",
+        "meaningVi": "Ít người bơi ở con sông này.",
+        "meaningEn": "Few people swim in this river.",
+        "targetText": "川",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "子どものころ、よく川のそばで遊びました。",
+        "japaneseReading": "こどものころ、よくかわのそばであそびました。",
+        "meaningVi": "Hồi bé tôi thường chơi bên sông.",
+        "meaningEn": "I often played by the river as a child.",
+        "targetText": "川",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "川の近くを散歩すると、気持ちがいいです。",
+        "japaneseReading": "かわのちかくをさんぽすると、きもちがいいです。",
+        "meaningVi": "Đi dạo gần sông thật dễ chịu.",
+        "meaningEn": "It feels good to walk near the river.",
+        "targetText": "川",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "今日は川の水の流れが強いです。",
+        "japaneseReading": "きょうはかわのみずのながれがつよいです。",
+        "meaningVi": "Hôm nay nước sông chảy mạnh.",
+        "meaningEn": "The river current is strong today.",
+        "targetText": "川",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "湖",
+    "normalizedWord": "湖",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 27
+      }
+    ],
+    "readings": [
+      {
+        "reading": "みずうみ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "hồ",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "lake",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "湖の近くでは強い風が吹いています。",
+        "japaneseReading": "みずうみのちかくではつよいかぜがふいています。",
+        "meaningVi": "Gần hồ gió đang thổi mạnh.",
+        "meaningEn": "A strong wind is blowing near the lake.",
+        "targetText": "湖",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "風が弱い朝は湖で写真を撮ります。",
+        "japaneseReading": "かぜがよわいあさはみずうみでしゃしんをとります。",
+        "meaningVi": "Sáng gió nhẹ tôi chụp ảnh ở hồ.",
+        "meaningEn": "I take photos by the lake on mornings with little wind.",
+        "targetText": "湖",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "湖と駅と、ホテルからどちらが近いですか。",
+        "japaneseReading": "みずうみとえきと、ホテルからどちらがちかいですか。",
+        "meaningVi": "Từ khách sạn thì hồ hay ga gần hơn?",
+        "meaningEn": "Which is closer to the hotel, the lake or the station?",
+        "targetText": "湖",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この湖では泳いでもいいですか。",
+        "japaneseReading": "このみずうみではおよいでもいいですか。",
+        "meaningVi": "Hồ này có được phép bơi không?",
+        "meaningEn": "Is swimming allowed in this lake?",
+        "targetText": "湖",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "湖の水は夏も冷たいです。",
+        "japaneseReading": "みずうみのみずはなつもつめたいです。",
+        "meaningVi": "Nước hồ mùa hè vẫn lạnh.",
+        "meaningEn": "The lake water stays cold even in summer.",
+        "targetText": "湖",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "このホテルとあのホテルと、どちらが湖に近いですか。",
+        "japaneseReading": "このホテルとあのホテルと、どちらがみずうみにちかいですか。",
+        "meaningVi": "Khách sạn này và khách sạn kia, bên nào gần hồ hơn?",
+        "meaningEn": "Which hotel is closer to the lake, this one or that one?",
+        "targetText": "湖",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この湖は町から遠いですが、行くのは簡単です。",
+        "japaneseReading": "このみずうみはまちからとおいですが、いくのはかんたんです。",
+        "meaningVi": "Hồ này xa thị trấn nhưng đi đến đó dễ.",
+        "meaningEn": "This lake is far from town but easy to get to.",
+        "targetText": "湖",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "冬の湖はとても静かでした。",
+        "japaneseReading": "ふゆのみずうみはとてもしずかでした。",
+        "meaningVi": "Mặt hồ mùa đông thật yên tĩnh.",
+        "meaningEn": "The lake was very quiet in winter.",
+        "targetText": "湖",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "ホテルの窓から湖と小さい島が見えました。",
+        "japaneseReading": "ホテルのまどからみずうみとちいさいしまがみえました。",
+        "meaningVi": "Từ cửa sổ khách sạn tôi thấy hồ và một hòn đảo nhỏ.",
+        "meaningEn": "I could see the lake and a small island from the hotel window.",
+        "targetText": "湖",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "春は湖の周りに桜が咲きます。",
+        "japaneseReading": "はるはみずうみのまわりにさくらがさきます。",
+        "meaningVi": "Mùa xuân anh đào nở quanh hồ.",
+        "meaningEn": "Cherry trees bloom around the lake in spring.",
+        "targetText": "湖",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "空",
+    "normalizedWord": "空",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 28
+      }
+    ],
+    "readings": [
+      {
+        "reading": "そら",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bầu trời",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "sky",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "秋の空に白い雲が出ています。",
+        "japaneseReading": "あきのそらにしろいくもがでています。",
+        "meaningVi": "Trên nền trời thu có mây trắng.",
+        "meaningEn": "There are white clouds in the autumn sky.",
+        "targetText": "空",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "空が暗いですね。あの黒い雲を見てください。",
+        "japaneseReading": "そらがくらいですね。あのくろいくもをみてください。",
+        "meaningVi": "Trời tối nhỉ. Bạn nhìn đám mây đen kia kìa.",
+        "meaningEn": "The sky looks dark. Look at that black cloud.",
+        "targetText": "空",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "冬の朝は空がきれいです。",
+        "japaneseReading": "ふゆのあさはそらがきれいです。",
+        "meaningVi": "Bầu trời sáng mùa đông thật đẹp.",
+        "meaningEn": "The sky is beautiful on winter mornings.",
+        "targetText": "空",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "雲の間から青い空が見えました。",
+        "japaneseReading": "くものあいだからあおいそらがみえました。",
+        "meaningVi": "Qua kẽ mây tôi đã thấy trời xanh.",
+        "meaningEn": "I could see blue sky between the clouds.",
+        "targetText": "空",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "空を見てください。鳥がたくさん飛んでいます。",
+        "japaneseReading": "そらをみてください。とりがたくさんとんでいます。",
+        "meaningVi": "Nhìn lên trời kìa. Nhiều chim đang bay quá.",
+        "meaningEn": "Look at the sky. There are so many birds flying.",
+        "targetText": "空",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "天気のいい日に屋上から空を見ます。",
+        "japaneseReading": "てんきのいいひにおくじょうからそらをみます。",
+        "meaningVi": "Hôm đẹp trời tôi ngắm bầu trời từ sân thượng.",
+        "meaningEn": "On nice days I look at the sky from the rooftop.",
+        "targetText": "空",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "海の上の空が赤くて、とてもきれいでした。",
+        "japaneseReading": "うみのうえのそらがあかくて、とてもきれいでした。",
+        "meaningVi": "Bầu trời trên biển đỏ rực rất đẹp.",
+        "meaningEn": "The red sky over the sea was beautiful.",
+        "targetText": "空",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "空に雲がありません。今夜は星が見えますね。",
+        "japaneseReading": "そらにくもがありません。こんやはほしがみえますね。",
+        "meaningVi": "Trời không một bóng mây. Tối nay nhìn thấy sao được rồi.",
+        "meaningEn": "There isn’t a cloud in the sky. We’ll be able to see stars tonight.",
+        "targetText": "空",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "冬は空気が乾いて、北から冷たい風が吹きます。",
+        "japaneseReading": "ふゆはくうきがかわいて、きたからつめたいかぜがふきます。",
+        "meaningVi": "Mùa đông không khí khô và gió bắc thổi.",
+        "meaningEn": "The air is dry in winter, and the north wind blows.",
+        "targetText": "空",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "青い空をずっと見ていました。",
+        "japaneseReading": "あおいそらをずっとみていました。",
+        "meaningVi": "Tôi ngắm trời xanh mãi.",
+        "meaningEn": "I kept looking at the blue sky.",
+        "targetText": "空",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "雲",
+    "normalizedWord": "雲",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 29
+      }
+    ],
+    "readings": [
+      {
+        "reading": "くも",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "mây",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cloud",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "秋の空に白い雲が出ています。",
+        "japaneseReading": "あきのそらにしろいくもがでています。",
+        "meaningVi": "Trên nền trời thu có mây trắng.",
+        "meaningEn": "There are white clouds in the autumn sky.",
+        "targetText": "雲",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "空が暗いですね。あの黒い雲を見てください。",
+        "japaneseReading": "そらがくらいですね。あのくろいくもをみてください。",
+        "meaningVi": "Trời tối nhỉ. Bạn nhìn đám mây đen kia kìa.",
+        "meaningEn": "The sky looks dark. Look at that black cloud.",
+        "targetText": "雲",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "山の上に雲がかかっています。",
+        "japaneseReading": "やまのうえにくもがかかっています。",
+        "meaningVi": "Mây phủ trên đỉnh núi.",
+        "meaningEn": "Clouds are hanging over the mountaintop.",
+        "targetText": "雲",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "雲の間から青い空が見えました。",
+        "japaneseReading": "くものあいだからあおいそらがみえました。",
+        "meaningVi": "Qua kẽ mây tôi đã thấy trời xanh.",
+        "meaningEn": "I could see blue sky between the clouds.",
+        "targetText": "雲",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "あの雲は魚の形ですね。",
+        "japaneseReading": "あのくもはさかなのかたちですね。",
+        "meaningVi": "Đám mây kia có hình con cá nhỉ.",
+        "meaningEn": "That cloud looks like a fish.",
+        "targetText": "雲",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "遠い山の上に白い雲が一つあります。",
+        "japaneseReading": "とおいやまのうえにしろいくもがひとつあります。",
+        "meaningVi": "Có một đám mây trắng trên ngọn núi xa.",
+        "meaningEn": "There’s a single white cloud over the distant mountain.",
+        "targetText": "雲",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ここからは雲で山が見えません。",
+        "japaneseReading": "ここからはくもでやまがみえません。",
+        "meaningVi": "Từ đây không thấy núi vì mây che.",
+        "meaningEn": "Clouds hide the mountain from here.",
+        "targetText": "雲",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "空に雲がありません。今夜は星が見えますね。",
+        "japaneseReading": "そらにくもがありません。こんやはほしがみえますね。",
+        "meaningVi": "Trời không một bóng mây. Tối nay nhìn thấy sao được rồi.",
+        "meaningEn": "There isn’t a cloud in the sky. We’ll be able to see stars tonight.",
+        "targetText": "雲",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "雲がゆっくり動いています。",
+        "japaneseReading": "くもがゆっくりうごいています。",
+        "meaningVi": "Mây trôi chầm chậm.",
+        "meaningEn": "The clouds are drifting slowly.",
+        "targetText": "雲",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "秋の雲は高いですね。",
+        "japaneseReading": "あきのくもはたかいですね。",
+        "meaningVi": "Mây mùa thu cao nhỉ.",
+        "meaningEn": "The autumn clouds are high, aren’t they?",
+        "targetText": "雲",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "桜",
+    "normalizedWord": "桜",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 30
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さくら",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "hoa anh đào, cây anh đào",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "cherry blossom, cherry tree",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "春は桜が咲きますから、毎朝散歩します。",
+        "japaneseReading": "はるはさくらがさきますから、まいあささんぽします。",
+        "meaningVi": "Mùa xuân hoa anh đào nở nên sáng nào tôi cũng đi dạo.",
+        "meaningEn": "I go for a walk every morning in spring because the cherry trees bloom.",
+        "targetText": "桜",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "桜の咲く季節に母が日本に来ます。",
+        "japaneseReading": "さくらのさくきせつにははがにほんにきます。",
+        "meaningVi": "Mẹ tôi sang Nhật vào mùa hoa anh đào nở.",
+        "meaningEn": "Mom is coming to Japan during cherry blossom season.",
+        "targetText": "桜",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "今年の春は去年より桜が早く咲きました。",
+        "japaneseReading": "ことしのはるはきょねんよりさくらがはやくさきました。",
+        "meaningVi": "Mùa xuân năm nay anh đào nở sớm hơn năm ngoái.",
+        "meaningEn": "The cherry blossoms bloomed earlier this spring than last year.",
+        "targetText": "桜",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "風が吹くと、木から桜の花が落ちます。",
+        "japaneseReading": "かぜがふくと、きからさくらのはながおちます。",
+        "meaningVi": "Gió thổi là hoa anh đào rơi khỏi cây.",
+        "meaningEn": "When the wind blows, cherry blossoms fall from the trees.",
+        "targetText": "桜",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "桜はもう咲いていますか。",
+        "japaneseReading": "さくらはもうさいていますか。",
+        "meaningVi": "Hoa anh đào đã nở chưa?",
+        "meaningEn": "Are the cherry blossoms out yet?",
+        "targetText": "桜",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "去年の春は寒くて、桜がなかなか咲きませんでした。",
+        "japaneseReading": "きょねんのはるはさむくて、さくらがなかなかさきませんでした。",
+        "meaningVi": "Mùa xuân năm ngoái lạnh nên mãi anh đào mới nở.",
+        "meaningEn": "Last spring was cold, and the cherry blossoms took a long time to bloom.",
+        "targetText": "桜",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "桜の木の下で友達とお弁当を食べました。",
+        "japaneseReading": "さくらのきのしたでともだちとおべんとうをたべました。",
+        "meaningVi": "Tôi ăn cơm hộp với bạn dưới tán anh đào.",
+        "meaningEn": "I had a picnic lunch with friends under a cherry tree.",
+        "targetText": "桜",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "桜と梅と、どちらが先に咲きますか。",
+        "japaneseReading": "さくらとうめと、どちらがさきにさきますか。",
+        "meaningVi": "Hoa anh đào và hoa mơ, hoa nào nở trước?",
+        "meaningEn": "Which blooms first, cherry or plum?",
+        "targetText": "桜",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "春の朝、桜の花が一つ咲きました。",
+        "japaneseReading": "はるのあさ、さくらのはながひとつさきました。",
+        "meaningVi": "Một sáng mùa xuân, một bông anh đào nở.",
+        "meaningEn": "One spring morning a single cherry blossom opened.",
+        "targetText": "桜",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "春は湖の周りに桜が咲きます。",
+        "japaneseReading": "はるはみずうみのまわりにさくらがさきます。",
+        "meaningVi": "Mùa xuân anh đào nở quanh hồ.",
+        "meaningEn": "Cherry trees bloom around the lake in spring.",
+        "targetText": "桜",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "咲く",
+    "normalizedWord": "咲く",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 31
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さく",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nở (hoa)",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "bloom",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "春は桜が咲きますから、毎朝散歩します。",
+        "japaneseReading": "はるはさくらがさきますから、まいあささんぽします。",
+        "meaningVi": "Mùa xuân hoa anh đào nở nên sáng nào tôi cũng đi dạo.",
+        "meaningEn": "I go for a walk every morning in spring because the cherry trees bloom.",
+        "targetText": "咲きます",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "桜の咲く季節に母が日本に来ます。",
+        "japaneseReading": "さくらのさくきせつにははがにほんにきます。",
+        "meaningVi": "Mẹ tôi sang Nhật vào mùa hoa anh đào nở.",
+        "meaningEn": "Mom is coming to Japan during cherry blossom season.",
+        "targetText": "咲く",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "今年の春は去年より桜が早く咲きました。",
+        "japaneseReading": "ことしのはるはきょねんよりさくらがはやくさきました。",
+        "meaningVi": "Mùa xuân năm nay anh đào nở sớm hơn năm ngoái.",
+        "meaningEn": "The cherry blossoms bloomed earlier this spring than last year.",
+        "targetText": "咲きました",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "春になると、川のそばに花が咲きます。",
+        "japaneseReading": "はるになると、かわのそばにはながさきます。",
+        "meaningVi": "Khi xuân về, hoa nở ven sông.",
+        "meaningEn": "Flowers bloom beside the river when spring comes.",
+        "targetText": "咲きます",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "桜はもう咲いていますか。",
+        "japaneseReading": "さくらはもうさいていますか。",
+        "meaningVi": "Hoa anh đào đã nở chưa?",
+        "meaningEn": "Are the cherry blossoms out yet?",
+        "targetText": "咲いて",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "去年の春は寒くて、桜がなかなか咲きませんでした。",
+        "japaneseReading": "きょねんのはるはさむくて、さくらがなかなかさきませんでした。",
+        "meaningVi": "Mùa xuân năm ngoái lạnh nên mãi anh đào mới nở.",
+        "meaningEn": "Last spring was cold, and the cherry blossoms took a long time to bloom.",
+        "targetText": "咲きません",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この季節に咲く花の名前が分かりますか。",
+        "japaneseReading": "このきせつにさくはなのなまえがわかりますか。",
+        "meaningVi": "Bạn biết tên loài hoa nở mùa này không?",
+        "meaningEn": "Do you know the name of the flower that blooms this season?",
+        "targetText": "咲く",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "桜と梅と、どちらが先に咲きますか。",
+        "japaneseReading": "さくらとうめと、どちらがさきにさきますか。",
+        "meaningVi": "Hoa anh đào và hoa mơ, hoa nào nở trước?",
+        "meaningEn": "Which blooms first, cherry or plum?",
+        "targetText": "咲きます",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "春の朝、桜の花が一つ咲きました。",
+        "japaneseReading": "はるのあさ、さくらのはながひとつさきました。",
+        "meaningVi": "Một sáng mùa xuân, một bông anh đào nở.",
+        "meaningEn": "One spring morning a single cherry blossom opened.",
+        "targetText": "咲きました",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "春は湖の周りに桜が咲きます。",
+        "japaneseReading": "はるはみずうみのまわりにさくらがさきます。",
+        "meaningVi": "Mùa xuân anh đào nở quanh hồ.",
+        "meaningEn": "Cherry trees bloom around the lake in spring.",
+        "targetText": "咲きます",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "泳ぐ",
+    "normalizedWord": "泳ぐ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 32
+      }
+    ],
+    "readings": [
+      {
+        "reading": "およぐ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bơi",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "swim",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "海は遠いので、今日はプールで泳ぎます。",
+        "japaneseReading": "うみはとおいので、きょうはプールでおよぎます。",
+        "meaningVi": "Biển ở xa nên hôm nay tôi bơi ở bể.",
+        "meaningEn": "The sea is far away, so I’ll swim in the pool today.",
+        "targetText": "泳ぎます",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "弟は泳ぐのが好きですが、まだ体が弱いです。",
+        "japaneseReading": "おとうとはおよぐのがすきですが、まだからだがよわいです。",
+        "meaningVi": "Em trai tôi thích bơi nhưng sức khỏe còn yếu.",
+        "meaningEn": "My brother likes swimming, but he’s still physically weak.",
+        "targetText": "泳ぐ",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "夏はよく家族で海に行って泳ぎます。",
+        "japaneseReading": "なつはよくかぞくでうみにいっておよぎます。",
+        "meaningVi": "Mùa hè tôi hay đi biển bơi cùng gia đình.",
+        "meaningEn": "In summer I often go swimming in the sea with my family.",
+        "targetText": "泳ぎます",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この湖では泳いでもいいですか。",
+        "japaneseReading": "このみずうみではおよいでもいいですか。",
+        "meaningVi": "Hồ này có được phép bơi không?",
+        "meaningEn": "Is swimming allowed in this lake?",
+        "targetText": "泳いで",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "妹は海よりプールで泳ぐほうが好きです。",
+        "japaneseReading": "いもうとはうみよりプールでおよぐほうがすきです。",
+        "meaningVi": "Em gái thích bơi ở bể hơn ở biển.",
+        "meaningEn": "My sister prefers swimming in a pool to swimming in the sea.",
+        "targetText": "泳ぐ",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "海で泳いだ後はとてもおなかがすきます。",
+        "japaneseReading": "うみでおよいだあとはとてもおなかがすきます。",
+        "meaningVi": "Bơi ở biển xong tôi rất đói.",
+        "meaningEn": "I get really hungry after swimming in the sea.",
+        "targetText": "泳いだ",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この川で泳ぐ人は少ないです。",
+        "japaneseReading": "このかわでおよぐひとはすくないです。",
+        "meaningVi": "Ít người bơi ở con sông này.",
+        "meaningEn": "Few people swim in this river.",
+        "targetText": "泳ぐ",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "水泳は得意ですか。どのぐらい泳ぎますか。",
+        "japaneseReading": "すいえいはとくいですか。どのぐらいおよぎますか。",
+        "meaningVi": "Bạn giỏi bơi không? Bạn thường bơi bao lâu?",
+        "meaningEn": "Are you good at swimming? How long do you usually swim?",
+        "targetText": "泳ぎます",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "海でずっと泳いでいました。",
+        "japaneseReading": "うみでずっとおよいでいました。",
+        "meaningVi": "Tôi bơi ngoài biển suốt.",
+        "meaningEn": "I was swimming in the sea the whole time.",
+        "targetText": "泳いで",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "散歩の前にプールで少し泳ぎました。",
+        "japaneseReading": "さんぽのまえにプールですこしおよぎました。",
+        "meaningVi": "Trước khi đi dạo tôi bơi một chút ở bể.",
+        "meaningEn": "I swam a little in the pool before my walk.",
+        "targetText": "泳ぎました",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "遊ぶ",
+    "normalizedWord": "遊ぶ",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 33
+      }
+    ],
+    "readings": [
+      {
+        "reading": "あそぶ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "chơi, đi chơi",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "play, spend time together",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "VERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "雨の日は部屋で友達と遊びます。",
+        "japaneseReading": "あめのひはへやでともだちとあそびます。",
+        "meaningVi": "Ngày mưa tôi chơi với bạn trong phòng.",
+        "meaningEn": "On rainy days I hang out with friends indoors.",
+        "targetText": "遊びます",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "遠い公園まで歩いて、夕方まで遊びました。",
+        "japaneseReading": "とおいこうえんまであるいて、ゆうがたまであそびました。",
+        "meaningVi": "Chúng tôi đi bộ đến công viên ở xa rồi chơi đến chiều tối.",
+        "meaningEn": "We walked to a park far away and played until evening.",
+        "targetText": "遊びました",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "雪の中で犬が遊んでいます。",
+        "japaneseReading": "ゆきのなかでいぬがあそんでいます。",
+        "meaningVi": "Chó đang chơi trong tuyết.",
+        "meaningEn": "The dog is playing in the snow.",
+        "targetText": "遊んで",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "遊ぶ場所は学校に近いですか。",
+        "japaneseReading": "あそぶばしょはがっこうにちかいですか。",
+        "meaningVi": "Chỗ chơi có gần trường không?",
+        "meaningEn": "Is the play area close to school?",
+        "targetText": "遊ぶ",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "今日は暑くないです。外で遊びませんか。",
+        "japaneseReading": "きょうはあつくないです。そとであそびませんか。",
+        "meaningVi": "Hôm nay không nóng. Mình ra ngoài chơi nhé?",
+        "meaningEn": "It isn’t hot today. Want to play outside?",
+        "targetText": "遊びません",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "冬はどこで遊びましたか。",
+        "japaneseReading": "ふゆはどこであそびましたか。",
+        "meaningVi": "Mùa đông bạn đã đi chơi ở đâu?",
+        "meaningEn": "Where did you go for fun in winter?",
+        "targetText": "遊びました",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "弟は寒さに弱いですから、冬はよく家で遊びます。",
+        "japaneseReading": "おとうとはさむさによわいですから、ふゆはよくいえであそびます。",
+        "meaningVi": "Em trai chịu lạnh kém nên mùa đông hay chơi trong nhà.",
+        "meaningEn": "My brother feels the cold, so he often plays indoors in winter.",
+        "targetText": "遊びます",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "子どものころ、よく川のそばで遊びました。",
+        "japaneseReading": "こどものころ、よくかわのそばであそびました。",
+        "meaningVi": "Hồi bé tôi thường chơi bên sông.",
+        "meaningEn": "I often played by the river as a child.",
+        "targetText": "遊びました",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "弟と遊ぶ時間は一日で一番楽しいです。",
+        "japaneseReading": "おとうととあそぶじかんはいちにちでいちばんたのしいです。",
+        "meaningVi": "Lúc chơi cùng em trai là khoảng thời gian vui nhất ngày.",
+        "meaningEn": "Playing with my brother is the most fun I have all day.",
+        "targetText": "遊ぶ",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "家から一番近い公園で遊びました。",
+        "japaneseReading": "いえからいちばんちかいこうえんであそびました。",
+        "meaningVi": "Chúng tôi chơi ở công viên gần nhà nhất.",
+        "meaningEn": "We played in the park closest to home.",
+        "targetText": "遊びました",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "散歩",
+    "normalizedWord": "散歩",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 34
+      }
+    ],
+    "readings": [
+      {
+        "reading": "さんぽ",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "cuộc đi dạo",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "walk, stroll",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "春は桜が咲きますから、毎朝散歩します。",
+        "japaneseReading": "はるはさくらがさきますから、まいあささんぽします。",
+        "meaningVi": "Mùa xuân hoa anh đào nở nên sáng nào tôi cũng đi dạo.",
+        "meaningEn": "I go for a walk every morning in spring because the cherry trees bloom.",
+        "targetText": "散歩",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "天気予報を見てから散歩に行きます。",
+        "japaneseReading": "てんきよほうをみてからさんぽにいきます。",
+        "meaningVi": "Xem dự báo thời tiết rồi tôi mới đi dạo.",
+        "meaningEn": "I check the weather forecast before going for a walk.",
+        "targetText": "散歩",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "秋はこの川に沿って散歩します。",
+        "japaneseReading": "あきはこのかわにそってさんぽします。",
+        "meaningVi": "Mùa thu tôi đi dạo dọc con sông này.",
+        "meaningEn": "In autumn I take walks along this river.",
+        "targetText": "散歩",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "暑くて、散歩は十分でやめました。",
+        "japaneseReading": "あつくて、さんぽはじゅっぷんでやめました。",
+        "meaningVi": "Nóng quá nên tôi đi dạo mười phút rồi thôi.",
+        "meaningEn": "It was so hot I stopped my walk after ten minutes.",
+        "targetText": "散歩",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "季節の花を見ながら町を散歩しました。",
+        "japaneseReading": "きせつのはなをみながらまちをさんぽしました。",
+        "meaningVi": "Tôi đi dạo trong thị trấn, ngắm hoa theo mùa.",
+        "meaningEn": "I strolled through town looking at seasonal flowers.",
+        "targetText": "散歩",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "朝の散歩の後で温かい牛乳を飲みます。",
+        "japaneseReading": "あさのさんぽのあとであたたかいぎゅうにゅうをのみます。",
+        "meaningVi": "Sau khi đi dạo buổi sáng tôi uống sữa ấm.",
+        "meaningEn": "I drink warm milk after my morning walk.",
+        "targetText": "散歩",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "今日は天気が悪いから、散歩はやめましょう。",
+        "japaneseReading": "きょうはてんきがわるいから、さんぽはやめましょう。",
+        "meaningVi": "Hôm nay thời tiết xấu, mình thôi đi dạo nhé.",
+        "meaningEn": "The weather’s bad today, so let’s skip our walk.",
+        "targetText": "散歩",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "川の近くを散歩すると、気持ちがいいです。",
+        "japaneseReading": "かわのちかくをさんぽすると、きもちがいいです。",
+        "meaningVi": "Đi dạo gần sông thật dễ chịu.",
+        "meaningEn": "It feels good to walk near the river.",
+        "targetText": "散歩",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "暑い日は帽子をかぶって散歩します。",
+        "japaneseReading": "あついひはぼうしをかぶってさんぽします。",
+        "meaningVi": "Ngày nóng tôi đội mũ khi đi dạo.",
+        "meaningEn": "On hot days I wear a hat for my walk.",
+        "targetText": "散歩",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "散歩の前にプールで少し泳ぎました。",
+        "japaneseReading": "さんぽのまえにプールですこしおよぎました。",
+        "meaningVi": "Trước khi đi dạo tôi bơi một chút ở bể.",
+        "meaningEn": "I swam a little in the pool before my walk.",
+        "targetText": "散歩",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "町",
+    "normalizedWord": "町",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 35
+      }
+    ],
+    "readings": [
+      {
+        "reading": "まち",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "thị trấn, khu phố",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "town, neighborhood",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この町の冬は東京よりずっと寒いです。",
+        "japaneseReading": "このまちのふゆはとうきょうよりずっとさむいです。",
+        "meaningVi": "Mùa đông ở thị trấn này lạnh hơn Tokyo nhiều.",
+        "meaningEn": "Winters in this town are much colder than in Tokyo.",
+        "targetText": "町",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "町の中で駅に一番近いホテルはどこですか。",
+        "japaneseReading": "まちのなかでえきにいちばんちかいホテルはどこですか。",
+        "meaningVi": "Khách sạn nào trong thị trấn gần ga nhất?",
+        "meaningEn": "Which hotel in town is closest to the station?",
+        "targetText": "町",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "この町は風が強いですか。",
+        "japaneseReading": "このまちはかぜがつよいですか。",
+        "meaningVi": "Thị trấn này có hay có gió mạnh không?",
+        "meaningEn": "Is this town windy?",
+        "targetText": "町",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "夏の間、ずっと祖父の町にいました。",
+        "japaneseReading": "なつのあいだ、ずっとそふのまちにいました。",
+        "meaningVi": "Suốt mùa hè tôi ở thị trấn của ông.",
+        "meaningEn": "I spent the whole summer in my grandfather’s town.",
+        "targetText": "町",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "季節の花を見ながら町を散歩しました。",
+        "japaneseReading": "きせつのはなをみながらまちをさんぽしました。",
+        "meaningVi": "Tôi đi dạo trong thị trấn, ngắm hoa theo mùa.",
+        "meaningEn": "I strolled through town looking at seasonal flowers.",
+        "targetText": "町",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "海に近い町で生まれました。",
+        "japaneseReading": "うみにちかいまちでうまれました。",
+        "meaningVi": "Tôi sinh ra ở một thị trấn gần biển.",
+        "meaningEn": "I was born in a town near the sea.",
+        "targetText": "町",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "この町は秋にお祭りがあります。",
+        "japaneseReading": "このまちはあきにおまつりがあります。",
+        "meaningVi": "Thị trấn này có lễ hội vào mùa thu.",
+        "meaningEn": "There’s a festival in this town in autumn.",
+        "targetText": "町",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "この湖は町から遠いですが、行くのは簡単です。",
+        "japaneseReading": "このみずうみはまちからとおいですが、いくのはかんたんです。",
+        "meaningVi": "Hồ này xa thị trấn nhưng đi đến đó dễ.",
+        "meaningEn": "This lake is far from town but easy to get to.",
+        "targetText": "町",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "この町の天気予報はスマホで見ます。",
+        "japaneseReading": "このまちのてんきよほうはスマホでみます。",
+        "meaningVi": "Tôi xem dự báo thời tiết thị trấn này trên điện thoại.",
+        "meaningEn": "I check the forecast for this town on my phone.",
+        "targetText": "町",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "秋は町の公園で音楽会があります。",
+        "japaneseReading": "あきはまちのこうえんでおんがくかいがあります。",
+        "meaningVi": "Mùa thu có hòa nhạc ở công viên thị trấn.",
+        "meaningEn": "There’s a concert in the town park in autumn.",
+        "targetText": "町",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "ホテル",
+    "normalizedWord": "ホテル",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 36
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ホテル",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "khách sạn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "hotel",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "NOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "ホテルから川までは近いですか。",
+        "japaneseReading": "ホテルからかわまではちかいですか。",
+        "meaningVi": "Từ khách sạn ra sông có gần không?",
+        "meaningEn": "Is the river close to the hotel?",
+        "targetText": "ホテル",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "町の中で駅に一番近いホテルはどこですか。",
+        "japaneseReading": "まちのなかでえきにいちばんちかいホテルはどこですか。",
+        "meaningVi": "Khách sạn nào trong thị trấn gần ga nhất?",
+        "meaningEn": "Which hotel in town is closest to the station?",
+        "targetText": "ホテル",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "湖と駅と、ホテルからどちらが近いですか。",
+        "japaneseReading": "みずうみとえきと、ホテルからどちらがちかいですか。",
+        "meaningVi": "Từ khách sạn thì hồ hay ga gần hơn?",
+        "meaningEn": "Which is closer to the hotel, the lake or the station?",
+        "targetText": "ホテル",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "海の近くのホテルに泊まりたいです。",
+        "japaneseReading": "うみのちかくのホテルにとまりたいです。",
+        "meaningVi": "Tôi muốn nghỉ tại khách sạn gần biển.",
+        "meaningEn": "I’d like to stay at a hotel near the sea.",
+        "targetText": "ホテル",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "このホテルはシャワーの水が弱いです。",
+        "japaneseReading": "このホテルはシャワーのみずがよわいです。",
+        "meaningVi": "Nước vòi sen ở khách sạn này chảy yếu.",
+        "meaningEn": "The shower pressure is weak at this hotel.",
+        "targetText": "ホテル",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "このホテルとあのホテルと、どちらが湖に近いですか。",
+        "japaneseReading": "このホテルとあのホテルと、どちらがみずうみにちかいですか。",
+        "meaningVi": "Khách sạn này và khách sạn kia, bên nào gần hồ hơn?",
+        "meaningEn": "Which hotel is closer to the lake, this one or that one?",
+        "targetText": "ホテル",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "ホテルで明日の天気を聞きました。",
+        "japaneseReading": "ホテルであしたのてんきをききました。",
+        "meaningVi": "Tôi hỏi thời tiết ngày mai ở khách sạn.",
+        "meaningEn": "I asked about tomorrow’s weather at the hotel.",
+        "targetText": "ホテル",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "このホテルの朝ご飯はどうでしたか。とてもよかったです。",
+        "japaneseReading": "このホテルのあさごはんはどうでしたか。とてもよかったです。",
+        "meaningVi": "Bữa sáng ở khách sạn này thế nào? Rất tuyệt.",
+        "meaningEn": "How was breakfast at this hotel? Very good.",
+        "targetText": "ホテル",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "ホテルの窓から湖と小さい島が見えました。",
+        "japaneseReading": "ホテルのまどからみずうみとちいさいしまがみえました。",
+        "meaningVi": "Từ cửa sổ khách sạn tôi thấy hồ và một hòn đảo nhỏ.",
+        "meaningEn": "I could see the lake and a small island from the hotel window.",
+        "targetText": "ホテル",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "山のホテルは静かで涼しいです。",
+        "japaneseReading": "やまのホテルはしずかですずしいです。",
+        "meaningVi": "Khách sạn trên núi yên tĩnh và mát.",
+        "meaningEn": "The mountain hotel is quiet and cool.",
+        "targetText": "ホテル",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "より",
+    "normalizedWord": "より",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 37
+      }
+    ],
+    "readings": [
+      {
+        "reading": "より",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "hơn, so với",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "than",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "PARTICLE"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この町の冬は東京よりずっと寒いです。",
+        "japaneseReading": "このまちのふゆはとうきょうよりずっとさむいです。",
+        "meaningVi": "Mùa đông ở thị trấn này lạnh hơn Tokyo nhiều.",
+        "meaningEn": "Winters in this town are much colder than in Tokyo.",
+        "targetText": "より",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "川の水は海の水より冷たかったです。",
+        "japaneseReading": "かわのみずはうみのみずよりつめたかったです。",
+        "meaningVi": "Nước sông lạnh hơn nước biển.",
+        "meaningEn": "The river water was colder than the seawater.",
+        "targetText": "より",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "今年の春は去年より桜が早く咲きました。",
+        "japaneseReading": "ことしのはるはきょねんよりさくらがはやくさきました。",
+        "meaningVi": "Mùa xuân năm nay anh đào nở sớm hơn năm ngoái.",
+        "meaningEn": "The cherry blossoms bloomed earlier this spring than last year.",
+        "targetText": "より",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この部屋は外よりずっと涼しいです。",
+        "japaneseReading": "このへやはそとよりずっとすずしいです。",
+        "meaningVi": "Phòng này mát hơn ngoài trời nhiều.",
+        "meaningEn": "This room is much cooler than it is outside.",
+        "targetText": "より",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "明日は曇りですから、今日より涼しいですよ。",
+        "japaneseReading": "あしたはくもりですから、きょうよりすずしいですよ。",
+        "meaningVi": "Mai trời nhiều mây nên sẽ mát hơn hôm nay đấy.",
+        "meaningEn": "It’ll be cloudy tomorrow, so it’ll be cooler than today.",
+        "targetText": "より",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "妹は海よりプールで泳ぐほうが好きです。",
+        "japaneseReading": "いもうとはうみよりプールでおよぐほうがすきです。",
+        "meaningVi": "Em gái thích bơi ở bể hơn ở biển.",
+        "meaningEn": "My sister prefers swimming in a pool to swimming in the sea.",
+        "targetText": "より",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "今日は昨日より暑いです。水を持って行きます。",
+        "japaneseReading": "きょうはきのうよりあついです。みずをもっていきます。",
+        "meaningVi": "Hôm nay nóng hơn hôm qua. Tôi sẽ mang nước đi.",
+        "meaningEn": "It’s hotter than yesterday. I’ll take water with me.",
+        "targetText": "より",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "雪の日はいつもより早く家を出ます。",
+        "japaneseReading": "ゆきのひはいつもよりはやくいえをでます。",
+        "meaningVi": "Ngày có tuyết tôi ra khỏi nhà sớm hơn thường lệ.",
+        "meaningEn": "I leave home earlier than usual on snowy days.",
+        "targetText": "より",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "家族と一緒の旅行は一人の旅行より楽しいです。",
+        "japaneseReading": "かぞくといっしょのりょこうはひとりのりょこうよりたのしいです。",
+        "meaningVi": "Đi cùng gia đình vui hơn đi một mình.",
+        "meaningEn": "Traveling with my family is more fun than traveling alone.",
+        "targetText": "より",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "夏の体育館は外より暑いです。",
+        "japaneseReading": "なつのたいいくかんはそとよりあついです。",
+        "meaningVi": "Mùa hè trong nhà thể thao nóng hơn bên ngoài.",
+        "meaningEn": "In summer the gym is hotter than outside.",
+        "targetText": "より",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "どちら",
+    "normalizedWord": "どちら",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 38
+      }
+    ],
+    "readings": [
+      {
+        "reading": "どちら",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "bên nào, cái nào trong hai",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "which of two, which way",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "PRONOUN"
+    ],
+    "examples": [
+      {
+        "japaneseText": "夏は山と海と、どちらが涼しいですか。",
+        "japaneseReading": "なつはやまとうみと、どちらがすずしいですか。",
+        "meaningVi": "Mùa hè trên núi hay ngoài biển mát hơn?",
+        "meaningEn": "Which is cooler in summer, the mountains or the seaside?",
+        "targetText": "どちら",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "春と秋と、どちらが旅行にいいですか。",
+        "japaneseReading": "はるとあきと、どちらがりょこうにいいですか。",
+        "meaningVi": "Xuân hay thu thích hợp đi du lịch hơn?",
+        "meaningEn": "Which is better for traveling, spring or autumn?",
+        "targetText": "どちら",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "湖と駅と、ホテルからどちらが近いですか。",
+        "japaneseReading": "みずうみとえきと、ホテルからどちらがちかいですか。",
+        "meaningVi": "Từ khách sạn thì hồ hay ga gần hơn?",
+        "meaningEn": "Which is closer to the hotel, the lake or the station?",
+        "targetText": "どちら",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "温かいご飯と冷たいお茶、どちらもおいしかったです。",
+        "japaneseReading": "あたたかいごはんとつめたいおちゃ、どちらもおいしかったです。",
+        "meaningVi": "Cơm ấm và trà lạnh đều ngon.",
+        "meaningEn": "Both the warm rice and the cold tea were delicious.",
+        "targetText": "どちら",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "遠いですね。バスと電車とどちらが早いですか。",
+        "japaneseReading": "とおいですね。バスとでんしゃとどちらがはやいですか。",
+        "meaningVi": "Xa nhỉ. Xe buýt hay tàu nhanh hơn?",
+        "meaningEn": "It’s a long way. Which is faster, the bus or the train?",
+        "targetText": "どちら",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "このホテルとあのホテルと、どちらが湖に近いですか。",
+        "japaneseReading": "このホテルとあのホテルと、どちらがみずうみにちかいですか。",
+        "meaningVi": "Khách sạn này và khách sạn kia, bên nào gần hồ hơn?",
+        "meaningEn": "Which hotel is closer to the lake, this one or that one?",
+        "targetText": "どちら",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "どちらの道が駅に近いですか。",
+        "japaneseReading": "どちらのみちがえきにちかいですか。",
+        "meaningVi": "Đường nào trong hai đường gần ga hơn?",
+        "meaningEn": "Which of these two roads is closer to the station?",
+        "targetText": "どちら",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "桜と梅と、どちらが先に咲きますか。",
+        "japaneseReading": "さくらとうめと、どちらがさきにさきますか。",
+        "meaningVi": "Hoa anh đào và hoa mơ, hoa nào nở trước?",
+        "meaningEn": "Which blooms first, cherry or plum?",
+        "targetText": "どちら",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "晴れの日と雨の日と、どちらが好きですか。",
+        "japaneseReading": "はれのひとあめのひと、どちらがすきですか。",
+        "meaningVi": "Bạn thích ngày nắng hay ngày mưa hơn?",
+        "meaningEn": "Do you prefer sunny days or rainy days?",
+        "targetText": "どちら",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "道のどちら側を歩きますか。",
+        "japaneseReading": "みちのどちらがわをあるきますか。",
+        "meaningVi": "Mình đi bộ bên nào của đường?",
+        "meaningEn": "Which side of the road shall we walk on?",
+        "targetText": "どちら",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "一番",
+    "normalizedWord": "一番",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 39
+      }
+    ],
+    "readings": [
+      {
+        "reading": "いちばん",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "nhất",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "most",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "ADVERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "一年でどの季節が一番好きですか。",
+        "japaneseReading": "いちねんでどのきせつがいちばんすきですか。",
+        "meaningVi": "Trong năm bạn thích mùa nào nhất?",
+        "meaningEn": "Which season of the year do you like best?",
+        "targetText": "一番",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "町の中で駅に一番近いホテルはどこですか。",
+        "japaneseReading": "まちのなかでえきにいちばんちかいホテルはどこですか。",
+        "meaningVi": "Khách sạn nào trong thị trấn gần ga nhất?",
+        "meaningEn": "Which hotel in town is closest to the station?",
+        "targetText": "一番",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "一番暑い季節はいつですか。",
+        "japaneseReading": "いちばんあついきせつはいつですか。",
+        "meaningVi": "Mùa nóng nhất là lúc nào?",
+        "meaningEn": "When is the hottest time of year?",
+        "targetText": "一番",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "秋は食べ物が一番おいしい季節です。",
+        "japaneseReading": "あきはたべものがいちばんおいしいきせつです。",
+        "meaningVi": "Mùa thu là mùa đồ ăn ngon nhất.",
+        "meaningEn": "Autumn is the season when food tastes best.",
+        "targetText": "一番",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "一番いい写真はどれですか。",
+        "japaneseReading": "いちばんいいしゃしんはどれですか。",
+        "meaningVi": "Tấm ảnh nào đẹp nhất?",
+        "meaningEn": "Which photo is the best?",
+        "targetText": "一番",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "花が一番多い季節は春です。",
+        "japaneseReading": "はながいちばんおおいきせつははるです。",
+        "meaningVi": "Mùa nhiều hoa nhất là mùa xuân.",
+        "meaningEn": "Spring is the season with the most flowers.",
+        "targetText": "一番",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "夏は朝が一番涼しいです。",
+        "japaneseReading": "なつはあさがいちばんすずしいです。",
+        "meaningVi": "Mùa hè buổi sáng là mát nhất.",
+        "meaningEn": "Mornings are the coolest time in summer.",
+        "targetText": "一番",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "一番遠い席からもよく見えました。",
+        "japaneseReading": "いちばんとおいせきからもよくみえました。",
+        "meaningVi": "Ngay từ chỗ ngồi xa nhất cũng nhìn rõ.",
+        "meaningEn": "I could see well even from the farthest seat.",
+        "targetText": "一番",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "弟と遊ぶ時間は一日で一番楽しいです。",
+        "japaneseReading": "おとうととあそぶじかんはいちにちでいちばんたのしいです。",
+        "meaningVi": "Lúc chơi cùng em trai là khoảng thời gian vui nhất ngày.",
+        "meaningEn": "Playing with my brother is the most fun I have all day.",
+        "targetText": "一番",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "家から一番近い公園で遊びました。",
+        "japaneseReading": "いえからいちばんちかいこうえんであそびました。",
+        "meaningVi": "Chúng tôi chơi ở công viên gần nhà nhất.",
+        "meaningEn": "We played in the park closest to home.",
+        "targetText": "一番",
+        "displayOrder": 10
+      }
+    ]
+  },
+  {
+    "word": "ずっと",
+    "normalizedWord": "ずっと",
+    "levels": [
+      "N5"
+    ],
+    "lessons": [
+      {
+        "level": "N5",
+        "lessonNumber": 12,
+        "displayOrder": 40
+      }
+    ],
+    "readings": [
+      {
+        "reading": "ずっと",
+        "isPrimary": true,
+        "displayOrder": 1
+      }
+    ],
+    "meanings": [
+      {
+        "language": "vi",
+        "meaning": "suốt, hơn hẳn",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "language": "en",
+        "meaning": "the whole time, by far",
+        "isPrimary": true,
+        "displayOrder": 2
+      }
+    ],
+    "partsOfSpeech": [
+      "ADVERB"
+    ],
+    "examples": [
+      {
+        "japaneseText": "この町の冬は東京よりずっと寒いです。",
+        "japaneseReading": "このまちのふゆはとうきょうよりずっとさむいです。",
+        "meaningVi": "Mùa đông ở thị trấn này lạnh hơn Tokyo nhiều.",
+        "meaningEn": "Winters in this town are much colder than in Tokyo.",
+        "targetText": "ずっと",
+        "displayOrder": 1
+      },
+      {
+        "japaneseText": "朝は晴れでしたが、午後はずっと曇りでした。",
+        "japaneseReading": "あさははれでしたが、ごごはずっとくもりでした。",
+        "meaningVi": "Sáng trời nắng nhưng cả buổi chiều nhiều mây.",
+        "meaningEn": "It was sunny in the morning but cloudy all afternoon.",
+        "targetText": "ずっと",
+        "displayOrder": 2
+      },
+      {
+        "japaneseText": "あの島はここからずっと遠いです。",
+        "japaneseReading": "あのしまはここからずっととおいです。",
+        "meaningVi": "Hòn đảo kia cách đây xa lắm.",
+        "meaningEn": "That island is a long way from here.",
+        "targetText": "ずっと",
+        "displayOrder": 3
+      },
+      {
+        "japaneseText": "この部屋は外よりずっと涼しいです。",
+        "japaneseReading": "このへやはそとよりずっとすずしいです。",
+        "meaningVi": "Phòng này mát hơn ngoài trời nhiều.",
+        "meaningEn": "This room is much cooler than it is outside.",
+        "targetText": "ずっと",
+        "displayOrder": 4
+      },
+      {
+        "japaneseText": "夏の間、ずっと祖父の町にいました。",
+        "japaneseReading": "なつのあいだ、ずっとそふのまちにいました。",
+        "meaningVi": "Suốt mùa hè tôi ở thị trấn của ông.",
+        "meaningEn": "I spent the whole summer in my grandfather’s town.",
+        "targetText": "ずっと",
+        "displayOrder": 5
+      },
+      {
+        "japaneseText": "天気がよくなかったので、ずっと家にいました。",
+        "japaneseReading": "てんきがよくなかったので、ずっといえにいました。",
+        "meaningVi": "Vì thời tiết xấu nên tôi ở nhà suốt.",
+        "meaningEn": "The weather was bad, so I stayed home the whole time.",
+        "targetText": "ずっと",
+        "displayOrder": 6
+      },
+      {
+        "japaneseText": "天気予報を聞きましたか。今夜はずっと雪ですよ。",
+        "japaneseReading": "てんきよほうをききましたか。こんやはずっとゆきですよ。",
+        "meaningVi": "Bạn nghe dự báo chưa? Đêm nay có tuyết suốt đấy.",
+        "meaningEn": "Did you hear the forecast? It’ll snow all night.",
+        "targetText": "ずっと",
+        "displayOrder": 7
+      },
+      {
+        "japaneseText": "曇りのときも、この部屋はずっと明るいです。",
+        "japaneseReading": "くもりのときも、このへやはずっとあかるいです。",
+        "meaningVi": "Ngay cả lúc nhiều mây phòng này vẫn luôn sáng.",
+        "meaningEn": "This room stays bright even when it’s cloudy.",
+        "targetText": "ずっと",
+        "displayOrder": 8
+      },
+      {
+        "japaneseText": "海でずっと泳いでいました。",
+        "japaneseReading": "うみでずっとおよいでいました。",
+        "meaningVi": "Tôi bơi ngoài biển suốt.",
+        "meaningEn": "I was swimming in the sea the whole time.",
+        "targetText": "ずっと",
+        "displayOrder": 9
+      },
+      {
+        "japaneseText": "青い空をずっと見ていました。",
+        "japaneseReading": "あおいそらをずっとみていました。",
+        "meaningVi": "Tôi ngắm trời xanh mãi.",
+        "meaningEn": "I kept looking at the blue sky.",
+        "targetText": "ずっと",
+        "displayOrder": 10
+      }
+    ]
+  }
+]

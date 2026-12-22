@@ -1,0 +1,1122 @@
+[
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "こちらはわたしのともだちです。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "わたし",
+      "explanationVi": "Người nói giới thiệu bạn của chính mình. 私の nghĩa là “của tôi”.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "母",
+        "correct": false
+      },
+      {
+        "text": "父",
+        "correct": false
+      },
+      {
+        "text": "私",
+        "correct": true
+      },
+      {
+        "text": "兄",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "がくせいはチケットがはんがくです。",
+      "targetStart": 0,
+      "targetLength": 4,
+      "targetReading": "がくせい",
+      "explanationVi": "Người được giảm nửa giá vé là học sinh, sinh viên. 生 trong 学生 đọc là せい.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "学生",
+        "correct": true
+      },
+      {
+        "text": "学校",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": false
+      },
+      {
+        "text": "学年",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "せんせい、もういちどおねがいします。",
+      "targetStart": 0,
+      "targetLength": 4,
+      "targetReading": "せんせい",
+      "explanationVi": "Đây là lời gọi thầy cô để xin nhắc lại. 先 đứng trước 生.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "学生",
+        "correct": false
+      },
+      {
+        "text": "先週",
+        "correct": false
+      },
+      {
+        "text": "教室",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このかばんはともだちのです。",
+      "targetStart": 6,
+      "targetLength": 4,
+      "targetReading": "ともだち",
+      "explanationVi": "の thay cho chiếc túi đã nhắc đến. Chiếc túi thuộc về bạn của người nói.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "家族",
+        "correct": false
+      },
+      {
+        "text": "友達",
+        "correct": true
+      },
+      {
+        "text": "両親",
+        "correct": false
+      },
+      {
+        "text": "兄弟",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "らいねん、にほんへいきます。",
+      "targetStart": 5,
+      "targetLength": 3,
+      "targetReading": "にほん",
+      "explanationVi": "へ chỉ điểm đến. 日本 là nước Nhật, còn 本日 nghĩa là hôm nay.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "日本",
+        "correct": true
+      },
+      {
+        "text": "本日",
+        "correct": false
+      },
+      {
+        "text": "中国",
+        "correct": false
+      },
+      {
+        "text": "毎日",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "うちでにほんごをべんきょうします。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "にほんご",
+      "explanationVi": "Đối tượng học là tiếng Nhật. Chữ 語 ở cuối chỉ ngôn ngữ.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "日本人",
+        "correct": false
+      },
+      {
+        "text": "英語",
+        "correct": false
+      },
+      {
+        "text": "日本語",
+        "correct": true
+      },
+      {
+        "text": "国語",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "となりのひとはにほんじんです。",
+      "targetStart": 7,
+      "targetLength": 5,
+      "targetReading": "にほんじん",
+      "explanationVi": "Người ngồi cạnh là người Nhật. 人 sau tên nước đọc là じん.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "日本語",
+        "correct": false
+      },
+      {
+        "text": "日本人",
+        "correct": true
+      },
+      {
+        "text": "外国人",
+        "correct": false
+      },
+      {
+        "text": "中国人",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このクラスにはベトナムじんがふたりいます。",
+      "targetStart": 7,
+      "targetLength": 6,
+      "targetReading": "ベトナムじん",
+      "explanationVi": "ふたり đếm hai người. Ghép ベトナム với 人 để chỉ quốc tịch.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "ベトナム語",
+        "correct": false
+      },
+      {
+        "text": "日本人",
+        "correct": false
+      },
+      {
+        "text": "外国人",
+        "correct": false
+      },
+      {
+        "text": "ベトナム人",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ここにおなまえをかいてください。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "なまえ",
+      "explanationVi": "お là tiền tố lịch sự đứng ngoài phần tô sáng. Từ cần viết là tên người.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "名刺",
+        "correct": false
+      },
+      {
+        "text": "前",
+        "correct": false
+      },
+      {
+        "text": "名前",
+        "correct": true
+      },
+      {
+        "text": "名前順",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あのひとはわたしのあねです。",
+      "targetStart": 2,
+      "targetLength": 2,
+      "targetReading": "ひと",
+      "explanationVi": "Sau あの là danh từ chỉ người. Phân biệt 人 với 入 trong 入る.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "入",
+        "correct": false
+      },
+      {
+        "text": "人",
+        "correct": true
+      },
+      {
+        "text": "学生",
+        "correct": false
+      },
+      {
+        "text": "女",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "これはだれのかさですか。",
+      "targetStart": 3,
+      "targetLength": 2,
+      "targetReading": "だれ",
+      "explanationVi": "Câu hỏi muốn tìm chủ chiếc ô. 誰の nghĩa là “của ai”.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "何",
+        "correct": false
+      },
+      {
+        "text": "彼",
+        "correct": false
+      },
+      {
+        "text": "私",
+        "correct": false
+      },
+      {
+        "text": "誰",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あにはだいがくせいで、いもうとはこうこうせいです。",
+      "targetStart": 3,
+      "targetLength": 6,
+      "targetReading": "だいがくせい",
+      "explanationVi": "Người anh đang học đại học. Phân biệt 大学 là trường và 大学生 là sinh viên.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "大学生",
+        "correct": true
+      },
+      {
+        "text": "大学",
+        "correct": false
+      },
+      {
+        "text": "大学院生",
+        "correct": false
+      },
+      {
+        "text": "高校生",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ちちはかいしゃいんです。まいあさ、でんしゃでかいしゃへいきます。",
+      "targetStart": 3,
+      "targetLength": 6,
+      "targetReading": "かいしゃいん",
+      "explanationVi": "員 chỉ người thuộc một tổ chức. 会社員 là nhân viên công ty.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "会社",
+        "correct": false
+      },
+      {
+        "text": "社会人",
+        "correct": false
+      },
+      {
+        "text": "会社員",
+        "correct": true
+      },
+      {
+        "text": "店員",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "はははしょうがっこうのきょうしです。",
+      "targetStart": 11,
+      "targetLength": 4,
+      "targetReading": "きょうし",
+      "explanationVi": "Người nói nêu nghề của mẹ. 教師 là tên nghề giáo viên, đọc là きょうし.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "教師",
+        "correct": true
+      },
+      {
+        "text": "教室",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": false
+      },
+      {
+        "text": "医師",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "りょこうのしゃしんをみせてください。",
+      "targetStart": 5,
+      "targetLength": 4,
+      "targetReading": "しゃしん",
+      "explanationVi": "Người nói muốn xem ảnh chụp trong chuyến đi. 写 là chữ đầu của 写真.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "写生",
+        "correct": false
+      },
+      {
+        "text": "絵",
+        "correct": false
+      },
+      {
+        "text": "手紙",
+        "correct": false
+      },
+      {
+        "text": "写真",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "つぎのかどをみぎにまがります。",
+      "targetStart": 6,
+      "targetLength": 2,
+      "targetReading": "みぎ",
+      "explanationVi": "Ở góc đường tiếp theo rẽ phải. Phần dưới của 右 là 口.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "左",
+        "correct": false
+      },
+      {
+        "text": "右",
+        "correct": true
+      },
+      {
+        "text": "石",
+        "correct": false
+      },
+      {
+        "text": "上",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "えきのひだりにパンやがあります。",
+      "targetStart": 3,
+      "targetLength": 3,
+      "targetReading": "ひだり",
+      "explanationVi": "Tiệm bánh ở bên trái nhà ga. Bên dưới chữ 左 là 工.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "左",
+        "correct": true
+      },
+      {
+        "text": "右",
+        "correct": false
+      },
+      {
+        "text": "上",
+        "correct": false
+      },
+      {
+        "text": "外",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "みなさん、おはようございます。",
+      "targetStart": 0,
+      "targetLength": 4,
+      "targetReading": "みなさん",
+      "explanationVi": "Lời chào hướng đến cả nhóm. 皆 đọc là みな khi đi với さん.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "皆様",
+        "correct": false
+      },
+      {
+        "text": "お母さん",
+        "correct": false
+      },
+      {
+        "text": "皆さん",
+        "correct": true
+      },
+      {
+        "text": "先生",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "はじめまして。リンです。どうぞよろしく。",
+      "targetStart": 0,
+      "targetLength": 6,
+      "targetReading": "はじめまして",
+      "explanationVi": "Dùng 初めまして khi lần đầu gặp mặt. 初 gợi ý lần đầu tiên.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "始めます",
+        "correct": false
+      },
+      {
+        "text": "初めまして",
+        "correct": true
+      },
+      {
+        "text": "初めて",
+        "correct": false
+      },
+      {
+        "text": "初めから",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あしたのかいぎもよろしくおねがいします。",
+      "targetStart": 8,
+      "targetLength": 11,
+      "targetReading": "よろしくおねがいします",
+      "explanationVi": "Người nói nhờ đối phương hỗ trợ cả buổi họp ngày mai. 願 nằm trong お願いします.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "よろしく伝えてください",
+        "correct": false
+      },
+      {
+        "text": "お願いしました",
+        "correct": false
+      },
+      {
+        "text": "お世話になります",
+        "correct": false
+      },
+      {
+        "text": "よろしくお願いします",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あしたはがっこうがやすみです。",
+      "targetStart": 4,
+      "targetLength": 4,
+      "targetReading": "がっこう",
+      "explanationVi": "Ngày mai trường nghỉ. Chú ý âm ngắt っ trong がっこう.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "学年",
+        "correct": false
+      },
+      {
+        "text": "大学",
+        "correct": false
+      },
+      {
+        "text": "学校",
+        "correct": true
+      },
+      {
+        "text": "校長",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このだいがくにはとしょかんがふたつあります。",
+      "targetStart": 2,
+      "targetLength": 4,
+      "targetReading": "だいがく",
+      "explanationVi": "Nơi có hai thư viện là trường đại học. 大 đứng trước 学.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "大学生",
+        "correct": false
+      },
+      {
+        "text": "大学",
+        "correct": true
+      },
+      {
+        "text": "学校",
+        "correct": false
+      },
+      {
+        "text": "大学院",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ちちのかいしゃはえきのちかくです。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "かいしゃ",
+      "explanationVi": "Nơi bố làm việc ở gần ga. Đảo 会社 thành 社会 sẽ đổi nghĩa thành xã hội.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "社会",
+        "correct": false
+      },
+      {
+        "text": "会場",
+        "correct": false
+      },
+      {
+        "text": "会社員",
+        "correct": false
+      },
+      {
+        "text": "会社",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "きょうはしごとがたくさんあります。",
+      "targetStart": 4,
+      "targetLength": 3,
+      "targetReading": "しごと",
+      "explanationVi": "Người nói có nhiều việc phải làm. 事 trong 仕事 đọc là ごと.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "仕事",
+        "correct": true
+      },
+      {
+        "text": "食事",
+        "correct": false
+      },
+      {
+        "text": "用事",
+        "correct": false
+      },
+      {
+        "text": "事故",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "マイさんはベトナムからのりゅうがくせいです。",
+      "targetStart": 12,
+      "targetLength": 7,
+      "targetReading": "りゅうがくせい",
+      "explanationVi": "マイ học ở nước ngoài. 留学 chỉ việc du học, thêm 生 để chỉ người.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "大学生",
+        "correct": false
+      },
+      {
+        "text": "留学",
+        "correct": false
+      },
+      {
+        "text": "留学生",
+        "correct": true
+      },
+      {
+        "text": "交換",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "しゃしんのまんなかはわたしです。",
+      "targetStart": 10,
+      "targetLength": 3,
+      "targetReading": "わたし",
+      "explanationVi": "Người nói xác nhận chính mình đứng giữa ảnh. 私 đọc là わたし.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "私",
+        "correct": true
+      },
+      {
+        "text": "父",
+        "correct": false
+      },
+      {
+        "text": "妹",
+        "correct": false
+      },
+      {
+        "text": "友達",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "「おしごとは？」「まだがくせいです。」",
+      "targetStart": 11,
+      "targetLength": 4,
+      "targetReading": "がくせい",
+      "explanationVi": "Người trả lời vẫn còn đi học. 学生 chỉ người học, không chỉ trường.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "高校",
+        "correct": false
+      },
+      {
+        "text": "学校",
+        "correct": false
+      },
+      {
+        "text": "会社員",
+        "correct": false
+      },
+      {
+        "text": "学生",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "あのかたはえいごのせんせいです。",
+      "targetStart": 9,
+      "targetLength": 4,
+      "targetReading": "せんせい",
+      "explanationVi": "Sau 英語の là người dạy tiếng Anh. 先生 có hai âm せ ở hai nhịp khác nhau.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "教科書",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": true
+      },
+      {
+        "text": "学生",
+        "correct": false
+      },
+      {
+        "text": "先月",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "しゅうまつにともだちとテニスをします。",
+      "targetStart": 6,
+      "targetLength": 4,
+      "targetReading": "ともだち",
+      "explanationVi": "と cho biết người cùng chơi quần vợt. 友達 nghĩa là bạn bè.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "友達",
+        "correct": true
+      },
+      {
+        "text": "家族",
+        "correct": false
+      },
+      {
+        "text": "先生",
+        "correct": false
+      },
+      {
+        "text": "兄弟",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "これはにほんごでなんですか。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "にほんご",
+      "explanationVi": "Trợ từ で chỉ ngôn ngữ dùng để gọi tên vật này. 語 đọc là ご.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "中国語",
+        "correct": false
+      },
+      {
+        "text": "日本人",
+        "correct": false
+      },
+      {
+        "text": "日本語",
+        "correct": true
+      },
+      {
+        "text": "英語",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "このねこのなまえはモモです。",
+      "targetStart": 5,
+      "targetLength": 3,
+      "targetReading": "なまえ",
+      "explanationVi": "モモ là tên của con mèo. 前 trong 名前 đọc là まえ.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "色",
+        "correct": false
+      },
+      {
+        "text": "名前",
+        "correct": true
+      },
+      {
+        "text": "年齢",
+        "correct": false
+      },
+      {
+        "text": "名物",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ここでしゃしんをとってもいいですか。",
+      "targetStart": 3,
+      "targetLength": 4,
+      "targetReading": "しゃしん",
+      "explanationVi": "写真を撮る là chụp ảnh. Người nói xin phép chụp tại đây.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "電話",
+        "correct": false
+      },
+      {
+        "text": "地図",
+        "correct": false
+      },
+      {
+        "text": "映画",
+        "correct": false
+      },
+      {
+        "text": "写真",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "エレベーターはみぎですか、ひだりですか。",
+      "targetStart": 7,
+      "targetLength": 2,
+      "targetReading": "みぎ",
+      "explanationVi": "Người nói đang hỏi thang máy ở bên phải hay bên trái. みぎ ứng với 右.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "左",
+        "correct": false
+      },
+      {
+        "text": "前",
+        "correct": false
+      },
+      {
+        "text": "右",
+        "correct": true
+      },
+      {
+        "text": "後ろ",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "ひだりのてでボールをもってください。",
+      "targetStart": 0,
+      "targetLength": 3,
+      "targetReading": "ひだり",
+      "explanationVi": "Dùng tay trái cầm bóng. 左の手 có cùng nghĩa với 左手.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "右",
+        "correct": false
+      },
+      {
+        "text": "左",
+        "correct": true
+      },
+      {
+        "text": "下",
+        "correct": false
+      },
+      {
+        "text": "上",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "content": {
+      "sourceType": "CUSTOM",
+      "sentenceReading": "「おにいさんもかいしゃいんですか。」「いいえ、きょうしです。」",
+      "targetStart": 7,
+      "targetLength": 6,
+      "targetReading": "かいしゃいん",
+      "explanationVi": "Câu hỏi nêu đủ ba phần かい・しゃ・いん. 社員 chỉ đọc là しゃいん.",
+      "levelIds": [],
+      "lessonIds": [
+        1
+      ]
+    },
+    "options": [
+      {
+        "text": "社員",
+        "correct": false
+      },
+      {
+        "text": "駅員",
+        "correct": false
+      },
+      {
+        "text": "公務員",
+        "correct": false
+      },
+      {
+        "text": "会社員",
+        "correct": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "phase": "P08",
+  "runId": "1680865526df034963eb5fb907c58ac5",
+  "createdUtc": "2026-12-16T11:58:30.781Z",
+  "scope": "Actual local development telemetry; same-disk, not off-host",
+  "checks": {},
+  "status": "FAIL",
+  "error": "Docker operation failed: ps -aq --filter label=com.docker.compose.project=jp_learning_dev (private diagnostics; no credential output)",
+  "finishedUtc": "2026-12-16T11:58:31.248Z",
+  "stagingCleanup": {
+    "directory": "1680865526df034963eb5fb907c58ac5",
+    "temporaryFilesRemoved": 0,
+    "evidence": "observability\\roadmap\\p08-validation\\evidence\\local-backup-1680865526df034963eb5fb907c58ac5.json",
+    "liveOrBackupFilesDeleted": 0
+  }
+}

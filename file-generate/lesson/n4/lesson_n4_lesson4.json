@@ -1,0 +1,2797 @@
+[
+  {
+    "level": "N4",
+    "lessonNumber": 4,
+    "title": "Cánh cửa không đóng được",
+    "description": "Về đến căn hộ, bạn thấy cửa ban công mở, đèn vẫn sáng và một chiếc cốc đã vỡ. Muốn báo đúng tình trạng cho người quản lý, bạn cần phân biệt 窓が開いている với 窓を開ける. Qua các cặp tự động từ và tha động từ, bạn học chọn が hay を, mô tả kết quả còn thấy được và dùng てしまう khi lỡ tay làm hỏng đồ hoặc đã làm xong hẳn một việc.",
+    "displayOrder": 4,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n4_4_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Khi trở về căn hộ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn về nhà sau cơn gió lớn. Cửa ban công mở, trên sàn có mảnh cốc và đèn phòng khách vẫn sáng. Bạn không ở đó khi những việc này xảy ra. Nói sao để người quản lý hiểu đúng điều bạn biết?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_3",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tách điều nhìn thấy khỏi suy đoán về người gây ra.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Chọn động từ theo sự vật thay đổi hoặc theo người tác động.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dùng ている cho trạng thái còn lại và てしまう cho việc đã trót xảy ra hay đã làm xong.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_4",
+          "type": "example",
+          "japanese": "ベランダのドアが開いています。",
+          "reading": "ベランダのドアがあいています。",
+          "translations": {
+            "vi": "Cửa ban công đang mở.",
+            "en": "The balcony door is open."
+          }
+        },
+        {
+          "id": "n4_4_5",
+          "type": "example",
+          "japanese": "私がドアを開けました。",
+          "reading": "わたしがドアをあけました。",
+          "translations": {
+            "vi": "Chính tôi đã mở cửa.",
+            "en": "I opened the door."
+          }
+        },
+        {
+          "id": "n4_4_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu đầu chưa xác định ai mở. Câu sau nêu rõ người làm. Chọn sai động từ khi báo sự cố có thể biến một quan sát thành lời nhận trách nhiệm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_7",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nhìn từ hai phía • 自動詞 và 他動詞",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Với các cặp trong bài, tự động từ đặt sự vật thay đổi vào vị trí chủ thể. Tha động từ đưa vật chịu tác động vào vị trí tân ngữ. Người thực hiện có thể được lược bỏ nếu hai bên đã hiểu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_9",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Điều xảy ra",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hành động gây thay đổi",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "ドアが開く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ドアを開ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mở",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "窓が閉まる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "窓を閉める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đóng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "電気がつく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "電気をつける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Bật sáng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "電気が消える",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "電気を消す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tắt",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "時計が止まる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "時計を止める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Dừng",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_10",
+          "type": "example",
+          "japanese": "朝八時に店が開きます。",
+          "reading": "あさはちじにみせがあきます。",
+          "translations": {
+            "vi": "Tám giờ sáng cửa hàng mở cửa.",
+            "en": "The shop opens at eight in the morning."
+          }
+        },
+        {
+          "id": "n4_4_11",
+          "type": "example",
+          "japanese": "毎朝、父が店を開けます。",
+          "reading": "まいあさ、ちちがみせをあけます。",
+          "translations": {
+            "vi": "Sáng nào bố tôi cũng mở cửa hàng.",
+            "en": "My father opens the shop every morning."
+          }
+        },
+        {
+          "id": "n4_4_12",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "Ở đây 開く đọc あく. Khi nói mở sách hoặc tổ chức một cuộc họp, bạn cũng gặp 開く đọc ひらく. Không thể suy ra cách đọc chỉ bằng mặt chữ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_13",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đồ vật hỏng theo cách nào?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_14",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Vật và kết quả",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ai đó làm gì",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điểm phân biệt",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "皿が割れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "皿を割る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vật cứng vỡ, nứt",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "枝が折れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "枝を折る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vật dài gãy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "紙が破れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "紙を破る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vật mỏng rách",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "服が汚れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "服を汚す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Quần áo bẩn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "椅子が倒れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "椅子を倒す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vật dựng đứng đổ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "箱が壊れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "箱を壊す",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hỏng hoặc biến dạng",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_15",
+          "type": "example",
+          "japanese": "風で木の枝が折れました。",
+          "reading": "かぜできのえだがおれました。",
+          "translations": {
+            "vi": "Gió làm cành cây gãy.",
+            "en": "A branch broke in the wind."
+          }
+        },
+        {
+          "id": "n4_4_16",
+          "type": "example",
+          "japanese": "弟が枝を折りました。",
+          "reading": "おとうとがえだをおりました。",
+          "translations": {
+            "vi": "Em trai tôi bẻ gãy cành cây.",
+            "en": "My younger brother broke the branch."
+          }
+        },
+        {
+          "id": "n4_4_17",
+          "type": "example",
+          "japanese": "紙袋が破れて、りんごが落ちました。",
+          "reading": "かみぶくろがやぶれて、りんごがおちました。",
+          "translations": {
+            "vi": "Túi giấy rách làm táo rơi ra.",
+            "en": "The paper bag tore and the apples fell out."
+          }
+        },
+        {
+          "id": "n4_4_18",
+          "type": "example",
+          "japanese": "財布をどこかで落としました。",
+          "reading": "さいふをどこかでおとしました。",
+          "translations": {
+            "vi": "Tôi đánh rơi ví ở đâu đó.",
+            "en": "I dropped my wallet somewhere."
+          }
+        },
+        {
+          "id": "n4_4_19",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "落とす vẫn là tha động từ khi bạn vô tình đánh rơi ví. Chọn theo cách diễn đạt tác động, không theo việc người làm có cố ý hay không.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_20",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đừng đoán cả cặp theo một đuôi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_21",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Thay đổi",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tác động",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách nhớ theo tình huống",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "水が減る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "水を減らす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nước ít đi, bớt nước",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "客が増える",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "席を増やす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Khách tăng nên kê thêm ghế",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "服が乾く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "服を乾かす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Áo khô, hong áo",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "お茶が冷める",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "お茶を冷ます",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trà nguội, làm nguội",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "お湯が沸く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "お湯を沸かす",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nước sôi, đun nước",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "部屋が片付く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "部屋を片付ける",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Phòng gọn, dọn phòng",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_22",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn có thể nhận ra nhiều tha động từ kết thúc bằng す, nhưng không có một phép biến đổi bảo đảm đúng cho mọi cặp. Hãy học nguyên cụm danh từ và trợ từ. Chẳng hạn, 閉める là tha động từ còn 冷める lại là tự động từ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_23",
+          "type": "example",
+          "japanese": "お茶が冷めました。",
+          "reading": "おちゃがさめました。",
+          "translations": {
+            "vi": "Trà đã nguội.",
+            "en": "The tea has cooled down."
+          }
+        },
+        {
+          "id": "n4_4_24",
+          "type": "example",
+          "japanese": "子どものお茶を冷ましました。",
+          "reading": "こどものおちゃをさましました。",
+          "translations": {
+            "vi": "Tôi làm nguội trà cho con.",
+            "en": "I cooled the tea for my child."
+          }
+        },
+        {
+          "id": "n4_4_25",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Khi は che mất dấu hiệu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_26",
+          "type": "example",
+          "japanese": "この窓は閉まりません。",
+          "reading": "このまどはしまりません。",
+          "translations": {
+            "vi": "Cửa sổ này không đóng lại được.",
+            "en": "This window won't close."
+          }
+        },
+        {
+          "id": "n4_4_27",
+          "type": "example",
+          "japanese": "この窓は私が閉めます。",
+          "reading": "このまどはわたしがしめます。",
+          "translations": {
+            "vi": "Cửa sổ này để tôi đóng.",
+            "en": "I'll close this window."
+          }
+        },
+        {
+          "id": "n4_4_28",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử bỏ chủ đề và đặt lại câu. Ở câu đầu ta có 窓が閉まらない. Ở câu sau ta có 私が窓を閉める. Chủ đề は có thể thay cả が lẫn を, nên động từ cuối mới là chìa khóa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_29",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Làm rõ ba câu khác nhau. 閉まりません là cửa không khép. 閉めません là ai đó không đóng. 閉められません ở bài 2 có thể là tôi không thể đóng, chẳng hạn vì không với tới.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_30",
+          "type": "divider"
+        },
+        {
+          "id": "n4_4_31",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "ている • Nhìn dấu vết còn lại",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_32",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dùng thể て của động từ rồi thêm いる hoặc います. Với hành động có tiến trình như 掃除する, ta thường hình dung một người đang làm. Với thay đổi tạo ra mốc mới như 割れる, ta thường hình dung tình trạng sau mốc đó khi vẫn còn quan sát được.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_33",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Động từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Thể て",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tình trạng",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "開く",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開いて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開いている",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "閉まる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "閉まって",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "閉まっている",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "つく",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ついて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ついている",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "消える",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "消えて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "消えている",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "壊れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "壊れて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "壊れている",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "切れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "切れて",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "切れている",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_34",
+          "type": "example",
+          "japanese": "今、窓が開きました。",
+          "reading": "いま、まどがあきました。",
+          "translations": {
+            "vi": "Cửa sổ vừa mở ra.",
+            "en": "The window just opened."
+          }
+        },
+        {
+          "id": "n4_4_35",
+          "type": "example",
+          "japanese": "窓が開いています。",
+          "reading": "まどがあいています。",
+          "translations": {
+            "vi": "Cửa sổ đang mở.",
+            "en": "The window is open."
+          }
+        },
+        {
+          "id": "n4_4_36",
+          "type": "example",
+          "japanese": "今、父が窓を開けています。",
+          "reading": "いま、ちちがまどをあけています。",
+          "translations": {
+            "vi": "Bố tôi đang mở cửa sổ.",
+            "en": "My father is opening the window now."
+          }
+        },
+        {
+          "id": "n4_4_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu một ghi nhận biến cố. Câu hai có thể nói khi cửa đã mở từ lâu. Câu ba tập trung vào người thực hiện. Với từ chỉ thói quen như 毎朝, câu có tha động từ và ています cũng có thể kể cách làm thường ngày như bài 3.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_38",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đến nơi rồi mới phát hiện",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_39",
+          "type": "example",
+          "japanese": "家に帰ったとき、もう電気が消えていました。",
+          "reading": "いえにかえったとき、もうでんきがきえていました。",
+          "translations": {
+            "vi": "Lúc tôi về nhà, đèn đã tắt rồi.",
+            "en": "When I got home the lights were already off."
+          }
+        },
+        {
+          "id": "n4_4_40",
+          "type": "example",
+          "japanese": "さっきまで時計が止まっていましたが、今は動いています。",
+          "reading": "さっきまでとけいがとまっていましたが、いまはうごいています。",
+          "translations": {
+            "vi": "Đồng hồ ngừng chạy cho tới vừa nãy, giờ chạy rồi.",
+            "en": "The clock had stopped until a moment ago, but it's running now."
+          }
+        },
+        {
+          "id": "n4_4_41",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "ていました đặt trạng thái vào thời điểm đã qua. Nó không tự cho biết trạng thái hiện còn hay đã hết. Câu về đồng hồ có thêm 今は動いています để giải quyết điều này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_42",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Có gì chưa xong?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_43",
+          "type": "example",
+          "japanese": "窓はまだ閉まっていません。",
+          "reading": "まどはまだしまっていません。",
+          "translations": {
+            "vi": "Cửa sổ vẫn chưa đóng lại.",
+            "en": "The window isn't closed yet."
+          }
+        },
+        {
+          "id": "n4_4_44",
+          "type": "example",
+          "japanese": "私はまだ窓を閉めていません。",
+          "reading": "わたしはまだまどをしめていません。",
+          "translations": {
+            "vi": "Tôi vẫn chưa đóng cửa sổ.",
+            "en": "I haven't closed the window yet."
+          }
+        },
+        {
+          "id": "n4_4_45",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu đầu mô tả cửa. Người nói câu sau chỉ xác nhận phần việc của mình. Có thể người khác đã đóng cửa rồi. Nếu cần bàn giao, hãy kiểm tra thực tế trước khi suy ra tình trạng từ một lời kể.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_46",
+          "type": "divider"
+        },
+        {
+          "id": "n4_4_47",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "てしまう • Xong hẳn hay trót làm?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_48",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ghép động từ thể て hoặc で với しまう. Toàn cụm chia thời ở しまう. Hai sắc thái thường gặp là đi đến điểm kết thúc và một kết quả ngoài mong muốn. Có câu chứa cả hai.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_49",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Dạng gốc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dạng ghép",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Lịch sự quá khứ",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "割る",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "割ってしまう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "割ってしまいました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "忘れる",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忘れてしまう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忘れてしまいました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "読む",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読んでしまう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "読んでしまいました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "掃除する",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "掃除してしまう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "掃除してしまいました",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_50",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Muốn giải quyết cho xong",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_51",
+          "type": "example",
+          "japanese": "出かける前に、洗い物を全部してしまいます。",
+          "reading": "でかけるまえに、あらいものをぜんぶしてしまいます。",
+          "translations": {
+            "vi": "Trước khi ra ngoài tôi sẽ rửa hết bát đĩa.",
+            "en": "I'll finish all the washing up before I go out."
+          }
+        },
+        {
+          "id": "n4_4_52",
+          "type": "example",
+          "japanese": "今日の仕事は今日中に終えてしまいましょう。",
+          "reading": "きょうのしごとはきょうじゅうにおえてしまいましょう。",
+          "translations": {
+            "vi": "Việc hôm nay mình làm xong trong hôm nay nhé.",
+            "en": "Let's finish today's work before the day is over."
+          }
+        },
+        {
+          "id": "n4_4_53",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "全部 và 今日中に làm nổi bật giới hạn của việc. Không cần thêm “lỡ” trong lời rủ hoàn thành công việc đúng hạn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_54",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Không mong lại thành ra thế",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_55",
+          "type": "example",
+          "japanese": "すみません。お皿を一枚割ってしまいました。",
+          "reading": "すみません。おさらをいちまいわってしまいました。",
+          "translations": {
+            "vi": "Xin lỗi, tôi lỡ làm vỡ một chiếc đĩa.",
+            "en": "I'm sorry. I accidentally broke a plate."
+          }
+        },
+        {
+          "id": "n4_4_56",
+          "type": "example",
+          "japanese": "電車の中に傘を忘れてしまったんです。",
+          "reading": "でんしゃのなかにかさをわすれてしまったんです。",
+          "translations": {
+            "vi": "Chuyện là tôi để quên ô trên tàu mất rồi.",
+            "en": "I left my umbrella on the train, you see."
+          }
+        },
+        {
+          "id": "n4_4_57",
+          "type": "example",
+          "japanese": "楽しみにしていたケーキを弟が全部食べてしまいました。",
+          "reading": "たのしみにしていたケーキをおとうとがぜんぶたべてしまいました。",
+          "translations": {
+            "vi": "Em trai ăn hết mất chiếc bánh tôi đang mong được ăn.",
+            "en": "My little brother ate up the cake I'd been looking forward to."
+          }
+        },
+        {
+          "id": "n4_4_58",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu bánh ngọt cho thấy người tiếc không nhất thiết là người làm. Khi xin lỗi, bản thân てしまいました chỉ cho biết thái độ. Hãy nói lời xin lỗi và hướng xử lý riêng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_59",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Nghe dạng rút gọn trong gia đình",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_60",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Đầy đủ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Thân mật",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Chú ý",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "落としてしまった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "落としちゃった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "てしまう → ちゃう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "飲んでしまった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "飲んじゃった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "でしまう → じゃう",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "壊れてしまう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "壊れちゃう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tự động từ cũng dùng được",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_61",
+          "type": "example",
+          "japanese": "あ、ジュースをこぼしちゃった。",
+          "reading": "あ、ジュースをこぼしちゃった。",
+          "translations": {
+            "vi": "Ôi, tớ làm đổ nước trái cây mất rồi.",
+            "en": "Oh, I spilled my juice."
+          }
+        },
+        {
+          "id": "n4_4_62",
+          "type": "example",
+          "japanese": "その本、もう読んじゃったの？",
+          "reading": "そのほん、もうよんじゃったの？",
+          "translations": {
+            "vi": "Cậu đọc xong cuốn ấy rồi à?",
+            "en": "Have you already finished that book?"
+          }
+        },
+        {
+          "id": "n4_4_63",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "Với 飲んで, giữ ん rồi đổi でしまった thành じゃった. Tránh 飲んちゃった. Khi nói với quản lý về tài sản hỏng, dùng dạng đầy đủ và lời lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_64",
+          "type": "divider"
+        },
+        {
+          "id": "n4_4_65",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Gọi xuống phòng quản lý",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_66",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người thuê mở lời trước. Nhân viên hỏi để tách sự cố ở khóa khỏi sự cố ở ray cửa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_67",
+          "type": "example",
+          "japanese": "三〇二号室のリンです。ベランダのドアが閉まらないんですが。",
+          "reading": "さんまるにごうしつのリンです。ベランダのドアがしまらないんですが。",
+          "translations": {
+            "vi": "Tôi là Linh ở phòng 302. Cửa ban công không đóng lại được ạ.",
+            "en": "This is Linh in room 302. The balcony door won't close."
+          }
+        },
+        {
+          "id": "n4_4_68",
+          "type": "example",
+          "japanese": "鍵がかからないということですか。",
+          "reading": "かぎがかからないということですか。",
+          "translations": {
+            "vi": "Ý chị là không khóa được phải không?",
+            "en": "Do you mean it won't lock?"
+          }
+        },
+        {
+          "id": "n4_4_69",
+          "type": "example",
+          "japanese": "いいえ。途中で止まってしまうんです。",
+          "reading": "いいえ。とちゅうでとまってしまうんです。",
+          "translations": {
+            "vi": "Không ạ. Nó cứ dừng giữa chừng.",
+            "en": "No. It gets stuck halfway."
+          }
+        },
+        {
+          "id": "n4_4_70",
+          "type": "example",
+          "japanese": "レールに何か落ちていますか。",
+          "reading": "レールになにかおちていますか。",
+          "translations": {
+            "vi": "Trên ray có vật gì rơi vào không?",
+            "en": "Is there anything lying on the track?"
+          }
+        },
+        {
+          "id": "n4_4_71",
+          "type": "example",
+          "japanese": "何も見えません。見に来ていただけませんか。",
+          "reading": "なにもみえません。みにきていただけませんか。",
+          "translations": {
+            "vi": "Tôi không thấy gì. Anh qua xem giúp được không ạ?",
+            "en": "I can't see anything. Could you come and take a look?"
+          }
+        },
+        {
+          "id": "n4_4_72",
+          "type": "example",
+          "japanese": "はい。十分ほどで伺います。",
+          "reading": "はい。じゅっぷんほどでうかがいます。",
+          "translations": {
+            "vi": "Vâng. Khoảng mười phút nữa tôi qua.",
+            "en": "Yes. I'll be there in about ten minutes."
+          }
+        },
+        {
+          "id": "n4_4_73",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "伺います ở đây là cách khiêm nhường nói mình sẽ đến chỗ người nghe. Khi thuật lại cho bạn cùng nhà, nói 管理人さんが来ます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_74",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Chiếc cốc xanh",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai người bạn cùng nhà nói chuyện. Lúc đầu chỉ quan sát được hậu quả, sau đó mới biết nguyên nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_76",
+          "type": "example",
+          "japanese": "床に何か落ちてるよ。",
+          "reading": "ゆかになにかおちてるよ。",
+          "translations": {
+            "vi": "Có gì rơi dưới sàn kìa.",
+            "en": "There's something on the floor."
+          }
+        },
+        {
+          "id": "n4_4_77",
+          "type": "example",
+          "japanese": "あっ、青いコップの破片だ。",
+          "reading": "あっ、あおいコップのはへんだ。",
+          "translations": {
+            "vi": "Ôi, mảnh cốc xanh đấy.",
+            "en": "Oh, it's a piece of the blue glass."
+          }
+        },
+        {
+          "id": "n4_4_78",
+          "type": "example",
+          "japanese": "あのコップ、割れたの？",
+          "reading": "あのコップ、われたの？",
+          "translations": {
+            "vi": "Cái cốc đó vỡ rồi à?",
+            "en": "Did that glass break?"
+          }
+        },
+        {
+          "id": "n4_4_79",
+          "type": "example",
+          "japanese": "うん、洗っているときに手が滑って、落としちゃった。ごめん。",
+          "reading": "うん、あらっているときにてがすべって、おとしちゃった。ごめん。",
+          "translations": {
+            "vi": "Ừ, lúc rửa tớ trượt tay làm rơi mất. Xin lỗi nhé.",
+            "en": "Yes, it slipped out of my hand while I was washing it. Sorry."
+          }
+        },
+        {
+          "id": "n4_4_80",
+          "type": "example",
+          "japanese": "けがはない？",
+          "reading": "けがはない？",
+          "translations": {
+            "vi": "Cậu có bị thương không?",
+            "en": "Are you hurt?"
+          }
+        },
+        {
+          "id": "n4_4_81",
+          "type": "example",
+          "japanese": "大丈夫。ここももう一度掃除するね。",
+          "reading": "だいじょうぶ。ここももういちどそうじするね。",
+          "translations": {
+            "vi": "Không sao. Tớ dọn lại cả chỗ này nữa nhé.",
+            "en": "I'm fine. I'll clean this spot again too."
+          }
+        },
+        {
+          "id": "n4_4_82",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 3 • Trước khi ra khỏi nhà",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_83",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai chị em chia việc. Chú ý しまう trong lời đề nghị.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_84",
+          "type": "example",
+          "japanese": "そろそろ出かけようか。",
+          "reading": "そろそろでかけようか。",
+          "translations": {
+            "vi": "Sắp đến lúc đi rồi nhỉ?",
+            "en": "Shall we get going soon?"
+          }
+        },
+        {
+          "id": "n4_4_85",
+          "type": "example",
+          "japanese": "ちょっと待って。洗濯物を畳んでしまいたいんだ。",
+          "reading": "ちょっとまって。せんたくものをたたんでしまいたいんだ。",
+          "translations": {
+            "vi": "Đợi chút. Chị muốn gấp cho xong chỗ đồ giặt.",
+            "en": "Wait a moment. I want to finish folding the laundry."
+          }
+        },
+        {
+          "id": "n4_4_86",
+          "type": "example",
+          "japanese": "じゃ、私が窓を閉めるね。",
+          "reading": "じゃ、わたしがまどをしめるね。",
+          "translations": {
+            "vi": "Vậy em đóng cửa sổ nhé.",
+            "en": "Then I'll close the windows."
+          }
+        },
+        {
+          "id": "n4_4_87",
+          "type": "example",
+          "japanese": "台所の電気は消えてる？",
+          "reading": "だいどころのでんきはきえてる？",
+          "translations": {
+            "vi": "Đèn bếp tắt chưa?",
+            "en": "Is the kitchen light off?"
+          }
+        },
+        {
+          "id": "n4_4_88",
+          "type": "example",
+          "japanese": "まだついてる。今消すよ。",
+          "reading": "まだついてる。いまけすよ。",
+          "translations": {
+            "vi": "Vẫn sáng. Em tắt ngay.",
+            "en": "It's still on. I'll turn it off now."
+          }
+        },
+        {
+          "id": "n4_4_89",
+          "type": "example",
+          "japanese": "ありがとう。こっちも終わったよ。",
+          "reading": "ありがとう。こっちもおわったよ。",
+          "translations": {
+            "vi": "Cảm ơn. Bên chị cũng xong rồi.",
+            "en": "Thanks. I'm finished here too."
+          }
+        },
+        {
+          "id": "n4_4_90",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 1 • Ghi chú khi bàn giao chìa khóa",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_91",
+          "type": "example",
+          "japanese": "午前九時に部屋を見ました。窓は全部閉まっていましたが、台所の電気がついていました。私が消しました。机の上にあった鍵は一番上の引き出しに戻しました。床の傷は先月の写真にも写っています。",
+          "reading": "ごぜんくじにへやをみました。まどはぜんぶしまっていましたが、だいどころのでんきがついていました。わたしがけしました。つくえのうえにあったかぎはいちばんうえのひきだしにもどしました。ゆかのきずはせんげつのしゃしんにもうつっています。",
+          "translations": {
+            "vi": "Tôi kiểm tra phòng lúc chín giờ sáng. Mọi cửa sổ đều đóng nhưng đèn bếp sáng. Tôi đã tắt. Tôi cất lại chìa khóa trên bàn vào ngăn kéo trên cùng. Vết xước trên sàn cũng có trong ảnh tháng trước.",
+            "en": "I checked the room at nine in the morning. All the windows were closed, but the kitchen light was on. I switched it off. I put the key from the desk back in the top drawer. The floor scratch also appears in last month's photo."
+          }
+        },
+        {
+          "id": "n4_4_92",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Kẻ hai cột “khi đến” và “sau khi làm”. Xem câu nào thật sự nêu người hành động. Đừng gán cho người kiểm tra việc họ chỉ nhìn thấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_93",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 2 • Tin nhắn hẹn thợ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_94",
+          "type": "example",
+          "japanese": "網戸の修理は金曜日の午後です。二時から四時の間に係の者が伺います。作業には三十分ほどかかります。木曜日までにベランダの荷物を部屋に入れてください。留守の場合は、水曜日の五時までに管理人にご連絡ください。",
+          "reading": "あみどのしゅうりはきんようびのごごです。にじからよじのあいだにかかりのものがうかがいます。さぎょうにはさんじゅっぷんほどかかります。もくようびまでにベランダのにもつをへやにいれてください。るすのばあいは、すいようびのごじまでにかんりにんにごれんらくください。",
+          "translations": {
+            "vi": "Cửa lưới được sửa chiều thứ sáu. Nhân viên sẽ đến trong khoảng hai đến bốn giờ. Công việc mất khoảng ba mươi phút. Xin chuyển đồ ngoài ban công vào phòng chậm nhất thứ năm. Nếu vắng nhà, xin báo người quản lý chậm nhất năm giờ thứ tư.",
+            "en": "The screen door will be repaired on Friday afternoon. A worker will arrive between two and four. The job takes about thirty minutes. Please move your belongings from the balcony into your room by Thursday. If you'll be out, contact the caretaker by five on Wednesday."
+          }
+        },
+        {
+          "id": "n4_4_95",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "間に chỉ khoảng có thể đến. までに đặt hạn cuối cho một hành động. ほど cho biết con số là ước lượng. Ba dấu hiệu này trả lời ba câu hỏi khác nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_96",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Luyện tập • Mô tả trước khi kết luận",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_97",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền trợ từ vào ドア（　）開きました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_98",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "が. Cửa mở ra, không nêu người mở. Đọc あきました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_99",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi sang câu người quản lý mở cửa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_100",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "管理人さんがドアを開けました。Người mở đi với が, cửa đi với を và động từ là あけました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_101",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đọc 窓が開いています rồi dịch.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_102",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "まどがあいています。Cửa sổ đang mở. Không cần thêm một người đang mở vào bản dịch.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_103",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Cửa sổ không đóng lại được” khi ray kẹt.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_104",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "窓が閉まりません。Tập trung vào cửa không khép. 閉めません chỉ việc ai đó không đóng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_105",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn muốn nói mình không với tới để đóng. Dùng thể khả năng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_106",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "手が届かないので、窓を閉められません。Chủ thể không thực hiện được thao tác, nên chia 閉める như động từ nhóm II.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn 割れる hay 破れる cho một chiếc đĩa sứ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_108",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "皿が割れました。Đồ cứng nứt vỡ. 紙が破れました dùng cho giấy rách.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_109",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Kể “Tôi vô ý xé rách túi giấy”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_110",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "紙袋を破ってしまいました。Dù không cố ý vẫn dùng tha động từ vì người kể nêu mình làm rách.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_111",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Cành cây đã gãy vì gió”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "風で枝が折れました。で nêu tác nhân tự nhiên như nguyên nhân. Không cần suy đoán ai bẻ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Tự động từ nào hợp với 机の上のコップが… khi nước đổ ra nhưng cốc không vỡ?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_114",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "倒れました。Cốc bị đổ. 割れました sẽ thêm thông tin vỡ không có trong đề.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_115",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nêu hai cách hiểu 電気が消えました và 電気を消しました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_116",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Câu đầu là đèn tắt, câu sau có người tắt đèn. 消える chia 消えた, 消す chia 消した.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_117",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 机を動かした sang câu chỉ tả chiếc bàn đã dịch chuyển.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_118",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "机が動いた。Không còn chỉ định người dịch chuyển. 動く chia quá khứ thành 動いた.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_119",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết cặp câu với nước sôi và người đun nước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_120",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "お湯が沸きました。私がお湯を沸かしました。So sánh き và かし ngay trước ました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_121",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa スープを冷めてください.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_122",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "スープを冷ましてください。Yêu cầu làm cho nguội cần 冷ます. Nếu chỉ chờ, dùng 冷めるまで待ちます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_123",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn kanji cho ドアがなおりました và 傷がなおりました.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_124",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "ドアが直りました。傷が治りました。Đồ vận hành lại dùng 直, vết thương lành dùng 治.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_125",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 床が汚れた thành lời báo tình trạng hiện thấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_126",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "床が汚れています。汚れた cho biết đã bẩn đi, còn ています cho người nghe hình dung sàn hiện bẩn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_127",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Khi về đến nơi bạn thấy khóa đã tuột. Dùng ていました với 外れる.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_128",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "帰ったとき、鍵が外れていました。Trạng thái được quan sát vào lúc về, không nêu lúc khóa tuột.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_129",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Tôi chưa tắt đèn” rồi nói xem có chắc đèn đang sáng không.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_130",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "まだ電気を消していません。Chưa chắc đèn sáng vì người khác có thể đã tắt. Muốn xác nhận hãy hỏi 電気はついていますか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_131",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Ghép 忘れる và しまう vào lời xin lỗi lịch sự ở quá khứ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_132",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "すみません、忘れてしまいました。忘れる thuộc nhóm II, dạng て là 忘れて.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_133",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 飲んでしまいました và 買ってしまいました sang lời kể thân mật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_134",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "飲んじゃった、買っちゃった。Phân biệt でしまう và てしまう, giữ âm ngắt của 買って.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_135",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết “Làm xong việc nhà trong sáng nay thôi nào”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_136",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "午前中に家事を全部してしまいましょう。全部 và hạn thời gian khiến しまう có nghĩa làm cho xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_137",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn bỏ quên điện thoại trên xe. Nhờ nhân viên kiểm tra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_138",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "バスにスマホを忘れてしまったんですが、調べていただけませんか。Đặt lời giải thích trước lời nhờ như bài 1.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_139",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nêu hai cách dịch 全部食べてしまいました tùy hoàn cảnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_140",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dọn bữa xong có thể nói “Tôi ăn hết rồi”. Nếu phần ăn dành cho em, “Tôi trót ăn hết mất rồi”. Hãy tìm thái độ từ lời trước đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_141",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Hội thoại 1, có thể kết luận hỏng khóa không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_142",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chưa thể. Linh phủ nhận cách hiểu đó bằng いいえ và cho biết cửa dừng giữa chừng. Nguyên nhân vẫn chưa xác định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_143",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nếu Linh gọi lúc 10 giờ 20, dự kiến lúc nào nhân viên đến?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_144",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Khoảng 10 giờ 30. 十分ほどで chỉ thời gian ước chừng từ lúc nói.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_145",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "25. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Hội thoại 2, tìm một câu chỉ sự việc và một câu nêu hành động của người làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_146",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "割れたの？ hỏi cốc vỡ à. 落としちゃった nhận mình làm rơi. Hai câu kể hai mặt của sự cố.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_147",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "26. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Hội thoại 3, ai sẽ tắt đèn? Có chắc đã tắt ở cuối đoạn không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_148",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Người em nói 今消すよ, sẽ tắt ngay. Không có câu xác nhận sau khi tắt. Lời 終わったよ là của chị đang gấp đồ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_149",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "27. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bài đọc 1, liệt kê hai trạng thái ban đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_150",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "窓が全部閉まっていた và 台所の電気がついていた. Đặt cả hai ở quá khứ vì thời điểm kiểm tra là chín giờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_151",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "28. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sau khi kiểm tra thì tìm chìa khóa ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_152",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "一番上の引き出しの中です。机の上にあった mô tả vị trí cũ, còn 戻しました cho biết hành động sau đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_153",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "29. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Có bằng chứng vết xước xuất hiện sáng nay không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_154",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. 先月の写真にも cho biết ảnh tháng trước cũng thấy vết xước. Không đủ dữ kiện để quy trách nhiệm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_155",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "30. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bài đọc 2, xếp ba việc theo hạn nếu thứ sáu bạn vắng nhà.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_156",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Báo quản lý chậm nhất năm giờ thứ tư, chuyển đồ vào nhà chậm nhất thứ năm, hẹn sửa vào chiều thứ sáu. Cần xác nhận lịch mới nếu không thể tiếp thợ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_157",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "31. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nếu thợ đến 15 giờ 50 thì 16 giờ có chắc xong không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_158",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. Làm khoảng 30 phút nên dự kiến xong lúc 16 giờ 20. 16 giờ là cuối khoảng đến, không phải hạn hoàn thành.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_159",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "32. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Báo bằng tiếng Nhật rằng bạn không có nhà chiều thứ sáu, xin đổi ngày.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_160",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "金曜日の午後は留守なんですが、別の日に変えていただけませんか。Dùng なんですが vì 留守 là danh từ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_161",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "33. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết tin nhắn ba ý về một sự cố bạn chưa biết nguyên nhân.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_162",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "台所の床がぬれています。原因はまだ分かりません。見に来ていただけませんか。Mô tả sự thật, giới hạn hiểu biết rồi đề nghị hành động. Nếu biết nước đang rò, có thể thêm 水が漏れています。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_163",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Trước khi gọi quản lý",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_4_164",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tôi phân biệt được điều đã xảy ra với trạng thái còn thấy không?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi chọn được giữa 閉まらない và 閉められない chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi có thể đổi ちゃった thành lời xin lỗi lịch sự không?",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_4_165",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Quan sát phòng và nói ba trạng thái với ています. Chọn một việc bạn biết có người cố ý làm trước. Bài sau sẽ cho bạn cách diễn đạt dấu vết của sự chuẩn bị đó.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

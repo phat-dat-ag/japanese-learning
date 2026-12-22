@@ -1,0 +1,1441 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 21,
+    "title": "Nêu ý kiến và chuyển lời qua điện thoại",
+    "description": "Khi nghe điện thoại rồi nhắn lại cho người khác, bạn cần phân biệt điều mình nghĩ với điều người gọi thực sự đã nói. Bạn dùng と思います để nêu nhận định, đặt câu hỏi mở để nghe ý kiến và dùng と言いました để thuật lại lời nói. Các tình huống chuyển lời giúp bạn chọn giữa trích nguyên văn và kể lại nội dung, giữ đúng ý phủ định và dùng でしょう để xác nhận thông tin còn chưa chắc chắn.",
+    "displayOrder": 21,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l21_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Ai nói gì, ai nghĩ gì?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn sẽ chuyển một lời nhắn mà không biến suy đoán thành sự thật, hỏi lại giờ họp và nêu ý kiến khi không hoàn toàn đồng ý. Khi nghe điện thoại, hãy ghi người nói, thời gian và việc cần làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn bài 20 • Đổi 行きません thành 行かない, 便利です thành 便利だ, 雨でした thành 雨だった. Thể thường này vẫn cần trong lời nói lịch sự khi nằm trước と.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nêu suy nghĩ bằng と思います",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đặt nội dung nhận xét ở thể thường, thêm と rồi dùng 思います. と đánh dấu điểm kết thúc nội dung được nghĩ đến. Mức lịch sự của cả câu nằm ở 思います.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_6",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Loại vị ngữ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nhận xét độc lập",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ý kiến lịch sự",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Động từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "間に合う",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "間に合うと思います",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "高い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "高いと思います",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "便利だ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "便利だと思います",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みだ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みだと思います",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l21_7",
+          "type": "example",
+          "japanese": "この店は少し高いと思います。",
+          "reading": "このみせはすこしたかいとおもいます。",
+          "translations": {
+            "vi": "Tôi thấy quán này hơi đắt.",
+            "en": "I think this place is a little expensive."
+          }
+        },
+        {
+          "id": "l21_8",
+          "type": "example",
+          "japanese": "駅の近くのほうが便利だと思います。",
+          "reading": "えきのちかくのほうがべんりだとおもいます。",
+          "translations": {
+            "vi": "Tôi nghĩ ở gần ga tiện hơn.",
+            "en": "I think somewhere near the station would be more convenient."
+          }
+        },
+        {
+          "id": "l21_9",
+          "type": "example",
+          "japanese": "明日は雨だと思います。",
+          "reading": "あしたはあめだとおもいます。",
+          "translations": {
+            "vi": "Tôi nghĩ mai trời mưa.",
+            "en": "I think it’ll rain tomorrow."
+          }
+        },
+        {
+          "id": "l21_10",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Khi nhắn riêng có thể hỏi 明日、休み？ Nhưng để đưa nội dung khẳng định vào câu nhận xét, dùng 明日は休みだと思います. Đừng thêm だ vào 高い hoặc 来る.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_11",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Phủ định và mốc thời gian",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_12",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ý muốn nói",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Câu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Trọng tâm",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Tôi nghĩ sẽ không đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ないと思います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Phủ định hành động",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tôi không cho là sẽ đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来るとは思いません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Phủ định nhận định",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Lúc đó tôi tưởng sẽ đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "来ると思いました",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Ý nghĩ trong quá khứ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Giờ tôi nghĩ đã đến",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "もう来たと思います",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hành động đã xảy ra",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l21_13",
+          "type": "example",
+          "japanese": "今日は残業しなくてもいいと思います。",
+          "reading": "きょうはざんぎょうしなくてもいいとおもいます。",
+          "translations": {
+            "vi": "Tôi nghĩ hôm nay không cần tăng ca.",
+            "en": "I think we can skip overtime today."
+          }
+        },
+        {
+          "id": "l21_14",
+          "type": "example",
+          "japanese": "昨日の説明は分かりやすかったと思います。",
+          "reading": "きのうのせつめいはわかりやすかったとおもいます。",
+          "translations": {
+            "vi": "Tôi thấy phần giải thích hôm qua dễ hiểu.",
+            "en": "I thought yesterday’s explanation was easy to follow."
+          }
+        },
+        {
+          "id": "l21_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "分かりやすい là dễ hiểu, ghép gốc bỏ ます với やすい. Từ này chia như tính từ い. Tiếng Việt hay dùng “tôi nghĩ là không”, hãy xác định chính xác điều bạn đang phủ định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_16",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hỏi ý kiến mà không dẫn dắt",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_17",
+          "type": "example",
+          "japanese": "日本語のクラスについてどう思いますか。",
+          "reading": "にほんごのクラスについてどうおもいますか。",
+          "translations": {
+            "vi": "Bạn nghĩ sao về lớp tiếng Nhật?",
+            "en": "What do you think of the Japanese class?"
+          }
+        },
+        {
+          "id": "l21_18",
+          "type": "example",
+          "japanese": "会話の時間がもっと必要だと思います。",
+          "reading": "かいわのじかんがもっとひつようだとおもいます。",
+          "translations": {
+            "vi": "Tôi nghĩ cần thêm thời gian hội thoại.",
+            "en": "I think we need more time for conversation."
+          }
+        },
+        {
+          "id": "l21_19",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "について khoanh chủ đề. Trong どう思いますか, どう đã hỏi nội dung nên không thêm と ngay sau どう. Muốn đồng tình ngắn gọn, nói 私もそう思います.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_20",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Trích lời trực tiếp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ghi đúng nguyên văn trong 「 」 rồi thêm と言いました. Có thể giữ です／ます vì đó là lời gốc. Khi nói, dừng nhẹ ở ranh giới lời trích.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_22",
+          "type": "example",
+          "japanese": "田中さんは「今日は休みます」と言いました。",
+          "reading": "たなかさんは「きょうはやすみます」といいました。",
+          "translations": {
+            "vi": "Anh Tanaka nói “Hôm nay tôi xin nghỉ”.",
+            "en": "Tanaka said, “I’m taking today off.”"
+          }
+        },
+        {
+          "id": "l21_23",
+          "type": "example",
+          "japanese": "先生は「辞書を持ってきてください」と言いました。",
+          "reading": "せんせいは「じしょをもってきてください」といいました。",
+          "translations": {
+            "vi": "Cô giáo nói “Các em hãy mang từ điển đến”.",
+            "en": "The teacher said, “Please bring a dictionary.”"
+          }
+        },
+        {
+          "id": "l21_24",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nếu cần chuyển nguyên một yêu cầu, cách trích trực tiếp giúp giữ đúng người phải làm và mức lịch sự. Đừng tự ý đổi lời nhờ thành lời hứa của người nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_25",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Thuật lại nội dung",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_26",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dùng thể thường + と言いました để thuật lại một phát biểu. Phân biệt người đưa tin ở trước は với người thực hiện hành động trong phần được trích. Khi đổi ngày hoặc nơi kể, cập nhật 昨日, 今日, 明日 và ここ cho đúng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_27",
+          "type": "example",
+          "japanese": "田中さんは今日は休むと言いました。",
+          "reading": "たなかさんはきょうはやすむといいました。",
+          "translations": {
+            "vi": "Anh Tanaka nói hôm nay anh ấy nghỉ.",
+            "en": "Tanaka said he was taking today off."
+          }
+        },
+        {
+          "id": "l21_28",
+          "type": "example",
+          "japanese": "昨日、兄は今日の午後に来ると言っていました。",
+          "reading": "きのう、あにはきょうのごごにくるといっていました。",
+          "translations": {
+            "vi": "Hôm qua anh tôi có nói chiều nay anh ấy sẽ đến.",
+            "en": "My brother said yesterday that he’d come this afternoon."
+          }
+        },
+        {
+          "id": "l21_29",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Lời gốc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Thuật lại trong cùng ngày",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "行きません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "行かないと言いました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "忙しかったです",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "忙しかったと言いました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "元気です",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "元気だと言いました",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "会議は中止です",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "会議は中止だと言いました",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l21_30",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "言いました ghi nhận lần phát ngôn. 言っていました rất thường gặp khi nhắc lại thông tin đã nghe trước đó. Chọn 来る hay 来た dựa vào hành động đến đã xảy ra chưa tại lúc phát ngôn, không tự động lùi thì như một số cách kể trong tiếng Anh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_31",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nhờ chuyển lời",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_32",
+          "type": "example",
+          "japanese": "佐藤さんに、会議は三時からだと伝えてください。",
+          "reading": "さとうさんに、かいぎはさんじからだとつたえてください。",
+          "translations": {
+            "vi": "Xin nhắn anh Sato là cuộc họp bắt đầu lúc ba giờ.",
+            "en": "Please tell Sato that the meeting starts at three."
+          }
+        },
+        {
+          "id": "l21_33",
+          "type": "example",
+          "japanese": "「駅に着いたら電話してください」と伝えてもらえますか。",
+          "reading": "「えきについたらでんわしてください」とつたえてもらえますか。",
+          "translations": {
+            "vi": "Anh nhắn giúp “Đến ga thì gọi điện nhé” được không ạ?",
+            "en": "Could you pass on the message “Please call when you get to the station”?"
+          }
+        },
+        {
+          "id": "l21_34",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "に đánh dấu người cần nhận lời nhắn, と đánh dấu nội dung. たら trong lời nhắn là khi đã tới, sẽ học kỹ ở bài 25. Khi ghi lời nhắn công việc, luôn đọc lại số, tên và giờ trước khi cúp máy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_35",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "でしょう và が",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_36",
+          "type": "example",
+          "japanese": "明日は晴れるでしょう。",
+          "reading": "あしたははれるでしょう。",
+          "translations": {
+            "vi": "Ngày mai có lẽ trời sẽ nắng.",
+            "en": "It’ll probably be sunny tomorrow."
+          }
+        },
+        {
+          "id": "l21_37",
+          "type": "example",
+          "japanese": "会議は三時からでしょう？",
+          "reading": "かいぎはさんじからでしょう？",
+          "translations": {
+            "vi": "Cuộc họp từ ba giờ, phải không nhỉ?",
+            "en": "The meeting starts at three, right?"
+          }
+        },
+        {
+          "id": "l21_38",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dự báo thường kết bằng giọng hạ. Hỏi xác nhận có thể lên giọng và ngầm chờ người kia đồng ý. Nếu chưa có căn cứ, hỏi trung lập 何時からですか. Trước でしょう bỏ だ của danh từ và tính từ な hiện tại khẳng định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_39",
+          "type": "example",
+          "japanese": "いい案だと思いますが、少し時間がかかります。",
+          "reading": "いいあんだとおもいますが、すこしじかんがかかります。",
+          "translations": {
+            "vi": "Tôi thấy ý này hay nhưng sẽ hơi mất thời gian.",
+            "en": "I think it’s a good idea, but it’ll take a little time."
+          }
+        },
+        {
+          "id": "l21_40",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "が sau 思います nối hai vế, thường mềm hơn lời phủ định thẳng. が sau 時間 lại đánh dấu thành phần của かかる. Trong điện thoại, もしもし、リンですが mở lời và chờ phản hồi, không nhất thiết có ý đối lập.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_41",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Ghi lời nhắn khi đồng nghiệp đi vắng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_42",
+          "type": "example",
+          "japanese": "もしもし、青木ですが、リンさんはいますか。",
+          "reading": "もしもし、あおきですが、リンさんはいますか。",
+          "translations": {
+            "vi": "A lô, tôi là Aoki. Linh có ở đó không ạ?",
+            "en": "Hello, this is Aoki. Is Linh there?"
+          }
+        },
+        {
+          "id": "l21_43",
+          "type": "example",
+          "japanese": "今、席を外しています。伝言をお聞きしましょうか。",
+          "reading": "いま、せきをはずしています。でんごんをおききしましょうか。",
+          "translations": {
+            "vi": "Hiện bạn ấy không có ở bàn. Tôi nhận lời nhắn giúp nhé?",
+            "en": "She’s away from her desk. Can I take a message?"
+          }
+        },
+        {
+          "id": "l21_44",
+          "type": "example",
+          "japanese": "はい。明日の打ち合わせは二時ではなく、二時半からだと伝えてください。",
+          "reading": "はい。あしたのうちあわせはにじではなく、にじはんからだとつたえてください。",
+          "translations": {
+            "vi": "Vâng. Nhờ báo buổi trao đổi ngày mai bắt đầu lúc hai rưỡi thay vì hai giờ.",
+            "en": "Yes. Please tell her tomorrow’s meeting starts at two thirty instead of two."
+          }
+        },
+        {
+          "id": "l21_45",
+          "type": "example",
+          "japanese": "明日の午後二時半ですね。場所も変わりましたか。",
+          "reading": "あしたのごごにじはんですね。ばしょもかわりましたか。",
+          "translations": {
+            "vi": "Hai rưỡi chiều mai ạ. Địa điểm cũng đổi phải không ạ?",
+            "en": "Two thirty tomorrow afternoon. Has the location changed too?"
+          }
+        },
+        {
+          "id": "l21_46",
+          "type": "example",
+          "japanese": "いいえ、いつもの会議室です。",
+          "reading": "いいえ、いつものかいぎしつです。",
+          "translations": {
+            "vi": "Không, vẫn phòng họp thường dùng.",
+            "en": "No, it’s in the usual meeting room."
+          }
+        },
+        {
+          "id": "l21_47",
+          "type": "example",
+          "japanese": "分かりました。リンさんに伝えます。",
+          "reading": "わかりました。リンさんにつたえます。",
+          "translations": {
+            "vi": "Tôi hiểu rồi. Tôi sẽ báo cho Linh.",
+            "en": "Understood. I’ll pass that on to Linh."
+          }
+        },
+        {
+          "id": "l21_48",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bổ sung • 席を外す là tạm rời chỗ, không khẳng định người ấy nghỉ cả ngày. お聞きしましょうか là cách khiêm nhường để đề nghị nhận lời nhắn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_49",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Đâu là điều chắc chắn?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_50",
+          "type": "example",
+          "japanese": "リンさん、青木さんから電話がありましたよ。",
+          "reading": "リンさん、あおきさんからでんわがありましたよ。",
+          "translations": {
+            "vi": "Linh ơi, anh Aoki vừa gọi đấy.",
+            "en": "Linh, Aoki called for you."
+          }
+        },
+        {
+          "id": "l21_51",
+          "type": "example",
+          "japanese": "明日の打ち合わせのことですか。中止でしょうか。",
+          "reading": "あしたのうちあわせのことですか。ちゅうしでしょうか。",
+          "translations": {
+            "vi": "Về buổi trao đổi ngày mai ạ? Có lẽ bị hủy sao?",
+            "en": "Was it about tomorrow’s meeting? Could it be canceled?"
+          }
+        },
+        {
+          "id": "l21_52",
+          "type": "example",
+          "japanese": "いいえ、二時半からだと言っていました。場所は同じです。",
+          "reading": "いいえ、にじはんからだといっていました。ばしょはおなじです。",
+          "translations": {
+            "vi": "Không, anh ấy nói bắt đầu lúc hai rưỡi. Địa điểm vẫn như cũ.",
+            "en": "No, he said it starts at two thirty. Same place."
+          }
+        },
+        {
+          "id": "l21_53",
+          "type": "example",
+          "japanese": "そうですか。じゃ、三時には終わりますか。",
+          "reading": "そうですか。じゃ、さんじにはおわりますか。",
+          "translations": {
+            "vi": "Vậy à. Thế đến ba giờ có xong không?",
+            "en": "I see. Will it be over by three?"
+          }
+        },
+        {
+          "id": "l21_54",
+          "type": "example",
+          "japanese": "三時は難しいと思います。終わる時間は聞いていません。",
+          "reading": "さんじはむずかしいとおもいます。おわるじかんはきいていません。",
+          "translations": {
+            "vi": "Tôi nghĩ ba giờ thì khó. Tôi chưa nghe nói giờ kết thúc.",
+            "en": "I think three would be difficult. I wasn’t told the end time."
+          }
+        },
+        {
+          "id": "l21_55",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu cuối tách một dự đoán khỏi điều chưa biết. Không viết “Aoki nói cuộc họp kéo dài hơn ba mươi phút” vì người gọi không nói điều đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_56",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc phiếu nhắn • Giao tài liệu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_57",
+          "type": "example",
+          "japanese": "六月八日、午前十時。リンさんへ。山田さんから電話がありました。",
+          "reading": "ろくがつようか、ごぜんじゅうじ。リンさんへ。やまださんからでんわがありました。",
+          "translations": {
+            "vi": "Ngày 8 tháng 6, 10 giờ sáng. Gửi Linh. Chị Yamada đã gọi.",
+            "en": "June 8, 10 a.m. For Linh. Yamada called."
+          }
+        },
+        {
+          "id": "l21_58",
+          "type": "example",
+          "japanese": "「資料は今日の夕方に届きます。箱は二つです」と言っていました。",
+          "reading": "「しりょうはきょうのゆうがたにとどきます。はこはふたつです」といっていました。",
+          "translations": {
+            "vi": "Chị ấy nói “Tài liệu sẽ đến chiều muộn hôm nay. Có hai hộp”.",
+            "en": "She said, “The materials will arrive late this afternoon. There are two boxes.”"
+          }
+        },
+        {
+          "id": "l21_59",
+          "type": "example",
+          "japanese": "一つは受付に、もう一つは会議室に置いてください。",
+          "reading": "ひとつはうけつけに、もうひとつはかいぎしつにおいてください。",
+          "translations": {
+            "vi": "Xin để một hộp ở quầy tiếp tân, hộp còn lại trong phòng họp.",
+            "en": "Please leave one box at reception and the other in the meeting room."
+          }
+        },
+        {
+          "id": "l21_60",
+          "type": "example",
+          "japanese": "私は五時まで外にいます。重いと思いますから、一人で運ばないでください。森",
+          "reading": "わたしはごじまでそとにいます。おもいとおもいますから、ひとりではこばないでください。もり",
+          "translations": {
+            "vi": "Tôi ở ngoài đến năm giờ. Tôi nghĩ hộp nặng nên đừng chuyển một mình nhé. Mori",
+            "en": "I’ll be out until five. I think the boxes are heavy, so please don’t carry them alone. Mori"
+          }
+        },
+        {
+          "id": "l21_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Phân biệt người gọi Yamada, người ghi Mori và người nhận Linh. Chỉ phần trong ngoặc là lời trích nguyên văn. Không dùng mốc năm giờ làm giờ giao hàng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_62",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Thực hành và giải đáp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. Đổi 来ます thành nhận định lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_64",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "来ると思います。Trước と dùng dạng từ điển.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Sửa 明日は休みと思います theo mẫu chuẩn bài này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_66",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "明日は休みだと思います。休み là danh từ khẳng định hiện tại.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_67",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Sửa この店は安いだと思います.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_68",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "この店は安いと思います。安い tự kết thúc mệnh đề.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Dịch “Tôi nghĩ hôm nay không mưa”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_70",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "今日は雨が降らないと思います。Phủ định 降る trước と.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Dịch “Tôi tưởng hôm qua là ngày nghỉ”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_72",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "昨日は休みだと思っていました。Đuôi cho thấy đó là nhận định lúc trước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Nêu ý kiến hiện tại về món ăn hôm qua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_74",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "昨日の料理はおいしかったと思います。Quá khứ nằm trong nội dung đánh giá.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. Hỏi ý kiến bạn về đề xuất này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_76",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "この案についてどう思いますか。Không đặt と sau どう.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_77",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Đồng ý ngắn gọn với người vừa phát biểu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_78",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "私もそう思います。そう thay nội dung vừa nghe.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Trích nguyên văn “Tôi đi bằng tàu” của Aki.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_80",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "アキさんは「電車で行きます」と言いました。Giữ lịch sự trong ngoặc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Thuật gián tiếp chính câu đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_82",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "アキさんは電車で行くと言いました。Ý định đi được giữ ở dạng 行く.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_83",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Người gọi nói 昨日は忙しかったです. Kể lại ngay trong ngày.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_84",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "昨日は忙しかったと言っていました。Tính từ い quá khứ bỏ です.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_85",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Hôm qua Mai nói 明日来ます. Hôm nay kể lại ở cùng nơi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_86",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "昨日、マイさんは今日来ると言いました。Đổi mốc 明日 thành 今日, giữ 来る.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_87",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Nhờ nhắn cho Tanaka là mai nghỉ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_88",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "田中さんに明日は休みだと伝えてください。に chỉ người nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_89",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Phân biệt と trong 友達と行く và 行くと思う.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_90",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Câu đầu là cùng bạn đi. Câu sau dùng と đóng phần nội dung được nghĩ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_91",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Sửa 明日は雨だでしょう.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_92",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "明日は雨でしょう。Không thêm だ ngay trước でしょう.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_93",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Trong 時間がないですが、行きます, hai が khác nhau thế nào?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_94",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "が đầu đi với 時間 trong mẫu chỉ không có thời gian. が sau です nối hai vế tương phản.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_95",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Aoki đổi những gì trong cuộc hẹn?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_96",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Chỉ đổi giờ bắt đầu từ 14 giờ sang 14 giờ 30. Phòng vẫn như cũ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_97",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Vì sao không nên viết giờ kết thúc là 15 giờ?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_98",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Người nhận cuộc gọi nói 終わる時間は聞いていません. Không có giờ kết thúc được xác nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_99",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Trong phiếu nhắn ai sẽ ở ngoài tới năm giờ?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_100",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Mori, người ký tên. 私 nằm ngoài phần trích của Yamada.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_101",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Có mấy hộp, để ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_102",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Hai hộp. Một ở quầy tiếp tân, một ở phòng họp. もう一つ là hộp còn lại.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_103",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Tài liệu chắc chắn tới đúng năm giờ không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_104",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Không. 夕方 chỉ một khoảng thời gian. 五時まで là lịch của Mori.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_105",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. Nhận định về trọng lượng do ai đưa ra?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_106",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Mori dùng 重いと思います. Đây là dự đoán của người ghi, không phải lời trích từ Yamada.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. Viết lời nhắn ngắn về giờ mới cho Linh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_108",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "リンさんへ。青木さんは明日の打ち合わせは二時半からだと言っていました。場所は同じです。Giữ nguồn, giờ và nơi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_109",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. Đề xuất cách xác minh giờ kết thúc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_110",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "青木さん、明日の打ち合わせは何時に終わりますか。Hỏi trực tiếp người phụ trách, tránh áp đặt mốc ba giờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_111",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Chia một tờ giấy thành ba cột cho lời nguyên văn, thông tin thuật lại và ý kiến riêng. Tự viết một câu cho mỗi cột từ cuộc gọi của Aoki.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l21_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Kiểm tra だ sau danh từ và tính từ な, mốc ngày khi chuyển lời, người nhận sau に và mức độ chắc chắn của từng thông tin.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

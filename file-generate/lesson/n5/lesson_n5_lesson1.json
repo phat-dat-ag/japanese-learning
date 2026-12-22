@@ -1,0 +1,1675 @@
+[
+  {
+    "level": "N5",
+    "lessonNumber": 1,
+    "title": "Lời chào đầu tiên và tấm thẻ tên",
+    "description": "Buổi đầu đến lớp, bạn nhận thẻ tên và làm quen với những người xung quanh. Từ bảng hiragana, bạn tập đọc từng nhịp rồi chọn lời chào phù hợp với thời điểm gặp mặt. Mẫu câu A は B です giúp bạn giới thiệu tên, quê quán và nghề nghiệp. Khi nghe nhầm thông tin, bạn có thể dùng か để hỏi lại, trả lời bằng câu phủ định và nói rõ thông tin đúng.",
+    "displayOrder": 1,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "l1_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bắt đầu từ tên mình",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Không cần biết chữ Nhật trước khi học. Sau bài này, bạn có thể đọc 46 chữ hiragana cơ bản, giới thiệu tên và nghề nghiệp, hỏi lại khi nghe nhầm và giới thiệu một người bạn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_3",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hãy nói tên mình bằng tiếng Việt. Trong tiếng Nhật, người nghe đã biết bạn đang giới thiệu mình nên chỉ cần tên và です. Tên Linh thường được viết là リン bằng katakana. Trong bài này, đọc リン là rin, gồm hai nhịp. Bài 2 sẽ hướng dẫn cả bảng katakana.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_4",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc từng nhịp, không đánh vần theo tên chữ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_5",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hiragana ghi âm. Mỗi ô có chữ và cách đọc gần đúng theo hệ Hepburn. Đọc ngang, rồi che phần chữ La-tinh và đọc ngược từng hàng. Dấu gạch ngang chỉ ô trống trong bảng hiện đại.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_6",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Nhóm",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "a",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "i",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "u",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "e",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "o",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Nguyên âm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あ a",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "い i",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "う u",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "え e",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "お o",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "K",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "か ka",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "き ki",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "く ku",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "け ke",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こ ko",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "S",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "さ sa",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "し shi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "す su",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "せ se",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "そ so",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "T",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "た ta",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ち chi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "つ tsu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "て te",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "と to",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "N",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "な na",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "に ni",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ぬ nu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ね ne",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "の no",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "H",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "は ha",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひ hi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ふ fu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "へ he",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ほ ho",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "M",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ま ma",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "み mi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "む mu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "め me",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "も mo",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Y",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "や ya",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ゆ yu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よ yo",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "R",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ら ra",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "り ri",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "る ru",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "れ re",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ろ ro",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "W",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "わ wa",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "を o",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Âm mũi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ん n",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "—",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc い・え (nhà), あ・さ (buổi sáng), さ・か・な (cá). Mỗi phần giữa hai dấu chấm chiếm một nhịp, gọi là mora. Với ほ・ん (sách), giữ nhịp thứ hai cho ん. Đừng thêm nguyên âm thành ほぬ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_8",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Thử đọc し, ち, つ và ふ. Với つ, bắt đầu bằng âm t rồi chuyển ngay sang s. Với ふ, thổi nhẹ qua hai môi. Khi đọc hàng ら, đầu lưỡi chạm nhanh gần lợi trên một lần. Không thêm thanh điệu tiếng Việt vào từng chữ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "So sánh ぬ và め qua いぬ (chó) và あめ (mưa). Tìm vòng nhỏ ở cuối ぬ. Với わ, れ, ね, nhìn phần bên phải. ね có vòng nhỏ, れ có nét hất ra, còn わ khép thành đường cong rộng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_10",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong がくせい (sinh viên), hai nét nhỏ biến か thành が. Trong です, て thành で. Khi nói tự nhiên, âm u cuối です thường rất nhẹ. Vẫn viết đủ す. Trong せんせい (thầy cô), せい thường nghe như âm e kéo dài hai nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_11",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dấu 、 ngắt nhẹ, 。 kết câu, 「 」 bao lời nói. Câu hỏi lịch sự thường kết thúc bằng か。 Trong tin nhắn cũng có thể gặp か？ Tiếng Nhật thường không chèn khoảng trắng giữa các từ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_12",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Chào đúng lúc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_13",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Tình huống",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tiếng Nhật",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ý nghĩa",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Buổi sáng ở trường",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おはようございます。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おはようございます。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chào buổi sáng. • Good morning.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Ban ngày",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こんにちは。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こんにちは。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xin chào. • Hello.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Buổi tối",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こんばんは。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "こんばんは。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chào buổi tối. • Good evening.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Lần đầu gặp",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "初めまして。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はじめまして。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Rất vui được làm quen. • Nice to meet you.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Kết lời giới thiệu",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よろしくお願いします。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "よろしくおねがいします。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mong được giúp đỡ. • I look forward to getting to know you.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_14",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Trong こんにちは và こんばんは, chữ cuối viết は nhưng đọc wa. Trong はじめまして, は là một phần của từ nên đọc ha. Khi gặp lại bạn cùng lớp ngày hôm sau, hãy chào theo thời điểm, không lặp lại 初めまして.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_15",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Nói mình là ai",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_16",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong A は B です, A là điều đang nói đến, B là thông tin cần báo. Đọc trợ từ は là wa. Đặt です sau danh từ để nói lịch sự. Tiếng Việt có thể nói “mình là sinh viên”, còn tiếng Nhật đặt phần kết câu sau 学生.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_17",
+          "type": "example",
+          "japanese": "私は学生です。",
+          "reading": "わたしはがくせいです。",
+          "translations": {
+            "vi": "Tôi là sinh viên.",
+            "en": "I’m a student."
+          }
+        },
+        {
+          "id": "l1_18",
+          "type": "example",
+          "japanese": "リンです。ベトナム人です。",
+          "reading": "リンです。ベトナムじんです。",
+          "translations": {
+            "vi": "Mình là Linh, người Việt Nam.",
+            "en": "I’m Linh. I’m Vietnamese."
+          }
+        },
+        {
+          "id": "l1_19",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Không cần nhắc lại 私は ở cả hai câu. Khi chuyển sang người khác, hãy nêu tên để người nghe biết chủ đề đã đổi. Gắn さん sau tên người khác, không gắn vào tên mình. Với thầy cô, dùng họ và 先生 thay cho さん.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_20",
+          "type": "example",
+          "japanese": "田中先生は日本人です。",
+          "reading": "たなかせんせいはにほんじんです。",
+          "translations": {
+            "vi": "Thầy Tanaka là người Nhật.",
+            "en": "Mr. Tanaka is Japanese."
+          }
+        },
+        {
+          "id": "l1_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Phân biệt 日本 (にほん, Nhật Bản), 日本人 (にほんじん, người Nhật) và 日本語 (にほんご, tiếng Nhật). Nói về quốc tịch dùng 人 đọc là じん sau tên nước. Khi đứng riêng với nghĩa “người”, 人 thường đọc là ひと.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_22",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hỏi và đính chính",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_23",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Mục đích",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Mẫu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Khẳng định",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "N です",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "学生です。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Là sinh viên.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Hỏi",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "N ですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "学生ですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Bạn là sinh viên à?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phủ định lịch sự",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "N ではありません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "学生ではありません。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi không phải sinh viên.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Phủ định khi trò chuyện",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "N じゃありません",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "学生じゃありません。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi không phải sinh viên.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "l1_24",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thêm か sau です, không đảo trật tự. では đọc là de wa. Khi phủ định, thay cả です bằng ではありません. Không nói 学生ですではありません. Các dạng này nói về hiện tại. Khi kể về nghề cũ, cần đổi sang dạng quá khứ ở bài 12.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_25",
+          "type": "example",
+          "japanese": "会社員ですか。",
+          "reading": "かいしゃいんですか。",
+          "translations": {
+            "vi": "Bạn làm ở công ty à?",
+            "en": "Do you work for a company?"
+          }
+        },
+        {
+          "id": "l1_26",
+          "type": "example",
+          "japanese": "いいえ、会社員ではありません。教師です。",
+          "reading": "いいえ、かいしゃいんではありません。きょうしです。",
+          "translations": {
+            "vi": "Không, tôi không phải nhân viên công ty. Tôi là giáo viên.",
+            "en": "No, I don’t work for a company. I’m a teacher."
+          }
+        },
+        {
+          "id": "l1_27",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi nói nghề của chính mình, 教師 là cách gọi trung tính. 先生 thường dùng để gọi hoặc nhắc đến người dạy mình. Đừng dịch mọi chữ “cô” trong tiếng Việt thành 先生.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_28",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Thêm một người và hỏi tên",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_29",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "も nghĩa là “cũng”. Nếu Linh vừa nói mình là sinh viên và bạn cũng vậy, thay は bằng も. 私はも学生です sai vì chồng hai trợ từ vào cùng vị trí trong mẫu này.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_30",
+          "type": "example",
+          "japanese": "私も学生です。",
+          "reading": "わたしもがくせいです。",
+          "translations": {
+            "vi": "Mình cũng là sinh viên.",
+            "en": "I’m a student too."
+          }
+        },
+        {
+          "id": "l1_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trong 日本語の先生, danh từ cuối là người thầy, phần trước の cho biết dạy môn gì. Tương tự, 私の友達 là bạn của tôi. Hãy tìm danh từ chính từ bên phải rồi mới dịch cả cụm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_32",
+          "type": "example",
+          "japanese": "あの人は誰ですか。",
+          "reading": "あのひとはだれですか。",
+          "translations": {
+            "vi": "Người kia là ai vậy?",
+            "en": "Who is that person?"
+          }
+        },
+        {
+          "id": "l1_33",
+          "type": "example",
+          "japanese": "私の友達のミンさんです。",
+          "reading": "わたしのともだちのミンさんです。",
+          "translations": {
+            "vi": "Đó là Minh, bạn tôi.",
+            "en": "That’s my friend Minh."
+          }
+        },
+        {
+          "id": "l1_34",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "あの人 chỉ người ở xa cả hai bên. Khi hỏi trực tiếp người mới gặp, tránh あなたは誰ですか vì dễ nghe như đang chất vấn. Sau khi tự giới thiệu, có thể hỏi お名前は？ với giọng nhẹ. お là tiền tố lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_35",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Nhận thẻ tên",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Linh đến bàn tiếp đón. Hãy nghe trong đầu xem nhân viên nhầm phần nào. すみません dùng để mở lời hoặc xin lỗi nhẹ. どうぞ dùng khi mời ai nhận một vật.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_37",
+          "type": "example",
+          "japanese": "すみません。お名前は？",
+          "reading": "すみません。おなまえは？",
+          "translations": {
+            "vi": "Xin phép hỏi tên bạn là gì ạ?",
+            "en": "Excuse me, may I have your name?"
+          }
+        },
+        {
+          "id": "l1_38",
+          "type": "example",
+          "japanese": "リンです。",
+          "reading": "リンです。",
+          "translations": {
+            "vi": "Em là Linh.",
+            "en": "I’m Linh."
+          }
+        },
+        {
+          "id": "l1_39",
+          "type": "example",
+          "japanese": "ミンさんですか。",
+          "reading": "ミンさんですか。",
+          "translations": {
+            "vi": "Bạn là Minh phải không?",
+            "en": "Is that Minh?"
+          }
+        },
+        {
+          "id": "l1_40",
+          "type": "example",
+          "japanese": "いいえ、リンです。",
+          "reading": "いいえ、リンです。",
+          "translations": {
+            "vi": "Dạ không, em là Linh.",
+            "en": "No, it’s Linh."
+          }
+        },
+        {
+          "id": "l1_41",
+          "type": "example",
+          "japanese": "あ、リンさん。すみません。はい、どうぞ。",
+          "reading": "あ、リンさん。すみません。はい、どうぞ。",
+          "translations": {
+            "vi": "À, bạn Linh. Xin lỗi bạn. Thẻ của bạn đây.",
+            "en": "Oh, Linh. Sorry about that. Here you are."
+          }
+        },
+        {
+          "id": "l1_42",
+          "type": "example",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "translations": {
+            "vi": "Em cảm ơn ạ.",
+            "en": "Thank you."
+          }
+        },
+        {
+          "id": "l1_43",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Gặp nhau trước giờ học",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_44",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Minh thấy Linh đang nói chuyện với một người mới. Đọc luân phiên vai Minh và Linh, sau đó mời người thứ ba đóng vai Yui.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_45",
+          "type": "example",
+          "japanese": "リンさん、あの人は日本語の先生ですか。",
+          "reading": "リンさん、あのひとはにほんごのせんせいですか。",
+          "translations": {
+            "vi": "Linh ơi, người kia là giáo viên tiếng Nhật à?",
+            "en": "Linh, is that our Japanese teacher?"
+          }
+        },
+        {
+          "id": "l1_46",
+          "type": "example",
+          "japanese": "いいえ、友達のユイさんです。ユイさん、こちらはミンさんです。",
+          "reading": "いいえ、ともだちのユイさんです。ユイさん、こちらはミンさんです。",
+          "translations": {
+            "vi": "Không, đó là Yui, bạn mình. Yui ơi, đây là Minh.",
+            "en": "No, that’s my friend Yui. Yui, this is Minh."
+          }
+        },
+        {
+          "id": "l1_47",
+          "type": "example",
+          "japanese": "初めまして。ミンです。ユイさんも学生ですか。",
+          "reading": "はじめまして。ミンです。ユイさんもがくせいですか。",
+          "translations": {
+            "vi": "Rất vui được làm quen. Mình là Minh. Yui cũng là sinh viên à?",
+            "en": "Nice to meet you. I’m Minh. Are you a student too, Yui?"
+          }
+        },
+        {
+          "id": "l1_48",
+          "type": "example",
+          "japanese": "はい、大学生です。よろしくお願いします。",
+          "reading": "はい、だいがくせいです。よろしくおねがいします。",
+          "translations": {
+            "vi": "Ừ, mình là sinh viên đại học. Rất vui được làm quen.",
+            "en": "Yes, I’m a university student. It’s nice to meet you."
+          }
+        },
+        {
+          "id": "l1_49",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "こちらは là cách lịch sự để giới thiệu người bên cạnh. Ở đây Minh dùng も vì đã biết Linh là sinh viên. Khi đóng vai, thử đổi thông tin của Yui để Minh phải nghe thật kỹ câu trả lời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_50",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc • Lời nhắn trong nhóm lớp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc một lượt để tìm người viết. Sau đó khoanh những chỗ đổi chủ đề. 写真 là ảnh, 左 là bên trái, 右 là bên phải. Trong 左の人, の nối vị trí với người trong ảnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_52",
+          "type": "example",
+          "japanese": "皆さん、こんにちは。リンです。ベトナムの大学生です。",
+          "reading": "みなさん、こんにちは。リンです。ベトナムのだいがくせいです。",
+          "translations": {
+            "vi": "Chào cả lớp. Mình là Linh, sinh viên đại học ở Việt Nam.",
+            "en": "Hello, everyone. I’m Linh, a university student in Vietnam."
+          }
+        },
+        {
+          "id": "l1_53",
+          "type": "example",
+          "japanese": "写真の左の人は友達のミンさんです。ミンさんもベトナム人です。",
+          "reading": "しゃしんのひだりのひとはともだちのミンさんです。ミンさんもベトナムじんです。",
+          "translations": {
+            "vi": "Người bên trái trong ảnh là Minh, bạn mình. Minh cũng là người Việt.",
+            "en": "The person on the left in the photo is my friend Minh. Minh is Vietnamese too."
+          }
+        },
+        {
+          "id": "l1_54",
+          "type": "example",
+          "japanese": "右の人は私です。よろしくお願いします。",
+          "reading": "みぎのひとはわたしです。よろしくおねがいします。",
+          "translations": {
+            "vi": "Người bên phải là mình. Rất vui được làm quen với mọi người.",
+            "en": "I’m the one on the right. I look forward to getting to know you all."
+          }
+        },
+        {
+          "id": "l1_55",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự luyện • Che phần lời giải khi làm",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_56",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. あさ có mấy nhịp?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Hai, あ・さ. Mỗi chữ ở đây chiếm một nhịp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_57",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. Viết bằng hiragana hai âm i và nu để tạo từ “chó”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • いぬ. Chữ cuối có vòng nhỏ, khác め trong あめ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_58",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. Tách nhịp của ほん. Có cần đọc nu ở cuối không?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ほ・ん gồm hai nhịp. ん chỉ là âm mũi, không có nguyên âm u.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_59",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. Chọn cách viết đúng của lời chào ban ngày, こんにちわ hay こんにちは.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • こんにちは. Chữ cuối được đọc wa nhưng vẫn viết は.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_60",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. Vì sao は trong はじめまして và 私は không đọc giống nhau?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Trong từ đầu, は đọc ha. Trong cụm sau, は đánh dấu chủ đề nên đọc wa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. Ghép 学生／です／私／は thành câu lịch sự.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 私は学生です。Đặt chủ đề trước は, danh từ chỉ nghề hoặc vai trò trước です.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. Bạn vừa được hỏi tên. Sửa câu リンさんです nếu bạn là Linh.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • リンです。Không tự thêm さん vào tên mình.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. Hỏi Yui có phải sinh viên đại học hay không.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • ユイさんは大学生ですか。Thêm か ở cuối, giữ nguyên trật tự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_64",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. Đáp ngắn gọn khi câu hỏi trên đúng.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • はい、大学生です。Không cần lặp lại tên người đang trả lời.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. Đính chính một cách lịch sự rằng bạn không phải giáo viên.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 教師ではありません。Thay です bằng cụm phủ định, dùng 教師 để nói về nghề mình.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_66",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. Đổi 会社員ではありません sang cách nói gần gũi hơn nhưng vẫn lịch sự.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 会社員じゃありません。じゃ là dạng rút gọn của では.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_67",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. Bạn cũng là người Việt như Minh. Điền vào 私＿ベトナム人です。",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • も. Câu trước đã nêu một người có cùng quốc tịch.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. Dịch “giáo viên tiếng Nhật” và giải thích thứ tự.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 日本語の先生. 先生 là danh từ chính đứng cuối, 日本語 chỉ môn học.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. Chọn 日本, 日本人 hoặc 日本語 để nói “Tôi là người Nhật”.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 私は日本人です。人 đọc じん sau tên nước. 日本語 chỉ ngôn ngữ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. Bạn muốn biết tên người đối diện trong buổi gặp đầu tiên. Nói thế nào?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • お名前は？ Câu hỏi lược phần cuối và dùng お để tỏ ý lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. Ở bàn tiếp đón, nhân viên đã nghe nhầm tên nào? Dẫn lời sửa.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Nhân viên nghe thành Minh. いいえ、リンです。Linh phủ nhận rồi nói tên đúng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. Trong hội thoại thứ hai, ai bị nhầm là giáo viên?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Yui. Linh nói 友達のユイさん, sau đó Yui tự nhận là 大学生.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. Ai viết lời nhắn trong nhóm? Từ đâu bạn biết?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Linh. リンです ngay sau lời chào là lời người viết tự giới thiệu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_74",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. Trong ảnh, Minh đứng phía nào? Trả lời bằng tiếng Nhật.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 左です。Cụm 左の人 gắn với tên Minh, còn 右の人 là người viết.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. Từ も trong lời nhắn cho biết điều gì về Linh?",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • Linh cũng là người Việt. ミンさんもベトナム人です đặt Minh cùng nhóm quốc tịch với người đã được ngầm nhắc đến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_76",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. Bạn là An, nhân viên công ty. Hãy mở đầu và kết thúc lời giới thiệu ở câu lạc bộ.",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "\nLời giải • 初めまして。アンです。会社員です。よろしくお願いします。Nêu tên, nghề rồi dùng lời kết cho lần đầu gặp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_77",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra trước bài sau",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Che cột chữ La-tinh, đọc 46 chữ theo thứ tự ngẫu nhiên. Viết lại năm chữ còn nhầm. Sau đó tự thu âm lời giới thiệu dài ba câu, nghe lại nhịp ん và âm wa trong 私は.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "l1_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn đã sẵn sàng khi có thể tự giới thiệu mà không thêm さん vào tên mình, dùng も để tìm điểm chung, hỏi lại tên và sửa một thông tin sai. Ở bài sau, hãy mang theo thẻ tên để luyện hỏi đồ vật thuộc về ai.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

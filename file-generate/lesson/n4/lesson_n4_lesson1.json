@@ -1,0 +1,2526 @@
+[
+  {
+    "level": "N4",
+    "lessonNumber": 1,
+    "title": "Sao bạn lại xuống ở ga này?",
+    "description": "Thấy bạn cùng lớp đứng ở một ga xa nhà, bạn muốn hỏi thăm mà không khiến người ấy có cảm giác bị tra hỏi. Từ những câu nêu lý do với から ở N5, bạn chuyển sang んです để giải thích tình huống và んですが để mở lời nhờ giúp. Một thông báo đổi tuyến và vài tin nhắn đến muộn giúp bạn tập xác nhận sân ga, hỏi lại điều chưa rõ và báo giờ đến mới.",
+    "displayOrder": 1,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n4_1_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Một câu hỏi ở ga lạ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn vừa xuống tàu thì gặp Mai. Nhà bạn ấy ở hướng ngược lại, trên tay lại có một tờ sơ đồ. Hãy thử hỏi để Mai có thể kể điều vừa xảy ra mà không phải tự bào chữa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_3",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Nhận ra khi nào người nói muốn nghe lời giải thích.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nối đúng んです sau động từ, tính từ và danh từ.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hỏi lại một chỉ dẫn rồi báo giờ đến cho người đang đợi.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_4",
+          "type": "example",
+          "japanese": "どうしたんですか。",
+          "reading": "どうしたんですか。",
+          "translations": {
+            "vi": "Có chuyện gì vậy?",
+            "en": "What's the matter?"
+          }
+        },
+        {
+          "id": "n4_1_5",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Khi người kia có vẻ bối rối, hãy hạ giọng ở cuối câu và để họ có thời gian trả lời. Nếu họ không muốn kể, bạn có thể chuyển sang hỏi xem họ có cần giúp không.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_6",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc bảng tin trước khi hỏi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_7",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Trên bảng",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điều cần chú ý",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "遅延",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ちえん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tàu trễ giờ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "運休",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うんきゅう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chuyến bị hủy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "運転見合わせ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うんてんみあわせ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tạm dừng chạy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "運転再開",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うんてんさいかい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chạy trở lại",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_8",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đừng suy từ 遅延 ra 運休. Khi trễ giờ, chuyến bạn định đi có thể vẫn chạy. Nếu một chuyến ghi 運休, hãy tìm chuyến khác. Với 運転見合わせ, cần đọc thêm đoạn tuyến bị ảnh hưởng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_9",
+          "type": "example",
+          "japanese": "電車が遅れています。",
+          "reading": "でんしゃがおくれています。",
+          "translations": {
+            "vi": "Tàu đang trễ giờ.",
+            "en": "The train is running late."
+          }
+        },
+        {
+          "id": "n4_1_10",
+          "type": "example",
+          "japanese": "次の快速は運休です。",
+          "reading": "つぎのかいそくはうんきゅうです。",
+          "translations": {
+            "vi": "Chuyến tàu nhanh kế tiếp bị hủy.",
+            "en": "The next rapid train is canceled."
+          }
+        },
+        {
+          "id": "n4_1_11",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đi đâu, lên tàu ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_12",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Chi tiết",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ví dụ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Hiểu thế nào",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "方面",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "横浜方面",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hướng về Yokohama",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "行き",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "横浜行き",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đích đến là Yokohama",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "番線",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "三番線",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đường tàu số 3",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "終点",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "次は終点です",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Ga kế tiếp là ga cuối",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "横浜方面 không bảo đảm tàu sẽ đến tận Yokohama. Nhìn thêm ga cuối và danh sách ga dừng. Đọc 三番線 là さんばんせん và 一番線 là いちばんせん. Đừng rút いち thành いっ ở đây.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_14",
+          "type": "example",
+          "japanese": "この電車は桜町に止まりますか。",
+          "reading": "このでんしゃはさくらまちにとまりますか。",
+          "translations": {
+            "vi": "Tàu này có dừng ở Sakuramachi không?",
+            "en": "Does this train stop at Sakuramachi?"
+          }
+        },
+        {
+          "id": "n4_1_15",
+          "type": "example",
+          "japanese": "桜町へは各駅停車で行ってください。",
+          "reading": "さくらまちへはかくえきていしゃでいってください。",
+          "translations": {
+            "vi": "Muốn đến Sakuramachi, bạn hãy đi tàu dừng ở mọi ga.",
+            "en": "Please take a local train to Sakuramachi."
+          }
+        },
+        {
+          "id": "n4_1_16",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "各駅停車 đọc là かくえきていしゃ. Chữ 各 mang nghĩa “mỗi”. Trong 乗り換え（のりかえ）, 換 gợi ý đổi từ phương tiện này sang phương tiện khác.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_17",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "んです • Đặt câu nói vào hoàn cảnh",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_18",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ở N5, bạn đã biết nối hai sự việc bằng から. Với んです, mối liên hệ thường nằm trong tình huống chung. Một người đang chờ, một chiếc ghế trống hoặc một câu hỏi trước đó đều có thể là lý do để bạn giải thích.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_19",
+          "type": "example",
+          "japanese": "今日は電車で来ました。",
+          "reading": "きょうはでんしゃできました。",
+          "translations": {
+            "vi": "Hôm nay tôi đến bằng tàu.",
+            "en": "I came by train today."
+          }
+        },
+        {
+          "id": "n4_1_20",
+          "type": "example",
+          "japanese": "自転車が壊れたんです。",
+          "reading": "じてんしゃがこわれたんです。",
+          "translations": {
+            "vi": "Chuyện là xe đạp của tôi bị hỏng.",
+            "en": "My bicycle broke down, you see."
+          }
+        },
+        {
+          "id": "n4_1_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu đầu trả lời câu hỏi về phương tiện. Câu sau hợp khi người nghe biết bạn thường đạp xe. Tiếng Việt có thể chỉ cần “Xe tôi hỏng rồi” nếu ngữ cảnh đã rõ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_22",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Ghép với thể thông thường",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_23",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Loại từ",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dạng gốc",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Lời giải thích",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Động từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急ぐ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "急ぐんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遠い",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "遠いんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Tính từ な",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "不便だ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "不便なんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Danh từ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休日だ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休日なんです",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_24",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Với danh từ và tính từ な ở dạng khẳng định hiện tại, thay だ bằng な trước んです. Với tính từ い, giữ nguyên い. Hãy phân loại theo cách hoạt động của từ, đừng chỉ nhìn chữ cuối.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_25",
+          "type": "example",
+          "japanese": "この駅は初めてなんです。",
+          "reading": "このえきははじめてなんです。",
+          "translations": {
+            "vi": "Đây là lần đầu tôi đến ga này.",
+            "en": "It's my first time at this station."
+          }
+        },
+        {
+          "id": "n4_1_26",
+          "type": "example",
+          "japanese": "この辺は夜もにぎやかなんです。",
+          "reading": "このへんはよるもにぎやかなんです。",
+          "translations": {
+            "vi": "Khu này buổi tối cũng nhộn nhịp đấy.",
+            "en": "This area is lively even at night."
+          }
+        },
+        {
+          "id": "n4_1_27",
+          "type": "example",
+          "japanese": "駅から家まで遠いんです。",
+          "reading": "えきからいえまでとおいんです。",
+          "translations": {
+            "vi": "Từ ga về nhà tôi xa lắm.",
+            "en": "It's a long way from the station to my house."
+          }
+        },
+        {
+          "id": "n4_1_28",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "きれい kết thúc bằng い nhưng là tính từ な. Hãy nói きれいなんです. Với 高い, nói 高いんです, tránh 高いなんです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_29",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Thời và phủ định nằm ở đâu?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_30",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ý",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Thể thường",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ghép với んです",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Đã nhầm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "間違えた",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "間違えたんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Chưa biết",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "まだ知らない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "まだ知らないんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đã không thấy",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見えなかった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "見えなかったんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đã là ngày nghỉ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みだった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "休みだったんです",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Không phải tàu nhanh",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "快速じゃない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "快速じゃないんです",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đặt dấu hiệu quá khứ hoặc phủ định trước ん. Dạng lịch sự nằm ở cuối cụm. Khi đổi 遅れました, hãy trở về 遅れた rồi mới thêm んです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_32",
+          "type": "example",
+          "japanese": "放送がよく聞こえなかったんです。",
+          "reading": "ほうそうがよくきこえなかったんです。",
+          "translations": {
+            "vi": "Lúc nãy tôi nghe thông báo không rõ.",
+            "en": "I couldn't hear the announcement clearly."
+          }
+        },
+        {
+          "id": "n4_1_33",
+          "type": "example",
+          "japanese": "昨日は駅の窓口が休みだったんです。",
+          "reading": "きのうはえきのまどぐちがやすみだったんです。",
+          "translations": {
+            "vi": "Hôm qua quầy ở ga nghỉ đấy.",
+            "en": "The station counter was closed yesterday."
+          }
+        },
+        {
+          "id": "n4_1_34",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "Tránh 遅れましたんです và 休みだったなんです. Dạng だった đã mang thông tin quá khứ nên không chen な nữa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_35",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Từ chuyện trò đến văn viết",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "んです là dạng rút gọn của のです. Trong bài viết giải thích, bạn có thể gặp のです. Bạn thân có thể nói んだ hoặc hỏi bằng の với giọng lên nhẹ. Đuôi thân mật không thích hợp khi mới gặp nhân viên nhà ga.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_37",
+          "type": "example",
+          "japanese": "どうしてここにいるの。",
+          "reading": "どうしてここにいるの。",
+          "translations": {
+            "vi": "Sao cậu lại ở đây thế?",
+            "en": "What brings you here?"
+          }
+        },
+        {
+          "id": "n4_1_38",
+          "type": "example",
+          "japanese": "乗る電車を間違えたんだ。",
+          "reading": "のるでんしゃをまちがえたんだ。",
+          "translations": {
+            "vi": "Tớ lên nhầm tàu rồi.",
+            "en": "I got on the wrong train."
+          }
+        },
+        {
+          "id": "n4_1_39",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hỏi thông tin hay hỏi nguyên do?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_40",
+          "type": "example",
+          "japanese": "どこで降りますか。",
+          "reading": "どこでおりますか。",
+          "translations": {
+            "vi": "Bạn xuống ở đâu?",
+            "en": "Where will you get off?"
+          }
+        },
+        {
+          "id": "n4_1_41",
+          "type": "example",
+          "japanese": "ここで降りるんですか。",
+          "reading": "ここでおりるんですか。",
+          "translations": {
+            "vi": "Bạn xuống ngay ở đây à?",
+            "en": "Are you getting off here?"
+          }
+        },
+        {
+          "id": "n4_1_42",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Câu thứ hai có thể xuất hiện khi bạn đồng hành bất ngờ đứng dậy. Người hỏi muốn xác nhận điều vừa nhận ra. んですか không nhất thiết yêu cầu câu trả lời có “vì”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_43",
+          "type": "example",
+          "japanese": "どうして遅れたんですか。",
+          "reading": "どうしておくれたんですか。",
+          "translations": {
+            "vi": "Vì sao bạn đến muộn vậy?",
+            "en": "Why were you late?"
+          }
+        },
+        {
+          "id": "n4_1_44",
+          "type": "callout",
+          "variant": "warning",
+          "inlines": [
+            {
+              "text": "Câu hỏi trực tiếp về lý do đi muộn có thể giống lời trách móc, nhất là khi nhấn mạnh どうして. Nếu chỉ muốn hỏi thăm, thử 何かあったんですか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_45",
+          "type": "example",
+          "japanese": "何かあったんですか。",
+          "reading": "なにかあったんですか。",
+          "translations": {
+            "vi": "Có chuyện gì xảy ra à?",
+            "en": "Did something happen?"
+          }
+        },
+        {
+          "id": "n4_1_46",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "から và んです cùng xuất hiện được không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_47",
+          "type": "example",
+          "japanese": "事故があったから、バスで来ました。",
+          "reading": "じこがあったから、ばすできました。",
+          "translations": {
+            "vi": "Vì có tai nạn nên tôi đến bằng xe buýt.",
+            "en": "I came by bus because there was an accident."
+          }
+        },
+        {
+          "id": "n4_1_48",
+          "type": "example",
+          "japanese": "事故があったから、バスで来たんです。",
+          "reading": "じこがあったから、ばすできたんです。",
+          "translations": {
+            "vi": "Chuyện là vì có tai nạn nên tôi mới đến bằng xe buýt.",
+            "en": "I came by bus because there was an accident, you see."
+          }
+        },
+        {
+          "id": "n4_1_49",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "から nối nguyên nhân với kết quả trong cả hai câu. んです ở cuối câu thứ hai đặt toàn bộ lời kể vào mạch giải thích, chẳng hạn khi người nghe thắc mắc vì sao bạn xuất hiện ở bến xe.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_50",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Mở lời bằng んですが",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nêu điều bạn đang gặp, ngừng một nhịp sau が, rồi nói rõ bạn muốn người kia làm gì. Ở đây が tạo chỗ cho lời nhờ tiếp theo. Dịch máy móc thành “nhưng” dễ khiến câu tiếng Việt nghe dang dở.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_52",
+          "type": "example",
+          "japanese": "道に迷ったんですが、駅はどちらですか。",
+          "reading": "みちにまよったんですが、えきはどちらですか。",
+          "translations": {
+            "vi": "Tôi bị lạc đường, cho tôi hỏi ga ở phía nào ạ?",
+            "en": "I'm lost. Which way is the station?"
+          }
+        },
+        {
+          "id": "n4_1_53",
+          "type": "example",
+          "japanese": "桜町へ行きたいんですが、どこで乗り換えたらいいですか。",
+          "reading": "さくらまちへいきたいんですが、どこでのりかえたらいいですか。",
+          "translations": {
+            "vi": "Tôi muốn đến Sakuramachi, nên đổi tàu ở đâu ạ?",
+            "en": "I'd like to go to Sakuramachi. Where should I change trains?"
+          }
+        },
+        {
+          "id": "n4_1_54",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Chọn kiểu nhờ giúp",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_55",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Bạn cần",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đuôi câu",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Trọng tâm",
+                "marks": []
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Xin chỉ dẫn",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "どうしたらいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi nên làm gì?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Nhờ làm giúp",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ていただけませんか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Anh chị có thể giúp không?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Xin phép",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "てもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi làm có được không?",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_56",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ở N5 bạn đã dùng たら cho điều kiện. Trong câu hỏi xin lời khuyên, dùng thể た thêm ら rồi thêm いいですか. Với 行く, ta có 行ったらいいですか. Từ để hỏi đứng ở vị trí của thông tin còn thiếu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_57",
+          "type": "example",
+          "japanese": "どの電車に乗ったらいいですか。",
+          "reading": "どのでんしゃにのったらいいですか。",
+          "translations": {
+            "vi": "Tôi nên lên tàu nào ạ?",
+            "en": "Which train should I take?"
+          }
+        },
+        {
+          "id": "n4_1_58",
+          "type": "example",
+          "japanese": "もう一度言っていただけませんか。",
+          "reading": "もういちどいっていただけませんか。",
+          "translations": {
+            "vi": "Anh có thể nói lại một lần nữa được không ạ?",
+            "en": "Could you say that again, please?"
+          }
+        },
+        {
+          "id": "n4_1_59",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ていただけませんか đặt hành động của người giúp ở thể て. Dù đuôi câu là phủ định, đây là lời nhờ thực hiện hành động. Với bạn thân, もう一度言ってくれる？ tự nhiên hơn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_60",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Khi chỉ nghe thiếu một phần, nhắc lại phần đã nghe rồi hỏi đúng chỗ trống. Nếu không chắc số đường tàu, bạn có thể xác nhận bằng 三番線ですか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_61",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 1 • Gặp bạn trên sân ga",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hải và Mai nói luân phiên, Hải mở lời. Chú ý cách Mai chuyển từ lời giải thích sang nhờ bạn xác nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_63",
+          "type": "example",
+          "japanese": "あれ、マイ、どうしてここにいるの。",
+          "reading": "あれ、マイ、どうしてここにいるの。",
+          "translations": {
+            "vi": "Ơ, Mai, sao cậu ở đây thế?",
+            "en": "Oh, Mai, what are you doing here?"
+          }
+        },
+        {
+          "id": "n4_1_64",
+          "type": "example",
+          "japanese": "本を読んでいて、降りる駅を乗り過ごしたんだ。",
+          "reading": "ほんをよんでいて、おりるえきをのりすごしたんだ。",
+          "translations": {
+            "vi": "Tớ mải đọc sách nên đi quá ga mất rồi.",
+            "en": "I was reading and missed my stop."
+          }
+        },
+        {
+          "id": "n4_1_65",
+          "type": "example",
+          "japanese": "どこまで戻るの。",
+          "reading": "どこまでもどるの。",
+          "translations": {
+            "vi": "Cậu quay lại đến đâu?",
+            "en": "How far back are you going?"
+          }
+        },
+        {
+          "id": "n4_1_66",
+          "type": "example",
+          "japanese": "桜町まで。この快速、止まるかな。",
+          "reading": "さくらまちまで。このかいそく、とまるかな。",
+          "translations": {
+            "vi": "Đến Sakuramachi. Không biết tàu nhanh này có dừng không nhỉ?",
+            "en": "To Sakuramachi. I wonder if this rapid train stops there."
+          }
+        },
+        {
+          "id": "n4_1_67",
+          "type": "example",
+          "japanese": "止まらないよ。向こうのホームから各駅停車に乗って。",
+          "reading": "とまらないよ。むこうのホームからかくえきていしゃにのって。",
+          "translations": {
+            "vi": "Không đâu. Cậu sang sân ga bên kia đi tàu thường nhé.",
+            "en": "It doesn't. Take a local from the platform over there."
+          }
+        },
+        {
+          "id": "n4_1_68",
+          "type": "example",
+          "japanese": "ありがとう。今度は本をしまっておくよ。",
+          "reading": "ありがとう。こんどはほんをしまっておくよ。",
+          "translations": {
+            "vi": "Cảm ơn nhé. Lần này tớ sẽ cất sách đi cho chắc.",
+            "en": "Thanks. I'll put my book away this time."
+          }
+        },
+        {
+          "id": "n4_1_69",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "かな là lời tự hỏi, cũng có thể mời người bên cạnh góp ý. しまっておく ở đây là cất đi trước để khỏi lặp lại sự cố. Bạn sẽ học kỹ ておく ở bài 5.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_70",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 2 • Hỏi nhân viên khi loa quá nhỏ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khách mở lời, nhân viên đáp. Hãy tìm chỗ người khách nhắc lại số để kiểm tra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_72",
+          "type": "example",
+          "japanese": "すみません、放送が聞こえなかったんですが、何かあったんですか。",
+          "reading": "すみません、ほうそうがきこえなかったんですが、なにかあったんですか。",
+          "translations": {
+            "vi": "Xin lỗi, tôi không nghe được thông báo. Có chuyện gì vậy ạ?",
+            "en": "Excuse me, I couldn't hear the announcement. Has something happened?"
+          }
+        },
+        {
+          "id": "n4_1_73",
+          "type": "example",
+          "japanese": "線路の点検で、快速が遅れています。",
+          "reading": "せんろのてんけんで、かいそくがおくれています。",
+          "translations": {
+            "vi": "Tàu nhanh đang trễ do kiểm tra đường ray.",
+            "en": "The rapid train is delayed due to a track inspection."
+          }
+        },
+        {
+          "id": "n4_1_74",
+          "type": "example",
+          "japanese": "港駅まで急いでいるんですが、どうしたらいいですか。",
+          "reading": "みなとえきまでいそいでいるんですが、どうしたらいいですか。",
+          "translations": {
+            "vi": "Tôi đang cần đến ga Minato gấp, nên làm thế nào ạ?",
+            "en": "I'm in a hurry to get to Minato Station. What should I do?"
+          }
+        },
+        {
+          "id": "n4_1_75",
+          "type": "example",
+          "japanese": "二番線の各駅停車のほうが先に着きますよ。",
+          "reading": "にばんせんのかくえきていしゃのほうがさきにつきますよ。",
+          "translations": {
+            "vi": "Tàu thường ở đường số hai sẽ đến trước đấy ạ.",
+            "en": "The local on track two will get there first."
+          }
+        },
+        {
+          "id": "n4_1_76",
+          "type": "example",
+          "japanese": "二番線ですね。階段はどちらですか。",
+          "reading": "にばんせんですね。かいだんはどちらですか。",
+          "translations": {
+            "vi": "Đường số hai phải không ạ? Cầu thang ở phía nào ạ?",
+            "en": "Track two, right? Which way are the stairs?"
+          }
+        },
+        {
+          "id": "n4_1_77",
+          "type": "example",
+          "japanese": "あの時計の下です。足元にお気をつけください。",
+          "reading": "あのとけいのしたです。あしもとにおきをつけください。",
+          "translations": {
+            "vi": "Dưới chiếc đồng hồ kia. Xin cẩn thận khi bước đi.",
+            "en": "Under that clock. Please watch your step."
+          }
+        },
+        {
+          "id": "n4_1_78",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Hội thoại 3 • Gọi cho đồng nghiệp đang đợi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Lan gọi cho anh Mori trước buổi gặp. Hai người nói lịch sự, luân phiên từng lượt.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_80",
+          "type": "example",
+          "japanese": "森さん、ランです。今、少しよろしいですか。",
+          "reading": "もりさん、ランです。いま、すこしよろしいですか。",
+          "translations": {
+            "vi": "Anh Mori, em là Lan. Anh có tiện nói chuyện một chút không ạ?",
+            "en": "Mr. Mori, it's Lan. Do you have a moment?"
+          }
+        },
+        {
+          "id": "n4_1_81",
+          "type": "example",
+          "japanese": "はい。もう駅ですか。",
+          "reading": "はい。もうえきですか。",
+          "translations": {
+            "vi": "Được chứ. Em đến ga rồi à?",
+            "en": "Yes. Are you at the station already?"
+          }
+        },
+        {
+          "id": "n4_1_82",
+          "type": "example",
+          "japanese": "まだ電車の中なんです。十分ほど遅れそうです。すみません。",
+          "reading": "まだでんしゃのなかなんです。じゅっぷんほどおくれそうです。すみません。",
+          "translations": {
+            "vi": "Em vẫn còn trên tàu. Chắc em sẽ muộn khoảng mười phút. Em xin lỗi.",
+            "en": "I'm still on the train. It looks like I'll be about ten minutes late. I'm sorry."
+          }
+        },
+        {
+          "id": "n4_1_83",
+          "type": "example",
+          "japanese": "では、先に店に入ってもいいですか。",
+          "reading": "では、さきにみせにはいってもいいですか。",
+          "translations": {
+            "vi": "Vậy anh vào quán trước được không?",
+            "en": "In that case, may I go into the restaurant ahead of you?"
+          }
+        },
+        {
+          "id": "n4_1_84",
+          "type": "example",
+          "japanese": "はい。店の名前をもう一度送っていただけませんか。",
+          "reading": "はい。みせのなまえをもういちどおくっていただけませんか。",
+          "translations": {
+            "vi": "Vâng. Anh gửi lại tên quán giúp em được không ạ?",
+            "en": "Yes. Could you send me the name of the restaurant again?"
+          }
+        },
+        {
+          "id": "n4_1_85",
+          "type": "example",
+          "japanese": "今送りますね。急がなくてもいいですよ。",
+          "reading": "いまおくりますね。いそがなくてもいいですよ。",
+          "translations": {
+            "vi": "Anh gửi ngay nhé. Em không cần vội đâu.",
+            "en": "I'll send it now. There's no need to rush."
+          }
+        },
+        {
+          "id": "n4_1_86",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "十分 đi với ほど và 遅れる chỉ thời lượng khoảng mười phút. Khi mang nghĩa “đủ”, 十分 thường đọc là じゅうぶん. Hãy nghe cả cụm trước khi quyết định nghĩa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_87",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 1 • Bảng tin lúc tám giờ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_88",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc trước khi xem bản dịch. Tìm đoạn bị ảnh hưởng, ngoại lệ và điều hành khách cần làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_89",
+          "type": "example",
+          "japanese": "今朝七時半ごろ、川口駅で線路の点検がありました。そのため、川口駅と港駅の間では快速が運転を見合わせています。各駅停車はいつもどおり運転しています。港駅へお急ぎの方は、二番線をご利用ください。",
+          "reading": "けさしちじはんごろ、かわぐちえきでせんろのてんけんがありました。そのため、かわぐちえきとみなとえきのあいだではかいそくがうんてんをみあわせています。かくえきていしゃはいつもどおりうんてんしています。みなとえきへおいそぎのかたは、にばんせんをごりようください。",
+          "translations": {
+            "vi": "Khoảng bảy giờ rưỡi sáng nay có kiểm tra đường ray ở ga Kawaguchi. Vì vậy tàu nhanh tạm ngừng chạy giữa ga Kawaguchi và ga Minato. Tàu thường vẫn chạy như mọi ngày. Quý khách cần đến ga Minato gấp xin sử dụng đường tàu số hai.",
+            "en": "There was a track inspection at Kawaguchi Station around 7:30 this morning. Rapid services are therefore suspended between Kawaguchi and Minato. Local trains are running as usual. Passengers in a hurry to reach Minato should use track two."
+          }
+        },
+        {
+          "id": "n4_1_90",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "そのため nối kết quả với nguyên nhân ở câu trước. Hai chữ は sau 快速 và 各駅停車 giúp bạn nhận ra hai dịch vụ có tình trạng khác nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_91",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 2 • Tin nhắn đổi điểm hẹn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_92",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Bạn đang ở cửa bắc, nhận tin này lúc 9 giờ 05. Từ cửa bắc sang cửa nam mất năm phút đi bộ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_93",
+          "type": "example",
+          "japanese": "ごめん、反対方向の電車に乗ったんだ。今、桜町で乗り換えたところ。九時二十分には着くよ。北口の店は今日は休みなんだって。南口を出てすぐのパン屋の前で待っていてくれる？",
+          "reading": "ごめん、はんたいほうこうのでんしゃにのったんだ。いま、さくらまちでのりかえたところ。くじにじゅっぷんにはつくよ。きたぐちのみせはきょうはやすみなんだって。みなみぐちをでてすぐのぱんやのまえでまっていてくれる？",
+          "translations": {
+            "vi": "Xin lỗi, tớ lên tàu ngược hướng. Tớ vừa đổi tàu ở Sakuramachi. Muộn nhất chín giờ hai mươi tớ sẽ tới. Nghe nói quán ở cửa bắc hôm nay nghỉ. Cậu đợi tớ trước tiệm bánh ngay bên ngoài cửa nam được không?",
+            "en": "Sorry, I got on a train going the wrong way. I've just changed at Sakuramachi. I'll be there by 9:20. I hear the place at the north exit is closed today. Could you wait for me in front of the bakery just outside the south exit?"
+          }
+        },
+        {
+          "id": "n4_1_94",
+          "type": "callout",
+          "variant": "note",
+          "inlines": [
+            {
+              "text": "ところ sau thể た nhấn mạnh hành động vừa xong. んだって ở cuối câu truyền lại điều nghe được. Lúc này hãy dùng hai dấu hiệu đó để tách việc người gửi tự làm khỏi tin họ nghe kể.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_95",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Luyện tập • Che lời giải rồi tự nói",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_96",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "1. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 急ぎます thành lời giải thích lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_97",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "急ぐんです。Đưa 急ぎます về dạng từ điển 急ぐ rồi ghép んです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_98",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "2. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nói lý do không đi bộ bằng 遠い.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_99",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "遠いんです。Giữ い vì 遠い là tính từ い.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_100",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "3. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền vào 静か（　）んです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_101",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "な. 静か là tính từ な, nên câu hoàn chỉnh là 静かなんです。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_102",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "4. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Giải thích hôm nay là ngày nghỉ của bạn với 休み.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_103",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "今日は休みなんです。Danh từ ở hiện tại khẳng định cần な.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_104",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "5. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi câu trên sang hôm qua.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_105",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "昨日は休みだったんです。Đuôi だった thay cho だ, không thêm な.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_106",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "6. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Sửa 窓口が閉まりましたんです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "窓口が閉まったんです。閉まる chia thể た thành 閉まった. Lịch sự đã có ở です.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_108",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "7. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nói “Tôi chưa mua vé” để giải thích vì sao còn đứng ở máy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_109",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "まだ切符を買っていないんです。まだ kết hợp với ていない cho biết đến giờ việc mua vẫn chưa xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_110",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "8. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Phủ định quá khứ của 高い trong 高いんです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_111",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "高くなかったんです。Bỏ い cuối, thêm くなかった rồi giữ んです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "9. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Chọn 便利なんです hay 便利だんです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "便利なんです。Thay だ bằng な trước ん, tương tự 静か.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_114",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "10. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch “Thật ra tôi không phải người ở vùng này”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_115",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "実は、この辺の人じゃないんです。じゃない là dạng phủ định, không cần な sau nó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_116",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "11. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Hỏi khách xuống ga nào khi lập danh sách, không có gì bất ngờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_117",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "どの駅で降りますか。Chỉ cần hỏi thông tin. で đánh dấu địa điểm xuống.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_118",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "12. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn cùng đi bỗng đứng dậy. Hỏi xem họ định xuống ở đây à.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_119",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "ここで降りるんですか。Hành động đứng dậy là căn cứ để bạn hỏi xác nhận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_120",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "13. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Người bạn có vẻ lo. Hỏi thăm mà chưa quy lỗi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_121",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "どうしたんですか。Cũng có thể hỏi 何かあったんですか。Cả hai đều để người nghe tự chọn điều muốn kể.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_122",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "14. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xếp ですが／行きたい／港駅へ／ん rồi hỏi đường.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_123",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "港駅へ行きたいんですが、どう行ったらいいですか。Nêu đích đến trước rồi xin cách đi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_124",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "15. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đổi 乗る thành câu hỏi “Tôi nên lên tàu nào?”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_125",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "どの電車に乗ったらいいですか。乗る thành 乗った, phương tiện đi với に.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_126",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "16. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Điền trợ từ trong 桜町（　）乗り換えます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_127",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "で. Sakuramachi là nơi thực hiện thao tác đổi tàu. Nếu nói đổi sang tàu nhanh, dùng 快速に乗り換えます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_128",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "17. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Xin nhân viên viết tên ga giúp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_129",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "駅の名前を書いていただけませんか。書く đổi thành 書いて. Người viết là nhân viên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_130",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "18. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn muốn tự chụp sơ đồ. Chọn てもいい hay ていただけませんか.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_131",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "この地図の写真を撮ってもいいですか。Bạn là người chụp nên cần xin phép.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_132",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "19. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Dịch 放送がよく聞こえなかったんです.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_133",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Lúc nãy tôi nghe thông báo không rõ. よく đi với phủ định ở đây nói về độ rõ, không phải tần suất.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_134",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "20. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết lại lời giải thích thân mật 道に迷ったんだ cho người lạ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_135",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "道に迷ったんです。Giữ 迷った để chỉ việc đã xảy ra, đổi đuôi sang lịch sự.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_136",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "21. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Mai đã xuống quá sớm hay đi quá ga? Tìm bằng chứng ở hội thoại 1.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_137",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Đi quá ga. 乗り過ごした diễn tả vẫn ở trên phương tiện sau điểm định xuống.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_138",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "22. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Trong hội thoại 2, tại sao chọn tàu thường dù tên tàu kia có nghĩa là nhanh?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_139",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "快速 đang trễ vì kiểm tra đường ray. Nhân viên nói tàu thường đến trước bằng cụm 先に着きます.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_140",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "23. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Lan muốn Mori đợi ngoài cửa hàng không? Dẫn một chi tiết.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_141",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. Lan đáp はい khi Mori xin vào trước rồi nhờ gửi lại tên quán.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_142",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "24. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bài đọc 1 có nói việc kiểm tra bắt đầu đúng tám giờ không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_143",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. Tám giờ là lúc đọc bảng. 七時半ごろ cho biết việc kiểm tra diễn ra khoảng bảy giờ rưỡi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_144",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "25. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Viết một câu tóm tắt nguyên nhân và ảnh hưởng trong bài đọc 1.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_145",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "線路の点検で、快速が止まっています。で nối danh từ chỉ nguyên nhân với tình trạng. Có thể thêm đoạn tuyến để chính xác hơn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_146",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "26. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Có thể kết luận mọi chuyến tàu đều bị hủy không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_147",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Không. いつもどおり cho biết tàu thường vẫn chạy như lệ thường. Tạm ngừng cũng khác với hủy chuyến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_148",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "27. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Trong bài đọc 2, đâu là hai lý do riêng cho việc đến trễ và đổi chỗ đợi?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_149",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Người gửi đi ngược hướng nên mất thời gian. Quán cửa bắc nghỉ nên hai người đổi nơi gặp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_150",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "28. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nếu đi ngay lúc nhận tin, bạn đến cửa nam mấy giờ? Có chắc đến trước bạn mình không?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_151",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "9 giờ 10. Người kia nói sẽ tới chậm nhất 9 giờ 20, vẫn có thể đến sớm hơn. Không đủ dữ kiện để khẳng định ai tới trước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_152",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "29. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Nhắn xác nhận đúng nơi hẹn trong bài đọc 2 bằng giọng bạn bè.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_153",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "わかった。南口のパン屋の前で待ってるね。待ってる là dạng rút gọn của 待っている. Nêu cả cửa và tiệm để tránh nhầm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_154",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "30. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Bạn đến muộn vì lên nhầm tàu. Viết hai câu cho giáo viên, dự kiến muộn năm phút.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_155",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "乗る電車を間違えたんです。五分ほど遅れます。Thêm 申し訳ありません để xin lỗi trang trọng. ほど cho biết đây là ước lượng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_156",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "31. ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "Ở ga lạ, hãy nói ba ý gồm hoàn cảnh, mục tiêu và lời nhờ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_157",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Gợi ý • ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": "この駅は初めてなんです。桜町まで行きたいんですが、乗り場を教えていただけませんか。Có thể đổi tên ga và thay lời nhờ bằng câu hỏi về số đường tàu nếu đã biết tuyến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_158",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra trước khi rời ga",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n4_1_159",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tôi phân biệt được 運休, 遅延 và 運転見合わせ trên bảng tin chưa?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi có thể đổi 休みなんです sang quá khứ mà không thừa な không?",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tôi biết khi nào hỏi どうしたんですか và khi nào chỉ cần hỏi giờ tàu chưa?",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n4_1_160",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "Thu âm lời nhắn 20 giây. Nói điều vừa xảy ra bằng んです, xác nhận điểm hẹn rồi nhờ người nghe gửi lại địa chỉ. Nghe lại xem bạn đã nói rõ ai cần làm gì chưa.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
