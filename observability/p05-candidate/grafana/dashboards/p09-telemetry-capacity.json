@@ -1,6 +1,6 @@
 {
   "uid": "jp-dev-p09-telemetry",
-  "title": "JP Dev P09 Telemetry and Capacity",
+  "title": "Telemetry and capacity",
   "schemaVersion": 39,
   "version": 1,
   "editable": false,
@@ -17,6 +17,30 @@
   ],
   "links": [
     {
+      "title": "Scrape health",
+      "type": "link",
+      "url": "/d/jp-dev-p05-health",
+      "keepTime": true
+    },
+    {
+      "title": "Trace search",
+      "type": "link",
+      "url": "/explore?left=%7B%22datasource%22%3A%22jp-dev-tempo%22%7D",
+      "targetBlank": true
+    },
+    {
+      "title": "Japanese warnings and errors",
+      "type": "link",
+      "url": "http://127.0.0.1:8906/app/discover#/?_g=(time%3A(from%3Anow-1h%2Cto%3Anow))&_a=(index%3Aapplication-logs%2Cquery%3A(language%3Akuery%2Cquery%3A'service_name%3A(%22user-api%22%20OR%20%22vocabulary-api%22%20OR%20%22jwks-api%22)%20AND%20level%3A(%22WARN%22%20OR%20%22ERROR%22)'))",
+      "targetBlank": true
+    },
+    {
+      "title": "Logs with potential trace context",
+      "type": "link",
+      "url": "http://127.0.0.1:8906/app/discover#/?_g=(time%3A(from%3Anow-1h%2Cto%3Anow))&_a=(index%3Aapplication-logs%2Cquery%3A(language%3Akuery%2Cquery%3A'service_name%3A(%22user-api%22%20OR%20%22vocabulary-api%22%20OR%20%22jwks-api%22)%20AND%20trace_id%3A*'))",
+      "targetBlank": true
+    },
+    {
       "title": "API operations",
       "type": "link",
       "url": "/d/jp-dev-p09-apis",
@@ -31,7 +55,7 @@
     {
       "title": "Log search",
       "type": "link",
-      "url": "http://127.0.0.1:5601/app/discover#/?_a=(index:application-logs)",
+      "url": "http://127.0.0.1:8906/app/discover#/?_a=(index:application-logs)",
       "targetBlank": true
     }
   ],
@@ -305,7 +329,7 @@
     },
     {
       "id": 7,
-      "title": "Alert states",
+      "title": "Active alerts (empty when none reported)",
       "type": "timeseries",
       "description": "Absent can mean no active alerts. Confirm rules and scrape health separately; not proof of healthy services. Window: current gauge, displayed over selected time range. Gaps/NaN mean unknown; no zero fill.",
       "gridPos": {
@@ -491,7 +515,7 @@
       },
       "options": {
         "mode": "markdown",
-        "content": "Environment: development / jp_learning_dev (fixed datasource; no environment label exists).\n\n[OpenSearch Discover](http://127.0.0.1:5601/app/discover#/?_a=(index:application-logs)) · [Tempo Explore](/explore?left=%7B%22datasource%22%3A%22jp-dev-tempo%22%7D) · [Prometheus alerts](http://127.0.0.1:9091/alerts)\n\nRunbook: observability/roadmap/p09-incident-runbooks.md. Owners: jp-operations (telemetry/capacity), jp-application (API/database), jp-security (access/JWKS).\n\nJWKS metrics, DB-server health, direct Fluent Bit/OTel/Tempo/OpenSearch metrics are **unavailable**. Tempo/Grafana storage measurements may be missing. Use authenticated health checks from the runbook. No missing signal is a healthy zero.\n\nSearch logs by bounded service/environment/time first. Only validated nonzero 32-hex `trace_id` values identify OTel traces. `correlation_id` and legacy X-Trace-Id are independent; unsampled/missing traces are expected. Never place credentials or personal identifiers into URLs."
+        "content": "Environment: development / jp_learning_dev (fixed datasource; no environment label exists).\n\n[OpenSearch Discover](http://127.0.0.1:8906/app/discover#/?_a=(index:application-logs)) · [Tempo Explore](/explore?left=%7B%22datasource%22%3A%22jp-dev-tempo%22%7D) · [Prometheus alerts](http://127.0.0.1:8905/alerts)\n\nRunbook: observability/roadmap/p09-incident-runbooks.md. Owners: jp-operations (telemetry/capacity), jp-application (API/database), jp-security (access/JWKS).\n\nJWKS metrics, DB-server health, direct Fluent Bit/OTel/Tempo/OpenSearch metrics are **unavailable**. Tempo/Grafana storage measurements may be missing. Use authenticated health checks from the runbook. No missing signal is a healthy zero.\n\nSearch logs by bounded service/environment/time first. Only validated nonzero 32-hex `trace_id` values identify OTel traces. `correlation_id` and legacy X-Trace-Id are independent; unsampled/missing traces are expected. Never place credentials or personal identifiers into URLs."
       }
     }
   ]

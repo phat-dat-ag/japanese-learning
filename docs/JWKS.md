@@ -87,10 +87,10 @@ previously cached keys may continue working under existing cache policy.
 ## Verification commands (Windows CMD)
 
 ```bat
-docker compose -p jp_dev config --quiet
-docker compose -p jp_dev build jwks-api user-api vocabulary-api
-docker compose -p jp_dev up -d --no-deps --wait --wait-timeout 180 jwks-api user-api vocabulary-api
-curl.exe --fail --silent http://127.0.0.1:8083/api/v1/jwks/user
+docker compose -p jp_learning_dev config --quiet
+docker compose -p jp_learning_dev build jwks-api user-api vocabulary-api
+docker compose -p jp_learning_dev up -d --no-deps --wait --wait-timeout 180 jwks-api user-api vocabulary-api
+curl.exe --fail --silent http://127.0.0.1:8903/api/v1/jwks/user
 ```
 
 Inspect resolved configuration and mounts privately; never print full container

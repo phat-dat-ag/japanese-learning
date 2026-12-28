@@ -1,6 +1,6 @@
 {
   "uid": "jp-dev-p05-health",
-  "title": "JP Dev P05 Monitoring Health (candidate)",
+  "title": "Scrape health",
   "schemaVersion": 39,
   "version": 1,
   "editable": false,
@@ -12,7 +12,7 @@
   "panels": [
     {
       "id": 1,
-      "title": "Scrape availability; absent is unknown",
+      "title": "Prometheus targets · 1 up / 0 down · gaps unknown",
       "type": "timeseries",
       "gridPos": {
         "x": 0,
@@ -27,7 +27,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "max by (job) (up{job=~\"user-api|vocabulary-api|prometheus\"})",
+          "expr": "max by (job) (up)",
           "legendFormat": "{{job}}"
         }
       ],
@@ -39,6 +39,20 @@
         },
         "overrides": []
       }
+    }
+  ],
+  "links": [
+    {
+      "title": "API operations",
+      "type": "link",
+      "url": "/d/jp-dev-p09-apis",
+      "keepTime": true
+    },
+    {
+      "title": "Telemetry and capacity",
+      "type": "link",
+      "url": "/d/jp-dev-p09-telemetry",
+      "keepTime": true
     }
   ]
 }

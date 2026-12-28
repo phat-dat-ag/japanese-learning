@@ -6,6 +6,24 @@ The system separates the browser application, account/token management, and lear
 
 Account-management and settings screens are placeholders. Password reset, email verification, profile editing, and role-management APIs are not implemented. Quarkus learning features run together as **one backend application**, not separate services.
 
+## Observability Quick Access
+
+These URLs use the current `jp_learning_dev` ports. All file paths are relative to the repository root. Explicit port overrides take precedence.
+
+| Tool and purpose | Local URL | Username file | Username variable or account | Password file | Password variable or JSON property |
+|---|---|---|---|---|---|
+| Grafana — metrics and traces | [127.0.0.1:8904](http://127.0.0.1:8904/) | `.env` | `GRAFANA_ADMIN_USER` | `.env` | `GRAFANA_ADMIN_PASSWORD` |
+| Prometheus — metric queries and scrape targets | [127.0.0.1:8905](http://127.0.0.1:8905/) | — | No login required | — | — |
+| NGINX Logs UI — browser authentication | [127.0.0.1:8906](http://127.0.0.1:8906/) | `.env.logging` | `LOGS_UI_USERNAME` | `.env.logging` | `LOGS_UI_PASSWORD` |
+| OpenSearch Dashboards — search application logs | [127.0.0.1:8906](http://127.0.0.1:8906/) | `secrets/p07/credentials.json` | `dashboard_reader` (account name) | `secrets/p07/credentials.json` | `dashboard_reader` (property value) |
+
+**OpenSearch Dashboards requires two separate logins with different credentials.**
+
+1. Open port **8906** and enter the NGINX credentials from `.env.logging` in the browser prompt.
+2. In the same tab, sign in to OpenSearch Dashboards as `dashboard_reader` using the value of the matching JSON property. Open **Discover** to search logs.
+
+Grafana uses the `.env` credentials on first startup. A later password change persists independently. See the [observability guide](docs/observability.md) for detailed operations, password recovery and troubleshooting.
+
 ## System architecture
 
 The implemented API Gateway is **root-managed NGINX**, not a Quarkus application.
@@ -25,7 +43,7 @@ flowchart LR
     Grafana["Grafana (optional)"] -->|"Query metrics"| Prometheus
 ```
 
-Angular uses same-origin `/api` requests. Containerized frontend NGINX forwards them to `gateway:8080`; Angular's development proxy forwards them to `http://localhost:8080`. Only the proxies resolve Docker service names. The APIs have separate databases; learning requests derive user identity from JWT claims rather than querying SQL Server or calling Auth for every request.
+Angular uses same-origin `/api` requests. Containerized frontend NGINX forwards them to `gateway:8080`; Angular's development proxy targets `http://localhost:8080` by default. Point it at `http://localhost:8900` for the Compose Gateway. Only the proxies resolve Docker service names. The APIs have separate databases; learning requests derive user identity from JWT claims rather than querying SQL Server or calling Auth for every request.
 
 The base Compose stack shares its default network. Production adds internal network segmentation and requires a separately configured host HTTPS reverse proxy; see [Deployment](#deployment).
 
@@ -82,7 +100,7 @@ Local `.env`, additional `.env.*` files, and `.vscode/` are ignored workspace co
 | `flyway-user`, `flyway-vocabulary` | One-shot schema migrations from the respective submodules | [Base Compose](docker-compose.yml) |
 | `prometheus`, `grafana` | Optional API metrics collection and provisioned dashboard | [Monitoring overlay](compose.observability.yml) |
 | `fluent-bit`, `opensearch` | Collect and index JSON logs from the three APIs | [Logging guide](observability/logging/README.md) |
-| `opensearch-dashboards`, `logs-ui` | Authenticated log viewer on loopback port 5601 | [Logging guide](observability/logging/README.md) |
+| `opensearch-dashboards`, `logs-ui` | Authenticated log viewer on loopback port 8906 | [Logging guide](observability/logging/README.md) |
 | `logging-init`, `logging-ui-init` | One-shot mappings, retention and Discover setup | [Logging guide](observability/logging/README.md) |
 
 ### Gateway routes
@@ -156,9 +174,8 @@ Do not run these first-time generators against an existing deployment.
    Invalid override paths fail without creating directories. Review published ports for conflicts
    and choose one stable `COMPOSE_PROJECT_NAME` before first startup.
 
-   The commands below use `jp_learning_dev`, the example's new-clone project name.
-   **This repaired workstation uses `jp_dev`; use `-p jp_dev` here instead.** Never
-   change project names to fix a startup error: that selects different volumes.
+   Compose defaults to `jp_learning_dev`. For existing installations, keep the original
+   project name with `COMPOSE_PROJECT_NAME` or `-p` to reuse the same volumes.
 
 3. Create fresh matching application keys and P07 security material once:
 
@@ -209,11 +226,10 @@ Do not run these first-time generators against an existing deployment.
    `fluent-bit` have no Docker health check; a running state is not an end-to-end
    telemetry guarantee. Never use `down -v` or remove volumes to repair startup.
 
-Open **http://localhost:8088** (or the `FRONTEND_PORT` chosen in `.env`). Register,
+Open **http://localhost:3900** (or the `FRONTEND_PORT` chosen in `.env`). Register,
 then sign in. Registration creates a User, not an Admin; fresh migrations do not
-populate lessons, vocabulary or quiz questions. Logs UI defaults to port 5601 and
-uses the generated viewer receipt. Current workstation overrides are frontend
-8099 and Logs UI 5661.
+populate lessons, vocabulary or quiz questions. Logs UI defaults to port 8906 and
+uses the two logins described in [Observability Quick Access](#observability-quick-access).
 
 For subsequent starts, keep the same project name and run only `preflight-compose.py`,
 `docker compose ... config --quiet` and `docker compose ... up -d`. Do not rerun key,
@@ -233,14 +249,15 @@ All base Compose published ports bind to `127.0.0.1`. These are defaults; the en
 
 | Component | Host address | Port variable |
 | --- | --- | --- |
-| Frontend | http://localhost:8088 | `FRONTEND_PORT` |
-| Gateway | http://localhost:8080 | `GATEWAY_HOST_PORT` |
-| User/Auth API | http://localhost:8081 | `USER_API_HOST_PORT` |
-| Learning API | http://localhost:8082 | `VOCABULARY_API_HOST_PORT` |
-| MySQL | `localhost:3306` | `MYSQL_HOST_PORT` |
-| SQL Server | `localhost:1433` | `MSSQL_HOST_PORT` |
+| Frontend | http://localhost:3900 | `FRONTEND_PORT` |
+| Gateway | http://localhost:8900 | `GATEWAY_HOST_PORT` |
+| User/Auth API | http://localhost:8901 | `USER_API_HOST_PORT` |
+| Learning API | http://localhost:8902 | `VOCABULARY_API_HOST_PORT` |
+| JWKS API | http://localhost:8903 | `JWKS_API_HOST_PORT` |
+| MySQL | `localhost:3906` | `MYSQL_HOST_PORT` |
+| SQL Server | `localhost:3933` | `MSSQL_HOST_PORT` |
 
-Host port overrides do not change internal service ports. Changing `GATEWAY_HOST_PORT` also requires updating Angular's development proxy when using `npm start`.
+Host port overrides do not change internal service ports. Changing `GATEWAY_HOST_PORT` requires matching Angular's development proxy to the published port when using `npm start`.
 
 ## Environment configuration
 
@@ -292,13 +309,12 @@ deleting volumes. It refuses replacement of existing real security files.
 Validate without displaying credentials:
 
 ```powershell
-docker compose -p jp_dev config --quiet
+docker compose -p jp_learning_dev config --quiet
 docker compose --env-file .env --env-file .env.db.production -f docker-compose.yml -f compose.local-production.yml config --quiet
 python scripts/verify-environment-portability.py
 ```
 
-`jp_dev` is a parsing check; use the documented project names below for existing
-storage. The portability check uses isolated template copies and synthetic
+The portability check uses isolated template copies and synthetic
 in-memory interpolation inputs. It does not start containers or establish runtime
 readiness. Once required values and secure mounts are provisioned, use the existing
 DEV or production-like start commands below; keep their environment files separate.
@@ -367,14 +383,14 @@ node scripts/verify-dual-environment.cjs
 
 | Published loopback listener | Existing DEV | Local production-like |
 | --- | --- | --- |
-| Frontend | 8088 | 1888 |
-| Gateway | 8080 | 1880 |
-| User API | 8081 | 1881 |
-| Vocabulary API | 8082 | 1882 |
-| JWKS | 8083 | 1883 |
-| MySQL | 3306 | 1806 |
-| SQL Server | 1433 | 1833 |
-| Prometheus / Grafana / Logs UI | 9091 / 3001 / 5601 | Shared, no second UI |
+| Frontend | 3900 | 1888 |
+| Gateway | 8900 | 1880 |
+| User API | 8901 | 1881 |
+| Vocabulary API | 8902 | 1882 |
+| JWKS | 8903 | 1883 |
+| MySQL | 3906 | 1806 |
+| SQL Server | 3933 | 1833 |
+| Prometheus / Grafana / Logs UI | 8905 / 8904 / 8906 | Shared, no second UI |
 
 The audit resolved these local port assignments without disclosing credentials.
 Base monitoring uses `MONITORING_PROMETHEUS_HOST_PORT` and
@@ -441,7 +457,7 @@ Each API emits matching log and trace environment metadata; .NET telemetry ident
 is independent of its Production host mode. INFO/Information remains the default;
 set service log-level variables for DEBUG. Ratios are DEV 0.1 and production-like
 0.01, with existing bounded root limits and sensitive-data filtering preserved.
-Export remains opt-in: changing `JP_TRACE_EXPORT_ENABLED` requires rebuilding
+Development enables trace export by default. Production-like deployments opt in. Changing `JP_TRACE_EXPORT_ENABLED` requires rebuilding
 Quarkus because exporter enablement is fixed at augmentation. The collector already
 allows the `production` environment; JWKS trace export remains independently off.
 
@@ -495,7 +511,7 @@ Wait for both Flyway jobs and `sqlserver-init` to exit successfully before start
 1. In `dotnet/`, use `dotnet run --project src/JapaneseLearning.User.Api --launch-profile https`. This profile exposes HTTPS 7066 and HTTP 5116. For intentional HTTP-only development, set `Http__RedirectToHttps=false` and use `--launch-profile http`.
 2. In `quarkus/`, point the database at localhost and JWKS at the independent service on port 8083, then use `./mvnw quarkus:dev` (PowerShell: `.\mvnw.cmd quarkus:dev`).
 
-Quarkus defaults to port 8080, which conflicts with the container Gateway. The checked-in Gateway targets Docker service names, not host-native APIs: no root override wiring a fully native stack through that Gateway is supplied. Use native services directly for service development; use the container backend workflow above for complete browser integration.
+Native Quarkus defaults to 8080. The Compose Gateway publishes 8900. The checked-in Gateway targets Docker service names, not host-native APIs: no root override wiring a fully native stack through that Gateway is supplied. Use native services directly for service development; use the container backend workflow above for complete browser integration.
 
 ### Rebuild, inspect and stop
 
@@ -513,12 +529,12 @@ For schema changes, explicitly rerun the relevant Flyway job before restarting d
 
 | Check | Default local URL |
 | --- | --- |
-| Frontend / Gateway process health | http://localhost:8088/health / http://localhost:8080/health |
-| Auth liveness / readiness | http://localhost:8081/health/live / http://localhost:8081/health/ready |
-| Learning liveness / readiness | http://localhost:8082/q/health/live / http://localhost:8082/q/health/ready |
+| Frontend / Gateway process health | http://localhost:3900/health / http://localhost:8900/health |
+| Auth liveness / readiness | http://localhost:8901/health/live / http://localhost:8901/health/ready |
+| Learning liveness / readiness | http://localhost:8902/q/health/live / http://localhost:8902/q/health/ready |
 | Auth Swagger (Development host mode only) | http://localhost:8081/swagger |
-| Learning Swagger / OpenAPI | http://localhost:8082/q/swagger-ui / http://localhost:8082/q/openapi |
-| Public JWKS (independent service) | http://localhost:8083/api/v1/jwks/user |
+| Learning Swagger / OpenAPI | http://localhost:8902/q/swagger-ui / http://localhost:8902/q/openapi |
+| Public JWKS (independent service) | http://localhost:8903/api/v1/jwks/user |
 
 Readiness checks database connectivity, not every business query or migration version. Frontend/Gateway health checks only their own NGINX processes. Compose gates initial startup; it does not remove traffic from unhealthy services or restart a container merely because it is unhealthy.
 
@@ -555,8 +571,8 @@ The current .NET runtime and user migration job use SQL `sa`; the MySQL applicat
 
 The base P07 stack already includes Prometheus, Grafana, Fluent Bit/OpenSearch and
 collector/Tempo. Configure dedicated Grafana credentials in root `.env`; normal
-`docker compose up -d` includes monitoring. Prometheus is loopback-only at 9091,
-Grafana at 3001, and Logs UI at 5601 with separately provisioned viewer access.
+`docker compose up -d` includes monitoring. Prometheus is loopback-only at 8905,
+Grafana at 8904, and Logs UI at 8906 with separately provisioned viewer access.
 The two API scrape endpoints are internal `/metrics` and `/q/metrics`;
 availability does not establish database readiness. Retention is two days / 512 MB
 by default. The existing P09 dashboards use the current datasource. The optional shared
@@ -565,7 +581,7 @@ it is retained for the separate release workflow and replaces security/storage
 configuration. Use the environment section's optional sharing overlays for local
 dual telemetry. Changing a Grafana password env variable does not rotate an account.
 
-Both APIs write console and retained file logs. Gateway logs fixed route families, status, timings and correlation IDs instead of request bodies or arbitrary URLs. Use `X-Correlation-ID` to relate proxy/backend events. API file retention is documented in each submodule; Quarkus age-based retention does not impose a total disk quota. Production additionally rotates Docker logs at 10 MB × 5 files per service. The base P07 stack provides OpenSearch/Fluent Bit log collection and an opt-in OpenTelemetry collector/Tempo pipeline. See the environment section for shared local telemetry.
+Both APIs write console and retained file logs. Gateway logs fixed route families, status, timings and correlation IDs instead of request bodies or arbitrary URLs. Use `X-Correlation-ID` to relate proxy/backend events. API file retention is documented in each submodule; Quarkus age-based retention does not impose a total disk quota. Production additionally rotates Docker logs at 10 MB × 5 files per service. The base P07 stack provides OpenSearch/Fluent Bit log collection and an OpenTelemetry collector/Tempo pipeline. See the environment section for shared local telemetry.
 
 ## Build and testing
 

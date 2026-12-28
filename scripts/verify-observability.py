@@ -37,14 +37,14 @@ def request(port, path, headers=None, method="GET", body=None):
 def metrics_checks():
     marker = "metrics-sentinel-" + uuid.uuid4().hex
     for port, path, http_metric, runtime_metric in (
-            (8081, "/metrics", "http_requests_received_total", "dotnet_collection_count_total"),
-            (8082, "/q/metrics", "http_server_requests_seconds_count", "jvm_memory_used_bytes")):
+            (8901, "/metrics", "http_requests_received_total", "dotnet_collection_count_total"),
+            (8902, "/q/metrics", "http_server_requests_seconds_count", "jvm_memory_used_bytes")):
         for i in range(12):
             status, _, _ = request(port, "/unknown-" + marker + "/" + str(i) + "?secret=" + marker,
                                    {"Authorization": "Bearer " + marker, "Host": marker + ".invalid",
                                     "X-Correlation-ID": marker}, method="PROBE" + str(i))
             assert status in (401, 404, 405)
-        status, metrics, _ = request(port, path, {"Accept": "application/openmetrics-text; version=1.0.0"} if port == 8081 else {"Accept": "text/plain"})
+        status, metrics, _ = request(port, path, {"Accept": "application/openmetrics-text; version=1.0.0"} if port == 8901 else {"Accept": "text/plain"})
         assert status == 200 and http_metric in metrics and runtime_metric in metrics
         assert marker not in metrics
         for forbidden in ("trace_id=", "span_id=", "user_id=", "correlation", "uri=", "clientName=", "PROBE"):
@@ -55,7 +55,7 @@ def metrics_checks():
             assert set(re.findall(r'([a-zA-Z_]+)=', line)) <= allowed, "Unexpected HTTP metric label"
         print(f"PASS: backend port {port} exports bounded HTTP/runtime metrics without sensitive probe values.", flush=True)
     for path in ("/metrics", "/q/metrics"):
-        assert request(8080, path)[0] == 404, "Gateway exposed backend metrics"
+        assert request(8900, path)[0] == 404, "Gateway exposed backend metrics"
     for service in ("user-api", "vocabulary-api", "gateway"):
         logs = command(["docker", "compose", "logs", "--no-color", "--since", "2m", service])
         # Correlation IDs intentionally belong in logs, so only check tokens sent separately below.
