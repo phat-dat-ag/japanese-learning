@@ -46,11 +46,17 @@ services:
     ports: !reset []
     networks: !override [api, sqlserver]
     environment:
+      Tracing__ExportEnabled: ${JP_TRACE_EXPORT_ENABLED:-false}
       Jwt__Issuer: ${JWT_ISSUER:?Set production JWT_ISSUER}
       Jwt__Audience: ${JWT_AUDIENCE:?Set production JWT_AUDIENCE}
     logging: *production-logging
 
   vocabulary-api:
+    build:
+      args:
+        APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-false}
+    environment:
+      APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-false}
     image: japanese-learning/vocabulary-api:${RELEASE_TAG:?Set an immutable release tag}
     ports: !reset []
     networks: !override [api, mysql]
@@ -62,9 +68,18 @@ services:
     logging: *production-logging
 
   frontend:
+    ports: !override ["127.0.0.1:${FRONTEND_PORT:-8088}:8080"]
     image: japanese-learning/frontend:${RELEASE_TAG:?Set an immutable release tag}
     networks: [edge, frontend]
     logging: *production-logging
+
+  # Keep the original loopback bindings when production omits these ports.
+  logs-ui:
+    ports: !override ["127.0.0.1:${LOGS_UI_PORT:-5601}:8080"]
+  grafana:
+    ports: !override ["127.0.0.1:${MONITORING_GRAFANA_HOST_PORT:-3001}:3000"]
+  prometheus:
+    ports: !override ["127.0.0.1:${MONITORING_PROMETHEUS_HOST_PORT:-9091}:9090"]
 
 networks:
   edge:

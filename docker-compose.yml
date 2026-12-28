@@ -1,3 +1,5 @@
+name: jp_learning_dev
+
 # Log collection and search use the existing application volumes.
 x-log-security: &log-security
   init: true
@@ -50,7 +52,7 @@ services:
       MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: health
       MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"
     ports:
-      - "127.0.0.1:${JWKS_API_HOST_PORT:-8083}:8080"
+      - "127.0.0.1:${JWKS_API_HOST_PORT:-8903}:8080"
     volumes:
       - jwks_api_logs:/app/data/logs
       - type: bind
@@ -118,7 +120,7 @@ services:
       MYSQL_USER: ${MYSQL_USER:?Set MYSQL_USER in the Compose env file}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
     ports:
-      - "127.0.0.1:${MYSQL_HOST_PORT:-3306}:3306"
+      - "127.0.0.1:${MYSQL_HOST_PORT:-3906}:3306"
     volumes:
       - mysql_data:/var/lib/mysql
     healthcheck:
@@ -177,7 +179,7 @@ services:
       MSSQL_MEMORY_LIMIT_MB: ${MSSQL_MEMORY_LIMIT_MB:-2048}
       MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Set MSSQL_SA_PASSWORD in .env}
     ports:
-      - "127.0.0.1:${MSSQL_HOST_PORT:-1433}:1433"
+      - "127.0.0.1:${MSSQL_HOST_PORT:-3933}:1433"
     volumes:
       - sqlserver_data:/var/opt/mssql
     healthcheck:
@@ -280,7 +282,7 @@ services:
 
       # Logs use the writable named volume.
       LogFiles__Directory: /app/logs
-      Tracing__ExportEnabled: ${JP_TRACE_EXPORT_ENABLED:-false}
+      Tracing__ExportEnabled: ${JP_TRACE_EXPORT_ENABLED:-true}
       Tracing__SampleRatio: ${JP_TRACE_SAMPLE_RATIO:-0.1}
       Tracing__MaxRootsPerSecond: ${JP_TRACE_MAX_ROOTS_PER_SECOND:-10}
       Tracing__Environment: ${LOG_ENVIRONMENT:-development}
@@ -292,7 +294,7 @@ services:
       retries: 12
       start_period: 30s
     ports:
-      - "127.0.0.1:${USER_API_HOST_PORT:-8081}:8080"
+      - "127.0.0.1:${USER_API_HOST_PORT:-8901}:8080"
     volumes:
       - user_api_logs:/app/logs
       - type: bind
@@ -319,7 +321,7 @@ services:
       context: ./quarkus
       dockerfile: Dockerfile
       args:
-        APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-false}
+        APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-true}
     restart: unless-stopped
     env_file:
       - path: ${VOCABULARY_API_ENV_FILE:-./.env.vocabulary-api}
@@ -349,13 +351,13 @@ services:
       QUARKUS_OIDC_CONNECTION_DELAY: ${VOCABULARY_API_OIDC_CONNECTION_DELAY:-60S}
       QUARKUS_SHUTDOWN_TIMEOUT: ${VOCABULARY_API_SHUTDOWN_TIMEOUT:-20S}
       APP_LOG_DIR: /deployments/data/logs
-      APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-false}
+      APP_OTEL_EXPORT_ENABLED: ${JP_TRACE_EXPORT_ENABLED:-true}
       APP_OTEL_SAMPLE_RATIO: ${JP_TRACE_SAMPLE_RATIO:-0.1}
       APP_OTEL_MAX_ROOTS_PER_SECOND: ${JP_TRACE_MAX_ROOTS_PER_SECOND:-10}
       APP_OTEL_ENDPOINT: http://otel-collector:4317
       APP_ENVIRONMENT: ${LOG_ENVIRONMENT:-development}
     ports:
-      - "127.0.0.1:${VOCABULARY_API_HOST_PORT:-8082}:8080"
+      - "127.0.0.1:${VOCABULARY_API_HOST_PORT:-8902}:8080"
     healthcheck:
       test: ["CMD", "curl", "--fail", "--silent", "--output", "/dev/null", "--max-time", "5", "http://127.0.0.1:8080/q/health/ready"]
       interval: 10s
@@ -387,7 +389,7 @@ services:
       vocabulary-api:
         condition: service_healthy
     ports:
-      - "127.0.0.1:${GATEWAY_HOST_PORT:-8080}:8080"
+      - "127.0.0.1:${GATEWAY_HOST_PORT:-8900}:8080"
     volumes:
       - type: bind
         source: ./gateway/nginx.conf
@@ -421,7 +423,7 @@ services:
     tmpfs:
       - /tmp:rw,noexec,nosuid,nodev,size=128m,uid=101,gid=101,mode=0700
     ports:
-      - "127.0.0.1:${FRONTEND_PORT:-8088}:8080"
+      - "127.0.0.1:${FRONTEND_PORT:-3900}:8080"
     depends_on:
       gateway:
         condition: service_healthy
@@ -615,7 +617,7 @@ services:
     pids_limit: 64
     tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=32m,uid=101,gid=101,mode=0700"]
     ports:
-      - "127.0.0.1:${LOGS_UI_PORT:-5601}:8080"
+      - "127.0.0.1:${LOGS_UI_PORT:-8906}:8080"
     volumes:
       - type: bind
         source: ./secrets/p07/ca.pem
@@ -758,7 +760,7 @@ services:
       - --query.max-concurrency=4
       - --query.max-samples=5000000
       - --rules.max-concurrent-evals=2
-    ports: ["127.0.0.1:${MONITORING_PROMETHEUS_HOST_PORT:-9091}:9090"]
+    ports: ["127.0.0.1:${MONITORING_PROMETHEUS_HOST_PORT:-8905}:9090"]
     volumes:
       - prometheus_data:/prometheus
       - type: bind
@@ -816,7 +818,7 @@ services:
       GF_LOG_MODE: console
       GF_LOG_LEVEL: ${GRAFANA_LOG_LEVEL:-warn}
       GF_PATHS_LOGS: /tmp/grafana-logs
-    ports: ["127.0.0.1:${MONITORING_GRAFANA_HOST_PORT:-3001}:3000"]
+    ports: ["127.0.0.1:${MONITORING_GRAFANA_HOST_PORT:-8904}:3000"]
     volumes:
       - grafana_data:/var/lib/grafana
       - type: bind

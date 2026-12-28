@@ -30,7 +30,7 @@ in your editor for `LOGS_UI_USERNAME` and `LOGS_UI_PASSWORD`; neither is printed
 committed. The file contains viewer credentials, not Compose interpolation inputs.
 NGINX reads only `secrets/logging/htpasswd` (a hash, not the password).
 
-Visit **http://127.0.0.1:5601**. The local P07 setup has two separate logins:
+Visit **http://127.0.0.1:8906**. The local P07 setup has two separate logins:
 
 | Login | Credentials |
 | --- | --- |
@@ -69,7 +69,7 @@ docker compose -p jp_learning_dev restart opensearch-dashboards
 ```
 
 Use your actual Compose project name. Wait for Dashboards to become healthy,
-then sign out and back in and open **http://127.0.0.1:5601/app/discover**.
+then sign out and back in and open **http://127.0.0.1:8906/app/discover**.
 
 Linux hosts require `vm.max_map_count >= 262144`; configure it in host sysctl, not
 by granting containers extra privileges. Budget an additional 4 GiB RAM plus disk
@@ -148,7 +148,7 @@ redaction and restrict log access.
 
 | Root env variable | Default | Meaning |
 | --- | --- | --- |
-| `LOGS_UI_PORT` | `5601` | Loopback viewer port |
+| `LOGS_UI_PORT` | `8906` | Loopback viewer port |
 | `LOGS_AUTH_FILE` | `./secrets/logging/htpasswd` | Generated bcrypt file |
 | `OPENSEARCH_HEAP_SIZE` | `512m` | Equal JVM minimum/maximum heap |
 | `LOG_RETENTION_DAYS` | `30` | Daily index retention, 1–3650 days |
@@ -196,8 +196,8 @@ Stopping/recreating containers preserves all three logging volumes. Do not use
 
 ```sh
 python -B scripts/verify-logging.py
-docker compose -p jp_dev ps
-docker compose -p jp_dev logs --tail=100 fluent-bit logging-init logging-ui-init
+docker compose -p jp_learning_dev ps
+docker compose -p jp_learning_dev logs --tail=100 fluent-bit logging-init logging-ui-init
 ```
 
 The verifier uses fresh `jp-logging-check-*` resources and synthetic records only;

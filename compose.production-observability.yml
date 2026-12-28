@@ -8,7 +8,10 @@ services:
       options: {max-size: "10m", max-file: "5"}
   grafana:
     networks: !override [monitoring, monitoring-access]
-    # Host access stays on loopback; GRAFANA_HOST_PORT selects the port.
+    # Preserve both production loopback bindings across the base and legacy overlays.
+    ports: !override
+      - "127.0.0.1:${MONITORING_GRAFANA_HOST_PORT:-3001}:3000"
+      - "127.0.0.1:${GRAFANA_HOST_PORT:-3000}:3000"
     logging:
       driver: local
       options: {max-size: "10m", max-file: "5"}

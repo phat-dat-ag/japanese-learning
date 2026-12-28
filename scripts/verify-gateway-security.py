@@ -73,7 +73,7 @@ def docker(*args):
 
 
 def request(port, path, method="GET", headers=(), body=None):
-    if port == 8080:
+    if port == 8900:
         time.sleep(0.06)  # Ordinary smoke traffic stays below the 20 requests/second budget.
     connection = http.client.HTTPConnection("127.0.0.1", port, timeout=15)
     try:
@@ -263,22 +263,22 @@ def live_checks():
     docker("compose", "config", "--quiet")
     docker("compose", "exec", "-T", "gateway", "nginx", "-t")
     common = [("X-Correlation-ID", ID)]
-    check_response(request(8080, "/health", headers=common), 200)
-    for port, path, method in ((8081, "/api/auth/me", "GET"),
-                               (8081, "/api/auth/admin-test", "GET"),
-                               (8082, "/api/v1/flashcards", "GET"),
-                               (8082, "/api/v1/jlpt-levels", "GET"),
-                               (8082, "/api/v1/lessons?level=N5", "GET"),
-                               (8082, "/api/vocabularies/import", "POST")):
+    check_response(request(8900, "/health", headers=common), 200)
+    for port, path, method in ((8901, "/api/auth/me", "GET"),
+                               (8901, "/api/auth/admin-test", "GET"),
+                               (8902, "/api/v1/flashcards", "GET"),
+                               (8902, "/api/v1/jlpt-levels", "GET"),
+                               (8902, "/api/v1/lessons?level=N5", "GET"),
+                               (8902, "/api/vocabularies/import", "POST")):
         for authorization in ([], [("Authorization", "Bearer " + SENTINEL)]):
             headers = common + authorization
             direct = request(port, path, method, headers)
             assert direct[0] == 401, "Unexpected direct authentication behavior"
-            check_response(request(8080, path, method, headers), direct[0])
+            check_response(request(8900, path, method, headers), direct[0])
     # OPTIONS remains the backend's decision; no new CORS policy or preflight shortcut.
-    for port, path in ((8081, "/api/auth/me"), (8082, "/api/v1/jlpt-levels")):
+    for port, path in ((8901, "/api/auth/me"), (8902, "/api/v1/jlpt-levels")):
         expected = request(port, path, "OPTIONS", common)[0]
-        check_response(request(8080, path, "OPTIONS", common), expected)
+        check_response(request(8900, path, "OPTIONS", common), expected)
     print("PASS: live Compose authentication rejection, route parity, security headers, and OPTIONS.")
     result = subprocess.run([sys.executable, str(ROOT / "scripts/verify-correlation.py")], cwd=ROOT)
     assert result.returncode == 0, "Existing correlation regression failed"

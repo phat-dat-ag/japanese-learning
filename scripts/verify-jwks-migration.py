@@ -39,9 +39,9 @@ def decode(value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--auth', default='http://127.0.0.1:8081')
-    parser.add_argument('--backend', default='http://127.0.0.1:8082')
-    parser.add_argument('--jwks', default='http://127.0.0.1:8083')
+    parser.add_argument('--auth', default='http://127.0.0.1:8901')
+    parser.add_argument('--backend', default='http://127.0.0.1:8902')
+    parser.add_argument('--jwks', default='http://127.0.0.1:8903')
     parser.add_argument('--check-swagger', action='store_true',
                         help='Check the retired route in Swagger when documentation is enabled.')
     args = parser.parse_args()
