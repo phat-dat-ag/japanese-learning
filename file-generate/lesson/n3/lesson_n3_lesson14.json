@@ -1,0 +1,2430 @@
+[
+  {
+    "level": "N3",
+    "lessonNumber": 14,
+    "title": "Lời dặn qua ba ca trực",
+    "description": "Một yêu cầu kiểm tra hàng đổi nghĩa sau mỗi lần bàn giao. Đọc thư nội bộ và sổ trực để truy lại ai yêu cầu ai làm gì. Phân biệt lời truyền đạt qua ～とのことだ với cách diễn giải bằng ～ということだ.",
+    "displayOrder": 14,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n3_14_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Trước khi đọc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một tờ giấy ở quầy giao nhận ghi “đợi xác nhận”. Xác nhận cái gì, do ai làm và ai sẽ được báo? Hãy lần theo thông tin qua từng ca làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_3",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Phân biệt việc nghe kể lại với kết luận của người viết.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Theo dõi chủ thể bị lược trong tin nhắn chuyển lời.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nhận ra mức độ yêu cầu từ lời dặn đến lời xin phép.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_4",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Lời trực tiếp",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Chuyển lời",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Người thực hiện",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "置いてください",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "置くように言った",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "người được dặn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "開けないでください",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "開けないように頼んだ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "người được nhờ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "私が確認します",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "自分が確認するとのことだ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "người nói ban đầu",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "確認してもいいですか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "確認させていただけますか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "người xin phép",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_5",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ということだ · Tin được truyền lại",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mệnh đề thể thông thường + ということだ. N và Aな ở hiện tại khẳng định có thể giữ だ trong lời dẫn",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Giới thiệu tin nghe được từ người khác, thường nêu nguồn bằng によると hoặc 話では. Trong thông báo trang trọng dùng ということです. So với そうだ truyền tin, có thể giữ nguyên nhiều sắc thái của lời gốc. Nếu trước đó là phép tính hoặc chứng cứ, hãy kiểm tra nghĩa kết luận ở phần sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_8",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "担当者の話では、荷物は明日届くということです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Theo người phụ trách, ngày mai hàng sẽ đến.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "朝の報告によると、機械はもう直ったということだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Theo báo cáo sáng, máy đã được sửa xong.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "店長の話では、来月は水曜が休みだということです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Theo quản lý, tháng sau cửa hàng nghỉ thứ Tư.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "先方からのメールによると、変更は難しいということだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Theo thư bên kia, việc thay đổi rất khó.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "受付で聞いた話では、まだ連絡がないということだった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Theo điều tôi nghe ở quầy lúc đó thì vẫn chưa có tin.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 朝の班の話では、確認は終わったということだ。情報源は？",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_10",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "朝の班。 — Theo lời tổ sáng, việc xác nhận đã xong. 話では khoanh nguồn tin, chưa chứng minh người viết tận mắt kiểm tra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_11",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ということだ · Diễn giải điều suy ra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mệnh đề + ということだ／ということになる",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dùng để nói một dữ kiện có nghĩa gì. つまり và ということは thường dẫn vào diễn giải. ということになる nhấn hệ quả từ phép tính hay giả định. Khác với nghĩa truyền tin, có thể không có người phát ngôn ban đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_14",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "残りがゼロだ。つまり、全部売れたということだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Số còn lại bằng không. Nghĩa là bán hết rồi.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "一箱十個で三箱なら、三十個必要だということになる。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mỗi hộp mười cái, ba hộp thì cần ba mươi cái.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "鍵がここにあるということは、まだ中にいるのですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chìa ở đây nghĩa là người ấy vẫn còn bên trong sao?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "今日は渡せないということですね。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tức là hôm nay chưa giao được, đúng không ạ?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "早い便に乗れなければ、開店には間に合わないということだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nếu không đi được chuyến sớm thì có nghĩa là sẽ không kịp giờ mở cửa.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 二人で半分ずつなら、一人五箱ということになる。全部で何箱か。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_16",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "十箱。 — Mỗi người năm hộp và chia đôi nên tổng mười hộp. Đây là kết quả tính, không cần tìm người đã nói câu ấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_17",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～とのことだ · Chuyển tin ngắn gọn và lịch sự",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_18",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mệnh đề + とのことです／N + とのことです",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_19",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hay dùng trong thư công việc và lời nhắn. Có thể đứng sau một danh từ như 明日は休みとのことです. Thông tin bắt nguồn từ người khác, không dùng để nêu suy luận riêng kiểu つまり. Khi chuyển lời của người trên cần giữ đúng vai của động từ kính ngữ.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_20",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "田中さんから、十分ほど遅れるとのことです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Anh Tanaka nhắn sẽ muộn khoảng mười phút.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "先方は金曜を希望しているとのことでした。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Phía bên kia cho biết muốn chọn thứ Sáu.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "明日の会議は中止とのことです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Được biết cuộc họp ngày mai bị hủy.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "お客様から、包装は不要とのことです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Khách nhắn không cần gói.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "工場からの連絡では、追加はできないとのことです。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Thông tin từ xưởng cho biết không thể bổ sung.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 自分の計算だけで出した答えに「とのことです」を使うか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_22",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "通常は使わない。 — Kết quả tự tính không có nguồn lời nhắn. Có thể kết bằng ということになります để diễn giải phép tính.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_23",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ように言う · Thuật lại lời dặn",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_24",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người dặn が + người nhận に + Vる／Vない + ように言う",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_25",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thuật lại nội dung chỉ thị mà không cần giữ nguyên câu nói. Hành động trong ように thường do người nhận làm. Khi dùng 言われた, người nhận trở thành chủ đề. Đừng đổi mọi lời tuyên bố thành ように言う. Lời hứa của người nói dùng と言う.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_26",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "班長は私に数を確かめるように言った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tổ trưởng bảo tôi kiểm tra số lượng.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "箱を開けないように言われた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi được dặn không mở hộp.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "新人には必ず手袋をするように言ってください。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hãy dặn người mới nhất định đeo găng.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "母は弟に私を駅で待つように言った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mẹ bảo em trai đợi tôi ở ga.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "名前を書くように言ったのはだれですか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Ai đã dặn ghi tên vậy?",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_27",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 課長は私に「ここに置かないで」と言った。間接的に言うと？",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_28",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "課長は私にここに置かないように言った。 — Trưởng phòng dặn tôi đừng đặt ở đây. Giữ động từ phủ định 置かない, bỏ phần yêu cầu trực tiếp で.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_29",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ように頼む · Nhờ người khác thực hiện",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_30",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người nhờ が + người được nhờ に + Vる／Vない + ように頼む",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "頼む cho thấy người nói đang nhờ, không xác nhận đối phương đã làm. So với ように言う, vai nhờ vả rõ hơn. Trong thư đối ngoại, お願いする lịch sự hơn. Đừng lẫn với てもらう khi kể một việc đã được giúp xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_32",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "私は夜の班に記録を残すように頼んだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi nhờ tổ tối để lại ghi chép.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "店に電話して、袋を付けないように頼んだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi gọi cửa hàng nhờ đừng kèm túi.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "先輩に説明を代わるように頼まれた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi được đàn anh nhờ giải thích thay.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "友人を通して、早めに来るように頼んだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi qua bạn nhắn nhờ người ấy tới sớm.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "担当の方に、後で連絡をくださるようお願いしました。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi đã nhờ người phụ trách liên hệ lại sau.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_33",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 山田さんに送るように頼んだ。もう送ったと分かるか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_34",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "まだ分からない。 — Đã nhờ anh Yamada gửi. 頼んだ chỉ xác nhận hành động nhờ, chưa xác nhận gửi xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_35",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～させていただく · Người nói xin phép làm",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "V thể sai khiến dạng て + いただく／いただけますか",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_14_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn kính ngữ N4. Diễn tả người nói được phép làm việc có lợi cho mình hoặc có sự chấp thuận của bên kia. Nhóm I 書く → 書かせて, nhóm II 見る → 見させて, する → させて, 来る → 来させて（こさせて）. Không dùng mọi lúc thay します. Muốn nhờ đối phương làm thì dùng ていただけますか.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_38",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "少し考えさせていただけますか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xin cho tôi suy nghĩ một chút được không ạ?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "資料を一部コピーさせていただきました。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi đã được phép sao một bản tài liệu.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "昨日は工場を見学させていただき、ありがとうございました。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xin cảm ơn đã cho tôi tham quan xưởng hôm qua.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "事情を説明させていただいてもよろしいでしょうか。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xin phép cho tôi trình bày hoàn cảnh được không ạ?",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "今日は早めに帰らせていただきたいのですが。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hôm nay tôi xin phép về sớm một chút ạ.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_39",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 確認していただけますか。確認させていただけますか。自分で確認するのはどちらか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_40",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "確認させていただけますか。 — Câu thứ hai xin được tự kiểm tra. Câu thứ nhất nhờ người nghe kiểm tra, nên đổi thể sẽ đổi người làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_41",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 1 · 「確認済み」の中身 — “Đã kiểm tra” là kiểm tra gì?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_42",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "朝六時に工場に着くと、机の上に青い箱が三つあった。夜の班からの引き継ぎには、「青い箱は確認済み。朝の便でお願いします」と書いてある。私は配達の車が来るまでに、箱を入口へ運んでおくことにした。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_43",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "二つ目を持ち上げたところで、前の日の午後に電話を受けたことを思い出した。注文した店の人が、「三箱のうち一箱だけ、駅前の新しい店に送ってほしい」と言っていた。私はそのとき、夕方の班の人に、送り先を変える前に新しい店の住所を確認するように頼んだのだ。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_44",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ところが、三つの箱にはどれも前の店の住所が書いてあった。私は車の運転手に少し待ってもらい、夜の班の人に電話した。「確認したのは、箱に入っているパンの数ですよ。夕方の人から、青い箱だけ数が合わないと聞いたので。」",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_45",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "夕方の記録を開くと、別のページに新しい住所が書いてあった。その下には「住所は店長に確認しました。送り先の紙は朝の班で書き直してください」とある。夜の班に渡された紙には、数の話しかなかった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_46",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "私は新しい店の住所を書いて、一箱に貼った。車が出た後、机に残っていた「確認済み」の四文字の前に、赤いペンで「数は」と書き足した。自分が次の人に何をまだ頼まなければいけないかも、同じ紙に残すことにした。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_47",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_48",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "店の人は三箱をどう送ってほしかったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "朝の人が電話をしたきっかけは何か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "夜の人が確認したのはなぜ住所ではなかったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "住所の確認と札の書き直しはそれぞれだれの仕事だったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "赤い文字を足すだけでなく、同じ紙に残すことにしたのは何か。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_49",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_50",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Sáu giờ sáng tới xưởng, tôi thấy ba thùng màu xanh trên bàn. Tờ bàn giao của ca đêm ghi “Thùng xanh đã kiểm tra. Nhờ gửi chuyến sáng”. Tôi quyết định chuyển trước các thùng ra cửa cho kịp lúc xe giao hàng tới.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vừa nhấc thùng thứ hai, tôi nhớ ra cuộc gọi nhận chiều hôm trước. Người của cửa hàng đặt hàng bảo “Trong ba thùng, xin gửi riêng một thùng tới cửa hàng mới trước ga”. Lúc ấy tôi đã nhờ người ca chiều tối xác nhận địa chỉ cửa hàng mới trước khi đổi nơi giao.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_52",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thế nhưng cả ba thùng đều ghi địa chỉ cửa hàng cũ. Tôi nhờ tài xế đợi một lát rồi gọi cho người ca đêm. “Tôi kiểm tra số bánh trong thùng đấy. Vì người ca chiều tối bảo chỉ thùng xanh có số lượng không khớp.”",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_53",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mở sổ ca chiều tối, tôi thấy địa chỉ mới ở một trang khác. Bên dưới ghi “Đã xác nhận địa chỉ với quản lý cửa hàng. Nhờ ca sáng viết lại phiếu địa chỉ giao hàng”. Tờ đưa cho ca đêm chỉ có chuyện số lượng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_54",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tôi viết địa chỉ cửa hàng mới rồi dán lên một thùng. Khi xe đi rồi, tôi lấy bút đỏ viết thêm “Về số lượng” trước bốn chữ “確認済み” trên bàn. Tôi cũng quyết định sẽ ghi trên cùng tờ giấy những việc mình còn phải nhờ người tiếp theo làm.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_55",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "引き継ぎ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ひきつぎ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bàn giao công việc giữa các ca",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "送り先",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "おくりさき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "địa chỉ hoặc nơi nhận hàng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "確認済み",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "かくにんずみ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "đã kiểm tra xong",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_56",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "住所を確認するように頼んだ",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — Người kể nhờ ca chiều tối kiểm tra địa chỉ. ように頼んだ tự nó chưa chứng minh yêu cầu đã thực hiện. Sổ ở đoạn 4 mới xác nhận bước đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_57",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Đọc theo thời gian thực từ cuộc gọi chiều hôm trước tới xe sáng hôm sau. Cùng một từ 確認 nhưng hai đối tượng khác nhau. Vị trí ghi ở hai trang khiến việc bàn giao bị đứt.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_58",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_59",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Một thùng tới cửa hàng mới trước ga, hai thùng còn lại theo địa chỉ cũ. 一箱だけ giới hạn phần cần đổi.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Nhớ lời yêu cầu trước đó nhưng lại thấy cả ba thùng cùng ghi địa chỉ cũ. Vì vậy người kể tạm giữ xe để kiểm tra.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tờ ca đêm nhận chỉ báo số bánh không khớp. Họ kiểm tra đúng việc được chuyển cho mình.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ca chiều tối xác minh địa chỉ với quản lý cửa hàng. Sổ ghi rõ ca sáng viết lại phiếu, và người kể đã làm việc đó.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Các việc còn nhờ ca sau làm. Thêm đối tượng kiểm tra giải quyết sự mơ hồ, còn để chung một tờ giải quyết việc thất lạc chỉ dẫn.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_60",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 2 · 質問で消えた十五分 — Mười lăm phút trôi qua vì những câu hỏi",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "毎週月曜の朝、支店と本社をつないで三十分の会議をする。店長が替わった春、「報告に時間を使いすぎる。相談する時間を増やそう」という意見が出た。そこで、各支店がその週の出来事を一行ずつ書き、金曜の夕方までに本社へ送ることになった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "最初の月曜、本社の担当者は紙を読み上げず、すぐに「質問はありませんか」と聞いた。私はこれで早く終わると思った。ところが、ある支店の「返品が増えた」という一行について、先週と比べたのか、去年と比べたのか、どの商品か、もう売らないことにしたのかと、次々に質問が出た。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "支店長はそのたびに後ろの棚から資料を出して調べた。十五分たってやっと、先週は一個、今週は二個で、どちらもサイズを間違えて注文した客が別のサイズを希望しただけだと分かった。他の支店の話に入ったときには、もう予定の時間が半分しか残っていなかった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_64",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "会議の後、私は「一行を二行に増やしてはどうですか」と提案した。店長は少し考えて、「行の数より、その報告を読んだ人に何をしてほしいのかを、最後に書いたらどうだろう」と答えた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_65",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "今週の紙には「サイズ交換が一件増えました。注文の画面に寸法の図を加えたいので、他店の例を見せてください」とある。私は会議の前に、自分の店で使っている図を一枚用意した。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_66",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_67",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "最初に一行で書くことにした目的は何か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "「返品が増えた」だけでは何が分からなかったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "一つの支店の話に予定時間のどれだけを使ったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "筆者と店長の直し方はどう違ったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "最後の一文は新しい報告のどんな効果を示すか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_68",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Sáng thứ Hai hằng tuần, chúng tôi họp ba mươi phút kết nối chi nhánh và trụ sở. Mùa xuân khi đổi quản lý, có ý kiến rằng “Báo cáo chiếm quá nhiều thời gian. Hãy tăng thời gian bàn bạc”. Thế là mỗi chi nhánh phải ghi mỗi sự việc trong tuần trong một dòng rồi gửi trụ sở chậm nhất chiều thứ Sáu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thứ Hai đầu tiên, người phụ trách ở trụ sở không đọc báo cáo lên mà hỏi ngay “Có ai thắc mắc gì không?”. Tôi nghĩ thế này sẽ xong sớm. Nào ngờ chỉ riêng một dòng “Hàng trả lại tăng” của một chi nhánh đã có liên tiếp câu hỏi. So với tuần trước hay năm ngoái, mặt hàng nào, đã quyết định dừng bán chưa?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Mỗi lần như vậy, trưởng chi nhánh lại lấy tài liệu trên kệ sau lưng ra tra. Mười lăm phút sau mới rõ tuần trước một món, tuần này hai món và cả hai lần đều chỉ là khách đặt nhầm cỡ muốn đổi cỡ khác. Khi chuyển sang chi nhánh khác thì thời gian dự kiến chỉ còn một nửa.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_72",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Sau cuộc họp tôi đề xuất “Hay tăng một dòng lên hai dòng?”. Quản lý nghĩ một lát rồi đáp “Thay vì để ý số dòng, hay là cuối báo cáo ghi mình muốn người đọc làm gì?”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tờ tuần này ghi “Số vụ đổi cỡ tăng một. Chúng tôi muốn thêm hình kích thước vào màn hình đặt hàng, xin các cửa hàng khác cho xem ví dụ”. Trước cuộc họp tôi chuẩn bị một hình đang dùng ở cửa hàng mình.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_74",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "支店",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "してん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "chi nhánh",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "返品",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "へんぴん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "hàng trả lại",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "寸法",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "すんぽう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "số đo, kích thước",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_75",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "何をしてほしいのか",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — Vて + ほしい nêu việc mong người khác làm. のか đưa câu hỏi ấy vào nội dung cần ghi, không phải câu hỏi trực tiếp với người đọc tại đây.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_76",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Cách ban đầu rút phần trình bày nhưng chuyển công việc tra cứu vào cuộc họp. Cách sau đưa mục đích lên giấy để người nhận có thể chuẩn bị. Câu cuối chứng minh sự thay đổi ở hành động của người đọc.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_77",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_78",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Giảm thời gian báo cáo để dành thêm thời gian bàn bạc, chứ không chỉ giảm lượng giấy dùng.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Không rõ mốc so sánh, mặt hàng và lý do. Các câu hỏi tiếp theo nêu đúng các khoảng trống đó.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Mười lăm trong ba mươi phút, tức một nửa. Người phụ trách phải tra tài liệu cho từng câu.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Người viết đề nghị tăng số dòng. Quản lý muốn ghi rõ hành động cần từ người đọc, bất kể số dòng.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Người nhận đã biết cần ví dụ sơ đồ kích thước nên chuẩn bị trước. Chưa có dữ kiện để nói cuộc họp mới kéo dài chính xác bao lâu.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_79",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 3 · 録音を始める前に — Trước khi bắt đầu ghi âm",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "取材に参加してくださる皆様へ。先日は、社内新聞の「私の仕事」という記事のために、お話を聞かせていただけるとのお返事をありがとうございました。当日の進め方について、二点ご相談があります。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "まず、今回は五人の方に一緒にお話しいただくため、記者がその場で全員の言葉を書き取るのは難しそうです。そこで、正確な記事を書くために、皆様の許可を得て、会話を録音させていただきたいと考えております。録音を聞くのは記事を書く二人だけで、新聞が出た日に音声を消します。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_82",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "録音を希望されない方は、当日、開始前に記者にお知らせください。お一人でもいらっしゃれば、機械は使いません。その場合は、記録を取る社員がもう一人加わります。お名前や理由を他の参加者にお伝えすることはありません。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_83",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "次に、記事に載せるお名前についてです。先日のご案内には「写真の下に全員の氏名を載せます」と書きましたが、写真に写っても名前は出したくないという声がありました。受付でお渡しする紙に、新聞に載せてもよい名前をお書きください。何も書いていない場合は、部署の名前だけを載せます。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_84",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "なお、当日は、まだお客様に発表していない商品については話さないようにお願いいたします。来月の初めに原稿をお送りしますので、ご自分の発言の内容をご確認ください。広報室　田中",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_85",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_86",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "この記事のために参加者はすでに何を引き受けたか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "四人が録音に賛成し、一人が反対したらどうなるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "反対した人の名前を他の人は記者から聞けるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "写真の下に部署名しかない人について何が考えられるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "原稿を確認できるなら、新商品について自由に話してもよいか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_87",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_88",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Kính gửi các anh chị tham gia phỏng vấn. Xin cảm ơn anh chị đã nhận lời chia sẻ cho bài “Công việc của tôi” trên báo nội bộ. Chúng tôi xin trao đổi hai việc về cách tiến hành buổi phỏng vấn.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_89",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trước hết, lần này năm người sẽ cùng trò chuyện nên có lẽ phóng viên khó ghi lại tại chỗ lời của tất cả mọi người. Vì thế, để bài viết chính xác, chúng tôi muốn xin phép các anh chị ghi âm cuộc trò chuyện. Chỉ hai người viết bài được nghe bản ghi và chúng tôi sẽ xóa âm thanh vào ngày phát hành báo.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_90",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Anh chị nào không muốn ghi âm xin báo với phóng viên trước giờ bắt đầu hôm đó. Chỉ cần một người có ý kiến như vậy là chúng tôi sẽ không dùng máy. Khi ấy sẽ có thêm một nhân viên ghi chép. Chúng tôi sẽ không tiết lộ tên hay lý do của anh chị với những người tham gia khác.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_91",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tiếp theo là tên đăng trong bài. Thông báo trước ghi “Sẽ đăng họ tên mọi người dưới ảnh”, nhưng có người cho biết họ đồng ý xuất hiện trong ảnh mà không muốn nêu tên. Xin ghi tên có thể đăng báo vào tờ giấy nhận tại bàn đón tiếp. Nếu để trống, chúng tôi sẽ chỉ đăng tên bộ phận.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_92",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Xin lưu ý hôm đó vui lòng không nói về những sản phẩm chưa công bố với khách hàng. Đầu tháng tới chúng tôi sẽ gửi bản thảo, mong anh chị kiểm tra nội dung phát biểu của mình. Tanaka, phòng truyền thông.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_93",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "取材",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "しゅざい",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "thu thập tư liệu viết bài, phỏng vấn",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "許可",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きょか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "sự cho phép",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "原稿",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "げんこう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bản thảo",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_94",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "録音させていただきたい",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — 録音する chuyển sang sai khiến rồi nối ていただきたい. Người viết xin được ghi âm để tiện viết bài chính xác, quyền quyết định thuộc về người tham gia.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_95",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Hai quyết định có phạm vi khác nhau. Một người từ chối ghi âm ảnh hưởng cả nhóm, còn cách ghi tên được chọn riêng. Đoạn cuối tách điều cần tránh trong buổi gặp khỏi việc kiểm tra về sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_96",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_97",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Họ đã nhận lời chia sẻ về công việc. Đầu thư cảm ơn việc này rồi mới xin phép ghi âm.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Không dùng máy và thêm một người ghi chép. お一人でも đặt ngưỡng ở một người.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Không. Đoạn ba cam kết giữ kín cả tên lẫn lý do với những người khác.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Có thể người ấy để trống mục tên. Không thể từ đó suy ra họ phản đối ghi âm.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Không. Yêu cầu tránh nói về sản phẩm chưa công bố áp dụng ngay hôm phỏng vấn, dù sau đó có bước duyệt lời phát biểu.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_98",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 4 · 「みんな」の中にいなかった私 — Tôi từng đứng ngoài chữ “mọi người”",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_99",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "工場の食堂に新しい冷蔵庫が入った日、私は中にあった青い箱を一番上の段に移した。昼食の時間が近づき、大きな鍋を入れる場所が必要になったからだ。夕方、片付けに来た人に「青い箱は下に置くことにしたんですよ。みんなで決めたでしょう」と言われた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_100",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "私が首を振ると、その人は壁の紙を指さした。確かに「青い箱は一番下へ」と書いてある。ただし、その紙が見えるのは、食堂の入り口から入ってきたときだけだ。調理を担当する私は裏口から入り、表の戸が開く前に仕事を始める。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_101",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "事情を聞くと、夕方に働く人の中に、高い所に手が届かない人がいるということだった。それなら、重い箱をわざわざ上に置く理由はない。私はすぐに棚の高さを変え、下の段に箱と鍋が並ぶようにした。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_102",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "翌日、責任者から「これからは朝の人も夕方の会議に出てください」と言われた。だが、そのために仕事が終わってから四時間も待つのは困る。私は、何かを置く場所を決めるときには、まずその場所に一週間、理由を書いた紙を貼ってみようと提案した。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_103",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "一週間あれば、曜日の違う人もその紙を読む機会がある。鍋のことのように、会議に出た人だけでは気づかない問題も、決める前なら話し合えるのではないか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_104",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_105",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "なぜ筆者は箱を移したか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "紙があっても筆者が読めなかったのはなぜか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "箱を下に置く理由を知って筆者は何を変えたか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "責任者の案にはどんな負担があるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "筆者の案で紙を貼る時期が大切なのはなぜか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_106",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ngày nhà ăn của xưởng có tủ lạnh mới, tôi chuyển chiếc hộp màu xanh trong tủ lên ngăn trên cùng. Sắp đến giờ ăn trưa và tôi cần chỗ để một cái nồi to. Chiều đến, người tới dọn dẹp bảo tôi “Đã thống nhất để hộp xanh ở dưới rồi mà. Mọi người cùng quyết định rồi còn gì”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_108",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thấy tôi lắc đầu, người ấy chỉ tờ giấy trên tường. Quả có ghi “Hộp xanh để dưới cùng”. Có điều chỉ khi đi từ lối vào nhà ăn mới nhìn thấy tờ giấy ấy. Phụ trách nấu nướng, tôi vào bằng cửa sau và bắt đầu làm trước khi cửa chính mở.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_109",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hỏi ra mới biết trong số những người làm buổi chiều có người không với tới chỗ cao. Vậy thì chẳng có lý do gì phải cất công đặt hộp nặng lên trên. Tôi liền chỉnh độ cao của kệ để ngăn dưới đặt được hộp và nồi cạnh nhau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_110",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hôm sau người phụ trách bảo “Từ nay những người làm buổi sáng cũng hãy dự họp buổi chiều”. Nhưng để làm vậy mà phải đợi đến bốn tiếng sau khi hết việc thì khó quá. Tôi đề nghị khi định chỗ để vật gì, trước hết hãy thử dán ngay tại chỗ đó một tờ giấy ghi lý do trong một tuần.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_111",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Có một tuần thì cả những người làm khác ngày cũng có cơ hội đọc. Những vấn đề mà chỉ những người dự họp thôi khó nhận ra, chẳng hạn chuyện cái nồi, có lẽ cũng bàn được nếu chưa chốt quyết định.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_112",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "段",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "だん",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "tầng, ngăn kệ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "裏口",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うらぐち",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "cửa sau",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "届かない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "とどかない",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không với tới",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_113",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "人がいるということだった",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — Mệnh đề thường + ということだった thuật lại điều người kể được biết sau khi hỏi. Không phải người kể trực tiếp thấy đồng nghiệp cố với tay.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_114",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Đầu bài cho thấy quyết định không đến được với một người. Cuối bài đảo chiều vấn đề. Cuộc họp cũng thiếu thông tin từ chính người đó. Nhan đề gợi cả hai chiều.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_115",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_116",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Để có chỗ cho nồi lớn trước bữa trưa, không phải vì cho rằng hộp xanh ít dùng.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Giấy chỉ hiện ra trước mắt khi đi lối chính. Người nấu vào cửa sau trước giờ mở cửa chính.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Điều chỉnh độ cao kệ để hai thứ cùng vừa ở dưới, vừa cho người khác với tới vừa có chỗ cho nồi.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Người kể phải chờ bốn tiếng sau ca để dự họp. Mời cả ca sáng vẫn chưa giải quyết được lệch giờ.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Dán trước khi chốt mới cho người làm khác ngày cơ hội nêu khó khăn như chuyện cái nồi. Tờ giấy cũ chỉ báo quyết định đã xong.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_14_117",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc lại và đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_14_118",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Lập bảng ba cột cho một lời nhắn trong bài. Ghi người nói ban đầu, người phải thực hiện và bằng chứng việc đã xong. Để trống cột cuối nếu văn bản mới chỉ xác nhận đã nhờ.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
