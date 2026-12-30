@@ -1,0 +1,2370 @@
+[
+  {
+    "level": "N3",
+    "lessonNumber": 10,
+    "title": "Chuyến xe suýt lỡ",
+    "description": "Một tuyến xe buýt đổi điểm dừng trong thời gian sửa đường. Ghép thông báo với lời kể của hành khách để dựng lại trình tự sự việc. Phân biệt điều thực sự xảy ra giữa đường với điều suýt xảy ra qua ～途中で và ～ところだった.",
+    "displayOrder": 10,
+    "schemaVersion": 1,
+    "expectedVersion": 0,
+    "content": {
+      "blocks": [
+        {
+          "id": "n3_10_1",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Trước khi đọc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_2",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi đọc một bản tường trình, hãy vạch ra hai dòng thời gian. Dòng thứ nhất ghi những gì thật sự xảy ra, dòng thứ hai ghi những gì người kể lo suýt xảy ra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_3",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Nhận biết hành động đang diễn ra khi có việc chen ngang.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Phân biệt sự việc thực với tình huống suýt xảy ra.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tìm mốc quyết định trong thông báo đổi tuyến.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_4",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Mốc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Động từ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Danh từ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Dọc quá trình",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "帰る途中で",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "通勤の途中で",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Đúng lúc đang làm",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "話している最中に",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "会議の最中に",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Vừa xảy ra",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "着いたとたんに",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "không ghép thẳng danh từ",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Suýt xảy ra",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "転ぶところだった",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "cần vị ngữ diễn tả sự việc",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_5",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～途中で／途中に · Giữa đường, giữa chừng",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_6",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "V từ điển hoặc N + の + 途中で／途中に",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_7",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đặt một sự kiện giữa lúc đang đi hoặc làm dở. で thường đánh dấu chỗ xảy ra hành động, に hay dùng cho vị trí có vật gì trên đường. Có trường hợp cả hai đều tự nhiên. Với tuyến đường trong quá khứ, động từ trước 途中 vẫn dùng dạng từ điển. Không mặc định ở chính giữa quãng đường.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_8",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "駅へ行く途中で財布を拾った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trên đường ra ga tôi nhặt được ví.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "通学の途中に古い橋がある。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trên đường đi học có cây cầu cũ.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "乗り換える途中で友達に会った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi gặp bạn khi đang chuyển tuyến.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "説明の途中で席を立たないでください。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đừng đứng dậy bỏ đi giữa lúc đang giải thích.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "家へ帰る途中、雨が強くなった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Trên đường về nhà mưa nặng hạt hơn.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_9",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 昨日、会社に（行く／行った）途中でバスが止まった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_10",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "行く — Hôm qua xe buýt dừng giữa đường tôi đi làm. 止まった xác lập quá khứ, còn 行く chỉ hành trình đang dở tại mốc đó.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_11",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～最中に · Ngay giữa lúc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_12",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vている／N chỉ hoạt động + の + 最中に（さいちゅうに）",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_13",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ôn và mở rộng bài N4. Nhấn một hoạt động đang tiếp diễn rõ rệt khi sự việc khác chen vào, thường gây trở ngại. 途中で chỉ một điểm dọc quá trình, 最中に làm nổi bật đúng lúc bận việc. Tránh ghép với sự việc không có độ dài như một lần vừa tới nơi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_14",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "運転している最中に電話が鳴った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Điện thoại reo ngay lúc tôi đang lái xe.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "食事の最中に運休の知らせが届いた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tin ngừng chạy đến đúng lúc chúng tôi đang ăn.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "切符を買っている最中に機械が止まった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Máy ngừng đúng lúc tôi đang mua vé.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "すみません、今は作業の最中です。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xin lỗi, hiện tôi đang làm dở việc.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "話の最中に急に電気が消えた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đang nói chuyện thì đèn bỗng tắt.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_15",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 荷物を（運ぶ／運んでいる）最中に腰が痛くなった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_16",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "運んでいる — Tôi đau lưng ngay lúc đang chuyển hành lý. 運ぶ → 運んでいる để nhấn quá trình đang diễn ra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_17",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ところだった · Chỉ suýt xảy ra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_18",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "V từ điển／Vない + ところだった. Trong nghĩa suýt thường có 危うく hoặc もう少しで",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_19",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Người kể nhìn lại một kết cục đã đến rất gần nhưng không thành. 乗るところだった không có 危うく cũng có thể chỉ lúc sắp lên, cần đọc tiếp. Với 乗れないところだった, chính việc không lên được đã tránh khỏi. Khác với Vたところだ chỉ vừa làm xong.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_20",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "危うく反対の電車に乗るところだった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi suýt lên nhầm tàu ngược hướng.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "あと一歩で車道に出るところだった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Chỉ một bước nữa là tôi suýt bước ra lòng đường.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "声をかけてくれなければ、通り過ぎるところだった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Nếu bạn không gọi thì tôi đã đi quá mất.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "もう少しで最終便に乗れないところでした。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi suýt không đi được chuyến cuối.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "ちょうど家を出るところだったので、まだ電話に出られた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đúng lúc sắp ra khỏi nhà nên tôi vẫn kịp nghe máy.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_21",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 危うく鍵を忘れるところだったが、玄関で気づいた。鍵は持って出たか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_22",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "持って出たと考えられる。 — Tôi suýt quên chìa nhưng nhận ra ngay ở cửa. 危うく và vế sau cho thấy đã tránh được việc quên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_23",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～たとたん（に） · Vừa… thì bất ngờ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_24",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vた + とたん（に）",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_25",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hai việc nối sát, việc sau thường ngoài dự tính hoặc là phản ứng tự nhiên. Dùng nhiều trong tường thuật. Đừng dùng để ra lệnh hay hứa hành động chủ động tiếp theo. Với lịch trình có chủ ý, dùng たらすぐ hoặc てから. Không khẳng định việc trước luôn gây ra việc sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_26",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "ドアが開いたとたん、人が一斉に降りてきた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Cửa vừa mở mọi người đã đồng loạt xuống.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "席に座ったとたんに眠くなった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vừa ngồi xuống tôi đã buồn ngủ.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "橋を渡ったとたん、強い風が吹いた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi vừa qua cầu thì gió mạnh nổi lên.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "駅名を聞いたとたん、忘れ物に気づいた。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vừa nghe tên ga tôi chợt nhớ ra đồ bỏ quên.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "外に出たとたんに雨がやんだ。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Vừa ra ngoài thì mưa tạnh.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_27",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 着い（たとたん／たらすぐ）電話してください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_28",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "たらすぐ — Xin gọi ngay khi tới. Đây là yêu cầu có chủ ý nên không chọn とたん.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_29",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～かと思ったら · Vừa mới thấy… đã",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_30",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vた + かと思ったら. Với phán đoán có thể dùng mệnh đề + かと思ったら",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_31",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi kể diễn biến nhanh, người quan sát vừa nhận thấy A thì B xảy ra, thường bất ngờ hoặc ngược chiều. Khác với とたん, điểm nhìn của người quan sát nổi bật hơn. Cũng có cách dùng tưởng A hóa ra B, khi ấy không cần A đã thật sự xảy ra. Dùng nhiều trong lời kể sinh động.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_32",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "バスが来たかと思ったら、すぐに行ってしまった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Xe buýt vừa tới đã đi ngay.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "雨がやんだかと思ったら、また降り出した。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Mưa vừa tạnh đã đổ xuống lại.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "弟は座ったかと思ったら立ち上がった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Em tôi vừa ngồi đã đứng bật dậy.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "急行かと思ったら、各駅に止まる電車だった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi tưởng tàu nhanh, hóa ra tàu dừng từng ga.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "だれかと思ったら、前の職場の同僚だった。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi cứ tưởng ai, hóa ra đồng nghiệp chỗ làm cũ.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_33",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 終点かと思ったら、まだ一駅あった。実際に終点に着いたか。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_34",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "まだ着いていない。 — Tưởng đến ga cuối, hóa ra còn một ga. Đây là sửa lại phán đoán, không phải hai hành động nối tiếp.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_35",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "～ところに／ところへ · Sự việc đến đúng lúc",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_36",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Vる／Vている／Vた + ところに／ところへ",
+              "marks": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n3_10_37",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Một người, tin tức hoặc sự việc xuất hiện đúng thời điểm chuẩn bị, đang làm hoặc vừa xong. に đặt mốc, へ gợi sự tiến vào tình huống. Có thể mang trợ giúp hoặc phiền toái. Phân biệt ところだった kết thúc lời kể với ところに còn chờ sự kiện sau.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_38",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Ví dụ",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa trong câu",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "出かけるところに宅配便が来た。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi sắp đi thì có người giao hàng.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "道に迷っているところへ警察官が来た。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Đúng lúc tôi lạc đường thì cảnh sát tới.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "バスを降りたところに友人が迎えに来た。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi vừa xuống xe buýt thì bạn đến đón.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "二人で相談しているところに知らせが入った。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Hai người đang bàn thì có tin báo.",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "ようやく座れたところへ大きな荷物を持った人が来た。",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "Tôi vừa tìm được chỗ ngồi thì có người mang hành lý lớn đi tới.",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_39",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Thử sức · 今から乗るところに母が来た。母が来たのは乗る前か後か。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_40",
+          "type": "callout",
+          "variant": "tip",
+          "inlines": [
+            {
+              "text": "乗る前。 — Dạng từ điển 乗る cho biết đang sắp lên. Nếu đã lên rồi thì phải là 乗ったところに.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_41",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 1 · 走ってきた運転手 — Người lái xe chạy tới",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_42",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "駅前の工事が始まってから、病院行きのバスは郵便局の前に止まるようになった。そう聞いていたので、私はいつもより早く家を出た。初めての場所で迷って、母との約束に遅れるわけにはいかない。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_43",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "郵便局の前には、屋根のついた立派な停留所があった。ベンチに座ったとたん、向こうの角を白いバスが曲がるのが見えた。まだ発車まで十分もある。私は母に「もう着いたから大丈夫」とメールを打ち始めた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_44",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "その最中に、制服を着た男の人が走ってきた。「病院へ行く方ですか。」私がうなずくと、男の人は郵便局の建物の反対側を指さした。「正面は駅へ戻るほうです。病院行きは裏の小さい看板のところですよ。」",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_45",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "案内の紙を読み返すと、確かに「郵便局前」と書いてある。だが、その下の地図には、建物の両側に小さな丸があった。私は一つ目の丸を見つけたところで、地図を閉じていた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_46",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "白いバスの前に着くと、先ほどの人が運転席に座った。危うく乗り遅れるところだった私のために、出発前にわざわざ見に来てくれたのだ。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_47",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_48",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "早く家を出たのはなぜか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "母にメールを送り終えたと書いてあるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "屋根のある停留所からはどちらへ行くか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "地図のどこを見落としたのか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "最後に分かったことは何か。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_49",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_50",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Từ khi bắt đầu thi công trước ga, xe buýt đi bệnh viện chuyển sang dừng ở bưu điện. Nghe vậy nên tôi ra khỏi nhà sớm hơn thường lệ. Tôi không thể để lỡ hẹn với mẹ chỉ vì lạc ở một nơi chưa quen.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_51",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Trước bưu điện có một trạm xe hẳn hoi có mái che. Vừa ngồi xuống ghế, tôi thấy một chiếc xe buýt trắng rẽ ở góc đằng kia. Còn tới mười phút mới đến giờ xuất phát. Tôi bắt đầu gõ tin nhắn cho mẹ “Con đến rồi, yên tâm nhé”.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_52",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Ngay lúc ấy, một người đàn ông mặc đồng phục chạy tới. “Anh đi bệnh viện phải không?” Tôi gật đầu, ông chỉ sang phía bên kia tòa nhà bưu điện. “Mặt trước là chiều về ga. Xe đi bệnh viện đỗ ở tấm biển nhỏ phía sau cơ.”",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_53",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Đọc lại tờ hướng dẫn thì đúng là có ghi “Trạm Bưu điện”. Nhưng trên bản đồ bên dưới có hai vòng tròn nhỏ ở hai phía tòa nhà. Tôi đã gấp bản đồ lại ngay khi tìm được vòng tròn đầu tiên.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_54",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi tôi đến trước chiếc xe buýt trắng, người vừa nãy ngồi vào ghế lái. Thì ra trước giờ xuất phát, ông đã cất công chạy sang xem giúp tôi, người suýt nữa lỡ chuyến.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_55",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "停留所",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ていりゅうじょ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "điểm dừng xe buýt",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "発車",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はっしゃ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "lúc xe bắt đầu chạy",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "運転席",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うんてんせき",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ghế lái xe",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_56",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "危うく乗り遅れるところだった",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — 危うく và Vる + ところだった diễn tả tình huống suýt lỡ xe. Hành động của tài xế đã ngăn điều đó xảy ra.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_57",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Tên trạm không sai nhưng chưa đủ định vị đúng chiều. Hai vòng tròn giải thích sự nhầm lẫn. Đến khi người đàn ông ngồi vào ghế lái, người kể mới nhận ra vai trò của ông.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_58",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_59",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Trạm tạm ở nơi chưa quen nên người kể đề phòng đi lạc và lỡ hẹn với mẹ.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Chỉ nói bắt đầu gõ. その最中に cho biết có người tới giữa lúc đó, chưa xác nhận đã gửi xong.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Về ga. Người đàn ông đối chiếu mặt trước với tấm biển nhỏ ở phía sau dành cho chiều đi bệnh viện.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Vòng tròn thứ hai ở bên kia tòa nhà. Người kể đã gấp bản đồ khi mới tìm thấy vòng đầu.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Người chạy tới chỉ đường chính là tài xế xe trắng. Chi tiết ông ngồi vào ghế lái làm rõ vì sao nhan đề gọi ông là tài xế.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_60",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 2 · 乗り換えは一回、それとも二回？ — Chuyển tuyến một hay hai lần?",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_61",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "新しい職場までの行き方を調べると、携帯の画面には、乗り換えが一回の道と二回の道が出た。家を出る時間は同じで、一回のほうが五分早く着く。初日は迷わずそちらを選んだ。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_62",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "乗り換えの駅で電車を降りると、次のホームまで長い階段を下り、地下の通路を抜けて、もう一度階段を上がる必要があった。途中に小さな店があり、パンを買う人の列が反対側の壁まで伸びている。列の切れ目を探している間に、乗る予定の電車が出てしまった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_63",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "翌日、二回乗り換える道を試した。一つ目の駅では降りた場所の向かいに次の電車が待っていた。二つ目では三分ほど待ったが、同じホームで待つだけだった。会社に着いたのは初日より七分早かった。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_64",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "もちろん、パン屋の前がいつも混んでいるとは限らない。荷物のない日なら階段も気にならないだろう。ただ、今の私には、朝から走る必要があるかどうかが、乗り換えの回数より大切だ。携帯に保存した道には、どちらにも駅の名前の横に階段の数を書いておいた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_65",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_66",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "画面ではどちらが何分早かったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "初日に電車を逃した直接の理由は何か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "二日目の二つの駅の共通点は何か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "七分早かったというのは何との比較か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "なぜ一回の道も保存したままなのか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_67",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_68",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Khi tra đường đến chỗ làm mới, màn hình điện thoại hiện ra tuyến chuyển tàu một lần và tuyến chuyển hai lần. Giờ rời nhà giống nhau, tuyến một lần đến sớm hơn năm phút. Hôm đầu tôi chọn ngay tuyến ấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_69",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Xuống tàu ở ga chuyển tuyến, để đến sân ga tiếp theo tôi phải xuống cầu thang dài, đi qua lối ngầm rồi lại lên cầu thang. Giữa đường có một cửa hàng nhỏ, hàng người mua bánh kéo dài tới tận tường đối diện. Trong lúc tôi tìm chỗ trống giữa dòng người, chuyến tàu định đi đã rời ga.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_70",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Hôm sau tôi thử đường chuyển hai lần. Ở ga thứ nhất, tàu tiếp theo đợi ngay phía đối diện chỗ tôi xuống. Ở ga thứ hai tôi chờ khoảng ba phút nhưng chỉ cần đứng đợi trên cùng sân ga. Tôi đến công ty sớm hơn hôm đầu bảy phút.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_71",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Dĩ nhiên trước tiệm bánh không phải lúc nào cũng đông. Hôm không có hành lý chắc cầu thang cũng chẳng đáng ngại. Tuy nhiên với tôi lúc này, có phải chạy ngay từ sáng hay không quan trọng hơn số lần chuyển tàu. Với cả hai đường đã lưu trong điện thoại, tôi đều ghi thêm số cầu thang bên cạnh tên ga.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_72",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "地下",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ちか",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phần dưới mặt đất",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "通路",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "つうろ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "lối đi giữa các khu vực",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "切れ目",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "きれめ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "chỗ ngắt giữa hàng người",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_73",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "途中に小さな店があり",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — 途中に xác định vị trí của cửa hàng trên đường đi. Nếu kể hành động mua bánh tại đó, có thể dùng 途中でパンを買う.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_74",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "So riêng thời gian dự tính trong đoạn 1 và thời gian thực tế ở đoạn 3. Đoạn cuối chủ động hạn chế kết luận vì điều kiện đông người và hành lý có thể thay đổi.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_75",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_76",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Tuyến chuyển một lần được dự báo đến sớm hơn năm phút, với cùng giờ xuất phát.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Người kể mất thời gian tìm chỗ đi qua hàng người mua bánh. Bản thân người kể không đứng mua bánh.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Đều không phải đi qua cầu thang dài để đổi tàu. Một nơi có tàu đối diện, nơi kia chỉ cần chờ tại sân ga.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "So giờ đến công ty hôm thứ hai với hôm đầu trên thực tế, không so với dự báo năm phút trên điện thoại.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Khi ít người và không mang đồ, đường đó vẫn có thể hợp lý. Ghi cả số cầu thang giúp chọn theo tình huống thay vì chỉ dựa vào số lần chuyển.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_77",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 3 · 橋の工事中の通学路 — Đường đến trường khi cầu đang sửa",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_78",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "来週の月曜から、川にかかる白い橋の工事が始まります。工事中も歩いて渡ることはできますが、使える道の幅が半分になるため、学校では朝と帰りで違う道を使うことにしました。下の説明を、お子さんと一緒にお読みください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_79",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "朝、川の西側から学校へ向かう人は、白い橋を渡ってください。橋の手前の広場に先生が一人います。広場では二列に並び、先生の合図があったら、一列になって渡ります。途中で友達を待たず、向こう岸の公園まで進んでください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_80",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "帰りは、白い橋の北にある青い橋を利用します。午後は白い橋を通って駅へ向かう人が増え、学校から戻る子どもたちと向かい合う形になるからです。青い橋を渡るときは、橋を下りたところに自転車の通る道があります。道を横切る前に一度止まってください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_81",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "ただし、朝でも広場の入口に赤い旗が立っている日は、白い橋を渡れません。その場合は、先生と一緒に青い橋へ向かいます。旗が出ていることを家から見た場合も、直接青い橋へ行かず、必ず一度広場に集まってください。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_82",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_83",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "工事中、白い橋は毎日通れないのか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "広場と橋の上では何列になるか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "帰りに青い橋を選んだ理由は何か。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "青い橋で特に注意する場所はどこか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "家から赤い旗が見えた朝、まずどこへ行くか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_84",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_85",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Từ thứ Hai tuần tới, cây cầu trắng bắc qua sông bắt đầu được sửa. Trong lúc thi công vẫn có thể đi bộ qua, nhưng do bề rộng lối đi chỉ còn một nửa, nhà trường quyết định dùng hai đường khác nhau lúc đi học và lúc về. Xin đọc hướng dẫn dưới đây cùng con.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_86",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Buổi sáng, các em từ phía tây sông đi tới trường hãy qua cầu trắng. Có một giáo viên ở quảng trường ngay trước cầu. Tại quảng trường xếp thành hai hàng, khi có hiệu lệnh của giáo viên thì chuyển thành một hàng để qua cầu. Không đợi bạn giữa đường mà hãy đi tiếp tới công viên ở bờ bên kia.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_87",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Lúc về sẽ dùng cầu xanh phía bắc cầu trắng. Vì buổi chiều, số người qua cầu trắng đi về phía ga tăng, họ sẽ đi đối diện với học sinh từ trường về. Khi qua cầu xanh, ngay chỗ xuống cầu có đường xe đạp. Hãy dừng một lần trước khi băng qua đường ấy.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_88",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tuy nhiên, ngay cả buổi sáng, những ngày có cờ đỏ ở lối vào quảng trường thì không thể qua cầu trắng. Khi ấy các em sẽ đi cùng giáo viên sang cầu xanh. Dù từ nhà đã thấy cờ được dựng, các em cũng không đến thẳng cầu xanh mà nhất định phải tập trung ở quảng trường trước.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_89",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "幅",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はば",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bề rộng phần đường còn dùng được",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "向こう岸",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "むこうぎし",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "bờ đối diện",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "旗",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "はた",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "lá cờ báo thay đổi lộ trình",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_90",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "橋を下りたところに",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — 下りた + ところに ở đây chỉ địa điểm ngay sau khi xuống cầu. Đọc tiếp 道があります để nhận ra mốc không gian, khác với sự việc chen vào ở bài đầu.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_91",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Tách quy tắc buổi sáng, buổi chiều và ngoại lệ cờ đỏ. Cờ đỏ làm đổi cây cầu chứ không đổi nơi tập trung buổi sáng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_92",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_93",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Không. Thường vẫn đi bộ được dù phần đường hẹp đi. Buổi sáng có cờ đỏ là ngoại lệ.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Tại quảng trường hai hàng, khi giáo viên ra hiệu chuyển thành một hàng để qua cầu.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Buổi chiều đông người qua cầu trắng về ga theo chiều ngược với học sinh. Trường muốn tránh hai dòng đối diện nhau.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Ngay dưới chân cầu có đường xe đạp. Trước khi băng qua phải dừng lại.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Vẫn đến quảng trường. Sau đó mới cùng giáo viên đi cầu xanh, không được tự đến thẳng cầu đó.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_94",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Bài đọc 4 · 待つ場所を一歩変える — Dịch chỗ đứng chờ một bước",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_95",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "夕方の駅で、電車のドアが開いたかと思ったら、すぐに人の動きが止まった。降りる人が少ないわけではない。先頭の人がホームに片足を出したところで、左右のどちらへも進めなくなったのだ。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_96",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "私は乗る人の列の三番目にいた。足元の線に沿って並んでいたので、自分には関係がないと思った。ところが、前の二人の肩の間から見ると、向かい側の列の人が大きなかばんを体の横に持っている。こちらの先頭の人も、傘の先を通路のほうへ出していた。足は線の内側でも、荷物は外に出ていたのだ。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_97",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "駅員が来て、二つの列に少し後ろへ下がるように頼んだ。私は一歩下がり、肩にかけていた袋を前に抱えた。すると、自分の袋も隣の人の前まで出ていたことに気づいた。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_98",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "その電車には乗らず、後ろの人に先を譲った。次の電車を待つ間、私は線を見直した。人が立つ場所は示してあるが、電車から降りてくる人の目に何が見えるかまでは分からない。一度、列の外から自分の並んでいた場所を見てみたいと思った。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_99",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Tự kiểm tra",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_100",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "最初に降りる人はどこで止まったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "なぜ筆者は最初、自分には関係がないと思ったか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "左右から何が通路に出ていたか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "一歩下がって何に気づいたか。",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "最後に列の外へ出てみたいのはなぜか。",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_101",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Bản dịch đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_102",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Buổi chiều ở ga, cửa tàu vừa mở thì dòng người đã khựng lại. Không phải vì ít người xuống. Người đi đầu vừa đặt một chân lên sân ga đã không thể đi sang trái hay phải.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_103",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tôi đứng thứ ba trong hàng người lên tàu. Vì đứng theo vạch dưới chân nên tôi nghĩ chuyện này không liên quan đến mình. Nhưng nhìn qua khoảng giữa vai hai người trước, tôi thấy một người ở hàng đối diện xách túi lớn bên người. Người đứng đầu phía tôi cũng để đầu ô chìa về lối đi. Chân ở trong vạch mà hành lý lại chìa ra ngoài.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_104",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Nhân viên ga tới và nhờ hai hàng lùi lại một chút. Tôi lùi một bước, ôm chiếc túi đang đeo vai ra phía trước. Khi ấy tôi nhận ra túi mình cũng đã lấn tới trước mặt người bên cạnh.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_105",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Tôi không lên chuyến đó mà nhường người sau đi trước. Trong lúc chờ chuyến tàu tiếp theo tôi nhìn lại vạch kẻ. Vị trí đứng của mọi người đã được đánh dấu, nhưng chỉ nhìn vạch thì không biết người từ trong tàu đi xuống trông thấy gì. Tôi muốn thử ra ngoài hàng một lần để nhìn lại chỗ chính mình đã đứng.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_106",
+          "type": "table",
+          "headers": [
+            [
+              {
+                "text": "Từ trong bài",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cách đọc",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Nghĩa theo ngữ cảnh",
+                "marks": [
+                  "bold"
+                ]
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "先頭",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "せんとう",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "vị trí đầu hàng",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "足元",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "あしもと",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "ngay dưới chân",
+                  "marks": []
+                }
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "内側",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "うちがわ",
+                  "marks": []
+                }
+              ],
+              [
+                {
+                  "text": "phía trong vạch",
+                  "marks": []
+                }
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_107",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "開いたかと思ったら",
+              "marks": [
+                "bold"
+              ]
+            },
+            {
+              "text": " — 開いた + かと思ったら nối khoảnh khắc cửa mở với việc dòng người dừng ngay sau đó. Cửa thực sự đã mở, đây không phải sự đính chính một suy đoán.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_108",
+          "type": "callout",
+          "variant": "information",
+          "inlines": [
+            {
+              "text": "Tầm nhìn mở dần từ chân mình đến hành lý người khác, rồi quay lại chính chiếc túi của người kể. Mong muốn cuối bài cho thấy người kể muốn đổi vị trí quan sát.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_109",
+          "type": "heading",
+          "level": 3,
+          "inlines": [
+            {
+              "text": "Đáp án và căn cứ",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_110",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Vừa đặt một chân lên sân ga thì không đi được về hai phía. Người ấy chưa ra hẳn khỏi vùng cửa.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Vì chân mình đang đứng theo đúng vạch. Người kể lúc đầu chỉ kiểm tra vị trí chân.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Một bên là chiếc túi lớn, phía người kể là đầu ô. Đây là đồ mang theo của người đứng trong vạch.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Khi ôm túi ra trước, người kể mới thấy chính túi mình trước đó cũng lấn sang không gian người bên cạnh.",
+                "marks": []
+              }
+            ],
+            [
+              {
+                "text": "Để thấy vị trí của mình từ góc nhìn khác, nhất là của người đang xuống tàu. Chỉ nhìn vạch dưới chân không cho biết lối đi có thoáng hay không.",
+                "marks": []
+              }
+            ]
+          ]
+        },
+        {
+          "id": "n3_10_111",
+          "type": "heading",
+          "level": 2,
+          "inlines": [
+            {
+              "text": "Đọc lại và đối chiếu",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "n3_10_112",
+          "type": "paragraph",
+          "inlines": [
+            {
+              "text": "Kể lại chuyến xe đầu bài bằng ba mốc có thật. Sau đó thêm một câu với 危うく. Nếu bỏ cụm ところだった, người đọc sẽ hiểu sai kết cục nào?",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
